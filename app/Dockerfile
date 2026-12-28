@@ -17,7 +17,7 @@ WORKDIR /app
 ENV NODE_ENV=production PORT=3000 SPELLING_DB=/data/spelling.db PROTOCOL_HEADER=x-forwarded-proto HOST_HEADER=x-forwarded-host
 COPY --from=build /app/build ./build
 COPY --from=build /app/node_modules ./node_modules
-COPY package.json server.js litestream.yml docker-entrypoint.sh ./
-RUN mkdir -p /data && chmod +x docker-entrypoint.sh
+COPY package.json server.js run.mjs litestream.yml ./
+RUN mkdir -p /data
 EXPOSE 3000
-ENTRYPOINT ["./docker-entrypoint.sh"]
+ENTRYPOINT ["node", "run.mjs"]
