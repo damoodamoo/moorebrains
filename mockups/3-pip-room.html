@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3 · Pip — Aztec: Sun Stone</title>
+<link rel="stylesheet" href="shared.css">
+<style>
+  body {
+    background:
+      radial-gradient(ellipse at 15% 10%, #ffb34766 0, transparent 35%),
+      radial-gradient(ellipse at 85% 10%, #ffb34766 0, transparent 35%),
+      repeating-linear-gradient(0deg, #00000022 0 2px, transparent 2px 46px),
+      repeating-linear-gradient(90deg, #00000018 0 2px, transparent 2px 92px),
+      linear-gradient(180deg, #8a5a22, #3d230b);
+    display: grid; grid-template-rows: auto 1fr auto; height: 100vh;
+  }
+  .torch { position: fixed; top: 40px; font-size: 44px; animation: flicker .25s infinite alternate; filter: drop-shadow(0 0 20px #ffb347); }
+  .torch.l { left: 3%; } .torch.r { right: 3%; }
+  @keyframes flicker { to { transform: scale(1.06) rotate(2deg); opacity: .85; } }
+
+  .top { display: flex; align-items: center; justify-content: space-between; padding: 18px 110px 0; }
+  .room { font-family: 'Cinzel', serif; }
+  .room small { display: block; color: #ffd89a; letter-spacing: 4px; font-size: 13px; }
+  .room b { font-size: 28px; text-shadow: 0 3px 0 #0006; }
+
+  .clock {
+    font-family: 'JetBrains Mono', monospace; font-size: 48px; padding: 6px 22px; border-radius: 14px;
+    background: #000c; color: var(--gold); box-shadow: inset 0 0 0 3px #ffcc4d55, 0 0 30px #000;
+    letter-spacing: 2px;
+  }
+  .clock.warn { color: var(--danger); animation: throb 1s infinite; }
+  @keyframes throb { 50% { transform: scale(1.05); } }
+
+  .track { display: flex; gap: 8px; align-items: center; }
+  .track .slot { width: 30px; height: 30px; border-radius: 8px; display: grid; place-items: center; font-size: 14px; font-weight: 700; background: #0006; box-shadow: inset 0 0 0 2px #ffffff22; }
+  .track .ok { background: #2f8f4e; box-shadow: none; }
+  .track .lock { background: #8f2f3c; box-shadow: none; }
+  .track .now { background: var(--gold); color: var(--ink); transform: scale(1.2); }
+
+  main { display: grid; place-items: center; }
+  .tablet {
+    width: min(900px, 92vw); padding: 34px 40px 30px; border-radius: 28px; text-align: center;
+    background:
+      radial-gradient(circle at 50% 0, #fff2, transparent 60%),
+      linear-gradient(180deg, #d9b47c, #b48a4e);
+    color: #3b2208; box-shadow: inset 0 -10px 0 #8a6232, inset 0 4px 0 #f3d9a8, 0 24px 50px #0009;
+    border: 6px solid #6b4518; position: relative;
+  }
+  .tablet::before, .tablet::after { content: '◆'; position: absolute; top: 12px; font-size: 20px; color: #6b4518; }
+  .tablet::before { left: 18px; } .tablet::after { right: 18px; }
+
+  .q { font-size: 15px; letter-spacing: 3px; text-transform: uppercase; font-weight: 700; opacity: .7; }
+
+  .listen { display: flex; gap: 12px; justify-content: center; margin: 16px 0 10px; }
+  .listen button {
+    font-family: inherit; font-size: 17px; font-weight: 600; border: none; cursor: pointer;
+    background: #3b2208; color: #ffe7c2; padding: 12px 18px; border-radius: 99px;
+    box-shadow: 0 4px 0 #1d1004;
+  }
+  .listen button.big { font-size: 22px; padding: 14px 26px; background: #1d6b52; box-shadow: 0 4px 0 #0e3a2b; }
+
+  .sentence { font-size: 24px; margin: 10px 0 24px; font-style: italic; }
+  .sentence .blank { display: inline-block; width: 140px; border-bottom: 3px solid #3b2208; }
+
+  .word { display: flex; gap: 8px; justify-content: center; margin-bottom: 24px; }
+  .word .l, .word input {
+    width: 58px; height: 72px; border-radius: 12px; font-size: 40px; font-weight: 700; text-align: center;
+    font-family: 'Fredoka'; display: grid; place-items: center;
+  }
+  .word .l { background: #f3dcb0; color: #3b2208; box-shadow: inset 0 -4px 0 #c9a46a; }
+  .word input {
+    background: #fff; color: #1d6b52; border: 3px dashed #1d6b52; outline: none; caret-color: #1d6b52;
+    box-shadow: 0 0 0 0 #1d6b5200; transition: box-shadow .2s;
+  }
+  .word input:focus { border-style: solid; box-shadow: 0 0 0 6px #1d6b5244; }
+  .word.shake { animation: shake .4s; }
+  @keyframes shake { 20%,60% { transform: translateX(-10px); } 40%,80% { transform: translateX(10px); } }
+  .word.right .l, .word.right input { background: #5cf08a; border-color: #2f8f4e; color: #0e3a2b; }
+
+  .actions { display: flex; justify-content: center; gap: 14px; align-items: center; }
+  .tries { font-weight: 700; }
+  .tries i { font-style: normal; color: #8f2f3c; }
+
+  .clues { display: flex; gap: 12px; justify-content: center; padding: 16px 0 64px; }
+  .clue {
+    background: #000a; border: 2px solid #ffcc4d55; color: #ffe7c2; border-radius: 14px; padding: 10px 16px;
+    font-family: inherit; font-size: 15px; cursor: pointer;
+  }
+  .clue b { color: var(--gold); display: block; font-size: 13px; }
+  .tip {
+    margin: -6px auto 0; max-width: 560px; background: #1d6b52; color: #e6fff4; padding: 10px 16px;
+    border-radius: 12px; font-size: 17px; display: none;
+  }
+</style>
+</head>
+<body>
+<div class="note"><b>Mockup 3 — Pip's room (Aztec, gap-fill).</b> Try it: press 🔊 to hear it (browser voice), type the missing letters (<i>sc</i>), press Enter. Gaps sit on the <b>tricky bit</b>. Clues cost time. Top-right track = 10 words: ✓ solved, ✗ locked after 3 tries. <a href="#" onclick="this.parentElement.classList.add('hidden');return false">hide</a></div>
+
+<span class="torch l">🔥</span><span class="torch r">🔥</span>
+
+<div class="top">
+  <div class="room"><small>AZTEC ZONE · ROOM 3</small><b>The Sun Stone</b></div>
+  <div class="clock" id="clock">11:42</div>
+  <div class="track">
+    <span class="slot ok">✓</span><span class="slot ok">✓</span><span class="slot lock">✗</span><span class="slot ok">✓</span>
+    <span class="slot now">5</span><span class="slot">6</span><span class="slot">7</span><span class="slot">8</span><span class="slot">9</span><span class="slot">10</span>
+  </div>
+</div>
+
+<main>
+  <div class="tablet">
+    <div class="q">Word 5 of 10 · fill in the missing letters</div>
+    <div class="listen">
+      <button class="big" onclick="say('conscience')">🔊 Hear the word</button>
+      <button onclick="say('conscience', .6)">🐢 Slowly</button>
+      <button onclick="say(sentence)">📜 Sentence</button>
+    </div>
+    <div class="sentence">“After eating the last biscuit, his <span class="blank"></span> told him to own up.”</div>
+
+    <div class="word" id="word">
+      <span class="l">c</span><span class="l">o</span><span class="l">n</span>
+      <input maxlength="1" id="g1" autocomplete="off"><input maxlength="1" id="g2" autocomplete="off">
+      <span class="l">i</span><span class="l">e</span><span class="l">n</span><span class="l">c</span><span class="l">e</span>
+    </div>
+
+    <div class="actions">
+      <span class="tries">Tries: <i>●</i> ○ ○</span>
+      <button class="btn" onclick="check()">Unlock ▸</button>
+    </div>
+  </div>
+</main>
+
+<div>
+  <div class="tip" id="tip">🧩 Tricky bit: the <b>/sh/</b> sound here is spelt <b>sc</b> — like in <i>science</i>. <b>con + science</b>!</div>
+  <div class="clues">
+    <button class="clue" onclick="reveal()"><b>−30 s</b>🔍 Reveal a letter</button>
+    <button class="clue" onclick="document.getElementById('tip').style.display='block'"><b>−45 s</b>🧩 Show the tricky bit</button>
+    <button class="clue" onclick="location.href='5-room-result.html'"><b>&nbsp;</b>🚪 Leave room</button>
+  </div>
+</div>
+
+<nav class="mock-nav">
+  <a href="index.html">All</a><a href="1-choose-player.html">1</a><a href="2-maze-map.html">2</a>
+  <a class="on" href="3-pip-room.html">3</a><a href="4-elodie-room.html">4</a><a href="5-room-result.html">5</a><a href="6-3d-room.html">6</a><a href="7-crystal-dome.html">7</a>
+</nav>
+
+<script>
+  const sentence = 'conscience. After eating the last biscuit, his conscience told him to own up. conscience.';
+  function say(t, rate = .9) {
+    speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(t);
+    u.lang = 'en-GB'; u.rate = rate;
+    const v = speechSynthesis.getVoices().find(v => v.lang === 'en-GB');
+    if (v) u.voice = v;
+    speechSynthesis.speak(u);
+  }
+  const g1 = document.getElementById('g1'), g2 = document.getElementById('g2'), word = document.getElementById('word');
+  g1.addEventListener('input', () => g1.value && g2.focus());
+  [g1, g2].forEach(i => i.addEventListener('keydown', e => e.key === 'Enter' && check()));
+  function check() {
+    if ((g1.value + g2.value).toLowerCase() === 'sc') {
+      word.classList.add('right'); say('Brilliant!');
+      setTimeout(() => location.href = '5-room-result.html', 1400);
+    } else {
+      word.classList.remove('shake'); void word.offsetWidth; word.classList.add('shake');
+      document.querySelector('.tries').innerHTML = 'Tries: <i>● ●</i> ○';
+    }
+  }
+  function reveal() { g1.value = 's'; g2.focus(); bump(30); }
+
+  let secs = 11 * 60 + 42;
+  const clock = document.getElementById('clock');
+  function bump(n) { secs = Math.max(0, secs - n); draw(); }
+  function draw() {
+    clock.textContent = String(Math.floor(secs / 60)).padStart(2, '0') + ':' + String(secs % 60).padStart(2, '0');
+    clock.classList.toggle('warn', secs < 120);
+  }
+  setInterval(() => { if (secs > 0) { secs--; draw(); } }, 1000);
+  g1.focus();
+</script>
+</body>
+</html>

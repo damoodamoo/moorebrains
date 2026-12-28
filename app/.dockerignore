@@ -1,0 +1,10 @@
+node_modules
+build
+.svelte-kit
+.asset-cache
+data
+scripts
+.vscode
+.env
+.env.*
+*.db*

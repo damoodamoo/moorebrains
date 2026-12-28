@@ -1,0 +1,8 @@
+# Azure auth: the Container App's managed identity (Storage Blob Data Contributor).
+dbs:
+  - path: ${SPELLING_DB}
+    replica:
+      type: abs
+      account-name: ${AZURE_STORAGE_ACCOUNT}
+      bucket: litestream
+      path: spelling

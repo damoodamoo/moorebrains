@@ -1,0 +1,42 @@
+{
+	"_note": "All assets are CC0 from polyhaven.com. Run `npm run assets` to download + optimise into static/assets/.",
+	"props": {
+		"temple": {
+			"antique_ceramic_vase_01": "🏺", "ceramic_vase_02": "🏺", "carved_wooden_elephant": "🐘", "brass_diya_lantern": "🪔",
+			"lion_head": "🦁", "treasure_chest": "💰", "lambis_shell": "🐚", "sungka_board": "🎲",
+			"brass_vase_03": "🏺", "concrete_cat_statue": "🐈", "bronze_ray_statue": "🐟", "wooden_bowl_01": "🥣"
+		},
+		"foundry": {
+			"pipe_wrench": "🔧", "brass_blowtorch": "🔥", "bench_vice_01": "🗜️", "mantel_clock_01": "🕰️",
+			"pocket_watch": "⌚", "small_oil_can_01": "🛢️", "retro_multimeter": "📟", "lightbulb_01": "💡",
+			"alarm_clock_01": "⏰", "vintage_hand_drill": "🪛", "metal_jug": "🫖", "propane_torch": "🔥"
+		},
+		"starbase": {
+			"vintage_spacecraft_instrument": "🛰️", "moon_rock_01": "🌑", "moon_rock_05": "🪨", "circuit_board": "🔌",
+			"vintage_radio_transceiver": "📻", "binoculars": "🔭", "vintage_microscope": "🔬", "old_gas_mask": "👽",
+			"gamepad": "🎮", "digital_wrist_watch": "⌚", "security_camera_01": "📷", "boombox": "📻"
+		},
+		"castle": {
+			"kite_shield": "🛡️", "ornate_medieval_dagger": "🗡️", "ornate_medieval_mace": "⚔️", "ornate_war_hammer": "🔨",
+			"brass_goblets": "🏆", "brass_candleholders": "🕯️", "book_encyclopedia_set_01": "📚", "chess_set": "♟️",
+			"vintage_oil_lamp": "🪔", "magnifying_glass_01": "🔍", "seadogs_compass": "🧭", "wooden_candlestick": "🕯️"
+		}
+	},
+	"decor": [
+		"fern_02", "anthurium_botany_01", "root_cluster_01", "boulder_01", "stone_fire_pit",
+		"drill_press_01", "metal_tool_chest", "wooden_barrels_01", "Barrel_01", "hanging_industrial_lamp", "tool_cart", "propane_tank",
+		"power_box_01", "utility_box_01", "steel_frame_shelves_01", "portable_searchlight",
+		"GothicCabinet_01", "wooden_bookshelf_worn", "Chandelier_01", "wine_barrel_01", "gothic_statue", "marble_bust_01",
+		"wooden_crate_01", "shrub_01", "shrub_03", "tree_small_02", "island_tree_01", "moon_rock_03", "moon_rock_06",
+		"pine_tree_01", "modular_industrial_pipes_01", "street_lamp_01", "wooden_lantern_01"
+	],
+	"textures": [
+		"sandstone_blocks_08", "mossy_cobblestone", "sandstone_cracks", "mossy_sandstone", "large_sandstone_blocks_01", "mossy_stone_wall",
+		"factory_brick", "concrete_floor_worn_001", "rusty_corrugated_iron", "rusty_metal_02", "red_brick",
+		"metal_plate", "metal_plate_02", "dashed_anti_skid_tiles", "blue_metal_plate", "box_profile_metal_sheet",
+		"castle_brick_07", "monastery_stone_floor", "dark_wooden_planks", "rough_wood", "medieval_blocks_02", "roof_slates_02",
+		"forest_ground_04", "leafy_grass", "cracked_concrete", "asphalt_02", "moon_dusted_02", "cobblestone_floor_04",
+		"grassy_cobblestone", "stone_pathway", "black_walnut_veneer_01", "marble_01", "clay_roof_tiles"
+	],
+	"hdris": ["hikers_cave", "industrial_workshop_foundry", "hangar_interior", "castle_zavelstein_cellar", "belfast_sunset_puresky"]
+}

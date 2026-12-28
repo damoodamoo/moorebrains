@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2 · The Maze</title>
+<link rel="stylesheet" href="shared.css">
+<style>
+  body { background: #05070f; display: flex; flex-direction: column; }
+  header {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 16px 28px; background: linear-gradient(180deg, #000a, transparent);
+  }
+  header h1 { font-family: 'Cinzel Decorative', serif; margin: 0; font-size: 28px; color: var(--crystal); text-shadow: 0 0 14px #7ef9ff88; }
+  .who { display: flex; align-items: center; gap: 12px; font-size: 18px; }
+  .who .crystal { --s: 20px; }
+  .who b { font-size: 22px; }
+
+  .maze {
+    flex: 1; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr;
+    gap: 14px; padding: 6px 28px 70px; position: relative;
+  }
+  .zone {
+    border-radius: 22px; padding: 20px 22px; position: relative; overflow: hidden;
+    border: 3px solid #ffffff22; display: flex; flex-direction: column;
+  }
+  .zone h2 { font-family: 'Cinzel', serif; font-weight: 800; margin: 0; font-size: 30px; letter-spacing: 2px; text-shadow: 0 3px 0 #0007; }
+  .zone .tag { opacity: .8; font-size: 15px; margin-bottom: 14px; }
+  .doors { display: flex; gap: 14px; margin-top: auto; flex-wrap: wrap; }
+  .door {
+    width: 108px; height: 140px; border-radius: 54px 54px 8px 8px; position: relative;
+    display: flex; flex-direction: column; align-items: center; justify-content: flex-end;
+    padding-bottom: 10px; font-size: 13px; font-weight: 600; text-align: center; line-height: 1.15;
+    cursor: pointer; transition: transform .15s;
+    box-shadow: inset 0 -6px 0 #0005, 0 6px 14px #0007;
+  }
+  .door:hover { transform: translateY(-4px) scale(1.04); }
+  .door .ico { font-size: 30px; margin-bottom: auto; margin-top: 22px; }
+  .door .crystal { --s: 26px; margin-bottom: auto; margin-top: 18px; }
+  .door.locked { filter: grayscale(.9) brightness(.55); cursor: not-allowed; }
+  .door.next { outline: 4px solid var(--gold); outline-offset: 3px; animation: pulse 1.4s infinite; }
+  @keyframes pulse { 50% { outline-color: #ffcc4d33; } }
+  .door small { display: block; font-weight: 400; opacity: .8; font-size: 11px; margin-top: 3px; }
+
+  .aztec { background: linear-gradient(160deg, #c98a3a, #6b3d12 70%), #6b3d12; border-color: #ffcf8a55; }
+  .aztec::after { content: '🌿'; position: absolute; right: 18px; top: 10px; font-size: 64px; opacity: .35; transform: rotate(20deg); }
+  .aztec .door { background: repeating-linear-gradient(0deg, #8a5a22 0 18px, #7a4c18 18px 20px); color: #ffe7c2; }
+
+  .industrial { background: linear-gradient(160deg, #6f7680, #2b2f36 70%); border-color: #c2c9d455; }
+  .industrial::after { content: '⚙️'; position: absolute; right: 18px; top: 8px; font-size: 64px; opacity: .3; animation: spin 12s linear infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  .industrial .door { background: radial-gradient(circle at 15% 20%, #999 2px, transparent 3px) 0 0/22px 22px, #4c535c; color: #eef; border-radius: 10px; }
+
+  .future { background: linear-gradient(160deg, #1b1f6b, #0b0d2a 70%); border-color: #7ef9ff66; box-shadow: inset 0 0 40px #7ef9ff22; }
+  .future::after { content: '🛸'; position: absolute; right: 18px; top: 8px; font-size: 64px; opacity: .35; }
+  .future .door { background: linear-gradient(180deg, #23285f, #10133a); color: var(--crystal); border-radius: 14px; box-shadow: 0 0 0 2px #7ef9ff88, 0 0 18px #7ef9ff55; }
+
+  .medieval { background: linear-gradient(160deg, #6b2230, #2a0c14 70%); border-color: #e6b86a55; }
+  .medieval::after { content: '🏰'; position: absolute; right: 18px; top: 8px; font-size: 64px; opacity: .35; }
+  .medieval .door { background: repeating-linear-gradient(90deg, #5a3315 0 14px, #4a2a10 14px 16px); color: #f5ddb0; }
+
+  .aztec, .future { padding-right: 120px; }
+  .industrial, .medieval { padding-left: 120px; }
+  .dome {
+    position: absolute; left: 50%; top: calc(50% - 32px); transform: translate(-50%, -50%);
+    width: 170px; height: 170px; border-radius: 50%; z-index: 2;
+    background: radial-gradient(circle at 40% 30%, #ffffffcc, #7ef9ff55 30%, #2bb6d633 60%, #05070f 72%);
+    border: 4px solid #7ef9ffaa; box-shadow: 0 0 60px #7ef9ff88, 0 0 0 14px #05070f;
+    display: grid; place-items: center; text-align: center; font-family: 'Cinzel', serif; font-weight: 800;
+    color: #fff; text-shadow: 0 2px 6px #000; cursor: pointer; font-size: 17px; line-height: 1.2;
+  }
+  .dome span { font-family: 'Fredoka'; font-weight: 600; font-size: 13px; display: block; color: var(--gold); }
+</style>
+</head>
+<body>
+<div class="note"><b>Mockup 2b — flat map (alternative).</b> Four zones = four word families. Doors show state: 💎 crystal won, ⭐ next room (pulsing), 🔒 locked until the previous room is done. The Crystal Dome sits in the centre. Shown for Pip — Elodie's map has her own rooms. <a href="#" onclick="this.parentElement.classList.add('hidden');return false">hide</a></div>
+
+<header>
+  <h1>The Spelling Maze</h1>
+  <div class="who">🦊 <b>Pip</b> · <span class="crystal"></span> × 5</div>
+</header>
+
+<div class="maze">
+  <section class="zone aztec">
+    <h2>AZTEC</h2>
+    <div class="tag">The Year 5–6 list, A → H</div>
+    <div class="doors">
+      <div class="door"><span class="crystal"></span>Temple of Tricky A<small>10/10</small></div>
+      <div class="door"><span class="crystal"></span>Snake Pit<small>10/10</small></div>
+      <div class="door next" onclick="location.href='3-pip-room.html'"><span class="ico">⭐</span>Sun Stone<small>play next</small></div>
+      <div class="door locked"><span class="ico">🔒</span>Jaguar Gate</div>
+    </div>
+  </section>
+
+  <section class="zone industrial">
+    <h2>INDUSTRIAL</h2>
+    <div class="tag">Suffixes: -cious, -tious, -cial, -tial, -ible, -able</div>
+    <div class="doors">
+      <div class="door"><span class="crystal"></span>Boiler Room<small>10/10</small></div>
+      <div class="door"><span class="crystal cracked"></span>The Furnace<small>9/10</small></div>
+      <div class="door"><span class="ico">⚙️</span>Pressure Valve<small>open</small></div>
+      <div class="door locked"><span class="ico">🔒</span>Steam Works</div>
+    </div>
+  </section>
+
+  <section class="zone future">
+    <h2>FUTURISTIC</h2>
+    <div class="tag">Silent letters &amp; the -ough family</div>
+    <div class="doors">
+      <div class="door"><span class="crystal"></span>Airlock<small>10/10</small></div>
+      <div class="door"><span class="ico">🛰️</span>Silent Station<small>open</small></div>
+      <div class="door locked"><span class="ico">🔒</span>Thorough Through</div>
+    </div>
+  </section>
+
+  <section class="zone medieval">
+    <h2>MEDIEVAL</h2>
+    <div class="tag">Homophones &amp; near-homophones</div>
+    <div class="doors">
+      <div class="door"><span class="ico">🗡️</span>The Armoury<small>open</small></div>
+      <div class="door locked"><span class="ico">🔒</span>Dungeon</div>
+      <div class="door locked"><span class="ico">🔒</span>Great Hall</div>
+    </div>
+  </section>
+
+  <div class="dome" onclick="location.href='5-room-result.html'">THE CRYSTAL<br>DOME<span>5 crystals = 25 s</span></div>
+</div>
+
+<nav class="mock-nav">
+  <a href="index.html">All</a><a href="1-choose-player.html">1</a><a class="on" href="2-maze-map.html">2</a>
+  <a href="3-pip-room.html">3</a><a href="4-elodie-room.html">4</a><a href="5-room-result.html">5</a><a href="6-3d-room.html">6</a><a href="7-crystal-dome.html">7</a>
+</nav>
+</body>
+</html>

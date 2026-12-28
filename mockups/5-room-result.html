@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>5 · Room result → Crystal Dome</title>
+<link rel="stylesheet" href="shared.css">
+<style>
+  body {
+    background: radial-gradient(circle at 35% 45%, #2bb6d655, transparent 45%), #05070f;
+    display: grid; grid-template-columns: 1.2fr 1fr; gap: 28px; padding: 36px 40px 70px; height: 100vh;
+  }
+  .panel { border-radius: 26px; padding: 30px; position: relative; overflow: hidden; }
+
+  .result { background: linear-gradient(180deg, #ffffff10, #ffffff04); border: 2px solid #ffffff1a; text-align: center; display: flex; flex-direction: column; }
+  .toggle { position: absolute; top: 14px; left: 14px; display: flex; gap: 6px; }
+  .toggle button { font-family: inherit; border: 1px solid #fff3; background: #0006; color: #fff; padding: 4px 10px; border-radius: 99px; cursor: pointer; font-size: 12px; }
+  .toggle button.on { background: #fff; color: #000; }
+
+  .big-crystal { --s: 120px; margin: 20px auto 8px; animation: float 3s ease-in-out infinite, glow 1.5s ease-in-out infinite alternate; }
+  @keyframes float { 50% { transform: translateY(-14px) rotate(4deg); } }
+  @keyframes glow { to { filter: drop-shadow(0 0 60px var(--crystal)); } }
+  h1 { font-family: 'Cinzel Decorative', serif; font-size: 52px; margin: 6px 0 0; color: var(--crystal); text-shadow: 0 0 20px #7ef9ff99; }
+  .lead { font-size: 20px; opacity: .85; margin: 6px 0 22px; }
+
+  .stats { display: flex; justify-content: center; gap: 16px; margin-bottom: 22px; }
+  .stat { background: #0006; border-radius: 16px; padding: 12px 18px; min-width: 120px; }
+  .stat b { display: block; font-size: 30px; color: var(--gold); }
+  .stat span { font-size: 13px; opacity: .75; }
+
+  .words { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; text-align: left; margin-bottom: 18px; }
+  .w { background: #ffffff0d; border-radius: 10px; padding: 8px 10px; font-size: 15px; }
+  .w.ok::before { content: '✓ '; color: var(--ok); font-weight: 700; }
+  .w.bad { background: #ff4d6d22; outline: 1px solid #ff4d6d66; }
+  .w.bad::before { content: '✗ '; color: var(--danger); font-weight: 700; }
+  .w small { display: block; opacity: .7; font-size: 12px; text-decoration: line-through; }
+  .w em { color: #ffb3c0; font-style: normal; font-weight: 700; }
+  .practise { font-size: 14px; opacity: .7; margin-bottom: 18px; }
+  .row { display: flex; gap: 14px; justify-content: center; margin-top: auto; }
+
+  /* locked-in variant */
+  body.locked .result { background: linear-gradient(180deg, #ff4d6d22, #ffffff04); border-color: #ff4d6d55; }
+  body.locked h1 { color: var(--danger); text-shadow: 0 0 20px #ff4d6d99; }
+  body.locked .big-crystal { background: #ffffff10; filter: none; animation: shake .5s 2; outline: 3px solid #ff4d6d; }
+  @keyframes shake { 25% { transform: translateX(-12px); } 75% { transform: translateX(12px); } }
+  body:not(.locked) .lockonly, body.locked .winonly { display: none !important; }
+
+  /* dome */
+  .dome-panel { background: radial-gradient(circle at 50% 110%, #2bb6d6aa, #0b1840 55%, #05070f); border: 2px solid #7ef9ff55; text-align: center; display: flex; flex-direction: column; }
+  .dome-panel h2 { font-family: 'Cinzel Decorative', serif; margin: 0; font-size: 34px; }
+  .dome {
+    margin: 22px auto; width: 300px; height: 230px; position: relative;
+    border-radius: 150px 150px 12px 12px; border: 4px solid #7ef9ffcc;
+    background: linear-gradient(180deg, #ffffff22, #7ef9ff11); box-shadow: 0 0 50px #7ef9ff55, inset 0 0 50px #7ef9ff33; overflow: hidden;
+  }
+  .token { width: 26px; height: 26px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #fff6c4, #ffcc4d 45%, #a86d05); box-shadow: 0 0 10px #ffcc4daa; }
+  .token.trap { background: radial-gradient(circle at 35% 30%, #fff, #b9c0c8 45%, #5b636d); box-shadow: 0 0 8px #fff6; }
+  .token { position: absolute; animation: swirl 2.4s linear infinite; }
+  @keyframes swirl {
+    0% { transform: translate(0, 0) rotate(0); } 25% { transform: translate(40px, -70px) rotate(90deg); }
+    50% { transform: translate(-30px, -120px) rotate(180deg); } 75% { transform: translate(-60px, -40px) rotate(270deg); }
+    100% { transform: translate(0, 0) rotate(360deg); }
+  }
+  .dome-panel .how { text-align: left; font-size: 16px; line-height: 1.5; background: #0006; border-radius: 16px; padding: 14px 18px; }
+  .dome-panel .how li { margin-bottom: 4px; }
+  .bank { display: flex; justify-content: center; align-items: center; gap: 6px; margin: 16px 0 4px; font-size: 18px; }
+  .bank .crystal { --s: 22px; }
+  .dome-panel .btn { margin-top: auto; font-size: 22px; }
+</style>
+</head>
+<body>
+<div class="note"><b>Mockup 5 — Room result + Crystal Dome.</b> Left: end of room. Toggle (top-left) to see the "LOCKED IN!" state when the clock runs out. Wrong words show what was typed vs. the right spelling, and go to the practice pile. Right: crystals buy seconds in the Dome finale (mockup 7). <a href="#" onclick="this.parentElement.classList.add('hidden');return false">hide</a></div>
+
+<section class="panel result">
+  <div class="toggle">
+    <button class="on" onclick="setMode(false, this)">Crystal won</button>
+    <button onclick="setMode(true, this)">Locked in</button>
+  </div>
+
+  <span class="crystal big-crystal"></span>
+  <h1 class="winonly">Crystal won!</h1>
+  <h1 class="lockonly">LOCKED IN!</h1>
+  <div class="lead winonly">Pip escaped the Sun Stone with <b>3:18</b> to spare.</div>
+  <div class="lead lockonly">The clock beat you this time — 7 of 10 solved. Next time!</div>
+
+  <div class="stats">
+    <div class="stat"><b class="winonly">10/10</b><b class="lockonly">7/10</b><span>words solved</span></div>
+    <div class="stat"><b>8</b><span>first try</span></div>
+    <div class="stat"><b>2</b><span>clues used</span></div>
+    <div class="stat"><b>+4</b><span>words now secure</span></div>
+  </div>
+
+  <div class="words">
+    <div class="w ok">according</div><div class="w ok">achieve</div><div class="w bad">accommodate<small>acommodate</small></div>
+    <div class="w ok">amateur</div><div class="w ok">conscience</div><div class="w ok">determined</div>
+    <div class="w ok">desperate</div><div class="w bad">definite<small>definate</small></div><div class="w ok">embarrass</div><div class="w ok">existence</div>
+  </div>
+  <div class="practise">✗ words were solved on a later try — they'll come back in tomorrow's rooms. Tricky bits: acco<em>mm</em>odate · defin<em>i</em>te</div>
+
+  <div class="row">
+    <button class="btn ghost" onclick="location.href='2-maze-map.html'">🗺️ Back to the Maze</button>
+    <button class="btn ghost" onclick="location.href='3-pip-room.html'">🔁 Next room</button>
+  </div>
+</section>
+
+<section class="panel dome-panel">
+  <h2>The Crystal Dome</h2>
+  <div class="bank">Your crystals: <span class="crystal"></span><span class="crystal"></span><span class="crystal"></span><span class="crystal"></span><span class="crystal"></span><span class="crystal"></span> = <b style="color:var(--gold)">30 seconds</b></div>
+  <div class="dome" id="dome"></div>
+  <ol class="how">
+    <li>Correct and misspelt words <b>fall through the Dome</b>.</li>
+    <li>Click a correct spelling: <b style="color:var(--ok)">+10</b>.</li>
+    <li>Click a misspelt one: <b style="color:var(--danger)">−5</b>. Letting a word fall costs nothing.</li>
+    <li>Beat the team best: <b>210 points</b>.</li>
+  </ol>
+  <button class="btn" onclick="location.href='7-crystal-dome.html'">✨ Enter the Dome</button>
+</section>
+
+<nav class="mock-nav">
+  <a href="index.html">All</a><a href="1-choose-player.html">1</a><a href="2-maze-map.html">2</a>
+  <a href="3-pip-room.html">3</a><a href="4-elodie-room.html">4</a><a class="on" href="5-room-result.html">5</a><a href="6-3d-room.html">6</a><a href="7-crystal-dome.html">7</a>
+</nav>
+
+<script>
+  function setMode(locked, btn) {
+    document.body.classList.toggle('locked', locked);
+    document.querySelectorAll('.toggle button').forEach(b => b.classList.toggle('on', b === btn));
+  }
+  const dome = document.getElementById('dome');
+  for (let i = 0; i < 16; i++) {
+    const t = document.createElement('span');
+    t.className = 'token' + (i % 5 === 0 ? ' trap' : '');
+    t.style.left = (20 + Math.random() * 240) + 'px'; t.style.top = (120 + Math.random() * 90) + 'px';
+    t.style.animationDelay = -Math.random() * 2.4 + 's'; t.style.animationDuration = (1.8 + Math.random()) + 's';
+    dome.appendChild(t);
+  }
+</script>
+</body>
+</html>

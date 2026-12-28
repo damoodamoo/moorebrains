@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>6 · 3D room — The Sun Temple (team)</title>
+<link rel="stylesheet" href="shared.css">
+<style>
+  body { background: #000; user-select: none; }
+
+  /* ---------- 3D stage ---------- */
+  #view { position: fixed; inset: 0; perspective: 700px; overflow: hidden; cursor: grab; }
+  #view.dragging { cursor: grabbing; }
+  #cam { position: absolute; left: 50%; top: 50%; transform-style: preserve-3d; }
+  .wall, .plane { position: absolute; transform-style: preserve-3d; }
+
+  .wall {
+    width: 604px; height: 700px; margin-left: -302px; margin-top: -350px;
+    background:
+      linear-gradient(180deg, #000a 0, transparent 22%, transparent 70%, #000c 100%),
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Crect width='140' height='140' fill='%23a8743a'/%3E%3Crect x='6' y='8' width='40' height='22' fill='%23b8844a' opacity='.5'/%3E%3Crect x='80' y='90' width='50' height='30' fill='%23946330' opacity='.5'/%3E%3Cg fill='none' stroke='%232b1806' stroke-opacity='.55' stroke-width='4'%3E%3Cpath d='M0 70H140M0 140H140M70 0V70M0 70V140M140 70V140'/%3E%3C/g%3E%3C/svg%3E");
+    backface-visibility: hidden;
+  }
+  .wall::before, .wall::after {
+    content: ''; position: absolute; top: 0; bottom: 0; width: 46px;
+    background: linear-gradient(90deg, #2b1806, #6b4518 40%, #8a5a22 60%, #2b1806);
+    box-shadow: 0 0 30px #000;
+  }
+  .wall::before { left: 0; } .wall::after { right: 0; }
+  .wall .frieze {
+    position: absolute; left: 0; right: 0; top: 40px; height: 34px;
+    background: repeating-linear-gradient(90deg, #5a3a14 0 20px, #c99a52 20px 24px, #5a3a14 24px 44px, #3b2208 44px 48px);
+    box-shadow: 0 4px 10px #0008;
+  }
+
+  .floor {
+    width: 1450px; height: 1450px; margin-left: -725px; margin-top: -725px;
+    transform: translateY(350px) rotateX(90deg);
+    background:
+      radial-gradient(circle, transparent 20%, #000c 72%),
+      repeating-linear-gradient(0deg, #3b2208 0 4px, transparent 4px 120px),
+      repeating-linear-gradient(90deg, #3b2208 0 4px, transparent 4px 120px),
+      #7a5226;
+    clip-path: polygon(29.3% 0, 70.7% 0, 100% 29.3%, 100% 70.7%, 70.7% 100%, 29.3% 100%, 0 70.7%, 0 29.3%);
+  }
+  .ceil {
+    width: 1450px; height: 1450px; margin-left: -725px; margin-top: -725px;
+    transform: translateY(-350px) rotateX(-90deg);
+    background:
+      radial-gradient(circle, #ffb34722 0, transparent 30%, #000 75%),
+      repeating-linear-gradient(90deg, #1d1004 0 30px, #4a2c0e 30px 140px),
+      #2b1806;
+    clip-path: polygon(29.3% 0, 70.7% 0, 100% 29.3%, 100% 70.7%, 70.7% 100%, 29.3% 100%, 0 70.7%, 0 29.3%);
+  }
+
+  /* ---------- decorations ---------- */
+  .deco { position: absolute; transform: translate(-50%, -50%); pointer-events: none; }
+  .torch { font-size: 50px; animation: flicker .22s infinite alternate; }
+  .torch::before { content: ''; position: absolute; left: 50%; top: 50%; width: 320px; height: 320px; transform: translate(-50%, -50%); background: radial-gradient(circle, #ffb34766, transparent 60%); border-radius: 50%; z-index: -1; }
+  .torch::after { content: ''; position: absolute; left: 50%; top: 100%; width: 14px; height: 50px; margin-left: -7px; background: linear-gradient(#3b2208, #1d1004); }
+  @keyframes flicker { to { transform: translate(-50%, -50%) scale(1.07) rotate(3deg); opacity: .85; } }
+
+  .sunstone {
+    width: 400px; height: 400px; border-radius: 50%;
+    background:
+      radial-gradient(circle, #d9b47c 0 18%, #6b4518 18% 20%, transparent 20%),
+      repeating-conic-gradient(#b8894c 0 7deg, #8a5a22 7deg 15deg),
+      #b8894c;
+    box-shadow: 0 0 0 14px #6b4518, 0 0 0 22px #c99a52, 0 0 0 30px #5a3a14, 0 20px 50px #000a, inset 0 0 60px #000a;
+  }
+  .niche { width: 200px; height: 260px; border-radius: 100px 100px 8px 8px; background: radial-gradient(ellipse at 50% 70%, #1d1004, #000); box-shadow: inset 0 0 40px #000, 0 0 0 10px #6b4518; }
+  .ledge { width: 300px; height: 26px; background: linear-gradient(#c99a52, #6b4518); box-shadow: 0 14px 20px #000a; }
+  .exit {
+    width: 300px; height: 440px; border-radius: 150px 150px 0 0;
+    background: repeating-linear-gradient(90deg, #3b2208 0 46px, #2b1806 46px 50px);
+    box-shadow: 0 0 0 16px #6b4518, 0 0 0 22px #c99a52, inset 0 0 50px #000;
+    display: grid; place-items: center; font-family: 'Cinzel', serif; font-weight: 800; color: #ffd89a; text-align: center; font-size: 22px;
+  }
+  .exit .slot { display: block; margin: 10px auto 0; }
+  .exit .crystal { --s: 44px; }
+  .exit.open { box-shadow: 0 0 0 16px #6b4518, 0 0 0 22px var(--crystal), 0 0 80px var(--crystal), inset 0 0 50px #7ef9ff55; pointer-events: auto; cursor: pointer; }
+  .vines { width: 604px; height: 380px; background:
+      repeating-linear-gradient(90deg, transparent 0 30px, #2f6b22 30px 36px, transparent 36px 75px, #3f8a2e 75px 80px, transparent 80px 130px);
+    -webkit-mask: linear-gradient(#000, #000 55%, transparent); mask: linear-gradient(#000, #000 55%, transparent); }
+  .leaf { font-size: 40px; }
+  .tapestry { width: 260px; height: 420px; background:
+      repeating-linear-gradient(0deg, #8f2f3c 0 30px, #c99a52 30px 38px, #1d6b52 38px 68px, #c99a52 68px 76px);
+    clip-path: polygon(0 0, 100% 0, 100% 88%, 50% 100%, 0 88%); box-shadow: 0 10px 30px #000; }
+  .plinth { width: 160px; height: 120px; background: linear-gradient(#b8894c, #5a3a14); box-shadow: 0 0 0 8px #3b2208; }
+
+  /* ---------- challenges (hotspots) ---------- */
+  .hs {
+    position: absolute; transform: translate(-50%, -50%); font-size: 74px; cursor: pointer; line-height: 1;
+    filter: drop-shadow(0 0 14px #ffcc4d) drop-shadow(0 0 4px #fff);
+    animation: beckon 1.8s ease-in-out infinite;
+  }
+  .hs:hover { filter: drop-shadow(0 0 26px #ffcc4d) drop-shadow(0 0 8px #fff); }
+  @keyframes beckon { 50% { transform: translate(-50%, -50%) scale(1.08); } }
+  .hs .who {
+    position: absolute; right: -16px; top: -14px; font-size: 26px; width: 40px; height: 40px; border-radius: 50%;
+    display: grid; place-items: center; background: #1b4b9a; box-shadow: 0 0 0 3px #fff;
+    filter: none;
+  }
+  .hs .who.elodie { background: #9a1b7a; }
+  .hs.faint { opacity: .16; filter: none; animation: none; }
+  .hs.faint:hover, .hs.faint.lit { opacity: 1; filter: drop-shadow(0 0 14px #ffcc4d); }
+  .hs.solved, .hs.locked { animation: none; filter: grayscale(.6) brightness(.7); cursor: default; }
+  .hs.solved::after, .hs.locked::after {
+    position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); font-size: 50px;
+    filter: drop-shadow(0 0 10px #000);
+  }
+  .hs.solved::after { content: '💎'; }
+  .hs.locked::after { content: '🔒'; }
+
+  /* ---------- HUD ---------- */
+  .hud { position: fixed; z-index: 10; pointer-events: none; }
+  .hud * { pointer-events: auto; }
+  .vignette { position: fixed; inset: 0; pointer-events: none; z-index: 5; background: radial-gradient(ellipse at center, transparent 45%, #000c 100%); }
+  .room { top: 16px; left: 22px; font-family: 'Cinzel', serif; text-shadow: 0 2px 6px #000; }
+  .room small { display: block; color: #ffd89a; letter-spacing: 4px; font-size: 13px; }
+  .room b { font-size: 28px; }
+  .clock { top: 16px; left: 50%; transform: translateX(-50%); font-family: 'JetBrains Mono', monospace; font-size: 44px; padding: 4px 20px; border-radius: 14px; background: #000c; color: var(--gold); box-shadow: inset 0 0 0 3px #ffcc4d55; }
+  .team { top: 110px; right: 22px; display: flex; flex-direction: column; gap: 10px; }
+  .pl { background: #000b; border-radius: 16px; padding: 10px 14px; min-width: 210px; box-shadow: inset 0 0 0 2px #ffffff22; }
+  .pl b { font-size: 18px; } .pl .dots { margin-top: 4px; letter-spacing: 3px; font-size: 14px; }
+  .pl.pip { box-shadow: inset 0 0 0 2px #4fd1ff88; } .pl.elodie { box-shadow: inset 0 0 0 2px #ff9be088; }
+  .found { bottom: 64px; left: 22px; background: #000b; border-radius: 16px; padding: 12px 16px; font-size: 18px; }
+  .found b { color: var(--gold); font-size: 24px; }
+  .tools { bottom: 64px; right: 22px; display: flex; gap: 10px; }
+  .tool { background: #000b; border: 2px solid #ffcc4d55; color: #ffe7c2; border-radius: 14px; padding: 8px 14px; font-family: inherit; font-size: 15px; cursor: pointer; }
+  .tool b { display: block; color: var(--gold); font-size: 12px; }
+  .help { bottom: 110px; left: 50%; transform: translateX(-50%); background: #000b; padding: 10px 20px; border-radius: 99px; font-size: 16px; transition: opacity 1s; white-space: nowrap; }
+  .intro { top: 40%; left: 50%; transform: translate(-50%, -50%); text-align: center; font-family: 'Cinzel', serif; font-weight: 800; font-size: 40px; text-shadow: 0 4px 20px #000, 0 0 30px #ffb347; transition: opacity 1.2s; pointer-events: none; }
+  .intro small { display: block; font-family: 'Fredoka'; font-weight: 600; font-size: 22px; color: #ffd89a; margin-top: 8px; }
+
+  /* ---------- puzzle modal ---------- */
+  .modal { position: fixed; inset: 0; z-index: 20; display: none; place-items: center; background: #0007; }
+  .modal.on { display: grid; animation: fade .3s; }
+  @keyframes fade { from { opacity: 0; } }
+  .tablet {
+    width: min(820px, 92vw); padding: 26px 34px 26px; border-radius: 26px; text-align: center;
+    background: radial-gradient(circle at 50% 0, #fff2, transparent 60%), linear-gradient(180deg, #d9b47c, #b48a4e);
+    color: #3b2208; box-shadow: inset 0 -10px 0 #8a6232, inset 0 4px 0 #f3d9a8, 0 24px 60px #000c;
+    border: 6px solid #6b4518; animation: rise .35s cubic-bezier(.2,1.4,.4,1);
+  }
+  @keyframes rise { from { transform: scale(.6) translateY(80px); } }
+  .tablet.elodie { background: linear-gradient(180deg, #fff6df, #f3e1b5); border-color: #c79a4c; }
+  .tablet .q { font-size: 14px; letter-spacing: 3px; text-transform: uppercase; font-weight: 700; opacity: .75; }
+  .tablet .q .badge { display: inline-block; padding: 3px 10px; border-radius: 99px; color: #fff; background: #1b4b9a; letter-spacing: 1px; margin-right: 6px; }
+  .tablet.elodie .q .badge { background: #9a1b7a; }
+  .listen { display: flex; gap: 10px; justify-content: center; margin: 14px 0 6px; }
+  .listen button { font-family: inherit; font-size: 16px; font-weight: 600; border: none; cursor: pointer; background: #3b2208; color: #ffe7c2; padding: 10px 16px; border-radius: 99px; box-shadow: 0 4px 0 #1d1004; }
+  .listen button.big { font-size: 20px; background: #1d6b52; box-shadow: 0 4px 0 #0e3a2b; }
+  .tablet.elodie .listen button.big { background: #c13a96; box-shadow: 0 4px 0 #7d1f5f; }
+  .sentence { font-size: 22px; margin: 10px 0 20px; font-style: italic; }
+  .sentence .blank { display: inline-block; width: 120px; border-bottom: 3px solid #3b2208; }
+  .word { display: flex; gap: 7px; justify-content: center; margin-bottom: 20px; flex-wrap: wrap; }
+  .word .l, .word input { width: 54px; height: 66px; border-radius: 12px; font-size: 36px; font-weight: 700; text-align: center; font-family: 'Fredoka'; display: grid; place-items: center; }
+  .word .l { background: #f3dcb0; color: #3b2208; box-shadow: inset 0 -4px 0 #c9a46a; }
+  .word input { background: #fff; color: #1d6b52; border: 3px dashed #1d6b52; outline: none; }
+  .word input:focus { border-style: solid; box-shadow: 0 0 0 5px #1d6b5244; }
+  .word .gap { background: #fff; border: 3px dashed #c79a4c; color: #7d1f5f; }
+  .word .gap.filled { border-style: solid; border-color: #c13a96; }
+  .word.shake { animation: shake .4s; }
+  @keyframes shake { 20%,60% { transform: translateX(-10px); } 40%,80% { transform: translateX(10px); } }
+  .word.right .l, .word.right input, .word.right .gap { background: #5cf08a; border-color: #2f8f4e; color: #0e3a2b; }
+  .word.wrong .l { background: #ffb3c0; }
+  .tiles { display: flex; gap: 10px; justify-content: center; margin-bottom: 16px; }
+  .tile { width: 62px; height: 62px; border-radius: 14px; font-size: 34px; font-weight: 700; font-family: inherit; border: none; cursor: pointer; color: #3a2a12; background: linear-gradient(180deg, #ffe9a6, #ffcc4d); box-shadow: 0 5px 0 #c98a12; }
+  .tile.used { visibility: hidden; }
+  .actions { display: flex; justify-content: center; gap: 12px; align-items: center; }
+  .tries { font-weight: 700; } .tries i { font-style: normal; color: #8f2f3c; }
+  .msg { min-height: 26px; margin-top: 10px; font-weight: 700; font-size: 18px; }
+</style>
+</head>
+<body>
+<div class="note"><b>Mockup 6: 3D room, team mode.</b> <b>Drag</b> (or ← → ↑ ↓) to look round the Sun Temple. 10 glowing challenges are hidden on the walls, floor and ceiling. Some are <b>faint</b> and you have to look carefully. The 🦊/🦄 badge says whose word it is. Click one and the camera moves in to open it. Solve all 10 to open the exit. 3 are already solved. <a href="#" onclick="this.parentElement.classList.add('hidden');return false">hide</a></div>
+
+<div id="view"><div id="cam"></div></div>
+<div class="vignette"></div>
+
+<div class="hud room"><small>AZTEC ZONE · TEAM ROOM</small><b>The Sun Temple</b></div>
+<div class="hud clock" id="clock">12:05</div>
+<div class="hud team">
+  <div class="pl pip"><b>🦊 Pip</b><div class="dots" id="pipDots"></div></div>
+  <div class="pl elodie"><b>🦄 Elodie</b><div class="dots" id="eloDots"></div></div>
+</div>
+<div class="hud found">Challenges solved <b id="solvedN">3</b> / 10</div>
+<div class="hud tools">
+  <button class="tool" onclick="torch()"><b>−20 s</b>🔦 Light the torches</button>
+  <button class="tool" onclick="location.href='2-maze-map.html'"><b>&nbsp;</b>🚪 Leave</button>
+</div>
+<div class="hud help" id="help">🖱️ Drag to look around · ⌨️ arrow keys · click anything glowing</div>
+<div class="hud intro" id="intro">Find the 10 challenges!<small>Look up, look down… some are well hidden.</small></div>
+
+<div class="modal" id="modal"><div class="tablet" id="tablet"></div></div>
+
+<nav class="mock-nav">
+  <a href="index.html">All</a><a href="1-choose-player.html">1</a><a href="2-maze-map.html">2</a>
+  <a href="3-pip-room.html">3</a><a href="4-elodie-room.html">4</a><a href="5-room-result.html">5</a><a class="on" href="6-3d-room.html">6</a><a href="7-crystal-dome.html">7</a>
+</nav>
+
+<script>
+const P = 700, R = 724.3;
+const cam = document.getElementById('cam'), view = document.getElementById('view');
+
+/* ---- challenges ---- */
+const C = [
+  { id: 1, wall: 0, x: 50, y: 46, icon: '☀️', who: 'pip',    word: 'rhythm',      gaps: 'all',  s: 'We clapped along to the rhythm of the drums.' },
+  { id: 2, wall: 1, x: 62, y: 57, icon: '🏺', who: 'elodie', word: 'people',      gaps: [1, 2], s: 'Lots of people came to the party.' },
+  { id: 3, wall: 2, x: 30, y: 30, icon: '🐆', who: 'pip',    word: 'mischievous', gaps: [5, 6, 8], s: 'The mischievous monkey stole my hat.', faint: true },
+  { id: 4, wall: 3, x: 50, y: 50, icon: '🗿', who: 'pip',    word: 'accommodate', gaps: [3, 4], s: 'The hotel can accommodate forty guests.', state: 'solved' },
+  { id: 5, wall: 4, x: 14, y: 45, icon: '📜', who: 'pip',    word: 'queue',       gaps: 'all',  s: 'We waited in a long queue for ice cream.', state: 'solved' },
+  { id: 6, wall: 5, x: 50, y: 50, icon: '🐍', who: 'elodie', word: 'water',       gaps: [1],    s: 'The snake slid into the cool water.' },
+  { id: 7, wall: 6, x: 72, y: 54, icon: '🪔', who: 'pip',    word: 'definite',    gaps: [5],    s: 'Is that a definite yes?', faint: true },
+  { id: 8, wall: 7, x: 50, y: 40, icon: '🪶', who: 'pip',    word: 'yacht',       gaps: [1, 2], s: 'A white yacht sailed across the bay.' },
+  { id: 9, plane: 'floor', x: 50, y: 80, icon: '🧰', who: 'elodie', word: 'because', gaps: 'all', s: 'I wore my wellies because it was raining.', yaw: 180, pitch: -38 },
+  { id: 10, plane: 'ceil', x: 50, y: 76, icon: '🦇', who: 'elodie', word: 'door',   gaps: [1, 2], s: 'Please shut the door behind you.', yaw: 0, pitch: 38, state: 'solved' },
+];
+
+/* ---- build room ---- */
+const decor = [
+  `<div class="deco sunstone" style="left:50%;top:46%"></div><div class="deco torch" style="left:12%;top:36%">🔥</div><div class="deco torch" style="left:88%;top:36%">🔥</div>`,
+  `<div class="deco ledge" style="left:62%;top:66%"></div>`,
+  `<div class="deco vines" style="left:50%;top:27%"></div><div class="deco leaf" style="left:24%;top:38%">🌿</div><div class="deco leaf" style="left:36%;top:26%">🍃</div><div class="deco leaf" style="left:70%;top:42%">🌿</div><div class="deco leaf" style="left:55%;top:20%">🍃</div>`,
+  `<div class="deco niche" style="left:50%;top:52%"></div><div class="deco torch" style="left:85%;top:36%">🔥</div>`,
+  `<div class="deco exit" id="exit" style="left:50%;top:62%"><div>EXIT<span class="slot"><span class="crystal empty"></span></span><small style="font-family:Fredoka;font-size:14px;font-weight:600">solve all 10 to escape</small></div></div>`,
+  `<div class="deco plinth" style="left:50%;top:70%"></div><div class="deco torch" style="left:15%;top:36%">🔥</div>`,
+  `<div class="deco ledge" style="left:50%;top:60%"></div><div class="deco" style="left:30%;top:54%;font-size:56px">🏺</div><div class="deco" style="left:48%;top:54%;font-size:44px">🏺</div>`,
+  `<div class="deco tapestry" style="left:50%;top:48%"></div><div class="deco torch" style="left:88%;top:36%">🔥</div>`,
+];
+let html = '';
+for (let i = 0; i < 8; i++) {
+  html += `<div class="wall" data-w="${i}" style="transform: rotateY(${i * 45}deg) translateZ(-${R}px)"><div class="frieze"></div>${decor[i]}</div>`;
+}
+html += `<div class="plane floor"></div><div class="plane ceil"></div>`;
+cam.innerHTML = html;
+
+const homes = { floor: cam.querySelector('.floor'), ceil: cam.querySelector('.ceil') };
+C.forEach(c => {
+  const el = document.createElement('div');
+  el.className = 'hs' + (c.faint ? ' faint' : '') + (c.state ? ' ' + c.state : '');
+  el.style.left = c.x + '%'; el.style.top = c.y + '%';
+  el.innerHTML = `${c.icon}<span class="who ${c.who}">${c.who === 'pip' ? '🦊' : '🦄'}</span>`;
+  if (c.plane === 'floor') el.style.transform = 'translate(-50%,-50%) rotate(180deg)';
+  el.onclick = e => { if (!moved && !c.state) open(c); };
+  c.el = el;
+  (c.plane ? homes[c.plane] : cam.querySelector(`.wall[data-w="${c.wall}"]`)).appendChild(el);
+});
+
+/* ---- camera ---- */
+const h = Object.fromEntries(location.hash.slice(1).split('&').filter(Boolean).map(kv => kv.split('=').map((v, i) => i ? +v : v)));
+const cur = { yaw: h.yaw || 0, pitch: h.pitch || 0, dolly: 0 }, tgt = { ...cur };
+const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+function frame() {
+  for (const k in cur) cur[k] += (tgt[k] - cur[k]) * .12;
+  cam.style.transform = `translateZ(${P + cur.dolly}px) rotateX(${cur.pitch}deg) rotateY(${cur.yaw}deg)`;
+  requestAnimationFrame(frame);
+}
+frame();
+function lookAt(yaw, pitch, dolly) {
+  const d = ((yaw - tgt.yaw) % 360 + 540) % 360 - 180;
+  tgt.yaw += d; tgt.pitch = pitch; tgt.dolly = dolly;
+}
+
+let dragging = false, moved = false, lx = 0, ly = 0, sx = 0, sy = 0;
+view.addEventListener('mousedown', e => { if (modalOn()) return; dragging = true; moved = false; lx = sx = e.clientX; ly = sy = e.clientY; view.classList.add('dragging'); });
+addEventListener('mouseup', () => { dragging = false; view.classList.remove('dragging'); setTimeout(() => moved = false, 0); });
+addEventListener('mousemove', e => {
+  if (!dragging) return;
+  if (Math.hypot(e.clientX - sx, e.clientY - sy) > 5) { moved = true; hideHelp(); }
+  tgt.yaw -= (e.clientX - lx) * .22; tgt.pitch = clamp(tgt.pitch + (e.clientY - ly) * .18, -40, 40);
+  lx = e.clientX; ly = e.clientY;
+});
+addEventListener('keydown', e => {
+  if (modalOn()) { if (e.key === 'Escape') close(); return; }
+  const m = { ArrowLeft: [-30, 0], ArrowRight: [30, 0], ArrowUp: [0, 15], ArrowDown: [0, -15] }[e.key];
+  if (m) { tgt.yaw += m[0]; tgt.pitch = clamp(tgt.pitch + m[1], -40, 40); hideHelp(); }
+});
+function hideHelp() { document.getElementById('help').style.opacity = 0; }
+setTimeout(() => document.getElementById('intro').style.opacity = 0, 2600);
+
+/* ---- torch clue ---- */
+function torch() {
+  bump(20);
+  C.filter(c => c.faint).forEach(c => { c.el.classList.add('lit'); setTimeout(() => c.el.classList.remove('lit'), 4000); });
+}
+
+/* ---- puzzle ---- */
+const modal = document.getElementById('modal'), tab = document.getElementById('tablet');
+const modalOn = () => modal.classList.contains('on');
+let active = null, tries = 0, picks = [];
+
+function say(t, rate = .9) {
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(t); u.lang = 'en-GB'; u.rate = rate;
+  const v = speechSynthesis.getVoices().find(v => v.lang === 'en-GB'); if (v) u.voice = v;
+  speechSynthesis.speak(u);
+}
+
+function open(c) {
+  active = c; tries = 0; picks = [];
+  if (c.plane) lookAt(c.yaw, c.pitch, 180);
+  else lookAt(-c.wall * 45, -Math.atan((c.y - 50) * 7 / R) * 180 / Math.PI, 300);
+  setTimeout(() => { render(); modal.classList.add('on'); say(`${c.word}. ${c.s}`); const f = tab.querySelector('input'); f && f.focus(); }, 650);
+}
+function close() { modal.classList.remove('on'); tgt.dolly = 0; active = null; }
+
+function gapIdx(c) { return c.gaps === 'all' ? [...c.word].map((_, i) => i) : c.gaps; }
+
+function render() {
+  const c = active, g = gapIdx(c), elo = c.who === 'elodie';
+  const blanked = c.s.replace(new RegExp(c.word, 'i'), '<span class="blank"></span>');
+  let letters = '';
+  [...c.word].forEach((ch, i) => {
+    if (!g.includes(i)) letters += `<span class="l">${ch}</span>`;
+    else if (elo) letters += `<span class="l gap" data-i="${i}"></span>`;
+    else letters += `<input maxlength="1" data-i="${i}" autocomplete="off" spellcheck="false">`;
+  });
+  let tiles = '';
+  if (elo) {
+    const bank = g.map(i => c.word[i]).concat(['z', 'k', 'x'].slice(0, g.length > 3 ? 2 : 1));
+    bank.sort(() => Math.random() - .5);
+    tiles = `<div class="tiles">${bank.map((l, j) => `<button class="tile" data-j="${j}">${l}</button>`).join('')}</div>`;
+  }
+  tab.className = 'tablet' + (elo ? ' elodie' : '');
+  tab.innerHTML = `
+    <div class="q"><span class="badge">${elo ? '🦄 Elodie' : '🦊 Pip'}</span>${c.gaps === 'all' ? 'spell the whole word' : 'fill in the missing letters'}</div>
+    <div class="listen">
+      <button class="big" data-say="w">🔊 Hear the word</button>
+      <button data-say="slow">🐢 Slowly</button>
+      <button data-say="s">📜 Sentence</button>
+    </div>
+    <div class="sentence">“${blanked}”</div>
+    <div class="word" id="w">${letters}</div>
+    ${tiles}
+    <div class="actions">
+      <span class="tries" id="tries"></span>
+      ${elo ? '<button class="btn ghost" style="color:#3a2a12;box-shadow:inset 0 0 0 2px #c79a4c" id="undo">↩ Oops</button>' : '<button class="btn" id="go">Unlock ▸</button>'}
+      <button class="btn ghost" style="color:#3b2208;box-shadow:inset 0 0 0 2px #6b4518" id="back">Look around</button>
+    </div>
+    <div class="msg" id="msg"></div>`;
+  drawTries();
+  tab.querySelectorAll('[data-say]').forEach(b => b.onclick = () => {
+    const k = b.dataset.say; say(k === 's' ? c.s : c.word, k === 'slow' ? .55 : .9);
+  });
+  tab.querySelector('#back').onclick = close;
+  if (elo) {
+    tab.querySelectorAll('.tile').forEach(t => t.onclick = () => {
+      const slots = [...tab.querySelectorAll('.gap')];
+      if (picks.length >= slots.length) return;
+      slots[picks.length].textContent = t.textContent; slots[picks.length].classList.add('filled');
+      t.classList.add('used'); picks.push(t); say(t.textContent, 1);
+      if (picks.length === slots.length) setTimeout(check, 300);
+    });
+    tab.querySelector('#undo').onclick = undo;
+  } else {
+    const ins = [...tab.querySelectorAll('input')];
+    ins.forEach((inp, k) => {
+      inp.addEventListener('input', () => inp.value && ins[k + 1] && ins[k + 1].focus());
+      inp.addEventListener('keydown', e => {
+        if (e.key === 'Backspace' && !inp.value && ins[k - 1]) ins[k - 1].focus();
+        if (e.key === 'Enter') check();
+      });
+    });
+    tab.querySelector('#go').onclick = check;
+  }
+}
+function undo() {
+  const t = picks.pop(); if (!t) return;
+  t.classList.remove('used');
+  const s = tab.querySelectorAll('.gap')[picks.length]; s.textContent = ''; s.classList.remove('filled');
+}
+function drawTries() { tab.querySelector('#tries').innerHTML = 'Tries: <i>' + '●'.repeat(tries) + '</i>' + '○'.repeat(3 - tries); }
+function attempt() {
+  const c = active, chars = [...c.word];
+  tab.querySelectorAll('[data-i]').forEach(el => chars[+el.dataset.i] = (el.value ?? el.textContent).toLowerCase() || '?');
+  return chars.join('');
+}
+function check() {
+  const c = active, w = tab.querySelector('#w');
+  if (attempt() === c.word) {
+    w.classList.add('right'); say(c.who === 'elodie' ? 'Hooray! Well done Elodie!' : 'Brilliant!');
+    finish('solved'); return;
+  }
+  tries++; drawTries();
+  w.classList.remove('shake'); void w.offsetWidth; w.classList.add('shake');
+  if (tries >= 3) {
+    tab.querySelectorAll('[data-i]').forEach(el => { el.value = el.textContent = c.word[+el.dataset.i]; });
+    w.classList.add('wrong');
+    tab.querySelector('#msg').textContent = `Locked! It's spelt “${c.word}”. It'll come back in another room.`;
+    say(`It's spelt ${[...c.word].join(', ')}`, .8);
+    finish('locked', 2600); return;
+  }
+  tab.querySelector('#msg').textContent = c.who === 'elodie' ? 'Nearly! Have another go.' : 'Not quite. Listen again?';
+  if (c.who === 'elodie') setTimeout(() => { while (picks.length) undo(); }, 600);
+}
+function finish(state, delay = 1200) {
+  const c = active; c.state = state; c.el.classList.add(state);
+  setTimeout(() => { close(); hud(); }, delay);
+}
+
+/* ---- HUD ---- */
+function hud() {
+  const dots = who => C.filter(c => c.who === who).map(c => c.state === 'solved' ? '💎' : c.state === 'locked' ? '🔒' : '○').join(' ');
+  document.getElementById('pipDots').textContent = dots('pip');
+  document.getElementById('eloDots').textContent = dots('elodie');
+  const done = C.filter(c => c.state).length;
+  document.getElementById('solvedN').textContent = C.filter(c => c.state === 'solved').length;
+  if (done === 10) {
+    const ex = document.getElementById('exit');
+    ex.classList.add('open'); ex.querySelector('.crystal').classList.remove('empty');
+    ex.onclick = () => location.href = '5-room-result.html';
+    lookAt(180, 0, 0);
+  }
+}
+hud();
+
+let secs = 12 * 60 + 5;
+const clock = document.getElementById('clock');
+function bump(n) { secs = Math.max(0, secs - n); draw(); }
+function draw() { clock.textContent = String(Math.floor(secs / 60)).padStart(2, '0') + ':' + String(secs % 60).padStart(2, '0'); clock.style.color = secs < 120 ? 'var(--danger)' : ''; }
+setInterval(() => { if (secs > 0 && !document.hidden) { secs--; draw(); } }, 1000);
+</script>
+</body>
+</html>

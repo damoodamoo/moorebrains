@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>7 · The Crystal Dome</title>
+<link rel="stylesheet" href="shared.css">
+<style>
+  body { background: radial-gradient(ellipse at 50% 100%, #2bb6d688, #0b1840 50%, #05070f 80%); user-select: none; }
+  svg.dome { position: fixed; left: 50%; bottom: 0; transform: translateX(-50%); width: min(1500px, 140vh); height: auto; pointer-events: none; opacity: .75; }
+  .fan { position: fixed; bottom: -120px; left: 50%; width: 240px; height: 240px; margin-left: -120px; border-radius: 50%;
+    background: repeating-conic-gradient(#7ef9ff33 0 20deg, transparent 20deg 60deg); animation: spin 1s linear infinite; pointer-events: none; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+
+  .hud { position: fixed; top: 16px; z-index: 5; font-family: 'JetBrains Mono', monospace; }
+  .time { left: 24px; font-size: 44px; color: var(--crystal); text-shadow: 0 0 14px var(--crystal); }
+  .time small, .score small { display: block; font-family: 'Fredoka'; font-size: 14px; color: #fff; opacity: .7; text-shadow: none; }
+  .score { right: 24px; text-align: right; font-size: 44px; color: var(--gold); text-shadow: 0 0 14px var(--gold); }
+  .title { left: 50%; transform: translateX(-50%); font-family: 'Cinzel Decorative', serif; font-size: 30px; color: #fff; text-shadow: 0 0 20px var(--crystal); }
+
+  #arena { position: fixed; inset: 0; overflow: hidden; }
+  .w {
+    position: absolute; padding: 10px 18px; border-radius: 14px; font-size: 26px; font-weight: 700; cursor: pointer;
+    background: linear-gradient(180deg, #fff8d6, #ffd76a); color: #3a2a12;
+    box-shadow: 0 0 18px #ffcc4daa, 0 4px 0 #c98a12; white-space: nowrap;
+    transition: transform .1s;
+  }
+  .w:hover { transform: scale(1.1); }
+  .w.good { background: #5cf08a; box-shadow: 0 0 30px #5cf08a; transform: scale(1.3); opacity: 0; transition: all .45s; }
+  .w.bad { background: #ff4d6d; color: #fff; box-shadow: 0 0 30px #ff4d6d; animation: shake .35s; }
+  @keyframes shake { 25% { margin-left: -10px; } 75% { margin-left: 10px; } }
+  .pop { position: absolute; font-size: 30px; font-weight: 700; pointer-events: none; animation: up .9s forwards; text-shadow: 0 2px 8px #000; }
+  .pop.plus { color: var(--ok); } .pop.minus { color: var(--danger); }
+  .pop small { display: block; font-size: 16px; color: #fff; }
+  @keyframes up { to { transform: translateY(-70px); opacity: 0; } }
+
+  .panel {
+    position: fixed; inset: 0; z-index: 10; display: grid; place-items: center; background: #05070fcc;
+  }
+  .card { width: min(640px, 92vw); text-align: center; padding: 34px; border-radius: 26px; background: linear-gradient(180deg, #ffffff14, #ffffff06); border: 2px solid #7ef9ff55; box-shadow: 0 0 60px #7ef9ff33; }
+  .card h1 { font-family: 'Cinzel Decorative', serif; color: var(--crystal); margin: 0 0 8px; font-size: 42px; }
+  .card .rules { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 22px 0; text-align: left; }
+  .card .rules div { background: #0006; border-radius: 14px; padding: 12px 14px; font-size: 16px; }
+  .card .rules b { font-size: 20px; display: block; }
+  .card .crystals { display: flex; justify-content: center; gap: 6px; margin: 10px 0; }
+  .card .crystals .crystal { --s: 26px; }
+  .big { font-size: 64px; color: var(--gold); font-weight: 700; font-family: 'JetBrains Mono', monospace; }
+  .review { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin: 14px 0 22px; }
+  .review span { background: #ff4d6d22; outline: 1px solid #ff4d6d77; border-radius: 10px; padding: 6px 10px; font-size: 15px; }
+  .review span s { opacity: .6; } .review span b { color: var(--ok); }
+  .hidden { display: none; }
+</style>
+</head>
+<body>
+<div class="note"><b>Mockup 7: The Crystal Dome.</b> This is the team finale. Correct and misspelt words fall through the Dome. <b>Click only the correct spellings</b>: +10 points each, −5 for a misspelt one. Letting a word fall costs nothing. Each crystal won in the rooms is worth 5 seconds. Afterwards it lists any misspellings they fell for. Playable. <a href="#" onclick="this.parentElement.classList.add('hidden');return false">hide</a></div>
+
+<svg class="dome" viewBox="0 0 1000 520" fill="none" stroke="#7ef9ff" stroke-width="3">
+  <path d="M20 520 A480 480 0 0 1 980 520" stroke-width="6"/>
+  <path d="M120 520 A380 480 0 0 1 880 520"/><path d="M260 520 A240 480 0 0 1 740 520"/><path d="M420 520 A80 480 0 0 1 580 520"/>
+  <path d="M85 340 Q500 260 915 340"/><path d="M190 180 Q500 120 810 180"/><path d="M330 80 Q500 50 670 80"/>
+  <path d="M500 40 V520" stroke-opacity=".6"/>
+</svg>
+<div class="fan"></div>
+
+<div class="hud time" id="time">30.0<small>seconds left</small></div>
+<div class="hud title">The Crystal Dome</div>
+<div class="hud score" id="score">0<small>team points</small></div>
+<div id="arena"></div>
+
+<div class="panel" id="start">
+  <div class="card">
+    <h1>Enter the Dome!</h1>
+    <div>Pip &amp; Elodie won <b>6 crystals</b> this week</div>
+    <div class="crystals"><span class="crystal"></span><span class="crystal"></span><span class="crystal"></span><span class="crystal"></span><span class="crystal"></span><span class="crystal"></span></div>
+    <div>= <b style="color:var(--crystal)">30 seconds</b> in the Dome</div>
+    <div class="rules">
+      <div><b style="color:var(--ok)">+10</b>click a word that's spelt <b style="display:inline;font-size:16px">right</b></div>
+      <div><b style="color:var(--danger)">−5</b>click a word that's spelt <b style="display:inline;font-size:16px">wrong</b></div>
+      <div><b>0</b>let a word fall: no penalty, so think first!</div>
+      <div><b style="color:var(--gold)">🏆 210</b>team best so far</div>
+    </div>
+    <button class="btn" onclick="go()" style="font-size:24px">✨ Start the fans!</button>
+  </div>
+</div>
+
+<div class="panel hidden" id="end">
+  <div class="card">
+    <h1>Time's up!</h1>
+    <div class="big" id="final">0</div>
+    <div id="verdict">team points</div>
+    <div class="review" id="review"></div>
+    <button class="btn" onclick="location.reload()">🔁 Play again</button>
+    <button class="btn ghost" onclick="location.href='2-maze-map.html'">🗺️ Back to the Maze</button>
+  </div>
+</div>
+
+<nav class="mock-nav">
+  <a href="index.html">All</a><a href="1-choose-player.html">1</a><a href="2-maze-map.html">2</a>
+  <a href="3-pip-room.html">3</a><a href="4-elodie-room.html">4</a><a href="5-room-result.html">5</a><a href="6-3d-room.html">6</a><a class="on" href="7-crystal-dome.html">7</a>
+</nav>
+
+<script>
+// [correct, common misspelling]; mixes Pip's (Y5/6) and Elodie's (Y1/2) words for team play
+const PAIRS = [
+  ['necessary', 'neccessary'], ['embarrass', 'embarass'], ['definite', 'definate'], ['accommodate', 'acommodate'],
+  ['rhythm', 'rythm'], ['queue', 'queu'], ['yacht', 'yaht'], ['conscience', 'consience'], ['environment', 'enviroment'],
+  ['government', 'goverment'], ['privilege', 'priviledge'], ['twelfth', 'twelth'], ['foreign', 'foriegn'],
+  ['because', 'becuase'], ['people', 'peple'], ['friend', 'freind'], ['said', 'sed'], ['beautiful', 'beutiful'],
+  ['children', 'childern'], ['could', 'cud'], ['water', 'warter'], ['every', 'evry'], ['money', 'muny'],
+];
+const arena = document.getElementById('arena');
+let score = 0, left = 30, live = [], last = 0, spawnT = 0, running = false;
+const fooled = new Map();
+
+function spawn() {
+  const [right, wrong] = PAIRS[Math.floor(Math.random() * PAIRS.length)];
+  const ok = Math.random() < .55;
+  const d = document.createElement('div');
+  d.className = 'w'; d.textContent = ok ? right : wrong;
+  arena.appendChild(d);
+  const w = d.offsetWidth;
+  const o = { d, ok, right, wrong, x: 60 + Math.random() * (innerWidth - w - 120), y: -60, v: 70 + Math.random() * 70, sway: Math.random() * 6.28, done: false };
+  d.onmousedown = e => hit(o, e);
+  live.push(o);
+}
+function pop(x, y, text, cls) {
+  const p = document.createElement('div'); p.className = 'pop ' + cls; p.innerHTML = text;
+  p.style.left = x + 'px'; p.style.top = y + 'px'; arena.appendChild(p); setTimeout(() => p.remove(), 900);
+}
+function hit(o, e) {
+  if (o.done || !running) return; o.done = true;
+  if (o.ok) {
+    score += 10; o.d.classList.add('good'); pop(e.clientX, e.clientY, '+10', 'plus');
+  } else {
+    score = Math.max(0, score - 5); o.d.classList.add('bad');
+    pop(e.clientX, e.clientY, `−5<small>it's “${o.right}”</small>`, 'minus');
+    fooled.set(o.wrong, o.right);
+  }
+  document.getElementById('score').firstChild.textContent = score;
+  setTimeout(() => o.d.remove(), 450);
+}
+function tick(t) {
+  if (!running) return;
+  const dt = Math.min(.05, (t - (last || t)) / 1000); last = t;
+  left -= dt; spawnT -= dt;
+  if (spawnT <= 0) { spawn(); spawnT = .55 + Math.random() * .5; }
+  live = live.filter(o => {
+    if (o.done && !o.d.isConnected) return false;
+    if (!o.done) { o.y += o.v * dt; o.sway += dt * 2; }
+    o.d.style.transform = `translate(${o.x + Math.sin(o.sway) * 18}px, ${o.y}px) rotate(${Math.sin(o.sway) * 4}deg)`;
+    if (o.y > innerHeight + 40) { o.d.remove(); return false; }
+    return true;
+  });
+  document.getElementById('time').firstChild.textContent = Math.max(0, left).toFixed(1);
+  if (left <= 0) return end();
+  requestAnimationFrame(tick);
+}
+function go() { document.getElementById('start').classList.add('hidden'); running = true; requestAnimationFrame(tick); }
+if (location.hash === "#play") go();
+function end() {
+  running = false;
+  document.getElementById('final').textContent = score;
+  document.getElementById('verdict').textContent = score > 210 ? '🏆 New team record!' : 'team points (best: 210)';
+  document.getElementById('review').innerHTML = fooled.size
+    ? [...fooled].map(([w, r]) => `<span><s>${w}</s> → <b>${r}</b></span>`).join('')
+    : '<span style="background:#5cf08a22;outline-color:#5cf08a77">No misspellings fooled you! 🎉</span>';
+  document.getElementById('end').classList.remove('hidden');
+}
+</script>
+</body>
+</html>

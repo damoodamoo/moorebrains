@@ -1,0 +1,41 @@
+:root {
+	--crystal: #7ef9ff;
+	--crystal-deep: #2bb6d6;
+	--gold: #ffcc4d;
+	--gold-deep: #c98a12;
+	--ink: #0b0f1e;
+	--danger: #ff4d6d;
+	--ok: #5cf08a;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body { font-family: 'Fredoka', system-ui, sans-serif; color: #fff; background: var(--ink); overflow: hidden; user-select: none; }
+button { font-family: inherit; }
+
+.crystal {
+	width: var(--s, 40px); height: calc(var(--s, 40px) * 1.35); display: inline-block;
+	background:
+		linear-gradient(115deg, rgba(255,255,255,.85) 0 18%, transparent 19%),
+		linear-gradient(245deg, rgba(255,255,255,.35) 0 30%, transparent 31%),
+		linear-gradient(180deg, var(--crystal), var(--crystal-deep));
+	clip-path: polygon(50% 0, 100% 28%, 82% 100%, 18% 100%, 0 28%);
+	filter: drop-shadow(0 0 calc(var(--s, 40px) * .3) var(--crystal));
+}
+.crystal.empty { background: rgba(255,255,255,.12); filter: none; }
+
+.btn {
+	font-weight: 700; cursor: pointer; border: none; border-radius: 14px; padding: 12px 22px; font-size: 19px;
+	color: var(--ink); background: linear-gradient(180deg, #fff3c4, var(--gold));
+	box-shadow: 0 5px 0 var(--gold-deep), 0 8px 20px #0006; transition: transform .08s;
+}
+.btn:active { transform: translateY(3px); box-shadow: 0 2px 0 var(--gold-deep); }
+.btn:disabled { opacity: .45; cursor: default; }
+.btn.ghost { background: rgba(255,255,255,.1); color: #fff; box-shadow: inset 0 0 0 2px rgba(255,255,255,.3); }
+.btn.big { font-size: 26px; padding: 16px 34px; }
+
+.overlay { position: fixed; inset: 0; z-index: 50; display: grid; place-items: center; background: #05070fd9; animation: fade .3s; }
+.card { width: min(720px, 92vw); text-align: center; padding: 32px; border-radius: 26px; background: linear-gradient(180deg, #1b2140, #0d1126); border: 2px solid #7ef9ff44; box-shadow: 0 0 60px #7ef9ff22; }
+.card h1 { font-family: 'Cinzel Decorative', serif; margin: 0 0 8px; font-size: 44px; color: var(--crystal); text-shadow: 0 0 20px #7ef9ff88; }
+.title { font-family: 'Cinzel Decorative', serif; }
+@keyframes fade { from { opacity: 0; } }
+@keyframes pop { 0% { transform: scale(.6); opacity: 0; } 70% { transform: scale(1.08); } 100% { transform: scale(1); } }

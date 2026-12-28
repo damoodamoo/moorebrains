@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>The Spelling Maze — mockups</title>
+<link rel="stylesheet" href="shared.css">
+<style>
+  body { overflow: auto; padding: 40px; background: #0b0f1e; }
+  h1 { font-family: 'Cinzel Decorative', serif; color: var(--crystal); margin: 0 0 6px; }
+  p { opacity: .75; margin: 0 0 30px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(420px, 1fr)); gap: 26px; }
+  a.card { color: #fff; text-decoration: none; background: #ffffff0a; border-radius: 16px; overflow: hidden; border: 1px solid #ffffff1a; transition: transform .15s; }
+  a.card:hover { transform: translateY(-4px); border-color: var(--crystal); }
+  .frame { height: 260px; overflow: hidden; position: relative; pointer-events: none; }
+  .frame iframe { width: 1440px; height: 900px; border: 0; transform: scale(.3); transform-origin: 0 0; }
+  .cap { padding: 14px 16px; } .cap b { display: block; font-size: 18px; } .cap span { opacity: .7; font-size: 14px; }
+</style>
+</head>
+<body>
+  <h1>The Spelling Maze</h1>
+  <p>Mockups for review. Click any to open full-size; each has a sticky note explaining the idea. Mockups 3, 4, 6 and 7 are playable (3, 4 and 6 have sound).</p>
+  <div class="grid">
+    <a class="card" href="1-choose-player.html"><div class="frame"><iframe src="1-choose-player.html" loading="lazy"></iframe></div><div class="cap"><b>1 · Choose your adventurer</b><span>Player select with crystals and progress towards each list</span></div></a>
+    <a class="card" href="2-maze-map.html"><div class="frame"><iframe src="2-maze-map.html" loading="lazy"></iframe></div><div class="cap"><b>2 · The Maze (3D)</b><span>Aerial view of the four zones round the glass Dome; drag to spin</span></div></a>
+    <a class="card" href="3-pip-room.html"><div class="frame"><iframe src="3-pip-room.html" loading="lazy"></iframe></div><div class="cap"><b>3 · Pip's room — Aztec</b><span>Gap-fill on the tricky bit, clock, time-costing clues</span></div></a>
+    <a class="card" href="4-elodie-room.html"><div class="frame"><iframe src="4-elodie-room.html" loading="lazy"></iframe></div><div class="cap"><b>4 · Elodie's room — Medieval</b><span>Letter tiles, big listen button, sand timer, dragon host</span></div></a>
+    <a class="card" href="5-room-result.html"><div class="frame"><iframe src="5-room-result.html" loading="lazy"></iframe></div><div class="cap"><b>5 · Result → Crystal Dome</b><span>Crystal won / locked in, words to practise, bonus round</span></div></a>
+    <a class="card" href="6-3d-room.html"><div class="frame"><iframe src="6-3d-room.html" loading="lazy"></iframe></div><div class="cap"><b>6 · 3D room (team): The Sun Temple</b><span>Drag to look around and find 10 hidden challenges. Playable.</span></div></a>
+    <a class="card" href="7-crystal-dome.html"><div class="frame"><iframe src="7-crystal-dome.html" loading="lazy"></iframe></div><div class="cap"><b>7 · The Crystal Dome</b><span>Falling words: click the correct spellings. Playable.</span></div></a>
+    <a class="card" href="2b-maze-map-flat.html"><div class="frame"><iframe src="2b-maze-map-flat.html" loading="lazy"></iframe></div><div class="cap"><b>2b · Flat map (old version)</b><span>Kept for comparison with the 3D map</span></div></a>
+  </div>
+</body>
+</html>

@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>4 · Elodie — Medieval: The Dragon's Library</title>
+<link rel="stylesheet" href="shared.css">
+<style>
+  body {
+    background:
+      radial-gradient(ellipse at 50% 0, #ffd58a44, transparent 50%),
+      repeating-linear-gradient(0deg, #00000030 0 3px, transparent 3px 60px),
+      repeating-linear-gradient(90deg, #00000020 0 3px, transparent 3px 120px),
+      linear-gradient(180deg, #5b5566, #2d2836);
+    display: grid; grid-template-rows: auto 1fr; height: 100vh;
+  }
+  .banner { position: fixed; top: 0; width: 80px; height: 150px; clip-path: polygon(0 0,100% 0,100% 100%,50% 82%,0 100%); display: grid; place-items: center; font-size: 34px; padding-bottom: 30px; }
+  .banner.l { left: 4%; background: linear-gradient(#b0233f, #7a1027); }
+  .banner.r { right: 4%; background: linear-gradient(#2348b0, #10277a); }
+
+  .top { display: flex; align-items: center; justify-content: center; gap: 30px; padding: 18px 0 0; }
+  .room { font-family: 'Cinzel', serif; text-align: center; }
+  .room small { display: block; color: #f5ddb0; letter-spacing: 4px; font-size: 13px; }
+  .room b { font-size: 30px; }
+
+  /* friendly hourglass instead of a stark clock */
+  .timer { display: flex; align-items: center; gap: 10px; background: #0007; padding: 8px 16px 8px 10px; border-radius: 99px; }
+  .sand { width: 160px; height: 18px; border-radius: 99px; background: #fff2; overflow: hidden; }
+  .sand i { display: block; height: 100%; width: 72%; background: linear-gradient(90deg, #ffcc4d, #ffe9a6); border-radius: 99px; transition: width 1s linear; }
+  .timer span { font-size: 30px; }
+
+  .stars { display: flex; gap: 6px; }
+  .stars span { font-size: 26px; filter: grayscale(1) opacity(.35); }
+  .stars span.on { filter: none; }
+
+  main { display: grid; place-items: center; padding-bottom: 60px; }
+  .scroll {
+    width: min(860px, 94vw); padding: 26px 36px 32px; border-radius: 18px; text-align: center;
+    background: linear-gradient(180deg, #fff6df, #f3e1b5); color: #3a2a12;
+    box-shadow: 0 0 0 8px #c79a4c, 0 0 0 12px #6d4b17, 0 30px 60px #000a;
+    position: relative;
+  }
+  .host {
+    position: absolute; left: -70px; top: 30px; font-size: 80px; transform: scaleX(-1);
+    animation: bob 2.6s ease-in-out infinite;
+  }
+  .bubble {
+    position: absolute; left: -40px; top: -40px; background: #fff; color: #333; padding: 10px 14px;
+    border-radius: 16px; font-size: 16px; font-weight: 600; box-shadow: 0 4px 10px #0004; white-space: nowrap;
+  }
+  @keyframes bob { 50% { transform: scaleX(-1) translateY(-8px); } }
+
+  .hear {
+    font-family: inherit; font-size: 28px; font-weight: 700; border: none; cursor: pointer;
+    background: radial-gradient(circle at 40% 30%, #ff8fd8, #c13a96); color: #fff;
+    width: 120px; height: 120px; border-radius: 50%; box-shadow: 0 8px 0 #7d1f5f, 0 14px 30px #0006;
+    margin-bottom: 10px;
+  }
+  .hear:active { transform: translateY(4px); box-shadow: 0 4px 0 #7d1f5f; }
+  .sentence { font-size: 26px; margin: 6px 0 22px; }
+  .sentence u { text-decoration: none; display: inline-block; min-width: 120px; border-bottom: 4px dotted #c13a96; }
+
+  .slots { display: flex; gap: 10px; justify-content: center; margin-bottom: 26px; }
+  .slot {
+    width: 72px; height: 84px; border-radius: 16px; background: #fff; border: 4px dashed #c79a4c;
+    font-size: 50px; font-weight: 700; display: grid; place-items: center; color: #7d1f5f; cursor: pointer;
+  }
+  .slot.filled { border-style: solid; border-color: #c13a96; animation: pop .2s; }
+  @keyframes pop { 50% { transform: scale(1.15); } }
+  .slots.win .slot { background: #b6f5c9; border-color: #2f8f4e; color: #0e3a2b; }
+
+  .tiles { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+  .tile {
+    width: 70px; height: 70px; border-radius: 14px; font-size: 40px; font-weight: 700;
+    font-family: inherit; border: none; cursor: pointer; color: #3a2a12;
+    background: linear-gradient(180deg, #ffe9a6, #ffcc4d); box-shadow: 0 6px 0 #c98a12;
+  }
+  .tile:active { transform: translateY(4px); box-shadow: 0 2px 0 #c98a12; }
+  .tile.used { visibility: hidden; }
+  .undo { margin-top: 18px; display: flex; gap: 12px; justify-content: center; }
+  .undo .btn { font-size: 18px; }
+
+  .confetti { position: fixed; inset: 0; pointer-events: none; display: none; font-size: 40px; }
+  .confetti.go { display: block; }
+  .confetti span { position: absolute; animation: fall 1.6s ease-in forwards; }
+  @keyframes fall { from { transform: translateY(-60px) rotate(0); } to { transform: translateY(110vh) rotate(540deg); } }
+</style>
+</head>
+<body>
+<div class="note"><b>Mockup 4 — Elodie's room (Medieval, letter tiles).</b> Huge 🔊 button, sand-timer instead of digits (less stress), a friendly dragon host. Tap tiles to spell <i>because</i> — there are 2 decoy letters (z, k). Stars = words solved. <a href="#" onclick="this.parentElement.classList.add('hidden');return false">hide</a></div>
+
+<div class="banner l">🐉</div><div class="banner r">👑</div>
+
+<div class="top">
+  <div class="stars"><span class="on">⭐</span><span class="on">⭐</span><span class="on">⭐</span><span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span></div>
+  <div class="room"><small>MEDIEVAL ZONE</small><b>The Dragon's Library</b></div>
+  <div class="timer"><span>⏳</span><div class="sand"><i id="sand"></i></div></div>
+</div>
+
+<main>
+  <div class="scroll">
+    <div class="host">🐉<div class="bubble" style="transform:scaleX(-1)">You can do it!</div></div>
+    <button class="hear" onclick="say(sent)">🔊</button>
+    <div class="sentence">“I wore my wellies <u></u> it was raining.”</div>
+    <div class="slots" id="slots"></div>
+    <div class="tiles" id="tiles"></div>
+    <div class="undo">
+      <button class="btn ghost" style="color:#3a2a12;box-shadow:inset 0 0 0 2px #c79a4c" onclick="undo()">↩ Oops</button>
+    </div>
+  </div>
+</main>
+
+<div class="confetti" id="confetti"></div>
+
+<nav class="mock-nav">
+  <a href="index.html">All</a><a href="1-choose-player.html">1</a><a href="2-maze-map.html">2</a>
+  <a href="3-pip-room.html">3</a><a class="on" href="4-elodie-room.html">4</a><a href="5-room-result.html">5</a><a href="6-3d-room.html">6</a><a href="7-crystal-dome.html">7</a>
+</nav>
+
+<script>
+  const target = 'because';
+  const sent = 'because. I wore my wellies because it was raining. because.';
+  const bank = ['c','a','e','b','z','s','u','e','k'];
+  const slots = document.getElementById('slots'), tiles = document.getElementById('tiles');
+  let typed = [];
+
+  function say(t, rate = .8) {
+    speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(t); u.lang = 'en-GB'; u.rate = rate; u.pitch = 1.1;
+    const v = speechSynthesis.getVoices().find(v => v.lang === 'en-GB'); if (v) u.voice = v;
+    speechSynthesis.speak(u);
+  }
+  function render() {
+    slots.innerHTML = '';
+    for (let i = 0; i < target.length; i++) {
+      const s = document.createElement('div');
+      s.className = 'slot' + (typed[i] ? ' filled' : '');
+      s.textContent = typed[i] ? typed[i].l : '';
+      slots.appendChild(s);
+    }
+  }
+  bank.forEach((l, i) => {
+    const b = document.createElement('button');
+    b.className = 'tile'; b.textContent = l;
+    b.onclick = () => {
+      if (typed.length >= target.length) return;
+      typed.push({ l, b }); b.classList.add('used'); say(l, 1); render();
+      if (typed.length === target.length) check();
+    };
+    tiles.appendChild(b);
+  });
+  function undo() { const t = typed.pop(); if (t) t.b.classList.remove('used'); slots.classList.remove('win'); render(); }
+  function check() {
+    if (typed.map(t => t.l).join('') === target) {
+      slots.classList.add('win'); say('Hooray! You spelt because!');
+      const c = document.getElementById('confetti'); c.classList.add('go');
+      for (let i = 0; i < 30; i++) {
+        const s = document.createElement('span'); s.textContent = ['💎','⭐','✨','🎉'][i % 4];
+        s.style.left = Math.random() * 100 + 'vw'; s.style.animationDelay = Math.random() * .6 + 's';
+        c.appendChild(s);
+      }
+      document.querySelectorAll('.stars span')[3].classList.add('on');
+    } else {
+      say('Nearly! Try again.');
+      setTimeout(() => { while (typed.length) undo(); }, 700);
+    }
+  }
+  render();
+
+  let left = 72;
+  setInterval(() => { left = Math.max(0, left - .11); document.getElementById('sand').style.width = left + '%'; }, 1000);
+</script>
+</body>
+</html>

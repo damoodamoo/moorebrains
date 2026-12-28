@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Cinzel:wght@600;800&family=Fredoka:wght@400;600;700&family=JetBrains+Mono:wght@700&display=swap');
+
+:root {
+  --crystal: #7ef9ff;
+  --crystal-deep: #2bb6d6;
+  --gold: #ffcc4d;
+  --gold-deep: #c98a12;
+  --ink: #0b0f1e;
+  --danger: #ff4d6d;
+  --ok: #5cf08a;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body {
+  font-family: 'Fredoka', system-ui, sans-serif;
+  color: #fff;
+  background: var(--ink);
+  overflow: hidden;
+}
+
+.mock-nav {
+  position: fixed; bottom: 10px; left: 50%; transform: translateX(-50%);
+  background: rgba(0,0,0,.65); backdrop-filter: blur(6px);
+  border: 1px solid rgba(255,255,255,.15);
+  border-radius: 999px; padding: 6px 10px; z-index: 999;
+  display: flex; gap: 4px; font-size: 13px;
+}
+.mock-nav a {
+  color: #ccc; text-decoration: none; padding: 4px 10px; border-radius: 999px;
+}
+.mock-nav a:hover, .mock-nav a.on { background: rgba(255,255,255,.15); color: #fff; }
+
+/* The crystal: CSS-only faceted gem */
+.crystal {
+  width: var(--s, 40px); height: calc(var(--s, 40px) * 1.35);
+  background:
+    linear-gradient(115deg, rgba(255,255,255,.85) 0 18%, transparent 19%),
+    linear-gradient(245deg, rgba(255,255,255,.35) 0 30%, transparent 31%),
+    linear-gradient(180deg, var(--crystal), var(--crystal-deep));
+  clip-path: polygon(50% 0, 100% 28%, 82% 100%, 18% 100%, 0 28%);
+  filter: drop-shadow(0 0 calc(var(--s, 40px) * .3) var(--crystal));
+  display: inline-block;
+}
+.crystal.empty {
+  background: rgba(255,255,255,.08);
+  filter: none;
+  outline: 2px dashed rgba(255,255,255,.25);
+}
+.crystal.cracked {
+  background:
+    linear-gradient(60deg, transparent 48%, #0008 49% 51%, transparent 52%),
+    linear-gradient(180deg, #b8f2ff, #4a8fa3);
+  filter: drop-shadow(0 0 6px #7ef9ff88);
+}
+
+.btn {
+  font-family: inherit; font-weight: 700; cursor: pointer;
+  border: none; border-radius: 14px; padding: 12px 20px; font-size: 18px;
+  color: var(--ink); background: linear-gradient(180deg, #fff3c4, var(--gold));
+  box-shadow: 0 5px 0 var(--gold-deep), 0 8px 20px #0006;
+  transition: transform .08s;
+}
+.btn:active { transform: translateY(3px); box-shadow: 0 2px 0 var(--gold-deep); }
+.btn.ghost {
+  background: rgba(255,255,255,.1); color: #fff;
+  box-shadow: inset 0 0 0 2px rgba(255,255,255,.25);
+}
+
+.note {
+  position: fixed; top: 10px; right: 10px; max-width: 280px; z-index: 998;
+  background: #fffbe6; color: #333; font-size: 13px; line-height: 1.35;
+  padding: 10px 12px; border-radius: 8px; box-shadow: 0 4px 16px #0008;
+  transform: rotate(1.5deg);
+}
+.note b { color: #a35b00; }
+.note.hidden { display: none; }
