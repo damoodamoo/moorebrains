@@ -17,11 +17,6 @@
 	const greet = (name: string) => ({ pip: 'Brain power: MAX!', elodie: 'Let’s goooo!' } as Record<string, string>)[name] ?? 'Ready!';
 </script>
 
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-	<!-- makes straight CSS borders wobble like they were drawn with a marker -->
-	<filter id="wobble"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="3" /><feDisplacementMap in="SourceGraphic" scale="5" /></filter>
-	<filter id="wobble2"><feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="2" seed="9" /><feDisplacementMap in="SourceGraphic" scale="4" /></filter>
-</svg>
 
 <main>
 	<!-- doodles in the margins -->

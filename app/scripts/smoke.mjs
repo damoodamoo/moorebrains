@@ -149,7 +149,7 @@ const g = db.prepare('SELECT dome_score, ended_at FROM games ORDER BY id DESC LI
 if (g.ended_at && g.dome_score !== null) ok(`dome finished, score ${g.dome_score} saved (${clicked} correct clicks attempted)`); else fail('dome score not saved');
 
 await page.goto(`${BASE}/maze/scores`);
-await page.locator('svg').first().waitFor({ timeout: 4000 }).then(() => ok('scores chart renders'), () => fail('no scores chart'));
+await page.locator('svg[role="img"]').first().waitFor({ timeout: 4000 }).then(() => ok('scores chart renders'), () => fail('no scores chart'));
 await page.waitForTimeout(400);
 await shot('scores');
 await page.goto(`${BASE}/maze/map`);

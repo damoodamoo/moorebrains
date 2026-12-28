@@ -1,6 +1,5 @@
 <script lang="ts">
-	// The Spelling Maze section: grown-ups get the Parents panel for pinning the week's words.
-	import ParentsPanel from '#lib/components/ParentsPanel.svelte';
+	// The Spelling Maze section (the grown-ups panel is global, in the root layout).
 	let { children } = $props();
 </script>
 
@@ -8,4 +7,3 @@
 
 {@render children()}
 
-<ParentsPanel />

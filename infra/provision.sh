@@ -43,9 +43,11 @@ AAD_APP=$(az ad app list --display-name "$APP-github" --query "[0].appId" -o tsv
 if [ -z "$AAD_APP" ]; then
   AAD_APP=$(az ad app create --display-name "$APP-github" --query appId -o tsv)
   az ad sp create --id "$AAD_APP" -o none
+  # GitHub's OIDC subject uses immutable IDs: repo:owner@ownerId/name@repoId:ref:...
+  SUBJECT=$(gh api "repos/$REPO" --jq '"repo:\(.owner.login)@\(.owner.id)/\(.name)@\(.id):ref:refs/heads/main"')
   az ad app federated-credential create --id "$AAD_APP" --parameters "{
     \"name\": \"github-main\", \"issuer\": \"https://token.actions.githubusercontent.com\",
-    \"subject\": \"repo:$REPO:ref:refs/heads/main\", \"audiences\": [\"api://AzureADTokenExchange\"] }" -o none
+    \"subject\": \"$SUBJECT\", \"audiences\": [\"api://AzureADTokenExchange\"] }" -o none
 fi
 SP_ID=$(az ad sp show --id "$AAD_APP" --query id -o tsv)
 az role assignment create --assignee-object-id "$SP_ID" --assignee-principal-type ServicePrincipal \

@@ -65,13 +65,13 @@
 	const who = (id: string) => players.find((p) => p.id === id);
 </script>
 
-<button class="tab" class:open onclick={toggle} title="Parents">👪<span>Parents</span></button>
+<button class="tab" class:open onclick={toggle} title="Grown-ups">👪<span>Grown-ups</span></button>
 
 {#if open}
 	<!-- svelte-ignore a11y_no_static_element_interactions -->
-	<aside class="panel" onkeydown={(e) => e.stopPropagation()} onpointerdown={(e) => e.stopPropagation()} onpointerup={(e) => e.stopPropagation()}>
+	<aside class="panel comic" onkeydown={(e) => e.stopPropagation()} onpointerdown={(e) => e.stopPropagation()} onpointerup={(e) => e.stopPropagation()}>
 		<header>
-			<h2>Parents</h2>
+			<h2 class="c-title">Grown-ups</h2>
 			<button class="x" onclick={() => (open = false)}>✕</button>
 		</header>
 
@@ -79,11 +79,11 @@
 			<form class="gate" onsubmit={(e) => { e.preventDefault(); tryGate(); }}>
 				<p>Grown-ups only! What is <b>{qa} × {qb}</b>?</p>
 				<input bind:this={gateEl} bind:value={answer} inputmode="numeric" autocomplete="off" />
-				<button class="btn">Open</button>
+				<button class="c-btn">Open</button>
 			</form>
 		{:else}
 			<section>
-				<h3>⭐ This week's spellings</h3>
+				<h3>⭐ Spelling Maze: this week's words</h3>
 				<p class="hint">Paste the list from school. One per line, or separated by commas. Add a sentence with <code>word | sentence</code>. They'll all be used in the room you choose (up to 10).</p>
 				<div class="row">
 					<label>Child
@@ -103,7 +103,7 @@
 				</div>
 				<textarea bind:value={text} rows="7" placeholder={'necessary\nexaggerate | Don\'t exaggerate, it wasn\'t that big!\nqueue, yacht, rhythm'}></textarea>
 				<div class="row">
-					<button class="btn" onclick={save} disabled={busy}>Save for {who(playerId)?.name ?? ''}</button>
+					<button class="c-btn small" style="--bg:var(--green)" onclick={save} disabled={busy}>Save for {who(playerId)?.name ?? ''}</button>
 					{#if result}<span class="result">{result}</span>{/if}
 				</div>
 
@@ -122,20 +122,21 @@
 			</section>
 
 			<section>
-				<h3>🗣️ Voice</h3>
+				<h3>🗣️ Reading-out-loud voice</h3>
 				<div class="row">
 					<select bind:value={voiceName} onchange={pickVoice} class="grow">
 						{#each voices as v}<option value={v.name}>{v.name} ({v.lang}){v.localService ? '' : ' · online'}</option>{/each}
 					</select>
-					<button class="btn ghost" onclick={pickVoice}>▶ Test</button>
+					<button class="c-btn small ghost" onclick={pickVoice}>▶ Test</button>
 				</div>
 				<label class="rate">Speed <input type="range" min="0.7" max="1.2" step="0.05" bind:value={rate} onchange={pickVoice} /> {rate.toFixed(2)}×</label>
 				<p class="hint">For a far more natural voice on a Mac: <b>System Settings › Accessibility › Spoken Content › System voice › Manage Voices…</b> › English (UK), and download a <b>Premium</b> or <b>Enhanced</b> voice. Then restart the browser and pick it here.</p>
 			</section>
 
 			<section class="links">
-				<a href="/maze/progress" onclick={() => (open = false)}>📋 Progress &amp; tricky words</a>
-				<a href="/maze/scores" onclick={() => (open = false)}>📈 Scores over time</a>
+				<h3>📊 Progress</h3>
+				<a href="/maze/progress" onclick={() => (open = false)}>📋 Spelling progress &amp; tricky words</a>
+				<a href="/maze/scores" onclick={() => (open = false)}>📈 Spelling Maze scores over time</a>
 			</section>
 		{/if}
 	</aside>
@@ -143,40 +144,41 @@
 
 <style>
 	.tab {
-		position: fixed; left: 0; top: 50%; transform: translateY(-50%); z-index: 90; border: none; cursor: pointer;
-		background: #1b2140; color: #fff; border-radius: 0 12px 12px 0; padding: 12px 8px; font-size: 20px;
-		box-shadow: 0 0 0 1px #ffffff22, 4px 0 14px #0008; display: flex; flex-direction: column; align-items: center; gap: 6px; opacity: .6;
+		position: fixed; left: 0; top: 50%; transform: translateY(-50%); z-index: 90; cursor: pointer;
+		background: #fff; color: #111; border: 3px solid #111; border-left: 0; border-radius: 0 14px 14px 0; padding: 12px 8px; font-size: 20px;
+		box-shadow: 4px 4px 0 #111; display: flex; flex-direction: column; align-items: center; gap: 6px; opacity: .75;
 	}
 	.tab:hover, .tab.open { opacity: 1; }
-	.tab span { writing-mode: vertical-rl; transform: rotate(180deg); font-size: 13px; letter-spacing: 2px; text-transform: uppercase; font-weight: 700; }
+	.tab span { writing-mode: vertical-rl; transform: rotate(180deg); font-family: 'Luckiest Guy', cursive; font-size: 15px; letter-spacing: 1px; }
 	.panel {
-		position: fixed; left: 0; top: 0; bottom: 0; width: min(460px, 92vw); z-index: 95; overflow: auto; user-select: text;
-		background: #0f1430f5; border-right: 1px solid #ffffff22; box-shadow: 10px 0 40px #000c; padding: 18px 22px 40px;
+		position: fixed; left: 0; top: 0; bottom: 0; width: min(480px, 92vw); z-index: 95; overflow: auto; user-select: text;
+		border-right: 5px solid #111; box-shadow: 10px 0 0 #0003; padding: 18px 22px 40px;
+		font-family: 'Comic Neue', 'Gochi Hand', cursive; font-weight: 700;
 		animation: slide .28s cubic-bezier(.2, .9, .3, 1);
 	}
 	@keyframes slide { from { transform: translateX(-105%); } }
 	header { display: flex; align-items: center; justify-content: space-between; }
-	h2 { margin: 0; font-family: 'Cinzel', serif; color: var(--gold); }
-	.x { border: none; background: #ffffff14; color: #fff; width: 36px; height: 36px; border-radius: 50%; cursor: pointer; font-size: 18px; }
-	.gate { margin-top: 30px; text-align: center; font-size: 20px; }
-	.gate input { font-size: 28px; width: 120px; text-align: center; padding: 8px; border-radius: 12px; border: 2px solid #ffffff44; background: #fff; color: #000; margin-right: 10px; }
-	section { background: #ffffff0a; border-radius: 14px; padding: 14px 16px; margin-top: 16px; }
-	h3 { margin: 0 0 6px; font-size: 18px; } h4 { margin: 16px 0 6px; font-size: 14px; color: #9c9c9c; text-transform: uppercase; letter-spacing: 1px; }
-	.hint { font-size: 13px; color: #b8bdd6; margin: 4px 0 10px; line-height: 1.45; }
-	code { background: #ffffff1a; padding: 1px 5px; border-radius: 4px; }
+	h2 { margin: 0; font-size: 44px; --c: var(--yellow); transform: rotate(-2deg); }
+	.x { border: 3px solid #111; background: #fff; color: #111; width: 40px; height: 40px; border-radius: 50%; cursor: pointer; font-size: 18px; box-shadow: 2px 3px 0 #111; }
+	.gate { margin-top: 30px; text-align: center; font-size: 22px; }
+	.gate input { font-family: 'Luckiest Guy'; font-size: 30px; width: 120px; text-align: center; padding: 6px; border-radius: 12px; border: 4px solid #111; background: #fff; color: #111; margin-right: 10px; }
+	section { background: #fff; border: 4px solid #111; border-radius: 14px 10px 16px 12px; box-shadow: 5px 6px 0 #111; padding: 14px 16px; margin-top: 20px; }
+	h3 { margin: 0 0 6px; font-family: 'Luckiest Guy', cursive; font-weight: 400; font-size: 21px; letter-spacing: .5px; }
+	h4 { margin: 16px 0 6px; font-family: 'Permanent Marker', cursive; font-weight: 400; font-size: 15px; }
+	.hint { font-size: 14px; color: #444; margin: 4px 0 10px; line-height: 1.45; font-weight: 400; }
+	code { background: #fff3c4; border: 1px solid #111; padding: 0 5px; border-radius: 4px; }
 	.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-bottom: 10px; }
-	label { display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: #9c9c9c; flex: 1; }
-	select, textarea { font-family: inherit; font-size: 16px; border-radius: 10px; border: 1px solid #ffffff33; background: #0b0f1e; color: #fff; padding: 8px 10px; }
+	label { display: flex; flex-direction: column; gap: 4px; font-size: 14px; flex: 1; }
+	select, textarea { font-family: inherit; font-weight: 700; font-size: 16px; border-radius: 10px; border: 3px solid #111; background: #fffdf3; color: #111; padding: 7px 10px; }
 	.grow { flex: 1; min-width: 0; }
 	textarea { width: 100%; resize: vertical; margin-bottom: 10px; line-height: 1.5; }
-	.btn { font-size: 16px; padding: 9px 16px; }
-	.result { font-size: 14px; color: #b6f5c9; flex: 1; }
+	.result { font-size: 14px; color: #157a3a; flex: 1; }
 	.pins { list-style: none; margin: 0; padding: 0; }
-	.pins li { display: flex; gap: 8px; align-items: center; padding: 8px 0; border-top: 1px solid #ffffff14; }
-	.pins li div { flex: 1; display: flex; flex-direction: column; font-size: 14px; }
-	.pins li span { color: #b8bdd6; font-size: 13px; }
-	.pins button { background: #ffffff14; border: 1px solid #ffffff2a; color: #fff; border-radius: 8px; padding: 4px 10px; cursor: pointer; }
-	.rate { flex-direction: row; align-items: center; gap: 10px; color: #fff; font-size: 14px; }
+	.pins li { display: flex; gap: 8px; align-items: center; padding: 8px 0; border-top: 2px dashed #1113; }
+	.pins li div { flex: 1; display: flex; flex-direction: column; font-size: 15px; }
+	.pins li span { color: #555; font-size: 14px; font-weight: 400; }
+	.pins button { background: #fff; border: 2px solid #111; color: #111; border-radius: 8px; padding: 2px 10px; cursor: pointer; font: inherit; box-shadow: 2px 2px 0 #111; }
+	.rate { flex-direction: row; align-items: center; gap: 10px; font-size: 15px; }
 	.links { display: flex; flex-direction: column; gap: 8px; }
-	.links a { color: #fff; }
+	.links a { color: #111; font-size: 17px; }
 </style>

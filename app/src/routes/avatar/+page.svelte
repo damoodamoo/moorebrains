@@ -63,43 +63,42 @@
 	function switchTo(id: string) { who = id; ride = false; }
 </script>
 
-<svelte:head><title>Style Studio · The Spelling Maze</title></svelte:head>
+<svelte:head><title>Style Studio · Moorebrains</title></svelte:head>
 
-<div class="shop">
+<div class="shop comic">
 	<header>
-		<a class="title home" href="/">The Spelling Maze</a>
-		<h1>✨ Style Studio</h1>
+		<a class="c-btn small ghost home" href="/">← Moorebrains</a>
+		<h1 class="c-title">Style Studio!</h1>
 		<nav>
 			{#each players as p}
-				<button class="tab" class:on={p.id === who} style="--c:{p.colour}" onclick={() => switchTo(p.id)}>{p.name}</button>
+				<button class="tab c-chip" class:on={p.id === who} style="--c:{p.colour}" onclick={() => switchTo(p.id)}>{p.name}</button>
 			{/each}
-			<a class="back" href="/">🏠 Home</a>
 		</nav>
 	</header>
 
-	<section class="stage" style="--c:{me.colour}">
-		{#key me.id}
-			<div class="holder"><AvatarView bind:this={view} look={me.look} anim={ride ? 'ride' : 'idle'} spin rim={me.colour} zoom={0.95} {confetti} /></div>
-		{/key}
-		<div class="wallet">
-			<div><span class="coin">⭐</span><b data-testid="balance">{me.wallet.balance}</b> points to spend</div>
-			<small>{me.wallet.earned} earned in total · spell more words to unlock more gear!</small>
+	<section class="stage c-panel" style="--c:{me.colour}">
+		<div class="inner">
+			{#key me.id}
+				<div class="holder"><AvatarView bind:this={view} look={me.look} anim={ride ? 'ride' : 'idle'} spin rim={me.colour} zoom={0.95} {confetti} /></div>
+			{/key}
 		</div>
+		<div class="wallet c-sticker">⭐ <b data-testid="balance">{me.wallet.balance}</b> points to spend</div>
+		<small class="earned">{me.wallet.earned} earned in all games · play more to unlock more!</small>
 		<div class="controls">
-			<button class="btn ghost" onclick={() => { ride = !ride; music.click(); }}>{ride ? '🧍 Stand' : '🛹 Ride!'}</button>
-			<button class="btn ghost" onclick={() => view?.play('wave')}>👋 Wave</button>
-			<button class="btn ghost" onclick={() => view?.play('cheer')}>🙌 Cheer</button>
-			<button class="btn ghost" onclick={() => view?.play('dance')}>💃 Dance</button>
+			<button class="c-btn small" style="--bg:var(--blue)" onclick={() => { ride = !ride; music.click(); }}>{ride ? '🧍 Stand' : '🛹 Ride!'}</button>
+			<button class="c-btn small" style="--bg:var(--green)" onclick={() => view?.play('wave')}>👋 Wave</button>
+			<button class="c-btn small" style="--bg:var(--purple)" onclick={() => view?.play('cheer')}>🙌 Cheer</button>
+			<button class="c-btn small" style="--bg:var(--pink)" onclick={() => view?.play('dance')}>💃 Dance</button>
 		</div>
 		<div class="savebar">
 			{#if notOwned.length}
-				<span class="warn">You're trying on {notOwned.length} thing{notOwned.length === 1 ? '' : 's'} you don't own yet</span>
-				<button class="btn ghost" onclick={undo}>Take them off</button>
+				<span class="c-bubble warn">Trying on {notOwned.length} thing{notOwned.length === 1 ? '' : 's'} you don't own yet!</span>
+				<button class="c-btn small ghost" onclick={undo}>Take them off</button>
 			{:else if dirty}
-				<button class="btn" onclick={() => save()}>💾 Save my look</button>
-				<button class="btn ghost" onclick={undo}>Undo</button>
+				<button class="c-btn" style="--bg:var(--green)" onclick={() => save()}>💾 Save my look</button>
+				<button class="c-btn small ghost" onclick={undo}>Undo</button>
 			{:else}
-				<span class="ok">✓ Saved</span>
+				<span class="c-sticker ok">✓ Saved</span>
 			{/if}
 		</div>
 		<small class="drag">drag to spin</small>
@@ -108,19 +107,19 @@
 	<section class="racks">
 		<div class="groups">
 			{#each GROUPS as [g, label]}
-				<button class="grp" class:on={group === g} onclick={() => { group = g; slot = SLOTS.find((s) => s.group === g)!.id; music.click(); }}>{label}</button>
+				<button class="grp c-btn small" class:on={group === g} style="--bg:{group === g ? 'var(--red)' : '#fff'}" onclick={() => { group = g; slot = SLOTS.find((s) => s.group === g)!.id; music.click(); }}>{label}</button>
 			{/each}
 		</div>
 		<div class="slots">
 			{#each SLOTS.filter((s) => s.group === group) as s}
-				<button class="slot" class:on={s.id === slot} onclick={() => { slot = s.id; music.click(); }}>
+				<button class="slot c-chip" class:on={s.id === slot} onclick={() => { slot = s.id; music.click(); }}>
 					<span>{s.icon}</span>{s.name}
 					{#if lockedCount(s.id)}<i>{lockedCount(s.id)}</i>{/if}
 				</button>
 			{/each}
 		</div>
 		{#if me.look.outfit && ['top', 'topColour', 'bottom', 'bottomColour'].includes(slot)}
-			<p class="note">You're wearing a costume, so it covers your top and bottoms. <button class="linkish" onclick={() => { me.look.outfit = null; }}>Take the costume off</button></p>
+			<p class="note c-bubble">You're wearing a costume, so it covers your top and bottoms. <button class="linkish" onclick={() => { me.look.outfit = null; }}>Take the costume off</button></p>
 		{/if}
 		<div class="grid">
 			{#if slotInfo.optional}
@@ -128,15 +127,15 @@
 					<span class="ic">🚫</span><span class="nm">None</span>
 				</button>
 			{/if}
-			{#each items as it (it.id)}
+			{#each items as it, n (it.id)}
 				{@const have = owned(it)}
 				{@const open = unlocked(it)}
-				<div class="item" class:worn={me.look[slot] === it.id} class:locked={!open} class:have role="button" tabindex="0"
+				<div class="item" class:worn={me.look[slot] === it.id} class:locked={!open} class:have role="button" tabindex="0" style="--t:{((n * 7) % 5) - 2}deg"
 					onclick={() => wear(it)} onkeydown={(e) => e.key === 'Enter' && wear(it)} data-item={it.id}>
 					{#if it.colour}<span class="sw" style="background:{it.colour}"></span>{:else}<span class="ic">{it.icon}</span>{/if}
 					<span class="nm">{it.name}</span>
 					{#if have}
-						<span class="tag own">{me.look[slot] === it.id ? 'Wearing' : 'Yours'}</span>
+						<span class="tag own">{me.look[slot] === it.id ? 'Wearing!' : 'Yours'}</span>
 					{:else if !open}
 						<span class="tag lock">🔒 {it.unlockAt} pts</span>
 					{:else}
@@ -150,57 +149,53 @@
 	</section>
 </div>
 
-{#if toast}<div class="toast">{toast}</div>{/if}
+{#if toast}<div class="toast c-bubble">{toast}</div>{/if}
 
 <style>
-	.shop { min-height: 100vh; display: grid; grid-template-columns: minmax(380px, 1fr) 1.2fr; grid-template-rows: auto 1fr; gap: 0 24px; padding: 0 28px 24px;
-		background: radial-gradient(ellipse at 25% 60%, #2a2350 0%, #0d1126 70%); }
-	header { grid-column: 1 / -1; display: flex; align-items: center; gap: 24px; padding: 16px 0; }
-	.home { font-size: 24px; color: var(--crystal); text-decoration: none; text-shadow: 0 0 14px #7ef9ff88; }
-	h1 { margin: 0; font-size: 30px; flex: 1; }
+	.shop { height: 100vh; display: grid; grid-template-columns: minmax(380px, 1fr) 1.25fr; grid-template-rows: auto 1fr; gap: 0 34px; padding: 0 34px 26px 100px; overflow: hidden; }
+	header { grid-column: 1 / -1; display: flex; align-items: center; gap: 22px; padding: 26px 0 16px; }
+	h1 { margin: 0; font-size: 58px; flex: 1; --c: var(--yellow); transform: rotate(-2deg); }
 	nav { display: flex; gap: 10px; align-items: center; }
-	.tab { font-size: 20px; font-weight: 700; padding: 8px 20px; border-radius: 99px; color: #fff; cursor: pointer; background: #ffffff14; border: 2px solid var(--c); }
-	.tab.on { background: var(--c); }
-	.back { color: #fff; margin-left: 12px; text-decoration: none; background: #ffffff1a; padding: 8px 14px; border-radius: 99px; }
+	.tab { font-family: 'Luckiest Guy'; font-size: 24px; padding: 4px 20px 0; }
+	.tab.on { background: var(--c); color: #fff; -webkit-text-stroke: 1px var(--ink); }
 
-	.stage { position: relative; border-radius: 28px; overflow: hidden; min-height: 560px;
-		background: radial-gradient(circle at 50% 75%, color-mix(in srgb, var(--c) 35%, transparent) 0%, transparent 55%),
-			repeating-linear-gradient(90deg, #ffffff06 0 2px, transparent 2px 60px), linear-gradient(180deg, #1c1940, #121633);
-		box-shadow: inset 0 0 0 2px #ffffff18; }
+	.stage { min-height: 0; transform: rotate(-0.6deg); background: color-mix(in srgb, var(--c) 16%, #fff); }
+	.inner { position: absolute; inset: 0; border-radius: 14px; overflow: hidden;
+		background: radial-gradient(circle at 50% 78%, color-mix(in srgb, var(--c) 35%, transparent) 0, transparent 50%),
+			repeating-linear-gradient(45deg, transparent 0 14px, #0000000a 14px 16px); }
 	.holder { position: absolute; inset: 0; }
-	.wallet { position: absolute; top: 16px; left: 18px; max-width: calc(100% - 190px); background: #000a; padding: 10px 16px; border-radius: 16px; }
-	.wallet div { font-size: 20px; display: flex; align-items: center; gap: 8px; }
-	.wallet b { font-size: 30px; color: var(--gold); font-variant-numeric: tabular-nums; }
-	.wallet small { opacity: .75; }
-	.controls { position: absolute; top: 16px; right: 16px; display: flex; flex-direction: column; gap: 8px; }
-	.savebar { position: absolute; bottom: 16px; left: 50%; transform: translateX(-50%); display: flex; gap: 10px; align-items: center; background: #000b; padding: 8px 14px; border-radius: 99px; white-space: nowrap; }
-	.warn { color: #ffd479; } .ok { color: #8f8; padding: 4px 10px; }
-	.drag { position: absolute; bottom: 70px; left: 50%; transform: translateX(-50%); opacity: .5; }
+	.wallet { position: absolute; top: -14px; left: 18px; font-size: 22px; padding: 2px 14px; z-index: 3; }
+	.wallet b { font-family: 'Luckiest Guy'; font-size: 28px; }
+	.earned { position: absolute; top: 34px; left: 24px; font-size: 18px; z-index: 3; }
+	.controls { position: absolute; top: 18px; right: 18px; display: flex; flex-direction: column; gap: 10px; z-index: 3; }
+	.savebar { position: absolute; bottom: 18px; left: 50%; transform: translateX(-50%); display: flex; gap: 10px; align-items: center; white-space: nowrap; z-index: 3; }
+	.warn { font-size: 19px; } .ok { font-size: 20px; }
+	.drag { position: absolute; bottom: 74px; left: 50%; transform: translateX(-50%); opacity: .55; font-size: 18px; z-index: 3; }
 
 	.racks { display: flex; flex-direction: column; gap: 14px; min-height: 0; }
-	.groups { display: flex; gap: 8px; }
-	.grp { font-size: 18px; font-weight: 700; padding: 8px 18px; border-radius: 99px; color: #fff; cursor: pointer; background: #ffffff10; border: 2px solid #ffffff22; }
-	.grp.on { background: var(--crystal); color: var(--ink); border-color: var(--crystal); }
-	.note { margin: 0; background: #ffd24722; border: 1px solid #ffd24766; padding: 8px 12px; border-radius: 12px; }
-	.linkish { background: none; border: 0; color: var(--gold); text-decoration: underline; cursor: pointer; font: inherit; }
-	.slots { display: flex; flex-wrap: wrap; gap: 8px; }
-	.slot { position: relative; display: flex; align-items: center; gap: 6px; padding: 8px 14px; border-radius: 14px; font-size: 16px; color: #fff; cursor: pointer; background: #ffffff10; border: 2px solid transparent; }
+	.groups { display: flex; gap: 10px; }
+	.grp:not(.on) { color: var(--ink); }
+	.grp.on { transform: rotate(-2deg); }
+	.note { margin: 0; font-size: 19px; }
+	.linkish { background: none; border: 0; color: var(--red); text-decoration: underline; cursor: pointer; font: inherit; }
+	.slots { display: flex; flex-wrap: wrap; gap: 10px; }
+	.slot { position: relative; display: flex; align-items: center; gap: 6px; font-size: 19px; }
 	.slot span { font-size: 20px; }
-	.slot.on { background: #ffffff26; border-color: var(--crystal); }
-	.slot i { position: absolute; top: -7px; right: -6px; font-style: normal; font-size: 11px; background: #555a; padding: 1px 6px; border-radius: 99px; }
-	.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 12px; overflow: auto; padding: 4px; align-content: start; }
-	.item { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 14px 8px 10px; border-radius: 18px; cursor: pointer; color: #fff;
-		background: #ffffff0f; border: 2px solid #ffffff1a; transition: transform .12s, background .12s; font: inherit; }
-	.item:hover { transform: translateY(-3px); background: #ffffff1c; }
-	.item.worn { border-color: var(--gold); background: #ffd2471f; box-shadow: 0 0 18px #ffd24744; }
-	.item.locked .ic, .item.locked .sw { filter: grayscale(1) brightness(.6); }
+	.slot i { position: absolute; top: -10px; right: -8px; font-style: normal; font-family: 'Luckiest Guy'; font-size: 13px; background: var(--red); color: #fff; border: 2px solid var(--ink); padding: 1px 6px 0; border-radius: 99px; }
+	.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 18px; overflow: auto; padding: 10px 12px 16px 6px; align-content: start; }
+	.item { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 14px 8px 10px; border-radius: 14px; cursor: pointer; color: var(--ink); font: inherit;
+		background: #fff; border: 4px solid var(--ink); box-shadow: 4px 5px 0 var(--ink); transform: rotate(var(--t, 0deg)); transition: transform .12s; }
+	.item:hover { transform: rotate(0deg) scale(1.05); }
+	.item.worn { background: #fff6c2; box-shadow: 4px 5px 0 var(--ink), 0 0 0 5px var(--yellow); }
+	.item.locked { background: #f1ede4; }
+	.item.locked .ic, .item.locked .sw { filter: grayscale(1) opacity(.55); }
 	.ic { font-size: 44px; line-height: 1; }
-	.sw { width: 44px; height: 44px; border-radius: 50%; box-shadow: inset 0 -6px 10px #0005, 0 0 0 3px #fff3; }
-	.nm { font-size: 15px; font-weight: 700; text-align: center; }
-	.tag { font-size: 13px; padding: 3px 10px; border-radius: 99px; border: 0; font-weight: 700; }
-	.own { background: #2e7d32; color: #fff; }
-	.lock { background: #0007; color: #ccc; }
-	.buy { background: var(--gold); color: var(--ink); cursor: pointer; }
+	.sw { width: 46px; height: 46px; border-radius: 50%; border: 3px solid var(--ink); box-shadow: inset 0 -6px 10px #0003; }
+	.nm { font-size: 19px; text-align: center; line-height: 1.05; }
+	.tag { font-family: 'Luckiest Guy'; font-size: 15px; padding: 2px 10px 0; border-radius: 99px; border: 2px solid var(--ink); }
+	.own { background: var(--green); color: #fff; }
+	.lock { background: #fff; color: #555; }
+	.buy { background: var(--yellow); color: var(--ink); cursor: pointer; box-shadow: 2px 2px 0 var(--ink); }
 	.buy:disabled { opacity: .45; cursor: not-allowed; }
-	.toast { position: fixed; bottom: 30px; right: 30px; background: #000d; border: 2px solid var(--gold); padding: 12px 20px; border-radius: 16px; font-size: 18px; z-index: 20; animation: pop .3s; }
+	.toast { position: fixed; bottom: 30px; right: 80px; font-size: 22px; z-index: 20; animation: pop .3s; }
 </style>

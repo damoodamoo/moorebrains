@@ -152,7 +152,7 @@
 			{:else}
 				<p>No misspellings fooled you! 🎉</p>
 			{/if}
-			<button class="btn big" disabled={!saved} onclick={() => goto('/', { refreshAll: true })}>🏠 Finish the game</button>
+			<button class="btn big" disabled={!saved} onclick={() => goto('/maze', { refreshAll: true })}>🏠 Finish the game</button>
 		</div>
 	</div>
 {/if}
