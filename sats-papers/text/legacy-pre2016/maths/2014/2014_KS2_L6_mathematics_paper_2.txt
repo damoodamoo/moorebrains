@@ -1,0 +1,970 @@
+
+===== PAGE 1 =====
+
+===== PAGE 2 =====
+Page 2 of 16
+===== PAGE 3 =====
+                              Instructions
+
+
+
+You may use a calculator to answer any questions in this test.
+
+
+Work as quickly and as carefully as you can.
+
+You have 30 minutes for this test.
+
+If you cannot do one of the questions, go on to the next one.
+You can come back to it later, if you have time.
+
+If you finish before the end, go back and check your work.
+
+
+
+Follow the instructions for each question carefully.
+
+          This shows where you need to put the answer.
+
+If you need to do working out, you can use any space on a page.
+
+
+
+Some questions have an answer box like this:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+For these questions you may get a mark for showing your method.
+
+
+
+
+
+
+
+                                                                            Page 3 of 16
+===== PAGE 4 =====
+                                                                                           M01439  –  3 October 2013 3:07 PM – Version 2
+
+
+     1           (a)        There are n counters in Alfie’s bag.
+
+
+
+                                                                     n
+
+
+
+
+                         Alfie puts 3 more counters in the bag.
+
+
+                         Write an expression for the number of counters that are
+                         in the bag now.
+
+
+                                                                                                                              1 mark
+
+
+
+
+                 (b)        Megan has two boxes.
+
+                         There are m counters in each box.
+
+
+                                                 m                              m
+
+
+
+                         She puts all her counters together in a pile,
+                         then removes 5 of them.
+
+
+                         Write an expression for the number of counters that are
+                         in the pile now.
+
+
+                                                                                                                              1 mark
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+M01439_counters                                                             L5        A
+
+         Page 4 of 16
+===== PAGE 5 =====
+                                                             M01969_find the mean  –  27 September 2013 11:00 AM – Version 3
+
+
+    2          The arrow below points to the mean of the three numbers shown
+               by crosses.
+
+                               ×    ×                     ×
+                     0            1            2            3            4            5            6            7
+
+
+
+
+
+          (a)  Draw an arrow that points to the mean of the three numbers
+               shown below.
+
+
+
+
+
+                    ×                          ×       ×
+                     5     6     7     8     9    10    11     12    13     14    15    16    17    18
+                                                                                                               1 mark
+
+
+
+
+
+         (b)         The arrow below points to the mean of three numbers.
+
+               One of the numbers is missing.
+
+               Draw a cross to show the position of the missing number.
+
+
+
+
+
+                    ×                             ×
+
+                     –4   –3    –2    –1     0     1     2      3     4     5      6     7     8     9
+                                                                                                               1 mark
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+M01969_find the mean  D           D1, D1/DUA                   L5/L6
+
+                                                                                                Page 5 of 16
+===== PAGE 6 =====
+                                                                 M01921_online heights  –  15 November 2013 12:04 PM – Version 3
+
+
+    3          Here are Alfie and Emma with their parents.
+
+
+
+
+
+                                 Mother’s                                             Father’s
+                          height 160cm                                                height 180cm
+
+
+
+
+
+
+
+               You can use the table below to predict how tall children will be when
+               they are adults.
+
+               There is one formula for boys and a different one for girls:
+
+
+                       Boy’s predicted height                   Girl’s predicted height
+
+                             0.4 ( x + y) + 42                                0.4 ( x + y) + 29
+
+                       x is the father’s height in cm.  y is the mother’s height in cm.
+
+
+
+          (a)  Calculate the predicted height of Alfie when he is an adult.
+
+
+                                                                                                            cm
+
+
+                                                                                                                     1 mark
+
+
+         (b)   When Emma is an adult, she is predicted to be
+               taller than her mother.
+
+               How much taller?
+
+
+                                                                                                            cm
+
+
+                                                                                                                     1 mark
+
+
+
+
+
+
+
+
+
+
+
+M01921_online heights A            A1/A7/N4d, A1/A7/N4d   L5
+
+        Page 6 of 16
+===== PAGE 7 =====
+                                                                                              M01469  –  15 November 2013 12:06 PM – Version 2
+
+
+     4            Two numbers are in the ratio                      4 : 5
+
+                  One of the numbers is 60
+
+
+                  There are two possible values for the other number.
+
+                  What are the two possible values?
+
+
+
+
+
+
+                                                                                                                                         2 marks
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+M01469_horatio                                                                L6        N
+
+                                                                                                                       Page 7 of 16
+===== PAGE 8 =====
+                                                                     M01966_old faithful  –  12 December 2013 4:02 PM – Version 3
+
+
+    5          A geyser is a jet of hot water that comes from below the
+               Earth’s surface.
+
+               The graph shows information about the times when
+               the jet of hot water appeared.
+
+
+
+                                 2
+
+                               1.8
+                How long       1.6
+                  the jet
+                 of water      1.4
+                  lasted
+               (seconds)       1.2
+
+                                 1
+
+                              0.8
+                                 09:00       11:00       13:00       15:00             17:00       19:00
+                                                              Time of day
+
+
+
+         (a)  What was the greatest time between two jets of water?
+
+
+                                                                                                      hours
+
+                                                                                                                   1 mark
+
+         (b)  Write in the missing information.
+
+                       The jets of water lasted for different lengths of time.
+
+                      The range of these times was about ________ seconds.
+                                                                                                                   1 mark
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+M01966_old faithful       D           D2c/D2d, D2c/D2d        L5
+
+        Page 8 of 16
+===== PAGE 9 =====
+                                                                        M01998_boating  –  15 November 2013 12:13 PM – Version 3
+
+
+    6           The cost to hire a boat on a lake is worked out using the
+                information below.
+
+
+
+                            Cost to hire a boat:
+                            £4.50 per boat
+                            and then
+                            £3.50 per hour
+
+
+
+         (a)        Four friends hire a boat for five hours.
+
+               They share the cost equally.
+
+               How much does each person pay?
+
+
+
+
+
+    Show
+    your
+  method
+
+
+
+                                                                                        £
+
+
+
+                                                                                                                      2 marks
+
+
+         (b)         Chen’s family hires a boat and pays a total of £15
+
+                How many hours did they have the boat for?
+
+
+
+
+
+
+
+                                                                                                      hours
+
+                                                                                                                      1 mark
+
+
+
+
+
+
+
+M01998_boating           N           N4d                                L5
+
+                                                                                                      Page 9 of 16
+===== PAGE 10 =====
+                                                                              M01996_tea total  –  14 January 2014 9:38 AM – Version 2
+
+
+     7          In a survey people were asked if they like tea and coffee.
+
+                The results are in this Venn diagram.
+
+
+
+
+
+
+
+                                      Like tea                                         Like coffee
+
+                                               3                                           9
+
+                                                                    18
+
+
+
+                                                                                                     20
+
+
+
+
+
+
+          (a)        What percentage of people in the survey like both tea and coffee?
+
+
+                                                                                                                  %
+
+                                                                                                                           1 mark
+
+
+
+         (b)         What percentage of people in the survey do not like coffee?
+
+
+                                                                                                                  %
+
+                                                                                                                           1 mark
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+M01996_tea total          N             N4 N2f D2c/N2e/N2f/N2g   L6
+
+         Page 10 of 16
+===== PAGE 11 =====
+                                                                              M01912_which fraction  –  27 September 2013 11:18 AM – Version 2
+
+     8             Anna says  4                                       5
+                                       7  is greater than  9
+
+
+                   Explain why Anna is correct.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                              1 mark
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+M01912_which fraction? N           N3/N3a/N2e                  L6
+
+                                                                                                                         Page 11 of 16
+===== PAGE 12 =====
+                                                                                  M01473  –  27 September 2013 11:56 AM – Version 2
+
+
+     9          Two numbers have a difference of 1
+
+                They multiply together to make 9
+
+
+                Megan makes this spreadsheet to help find what
+                the two numbers might be.
+
+
+
+                     first         second
+                   number          number      multiply
+                            2                3                6
+                          2.1             3.1           6.51
+                          2.2             3.2           7.04
+                          2.3             3.3           7.59
+                          2.4             3.4           8.16
+                          2.5             3.5           8.75
+                          2.6             3.6           9.36
+
+
+
+                Megan says,
+
+                       ‘From my spreadsheet, the best estimate for the two
+                       numbers is 2.5 and 3.5’
+
+                Chen says,
+
+                       ‘I can work out a better estimate for the two numbers.’
+
+
+
+                Write what Chen’s estimate could be.
+
+
+                                                                                  and
+                                                                                                                         2 marks
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+M01473_spreadbetter                                                       L6        N
+
+        Page 12 of 16
+===== PAGE 13 =====
+                                                                                      M01464  –  27 September 2013 1:45 PM – Version 3
+
+
+    10          The pie chart shows the Year groups of children at
+                Woodland Infant School.
+
+
+
+
+
+
+
+                                                   Reception
+
+
+                                                                                 Year 2
+
+                                                                                  45%
+                                                     Year 1
+
+                                                      35%
+
+
+
+
+
+
+
+                There are 56 children in Year 1
+
+
+                How many children are there in Reception?
+
+
+
+
+
+    Show
+     your
+  method
+
+
+
+
+
+
+
+                                                                                                        children
+
+
+
+
+                                                                                                                             2 marks
+
+
+
+
+
+
+
+
+
+
+
+M01464_pieschool                                                            L6        N
+
+                                                                                                           Page 13 of 16
+===== PAGE 14 =====
+                                                                                         M01468  –  15 November 2013 12:15 PM – Version 3
+
+
+    11           This shape is a semi-circle.
+
+
+
+
+
+
+                                                                                                         Not
+                                                                                                         actual
+                                                                    10cm                                 size
+
+
+
+
+
+                 What is the perimeter of the shape?
+
+
+                                 Use this formula:
+                                 the circumference of a circle is 3.14 × diameter
+
+
+
+
+
+
+
+    Show
+     your
+  method
+
+
+
+
+
+
+
+                                                                                                                    cm
+
+
+
+
+                                                                                                                                  2 marks
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+M01468_bump                                                                  L6        S
+
+         Page 14 of 16
+===== PAGE 15 =====
+                                                                      M01955_one million seconds  –  2 October 2013 1:55 PM – Version 4
+
+
+    12
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                 How many days old will the baby be when she has lived for
+                 one million seconds?
+
+
+
+
+
+    Show
+     your
+  method
+
+
+
+
+
+
+                                                                                                                days
+
+
+
+
+                                                                                                                                2 marks
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+M01955_one million seconds  S/N       S4d/N4a, N4a/S4d        L6
+
+                                                                                                              Page 15 of 16
+===== PAGE 16 =====

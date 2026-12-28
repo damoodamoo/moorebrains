@@ -1,0 +1,1387 @@
+
+===== PAGE 1 =====
+En
+             English tests
+KEY STAGE
+2            Mark scheme
+
+LEVEL        English writing
+6
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+             National Curriculum assessments
+===== PAGE 2 =====
+© Crown copyright 2012
+
+STA/12/5609
+ISBN  978-1-4459-5241-3
+
+You may re-use this information (excluding logos) free of charge in any format or
+medium, under the terms of the Open Government Licence. To view this licence,
+visit www.nationalarchives.gov.uk/doc/open-government-licence/ or e-mail:
+psi@nationalarchives.gsi.gov.uk.
+
+Where we have identified any third party copyright information you will need to obtain
+permission from the copyright holders concerned.
+
+This publication is also available for download at www.education.gov.uk/publications.
+===== PAGE 3 =====
+   Contents
+
+
+   Introduction                             4
+    Assessment focuses        5
+    Longer writing task mark scheme      6
+    Shorter writing task mark scheme      7
+    Spelling          8
+
+
+   The tasks                                9
+
+   Mark scheme                              12
+
+   Examples of pupils’ work                       17
+       Shipwrecked                          17
+       Stop the cars                        20
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                               Page 3
+===== PAGE 4 =====
+         Introduction
+
+         The new Standards and Testing Agency (STA) is responsible for the development
+         and delivery of statutory tests and assessments in 2012. STA is an executive agency
+         of the Department for Education (DfE).
+         Following Lord Bew’s independent review of Key Stage 2 testing, assessment and
+         accountability, interim arrangements will be in place for Level 6 writing in 2012,
+         ahead of fully implementing Lord Bew’s recommendations for writing in 2013.
+         In 2012, the Level 6 writing test will continue to be marked internally. The result
+         of this test must be used to inform teacher assessment. It is solely the teacher
+         assessment in writing (not test results) that will be published, that will contribute
+         towards an overall English level and will be used for accountability purposes.
+         The test can be administered by schools at a time of their choosing, but then must
+         be marked internally.
+
+            External marking is NOT available for this test. Do not send any scripts for this
+            writing test to external markers.
+
+         The 2012 Key Stage 2 Level 6 English tests and mark schemes were produced
+         by the English team at STA.
+
+         For the outcomes of the Level 6 writing test to be valid and the level thresholds
+         to be reliable the tests should be marked as outlined in this booklet. This booklet
+         outlines the marking of the longer and shorter tasks. Unlike the standard test,
+         spelling is assessed as part of the longer writing task. Handwriting is not assessed.
+         The level threshold tables for this test will be posted on the Department’s website at
+         www.education.gov.uk/keystage2 on 29 February 2012.
+         The mark schemes were devised after trialling the tests with pupils and contain
+         examples of some responses given in the trials. The mark schemes indicate the
+         criteria on which judgements should be made. In areas of uncertainty, however,
+         professional judgement should be used.
+         The assessment focuses for writing provide information about the particular
+         processes or skills the pupil needs in order to answer the questions. The assessment
+         focuses are drawn from the national curriculum and are common across both the
+         standard and Level 6 tests.
+         Further guidance for marking the longer task and shorter task will be available to
+         download from www.education.gov.uk/keystage2 in the spring term.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Page 4
+===== PAGE 5 =====
+         Assessment focuses for writing
+         The assessment focuses assess pupils’ ability to:
+
+         AF1     Write imaginative, interesting and thoughtful texts
+
+         AF2     Produce texts which are appropriate to the task, reader and purpose
+         AF3     Organise and present whole texts effectively, sequencing and structuring
+                 information, ideas and events
+
+         AF4     Construct paragraphs and use cohesion within and between paragraphs
+         AF5     Vary sentences for clarity, purpose and effect
+
+         AF6     Write with technical accuracy of syntax and punctuation in phrases, clauses
+                 and sentences
+         AF7     Select appropriate and effective vocabulary
+
+         AF8     Use the correct spelling.
+
+
+         Copies of the writing tasks are provided for reference. The writing mark scheme
+         comprises three sections: the longer writing task, the shorter writing task and criteria
+         for marking spelling. For both tasks, the mark scheme describes performance at the
+         target level first, then performance at the level below the target level. Performance
+         above the target level is not described, as the test is seeking to confirm that a pupil
+         is working at the level of the test.
+         The mark scheme is organised in strands in the same way as national curriculum
+         standard test mark schemes. Features described in each strand are customised to be
+         task specific, but are drawn from a generic writing mark scheme for the Level 6 tests.
+         This is similar to the requirements of the mark scheme used to develop the standard
+         national curriculum test writing mark schemes.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                      Page 5
+===== PAGE 6 =====
+          Longer writing task mark scheme
+          Assessment focuses are grouped into strands, as follows:
+
+
+            Strand                                        Acronym      Assessment focus       Marks available
+            Sentence structure and                        SSP             AF5                       Up to 4 marks
+            punctuation                                                   AF6
+
+            Text structure and organisation       TSO            AF3                                Up to 4 marks
+                                                                          AF4
+
+            Composition and effect                    CE               AF1                          Up to 6 marks
+                                                                          AF2
+
+            Spelling                                             S                 AF8                        Up to 2 marks
+
+
+          The total number of marks available for the longer writing task is 16.
+          Vocabulary (AF7) is relevant to all strands and is identified in the criteria where
+          appropriate.
+          The key areas related to each strand and how these are reflected in the bullet points
+          in the criteria are shown below.
+
+
+            Strand                                     Bullet points
+            Sentence structure and                •	   Variety,	clarity	and	accuracy	of	sentence	structures
+            punctuation                           •	   Accuracy	of	sentence	grammar	and	punctuation
+
+            Text structure and                    •	   Coherence
+            organisation                          –   how the whole text hangs together, including
+                                                       order and sequence, and structural features such
+                                                       as openings and closings
+                                                  •	   Cohesion
+                                                  –   how different sections of the text are organised,
+                                                       including grouping of material, connecting and
+                                                       developing ideas within paragraphs / sections
+
+            Composition and effect                •	   Adaptation	to	purpose,	form	and	reader
+                                                  •	   Viewpoint
+                                                  –   establishing and maintaining the position / stance
+                                                       of author, narrator, characters or others
+                                                  •	   Style
+                                                  –   stylistic features in choice of language and
+                                                       technical or literary devices
+
+            Spelling                              •	   Accuracy	of	spelling,	including	complex	regular
+                                                       patterns, and that of irregular words
+
+
+
+
+
+
+
+
+
+Page 6
+===== PAGE 7 =====
+         Shorter writing task mark scheme
+         For the purposes of marking the shorter writing task, related assessment focuses
+         have been drawn together into two strands, in a slightly different way from those of
+         the longer writing task.
+
+
+            Strand                                       Acronym      Assessment focus       Marks available
+            Sentence structure,                          SSPTO        AF4                          Up to 3 marks
+            punctuation and text                                         AF5
+            organisation                                                 AF6
+
+            Composition and effect                    CE               AF1                         Up to 4 marks
+                                                                         AF2
+
+
+         The total number of marks available for the shorter writing task is 7.
+         Vocabulary (AF7) is relevant to all strands and is identified in the criteria where
+         appropriate.
+         Because the task is designed to elicit succinct responses, there is some change of
+         emphasis in the assessment focuses grouped to form sentence structure, punctuation
+         and text organisation: AF3 and construct paragraphs or                                  cohesion between
+         paragraphs from AF4 are not assessed.
+         The key areas related to each strand and how these are reflected in the bullet points
+         in the criteria are shown below.
+
+
+            Strand                                     Bullet points
+            Sentence structure,                   •	   Variety,	clarity	and	accuracy	of	sentence	structures
+            punctuation and text                  •	   Accuracy	of	sentence	grammar	and	punctuation
+            organisation                          •	   Cohesion
+                                                  –   how different sections of the text are organised,
+                                                      including grouping of material, connecting and
+                                                      developing ideas within paragraphs / sections
+
+            Composition and effect                •	   Adaptation	to	purpose,	form	and	reader
+                                                  •	   Viewpoint
+                                                  –   establishing and maintaining the position / stance
+                                                      of author, narrator, characters or others
+                                                  •	   Style
+                                                  –   stylistic features in choice of language and
+                                                      technical or literary devices
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                          Page 7
+===== PAGE 8 =====
+          Spelling
+          Spelling is assessed on the longer writing task. The criteria given in the mark scheme
+          are based on the national curriculum level descriptors. The criteria for the target level
+          describe features of spelling a pupil would be expected to understand. Qualifiers such
+          as virtually all,                  some and mostly correct are used to guide the application of the criteria.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Page 8
+===== PAGE 9 =====
+        The tasks
+
+
+
+                 Shorter writing task:
+                 Shipwrecked
+
+
+                 You have been invited to take part in a new radio programme entitled
+                 ‘Shipwrecked’. In the programme, people choose two people they
+                 would like to be shipwrecked with and explain why.
+
+
+                    Your task is to choose two people with whom
+                    you would like to be shipwrecked and explain
+                    your choices.
+
+
+
+                 Remember that you need to provide convincing explanations of your reasons
+                 for choosing these people. The people can be real or imagined.
+
+                                                  Planning
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                               Page 9
+===== PAGE 10 =====
+                 Longer writing task:
+                 Stop the cars
+
+
+                 Your local council is concerned about congestion and pollution caused
+                 by traffic. The councillors are considering making the areas around
+                 schools traffic-free zones.
+
+                 The councillors want to hear from all members of the community
+                 and they particularly want to hear from younger citizens – those still
+                 at school.
+
+
+                     Your task is to write a speech, giving your
+                     opinion about the idea of traffic-free zones
+                     around schools. You need to take into account
+                     different views.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Page 10
+===== PAGE 11 =====
+                    Planning page: use this page to make notes. This page will not be marked.
+                                                         Stop the cars
+
+
+
+                    Think about:
+
+                    •	  how you will introduce and conclude your speech
+
+                    •	  how the issues affect you
+
+                    •	  other people’s views
+
+                    •	  making your own opinion clear
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                 Page 11
+===== PAGE 12 =====
+         Mark scheme
+
+
+         Marking procedures
+         The criteria should be applied in the order they are given, so that a picture of the
+         strengths and weaknesses of each response is built up cumulatively. For each strand,
+         a judgement has to be made about whether the writing fulfils the requirements of
+         the target level. If there is some doubt, then the criteria from the level below should
+         be considered, and then a judgement made about the description which best
+         matches the script. Once a decision has been reached, markers must decide which of
+         the mark points to award. The full range of mark points should be employed, as the
+         test is not assessing performance at the level above the target level.
+         The examples and italicised features are not requirements of the writing at the level.
+         Instead, they illustrate common ways in which the feature was exemplified in pupils’
+         writing during pre-testing.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Page 12
+===== PAGE 13 =====
+                                                                                                                                                Page 13
+===== PAGE 14 =====
+Page 14
+===== PAGE 15 =====
+                                                                                                                                                Page 15
+===== PAGE 16 =====
+Page 16
+===== PAGE 17 =====
+Examples of pupils’ work
+Shipwrecked – example 1
+            SSP                                                                                                                         TO
+                                  I would like to be ship-wrecked with my mum, Nadia as she is
+    Clauses add                   kind and will help me.
+    explanation
+                                  She is a very kind and caring person, so she would be able to
+    Phrase adds                   look after me in a ship wreck. Her kindness would calm me down
+    description                   and make me feel more content.
+
+    Complex and                   If we got in any danger she would be able to save me and keep
+    simple sentences              me safe, she would never let anything happen to me. She is
+    give variety in               strong and tall.                                                                              Distinct idea
+    sentence structure                                                                                                          (food would
+    and length                    Food would be important if we were ship-wrecked and my mum                                    be important)
+                                  is a really good cook, she would be able to skavenge for food                                 developed by
+    Variety in subject                                                                                                          additional details.
+    gives emphasis                and she would deffinately be able to make the most of any                                     Link maintained
+    and provides clarity          ingrediants she could find.                                                                   between ‘my mum’
+                                  My mum would be able to find a way home out of the ship wreck                                 and ‘she’
+
+                                  – she would make sure we got home safely.                                                     Maintains link
+
+    Shows accurate                The other person would be to be ship-wrecked with is Katy my
+    use of commas                 sister.
+    within the                                                                                                                  Distinct idea
+    sentence                      Although sometimes she may be harsh, she would always keep                                    developed by
+                                  my mind on the goal – getting home, and she would help                                        suggestion of
+    Some variety                  support me every step to getting home and keep me going                                       harsh methods and
+    of subordinating              when I got close to giving up.                                                                unfailing support
+
+    connectives                   She would be some-one to play with and talk to so I wouldn’t
+    adds detail
+                                  get lonely. She would be there for me all the time and keep me
+    Generally                     occupied when my mum wasn’t around.
+
+    accurate use of               Help would be crucial and Katy would be able to lend a hand
+    complex verb                  with anything, as she is good at cooking and can help build a                                 Distinct idea
+    phrases develops              boat of some sort to get us home.                                                             developed by
+    explanation                                                                                                                 additional details.
+                                  Katy would always put me first as I am the youngest and she                                   Link maintained
+                                  would always make me feel I am the safest and in least danger,                                by use of (Katy…
+                                  so she is the best sister ever!                                                               she… the best
+                                                                                                                                sister ever!)
+
+
+
+ Sentence structure, punctuation and text organisation            Composition and effect
+
+ •	   Phrases	and	clauses	add	relevant	information,	description	               •	   Plausible	reasons	are	given	for	each	choice	–	mother	will	protect,
+    and explanation (good at cooking; strong and tall; as I am the                nurture and rescue. Sister will be an optimistic, companionable and
+    youngest). Some subordinating connectives (as, so, if, although,              practical friend.
+    when) add detail. Complex verb phrases include ‘keep me                    •	   A	clear	and	consistent	viewpoint	is	established,	with	a	positive	view
+    occupied’.                                                                    of each choice (A kind and caring person; the best sister ever!)
+
+ •	   Range	of	punctuation	(comma,	dash,	fullstop,	exclamation	                   There is some justification of each choice.
+    mark) used almost always accurately. Dashes are well-placed, for           •	   Some	stylistic	features	add	emphasis	and	interest,	eg	descriptive
+    example, but there is some comma-splicing in longer sentences.                detail (strong and tall; a boat of some sort), use of the superlative
+
+ •	   Within	paragraphs,	distinct	ideas	are	developed	with	sufficient	            (the safest and in least danger), plausible praise (make the most of
+    additional details.                                                           any ingredients she could find).
+
+ 1 mark                                                                                       2 marks
+
+
+                                                                                                                                                  Page 17
+===== PAGE 18 =====
+Shipwrecked – example 2
+
+             SSP                                                                                                                                 TO
+
+     Secure use of dash             If I ever become shipwrecked – & I could choose two people to                                       Adverb refers
+
+     for parenthesis                be shipwrecked with – I would choose a doctor & an explorer                                         back, ranking the
+                                    who has travelled in jungles, rainforests; any place where you                                      choices of doctor
+     Effective placing              have to survive in harsh conditions. Firstly, I would choose a                                      and explorer
+
+     of expanded                    doctor because if one person did fall ill,  he or she would                                         Adverbial for
+     noun phrase for
+     emphasis                       know how to cure us. Similarly, if somebody were to injure                                          cohesion refers
+                                                                                                                                        back to make
+                                    themselves, they would be able to help them heal. The doctor                                        logical connection
+     Subordination                  should’ve brought some of his equipment on board the ship
+     elaborates reason                                                                                                                  Within this
+                                    (bandages, medicines or casts), and hopefully they would be able                                    paragraph ideas
+
+     Verb phrases                   to scavenge it from the wreck. This should help them if anything                                    are organised
+     include modals                 were to happen.                                                                                     and developed
+     (should’ve brought/                                                                                                                to convince the
+     would be able)                 I would also choose an explorer who has had experience of                                           reader
+
+     Multiple clauses               this sort of thing so they would help us to find food & water, &                                    Cohesive
+
+     elaborate                      generally help us to survive until help arrives. They could help us                                 connective
+     explanation                    build shelters against whatever weather it is like in the location                                  introduces second
+                                                                                                                                        choice, an explorer
+     Well–placed                    where we were shipwrecked. Hopefully, with the help of my crew,
+     phrase compresses              I could survive a shipwreck if it ever happened…                                                    Reference
+     information.                                                                                                                       chain (doctor…
+     Commas mark off                                                                                                                    explorer…
+     phrase                                                                                                                             my crew) aids
+                                                                                                                                        cohesion within
+                                                                                                                                        the piece
+
+
+
+ Sentence structure, punctuation and text organisation            Composition and effectMultiple clauses
+ •	   Throughoutelaborate 	the	piece,	well	managed	shifts	between	verb	forms	      •	   Generic	choices	(doctor and explorer) complement each other.
+     explanation
+     help clarify and emphasise meaning. A variety of modals is used                   Pertinent and precise detail (his equipment… bandages, medicine
+     effectively. The subjunctive is used (if anything were to happen)                 or casts) firmly engages the reader’s interest, particularly in the
+     and the present tense is used appropriately (any place where you                  case of the doctor. A link is made between the two choices when
+     have to survive; until help arrives).                                             the writer convincingly refers to them as ‘my crew’.
+
+ •	   Appropriate	punctuation	(dash,	comma,	semi-colon,	apostrophe	of	             •	   The	viewpoint	is	well-controlled	and	in	keeping	with	the
+     omission, brackets, ellipsis) is mostly securely used to give clarity             explanatory role. The passage concerning the doctor is more
+     and mark the structure of sentences.                                              convincing and provides more extended justification of the choice.
+
+ •	   A	range	of	cohesive	devices,	including	the	way	the	final	sentence	           •	   Stylistic	features	include	emotive	vocabulary	(harsh conditions),
+     refers back to the opening, support the reasons for choice and                    some precise word choice (jungles, rainforests, equipment,
+     convince the reader.                                                              scavenge, location) and the final sentence. In this, the hesitant
+                                                                                       adverb ‘hopefully’ combined with the ellipsis in ‘if it ever
+                                                                                       happened…’ leave the reader in some doubt.
+
+ 2 marks                                                                                      3 marks
+
+
+
+
+
+
+
+
+
+
+
+
+Page 18
+===== PAGE 19 =====
+Shipwrecked – example 3
+
+             SSP                                                                                                                                 TO
+     Modal (can)                   The first person I would like to be shipwrecked with is a sailor
+
+     expresses certainty           or ship captain. My main reasons are that a sailor can probably                                     Reference chain:
+     modified by                   control a ship to safety, putting on warning lights or a siren,                                     sailor, this hero,
+     adverb (probably)                                                                                                                 expert mariner
+                                   and not panicking in a bad situation. This hero would just carry
+     Complex sentence              in trying to keep as many people alive as possible.
+     subordinate clause
+     (If I was…) and               If I was being shipwrecked, heading towards rocks, I wouldn’t
+     non-finite clause
+     (heading… rocks)              know how to work or steer a ship away, however, an expert mariner
+     elaborate reasons                                                                                                                 Adverbials
+                                   would definitely know! Also, if they ship was letting in water                                      (however, also)
+                                   and the steering didn’t work the expert would quickly rescue                                        show logical
+                                   the situation by putting on a light or activate the siren to show                                   connections
+
+     Effective use of              passing ships that something was wrong.
+     simple sentence                                                                                                                    Paragraph
+                                   My second person is Superman! Superman is almost invincible.                                         convincingly
+     Effective placing             He has super strength; he can fly (very fast), has X-ray vision and                                  organises
+     of clause                                                                                                                          and develops
+                                   never ever gives up. If all was lost, Superman would just pick you                                   four reasons
+     Effectively placed            up and fly with you back to safety. If you were unlucky enough to                                    for choosing
+     impersonal                                                                                                                         Superman. Each
+     construction                  fall in the water on a pitch black night, you wouldn’t know what                                     reason is then
+
+     Use of passive                could be lerking in the water… Superman would use X-ray vision                                       expanded
+     voice emphasises              to locate sharks and other man-eating monsters.
+     meaning                                                                                                                           Final sentence
+                                   You would be assured of your safety with a sailor and Superman!                                     refers back to
+     Expanded noun                                                                                                                     opening
+     phrase compresses
+     information
+
+
+ Sentence structure, punctuation and text organisation            Composition and effect
+
+ •	   Varied	sentence	lengths,	with	evidence	of	well	controlled	complex	            •	   The	choices	are	selected	for	contrast	–	the	practical	ship’s	captain
+     structures, using subordination to support explanation. Clauses                   and the fantastic Superman. This firmly engages the reader’s
+     and expanded noun phrases are used confidently to emphasise                       interest, detail is pertinent and precise (putting on warning lights or
+     particular points. Verb phrases are used confidently to clarify and               sirens, use X-ray vision to locate sharks). Coverage of the qualities
+     emphasise meaning, with shifts managed securely.                                  of each character is thorough, eg the description of why Superman
+ •	   Mostly	secure	range	of	punctuation	used	to	mark	the	structure	of	                is almost invincible.
+
+     sentences and to give clarity, eg commas to mark off phrases and               •	   The	well-controlled	viewpoint	maintains	its	explanatory	role.
+     clauses, exclamation marks, semi-colon, brackets, ellipsis.                       Justification of each choice is convincing.
+
+ •	   Within	paragraphs,	ideas	are	organised	and	developed	to	support	              •	   The	range	of	stylistic	features	includes	underlining	for	emphasis
+     reasons for choice and to convince the reader. Cohesive devices                   (would definitely know!), precise detail (activate the siren),
+     include varied synonyms, adverbials and referring back to the                     figurative language (in a pitch black night) and alliteration (man-
+     opening.                                                                          eating-monsters)
+
+
+
+ 3 marks                                                                                      3 marks
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                          Page 19
+===== PAGE 20 =====
+Stop the cars – example 1
+
+               SSP                                                                                                            TSO
+                                        “Good afternoon, my name is R________ S______
+    Variation in sentence               and I am here today to tell you my opinion about                           Appropriate opening
+    length provides clarity                                                                                        sentence
+    and emphasis                        traffic free zones around schools.
+
+    Some variety of                     Firstly, I think that it is a very good idea but could
+    subordinating                       affect some children and adults. This may cause
+    connectives (because,               arguments and criticism.                                                   Adverb (secondly) forms
+    when) develops
+    comments                                                                                                       cohesive link
+                                        Secondly, I think that children will like the idea
+
+    Complex verb phrases                because when they come out of school they                                  Effect of proposal
+    and tenses (don’t need              don’t need to be aware of many cars. They                                  on children. The
+    to be aware, might be               might be allowed to go out with there friends with                         disadvantages for adults
+    allowed) distinguish                                                                                           and the environment
+    between current situation           out an adult.
+    and possibilities
+                                        Although it is safe for the children, it seems
+                                        inconsiderate that adults might need to take the                           Pronoun links back to
+    Subordinating connective                                                                                       ‘take the long route
+    (although) develops                 long route round. If they do this is will cause more                       round’
+    comment
+                                        pollution and will kill animals and plants.
+    Comma marks off clause              Parents or guardians want to keep children safe.                           Examples related to topic
+
+    Clauses add relevant                So by using traffic free zones, it would not cause
+    detail and information              so many car accidents.*
+
+
+    Phrase adds relevant                Inconclusion, different people have different
+    detail                              opinions. Thank-you for listening and I hope that you
+
+    Comma within sentence               take my points into consideration.”
+
+                                        * If the traffic free zones are causing people trouble
+                                        they could always cycle to work. It would help the
+                                        world a lot.
+
+
+
+Summative commentary and marks awarded appear on page 21.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Page 20
+===== PAGE 21 =====
+  Sentence structure and punctuation         Text structure and organisation                 Composition and effect
+
+  •	   Generally	controlled	use	of	sentences	                    •	   Whole text has brief introduction and                     •	   Speech provides relevant views of children
+      varying in structure, length and subject,                      conclusion and is usually clearly structured.                  and adults concerning the council’s
+      with phrases and clauses adding detail and                     Paragraphs consider different aspects with                     suggested solution. There are some
+      information. Some variety of subordinating                     links made between them.                                       developed ideas (longer journeys add to
+      connectives (because, when, although,                      •	   Within	paragraphs,	cohesive	links	include	                    pollution), but they are not clearly sustained.
+      if, so). Shifts between verb forms well                        use of pronouns (This) referring back,                     •	   The	writer	includes	own	opinion	and	takes
+      managed (could affect, may cause).                             examples related to topic and adverbial                        into account the possible views of other
+
+  •	   Sentence	demarcation	generally	accurate.	                     connectives (Firstly, secondly).                               children, adults, in particular parents or
+      Range	of	punctuation	includes	speech	                                                                                         guardians.
+      marks to mark opening and conclusion                                                                                      •	   Stylistic	features	include	formal	language
+      of speech, and some commas to mark off                                                                                        (Good afternoon; take my points into
+      clauses or adverbs.                                                                                                           consideration) and appropriate vocabulary
+
+                                                                                                                                    (arguments and criticism, the long route).
+
+  2 marks                                                     2 marks                                                     2 marks
+
+  Spelling
+
+  •	   Spelling is mostly correct, including inflected words (allowed), derivational suffixes (arguments, guardians) and common prefixes (inconsiderate).
+
+  1 mark
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                                                Page 21
+===== PAGE 22 =====
+Stop the cars – example 2
+
+               SSP                                                                                                            TSO
+                                         Mr Speaker, Ladies and Gentlemen, I believe cars,
+    Verb phrase in passive               lorries, vans and all other vehicles should be banned
+    voice, including modal                                                                                          Opening states position
+    expressing obligation                from school areas unless, of course, they are the cars                    Opening links with
+
+    Effective placing of                 of pupil’s parents driving their children to or from                      previous paragraph
+    phrase marked off by                 school.                                                                    Variety of punctuation
+    commas                                                                                                          used accurately including
+                                         The issues affect me in obvious ways: I come in late
+                                                                                                                    colons and semicolons
+                                         for school; the noise of the cars affects my work; I
+                                         have to breathe in unpleasant air pollution because                       Paragraphs juxtapose
+                                                                                                                   contrasting views
+                                         of all of the cars, and it takes me longer to drive
+                                         home at the end of school.                                                Link from ‘me’ to ‘other
+                                                                                                                   people’
+                                         I do realise that other people do not mind the
+                                         vehicles driving up and down the road. I respect                          Pronoun (that), adverb
+    Complex sentence                     that. I also know that the cars and lorries and vans                      (also) and conjunction
+    develops relatively                                                                                            (but) form cohesive links
+    complex idea                         and motorbikes don’t cause too much chaos, but I                          within paragraph
+                                         still think that schools will be better places without
+                                         lots of vehicles storming up and down the roads.
+    Controlled use of simple
+    sentence with impersonal             Obviously, there are emergencies. Ambulances,
+    construction                         police cars and vans may have to use these roads
+
+                                         to arrive quickly at destinations. From that point of
+
+    Well managed shifts                  view, the less regular traffic the better.
+    between verb forms                   I really hope that I have made my opinion clear
+    clarify and emphasise                                                                                           Final plea frames the
+    meaning                              and that people will all think about this situation                        response
+                                         very carefully and decide their opinion wisely,
+    Effective placing of                 letting their communities and government know.
+    clause to emphasise key
+    points                               Thank you.
+
+
+
+
+
+
+
+
+
+
+
+
+
+Summative commentary and marks awarded appear on page 23.
+
+
+
+
+
+
+
+
+
+
+
+
+
+Page 22
+===== PAGE 23 =====
+ Sentence structure and punctuation         Text structure and organisation                Composition and effect
+
+ •	   Generally	controlled	use	of	simple	and	                   •	   Effective	opening	and	closing	frame	the	                 •	   Speech	adapted	for	imagined	audience
+      complex sentences; simple used for                            response. Overall direction is signalled                      (Mr Speaker, Ladies and Gentlemen) with
+      effect (I respect that). Non-finite clauses                   clearly for the reader, as the speaker’s                      sufficient formality for purpose (letting
+      (storming up and down the road; letting                       personal opinion and various counter-                         their communities and government know).
+      their communities and government                              arguments are outlined.                                       Appropriate content shaped to help
+      know) aid compression. Shifts between                     •	   Within	paragraphs,	cohesive	devices	                         people to decide, including the citing of
+      verb forms particularly well-managed in                       include demonstrative pronouns to refer                       personal experience.
+      penultimate and final paragraphs.                             to ideas (I respect that), use of conjunction             •	   The	convincing	viewpoint,	authoritative	but
+
+ •	   Appropriate	punctuation	is	mostly	                            to introduce counter-argument (but I still                    able to compromise, is mostly sustained.
+      securely used. Commas mark off lists,                         think).                                                       Other views (parents, the drivers of
+      are used for parenthesis, and mark off                                                                                      emergency vehicles) are integrated into
+      clauses and adverbs (Obviously, there are                                                                                   the argument.
+      emergencies.) Semi-colons are correctly                                                                                 •	   Stylistic features supporting effective
+      used, but there is a slip in ‘pupil’s parents’                                                                              expression of opinion include descriptive
+      where an apostrophe is wrongly placed.                                                                                      vocabulary (unpleasant air pollution),
+
+                                                                                                                                  cumulative effect of list (cars and lorries
+                                                                                                                                  and vans and motorbikes) and figurative
+                                                                                                                                  language (vehicles storming up and down
+                                                                                                                                  the roads).
+
+ 3 marks                                                     3 marks                                                     4 marks
+
+ Spelling
+
+ •	   Spelling is correct including inflected words (driving, lorries), derivational suffixes (destinations, government) and common prefixes (unpleasant).
+
+ 1 marks
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                                               Page 23
+===== PAGE 24 =====
+Stop the cars – example 3
+
+               SSP                                                                                                          TSO
+                                      I believe we should create traffic free zones in front of
+                                      our school!
+
+                                      Firstly, what is a traffic free zone? It is a bit of road
+                                      where only certain drivers can go through, such as
+    Effective placing of              parents dropping off their children or picking them
+    phrase                            up at the end of the day. If we did have such zones it
+                                      would mean less anxiety for parents about where to
+    Controlled use of a               park. And, of course, it would stop traffic polluting our
+    complex sentence                  school atmosphere.
+    containing four clauses
+                                      A further benefit is that it would encourage all of us                      Linked with previous
+    Varied modals assert a                                                                                        paragraph by ‘A further
+    view                              to walk because there would only be space for those                         benefit’
+                                      people who NEED to drive. If children live so far
+    Effective simple sentence         away, then the parents could (and should) drop them
+    sums up key point                 off fairly near the school instead of at its very gates.
+
+    Appropriate punctuation           Immediately – carbon emissions reduced by 50%!                              Connective (However)
+
+    securely used                     However, unfortunately, there are (as many people                           introduces counter-
+                                      know) some downsides to the creation of a traffic-free                      argument
+
+                                      zone. One problem is that late drivers would have
+                                      to take a longer route around it, aggravating them                          Paragraph develops the
+    Embedded subordinate              by making them even later! Lorry drivers who didn’t                         downsides
+    clause develops complex
+    idea                              know about the zone would need to perform a difficult
+                                      U-turn before choosing another route. This                                  pronoun (this) refers back
+    Shifts between verb                                                                                           to traffic performing
+    forms including varied            will affect us because it may make the road busier if                       u-turns
+    modals, well-managed              lots of cars are having to stop and turn around!
+
+                                      Councillors would end up getting complaints from
+                                      angry car and lorry drivers and late business people                        Short paragraph
+                                                                                                                  emphasises key point
+                                      because of the inconvenience and troublesome nature
+                                      of the proposed zone.
+    Simple sentence sums up           So, I’m asking you to decide. Do you want traffic
+    key point
+                                      accelerating down Anywhere Lane? Would you prefer
+                                      a peaceful lane with a barrier? Should we prevent                           Series of three rhetorical
+                                                                                                                  questions aids cohesion
+                                      late people or lorries from tearing apart our delicate
+                                      community or (even worse) the planet’s fragile
+                                      ecosystems? I have put before you different pro’s and
+                                      cons’ such as annoyance, ecological issues or pollution.
+                                      Now you’ve heard my argument, it’s time for you to
+   Effective placing of clause        decide. Contact the local council today, letting them
+
+    Range of punctuation              know your views, because they need you, and you
+    used. Inverted commas,            need them…
+    question marks, ellipsis          So, you can change what happens in our community;                           Final plea frames
+    and parenthetical                 your opinion matters;        you matter!                                    response
+    commas
+
+
+Page 24
+===== PAGE 25 =====
+ Sentence structure and punctuation         Text structure and organisation                 Composition and effect
+
+ •	   Varied	and	well	controlled	sentence	                      •	   The	structure	of	the	speech	is	controlled,	               •	   Form	is	adapted	for	the	imagined
+      structures include complex sentences with                     with paragraphs linked in a variety of                         audience, with sufficient formality in the
+      embedded clauses and simple sentences                         ways to signal the overall direction clearly                   response (I have put before you different
+      for effect (Immediately – carbon emissions                    for the listener. Paragraphs of different                      pro’s and cons’). Appropriate content is
+      reduced by 50%!). Clauses and phrases                         lengths are used to emphasise key points                       shaped to affect decisions, such as the
+      positioned effectively (or (even worse)).                     or develop a theme. The opening and                            forceful delineation of the pros and cons of
+      Shifts between verb forms clarify and                         conclusion frame the reponse.                                  a traffic-free zone, leading up to ‘it’s time
+      emphasise meaning (Do you want, would                     •	   Within	paragraphs	ideas	are	organised	                        for you to decide’.
+      you prefer, Should we prevent, I have put,                    and developed to support purpose,                          •	   The	convincing	viewpoint	is	both	informal
+      it’s time, Contact).                                          eg question followed by its answer,                            (Now you’ve heard my argument) and
+
+ •	   Mostly	secure	range	of	punctuation	                           reference chain (downsides/ one problem)                       authoritative (Contact the local council
+      supports the structure of sentences and                       accumulating rhetorical questions, link                        today). Other views (late drivers, lorry
+      clarifies meaning: internal use of commas,                    within a sentence (Now you’ve heard my                         drivers in unfamiliar surroundings) are
+      appropriate question and exclamation                          argument, it’s time for you to decide).                        recognised and integrated into the
+      marks, brackets, ellipsis, semi-colons,                                                                                      argument.
+      apostrophes.                                                                                                             •	   A	range	of	stylistic	features	support
+
+                                                                                                                                   the effective expression of opinion, eg
+                                                                                                                                   emphasis (could (and should)), aptly
+                                                                                                                                   chosen vocabulary (inconvenience and
+                                                                                                                                   troublesome nature), rhetorical questions
+                                                                                                                                   (Would you prefer a peaceful lane with a
+                                                                                                                                   barrier?), figurative language (tearing apart
+                                                                                                                                   our delicate community), emotive appeal
+                                                                                                                                   (the planet’s fragile ecosystems), repetition
+                                                                                                                                   for effect (you can change what happens
+                                                                                                                                   in our community; your opinion matters;
+                                                                                                                                   you matter!)
+
+ 4 marks                                                     4 marks                                                     6 marks
+
+ Spelling
+
+ •	   Virtually	all	spelling	is	correct,	including	that	of	assimilating	prefixes	(aggravating, accelerating) and words with unstressed vowels
+      (atmosphere, emissions).
+
+ 2 marks
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                                              Page 25
+===== PAGE 26 =====
+Page 26
+===== PAGE 27 =====
+                                                                                                                                                Page 27
+===== PAGE 28 =====
+For more copies
+STA	Orderline,	PO	Box	29,	Norwich	NR3	1GN
+Tel:	0300	303	3015		Fax:	01603	696	487
+Website: http://orderline.education.gov.uk
+STA/12/5609	(Mark	schemes	pack)	                                                       1070.01

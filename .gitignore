@@ -3,5 +3,3 @@
 .env.*
 !.env.example
 
-# Past SATs papers (large, DfE copyright) - kept local only
-sats-papers/

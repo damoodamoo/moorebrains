@@ -1,0 +1,36 @@
+
+===== PAGE 1 (OCR) =====
+2019 scaled scores for key stage 2 English reading SATs
+Raw    Scaled    92    35    105
+score    score    92    36    106
+No    93    37    106
+0-2    scaled
+score    107
+3    80
+4
+5
+6
+7
+9
+10
+11
+12
+13
+14
+15
+16
+
+===== PAGE 2 (OCR) =====
+2019 scaled scores for key stage 2 grammar,
+punctuation and spelling SATs
+Raw    Scaled
+score    score
+No
+0 -2    scaled
+score
+48
+49
+50
+51
+52
+2

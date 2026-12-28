@@ -1,0 +1,1075 @@
+
+===== PAGE 1 =====
+
+===== PAGE 2 =====
+Contents
+
+1. Introduction                                                                                         3
+
+2. Structure of the test                                                                                3
+
+3. Content domain coverage                                                                              3
+
+4. Paper 1: questions                                                                                   4
+4.1 Content domain coverage for Paper 1: questions                                                      4
+4.2 General marking guidance for Paper 1: questions                                                     6
+4.3 Explanation of the mark schemes for Paper 1: questions                                              8
+5. Mark schemes for Paper 1: questions                                                                  9
+
+6. Paper 2: spelling                                                                                   18
+6.1 Content domain coverage for Paper 2: spelling                                                      18
+6.2 General marking guidance for Paper 2: spelling                                                     18
+6.3 Pupil version of Paper 2: spelling                                                                 18
+7. Mark schemes for Paper 2: spelling                                                                  19
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ Page 2 of 20
+===== PAGE 3 =====
+1. Introduction
+
+The Standards and Testing Agency (STA) is responsible for the development and delivery of
+statutory tests and assessments. STA is an executive agency of the Department for Education.
+
+The 2022 tests assess the national curriculum. This test has been developed to meet the
+specification set out in the test framework                                                                          1 for English grammar, punctuation and spelling at
+key stage 2.
+
+A new test and new mark schemes will be produced each year.
+
+Key stage 2 tests are marked by external markers, who receive training to ensure the mark
+schemes are applied consistently and fairly. The mark schemes are provided to show teachers
+how the tests are marked. The pupil examples are based on responses gathered from the test
+trialling process.
+
+Scaled score conversion tables are not included in this document. Conversion tables will be
+produced as part of the standards maintenance process. Scaled score conversion tables                    2 for
+the 2022 tests will be published in July 2022. The standards confirmation meeting will take
+place in June 2022.
+2. Structure of the test
+
+The key stage 2 English grammar, punctuation and spelling test comprises:
+  •  Paper 1: questions (50 marks)
+  •  Paper 2: spelling (20 marks)
+3. Content domain coverage
+
+The 2022 test meets the specification in the test framework. Tables 1 and 3 set out the areas of
+the content domain that are assessed in Paper 1 and Paper 2.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+1 www.gov.uk/government/publications/key-stage-2-english-grammar-punctuation-and-spelling-test-framework
+2 www.gov.uk/guidance/scaled-scores-at-key-stage-2
+
+
+                                                                                                   Page 3 of 20
+===== PAGE 4 =====
+4. Paper 1: questions
+
+4.1 Content domain coverage for Paper 1: questions
+
+Table 1 sets out the content domain coverage for questions in Paper 1. Information relating to
+the codes in Table 1 can be found in the key stage 2 English grammar, punctuation and spelling
+test framework.
+
+Table 1: Content domain coverage for questions in Paper 1
+
+
+                              G1                  G2                 G3                 G4                 G5                 G6                G7
+
+                      Grammatical                Functions               Combining               Verb forms,              Punctuation      Vocabulary     Standard
+                      terms or                   of                      words,                  tenses and                                                                English
+      Qu.             word classes               sentences               phrases                 consistency                                                               and
+                                                                         and clauses                                                                                       formality
+
+         1                     1
+         2                                                                                                                                             1
+
+         3                                                                                                                                             1
+
+         4                                                                                                                      1
+
+         5                                                                                                                      1
+         6                                                                                                                      1
+
+         7                                                                                                                      1
+
+         8                                                                                             1
+
+         9                                                                                                                      1
+        10                    1
+
+        11                                                                                            1
+
+        12                                                                                                                                            1
+
+        13                                                                                                                     1
+
+        14                                                                                                                     1
+        15                    1
+
+        16                                                                                                                     1
+
+        17                                                                                                                                                                   1
+
+        18                                                                                                                                            1
+        19                                                                    1
+
+        20                                                                                                                     1
+
+        21                                                                                                                     1
+
+        22                                                                                            1
+
+
+
+
+
+
+
+  Page 4 of 20
+===== PAGE 5 =====
+                          G1                  G2                 G3                 G4                 G5                 G6                G7
+
+                 Grammatical                  Functions                  Combining                  Verb forms,               Punctuation      Vocabulary     Standard
+                 terms or                     of                         words,                     tenses and                                                                      English
+Qu.              word classes                 sentences                  phrases                    consistency                                                                     and
+                                                                         and clauses                                                                                                formality
+
+ 23                                                                                                                     1
+
+ 24                                                                    1
+ 25                                                                    1
+
+ 26                    1
+
+ 27                                                                                                                     1
+
+ 28                                             1
+ 29                                                                                            1
+
+ 30                    1
+
+ 31                    1
+
+ 32                                             1
+ 33                    1
+
+ 34                                                                    1
+
+ 35                                                                                            1
+
+ 36                    1
+
+ 37                    1
+ 38                                                                    1
+
+ 39                    1
+
+ 40                                                                                            1
+
+ 41                                                                                                                     1
+
+ 42                                                                                                                                                                   1
+
+ 43                                                                                                                                            1
+ 44                                                                    1
+
+ 45                                                                                                                     1
+
+ 46                                                                                            1
+
+ 47                                                                                                                     1
+ 48                    1
+
+ 49                                                                                            1
+
+ 50                    1
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                                         Page 5 of 20
+===== PAGE 6 =====
+4.2 General marking guidance for Paper 1: questions
+
+To ensure consistency of marking, the most frequent procedural queries are listed in Table 2,
+along with the action the marker will take.
+Recording marks awarded
+
+Marking takes place on screen, with markers viewing scanned images of pupils’ responses.
+Marks are entered into the marking system in accordance with the guidance for the on-screen
+marking software.
+For each question, markers record the award of 1 or 0 marks as appropriate, according to the
+mark scheme criteria. There is provision in the software to record questions not attempted.
+The software aggregates marks automatically.
+
+The following guidance applies to all questions in Paper 1.
+
+Table 2: General marking principles for Paper 1
+
+  Question Type                                 Accept                                       Do not accept
+
+  Tick boxes                   •  any unambiguous indication               •   answers in which more
+  and tables                      of the correct answer, for                   than the required number of
+                                  example:                                     boxes have been ticked
+                                  • the box is crossed rather  than ticked
+                                  • the correct answer is  circled rather than ticked
+
+  Circling or                  •  any unambiguous indication               •   answers in which more
+  underlining of                  of the correct answer,                       than the required number of
+  the answer                      such as the answer being                     words have been circled or
+                                  enclosed within a box                        underlined
+                                                                           •   answers in which the
+                                                                               correct answer is circled or
+                                                                               underlined, together with any
+                                                                               surrounding words
+
+  Drawing lines to             •  lines that do not touch the              •   multiple lines drawn to
+  ‘match’ boxes                   boxes, provided the intention                or from the same box
+                                  is clear                                     (unless this is a question
+                                                                               requirement)
+
+  Labelling                    •  clear labels, whether they               •   ambiguity in labelling, for
+                                  use the full vocabulary                      example, the use of ‘AD’
+                                  required by the question                     or ‘A’ where a distinction is
+                                  or an unambiguous                            required between ‘adjective’
+                                  abbreviation, for example, ‘V’               and ‘adverb’
+                                  for ‘verb’
+
+
+
+
+
+ Page 6 of 20
+===== PAGE 7 =====
+Question Type                                 Accept                                       Do not accept
+
+Punctuation                   •   correctly formed punctuation              •   punctuation that is
+                                  that is clear, unambiguous                    ambiguous, for example, if it
+                                  and recognisable as the                       is unclear whether the mark
+                                  required punctuation mark                     is a comma or full stop
+
+Sentences and                 •   a sentence that has an                    •   answers in which capital
+capital letters                   initial capital letter and an                 letters are omitted or placed
+                                  appropriate punctuation                       inappropriately in a sentence,
+                                  mark indicating the end of                    or where an entire word is
+                                  the sentence                                  capitalised
+                              •   capital letters that are clear
+                                  and unambiguous
+                              Where letters do not have
+                              unique capital letter forms, the
+                              height of the capital letter will
+                              be equal to, or greater than, that
+                              of letters with ascenders.
+
+Spelling                      •   incorrect spellings of the                •   incorrect spellings of
+                                  correct response if no                        answers for which the mark
+                                  specific mark scheme                          scheme requires correct
+                                  guidance is given                             spelling
+                                                                            Correct spelling is required
+                                                                            for the award of the mark for
+                                                                            the majority of questions
+                                                                            in Paper 1, especially for
+                                                                            questions assessing contracted
+                                                                            forms, verb forms, plurals,
+                                                                            prefixes and suffixes.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                    Page 7 of 20
+===== PAGE 8 =====
+  Question Type                                 Accept                                       Do not accept
+
+  Answers outside              •  a correct answer given                  •   answers that are given
+  the expected                    somewhere other than the                    outside the expected space
+  space                           answer space, provided it is                and contradicted by another
+                                  not contradicted by another                 answer written elsewhere
+                                  answer written elsewhere
+                               •  correct answers that are
+                                  written in the ‘blank’ within a
+                                  question, rather than in the
+                                  expected space below it
+                               •  correct answers in which the
+                                  pupil has written out a word
+                                  or sentence that is already
+                                  provided
+
+  More than one                •  multiple answers that are               •   responses where both
+  answer given                    all correct according to the                correct and incorrect
+                                  mark scheme                                 answers are given
+
+  Handwriting                  •  answers that are clear,                 •   answers that are unclear or
+                                  unambiguous and                             ambiguous
+                                  recognisable, including
+                                  letters that have been
+                                  reversed, but which are still
+                                  clearly identifiable to the
+                                  marker
+
+  Crossed-out                  •  correct answers that replace            •   crossed-out answers
+  answers                         a crossed-out attempt
+
+
+4.3 Explanation of the mark schemes for Paper 1: questions
+
+The mark schemes contain the following information for each question:
+  •  the question number
+  •  the question from the test paper
+  •  what is required to answer each question – either a correct answer or examples of different
+     types of creditworthy response
+  •  how many marks are available for the question
+  •  any additional guidance that may be relevant
+  •  the content domain reference
+
+
+
+
+
+
+
+ Page 8 of 20
+===== PAGE 9 =====
+5. Mark schemes for Paper 1: questions
+
+
+  Qu.          Requirement                                                                                                                            Mark
+
+  1             Award 1 mark for                                                                                                               1m
+  G1.9          A whale lives in the sea.
+
+                Also accept
+
+                A whale lives in the sea.
+
+  2             Award 1 mark for all five correct.                                                                                             1m
+  G6.3
+                      Words                                       Suffix
+
+                        child
+
+
+                     champion                              hood
+
+
+                     neighbour
+
+
+                        friend                                 ship
+
+
+                      member
+
+
+  3             Award 1 mark for all three correct.                                                                                            1m
+  G6.2
+                       Prefix                                        Word
+
+                          en                                           cover
+
+
+                          de                                           large
+
+
+                          dis                                           frost
+
+
+  4             Shall we go round the fitness trail in the park                 ✓                                                              1m
+  G5.3
+  G2.2
+
+
+
+
+  5                                                                                                                                            1m
+  G5.6b         Finally, I think I understand what you mean.                   ✓
+  G1.6a
+
+
+
+
+
+
+                                                                                                                         Page 9 of 20
+===== PAGE 10 =====
+Qu.          Requirement                                                                                                                            Mark
+
+6                                                                                                                                 1m
+G5.5         The children could choose to play netball, cricket,               ✓
+             hockey or tennis.
+
+
+
+
+7                                                                                                                                 1m
+G5.9
+
+             Add one ounce (around one tablespoon) of yeast                   ✓
+             to your bread mix.
+
+
+
+8                                                                                                                                 1m
+G4.1c
+
+             I will walk through the park to get to school.            ✓
+
+
+
+9           Award 1 mark for a correctly placed pair of commas.                                                                   1m
+G5.6a       The African elephant, the largest land mammal in the world,
+G5.9        can weigh up to 6.6 tonnes.
+
+
+10                       ✓                                                                                                        1m
+G1.5         deserts
+
+
+
+
+
+11          Award 1 mark for all four correct.                                                                                    1m
+G4.2        William Shakespeare, the famous writer, is / was born in Stratford-
+
+
+            upon-Avon in 1564 and later will move / moved to London where he
+
+            will become / became an actor. Even today, Shakespeare’s plays
+
+            are performed /performed around the world.
+
+
+
+
+
+
+
+
+
+
+
+
+
+      Page 10 of 20
+===== PAGE 11 =====
+Qu.          Requirement                                                                                                                            Mark
+
+12           Award 1 mark for all four correct.                                                                                              1m
+G6.1
+                     Word                                     Antonym
+
+                      near                                         close
+
+
+                      cold                                            far
+
+
+                     distant                                         hot
+
+
+                     warm                                         cool
+
+
+13           Award 1 mark for a correctly placed semi-colon.                                                                                 1m
+G5.11        The suitcase was heavy; the box was lighter but more awkward
+
+             to carry.
+
+14           Award 1 mark for all three correct.                                                                                             1m
+G5.8         Liam was not completely surprised at the knock on his door that
+
+
+                      wasn’t
+
+             morning. In fact, he had been waiting for this particular visitor.
+
+                                       he’d
+
+             “It is good to see you,” he said, opening the door.
+
+               It’s
+
+
+15                           ✓                                                                                                               1m
+G1.3         adjective
+
+
+
+
+
+16           Award 1 mark for a correctly placed dash.                                                                                       1m
+G5.12        The story was exciting – it was full of action and adventure.
+
+
+17                                                                                                                                           1m
+G7.4
+
+
+              It is essential that we remember our water bottles.                     ✓
+
+
+
+
+                                                                                                                        Page 11 of 20
+===== PAGE 12 =====
+Qu.          Requirement                                                                                                                            Mark
+
+18          Award 1 mark for the correct words circled.                                                                              1m
+G6.1        The school will supply all meals during the trip. If parents wish
+
+            to provide children with additional drinks, they may do so.
+
+19          Award 1 mark for all three correct.                                                                                      1m
+G3.1
+                 After they had been for a swim,    the boys had a drink
+
+
+                                     S                                   M
+                 because they were very thirsty.
+
+
+                                     S
+
+
+20          Award 1 mark for a correctly placed pair of dashes.                                                                      1m
+G5.9        The Caspian Sea – which is a saltwater lake – is the largest inland
+
+            body of water in the world.
+
+21          Award 1 mark for a correctly placed colon.                                                                               1m
+G5.10       Many fossils are not as big as people think: some are so small
+
+            that you need a microscope to see them.
+
+22          Award 1 mark for all three correct.                                                                                      1m
+G4.1d
+               Jake was cycling.                           an action in progress in the present
+
+
+               Jake cycled.                                   an action in progress in the past
+
+
+               Jake is cycling.                               an action in the past
+
+
+23                                                                                        ✓                                          1m
+G5.10       He is famous for his innovative music: a mix of recorded noises, traditional instruments and songs.
+
+
+
+
+
+
+24          Award 1 mark for                                                                                                         1m
+G3.4        When the crowd heard the clattering sound, they gasped
+
+            in astonishment.
+
+
+
+
+
+
+       Page 12 of 20
+===== PAGE 13 =====
+Qu.          Requirement                                                                                                                            Mark
+
+25          Award 1 mark for a grammatically correct relative clause that retains the meaning of                                1m
+G3.1a       the sentence in the box, for example:
+              •   My grandma,who loves travelling,went on holiday to Spain.
+              •   My grandma,whose love of travelling was famous,went on holiday to Spain.
+              •   My grandma,whom travelling delights,went on holiday to Spain.
+
+            Also accept responses where the verbs are changed but the meaning is related to a
+            love of travel, for example:
+              •   My grandma,who loves to go on holiday,went on holiday to Spain.
+              •   My grandma,who has been to many places,went on holiday to Spain.
+              •   My grandma, who enjoys flying, went on holiday to Spain.
+
+            Do not accept a grammatically incorrect relative clause, for example:
+              •   My grandma,which loves to travel,went on holiday to Spain.
+
+26                                                                                                                              1m
+G1.2         adjective           verb    ✓
+G1.3
+
+
+
+
+27          Award 1 mark for                                                                                                    1m
+G5.7        “What time does the concert start?” whispered Dad as we
+
+            took our seats.
+
+            Also accept the insertion of additional correct punctuation, for example:
+              •   “What time does the concert start?” whispered Dad, as we
+                   took our seats.
+              •   “What time does the concert start?” whispered Dad as we
+                   took our seats!
+
+28                                                                                                                              1m
+G2.1
+
+             a statement      ✓
+
+
+
+29                                                                ✓                                                             1m
+G4.4         It does not say who dropped the bucket.
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                           Page 13 of 20
+===== PAGE 14 =====
+Qu.          Requirement                                                                                                                            Mark
+
+30          Award 1 mark for all four correct.                                                                                   1m
+G1.1        The strength of the wind made the trees in the forest sway
+
+            and bend.
+
+31          Award 1 mark for the correct word circled.                                                                           1m
+G1.5a       The house next to ours, which belongs to Mrs Green, is for sale.
+
+
+32          Award 1 mark for a grammatically correct and accurately punctuated command, using                                    1m
+G2.3        the imperative in the main clause, that could instruct children to turn the lights off,
+            for example:
+              •   Switch off the lights!
+              •   Remember to turn them off.
+              •   Please turn off the lights.
+              •   Turn off the lights, please.
+              •   Children, please remember to switch the lights off.
+              •   When you leave today, switch off the lights.
+
+            Do not accept other sentence types, for example:
+              •   You must turn off the lights.
+
+33          Award 1 mark for the correct word circled.                                                                           1m
+G1.5b       The children who were going swimming had their lunch earlier
+
+            than we did.
+
+34          Award 1 mark for the correct word circled.                                                                           1m
+G3.4        Since it is sunny today, we can play rounders or cricket.
+
+
+35          Award 1 mark for a correctly punctuated sentence using the active, for example:                                      1m
+G4.4        Bill fed the dog.
+
+            Also accept:
+
+            Bill was feeding the dog.
+
+36                                                                                                                               1m
+G1.6a
+
+             With big smiles on our faces,          ✓
+
+
+
+37          Award 1 mark for the correct insertion of an appropriate subordinating conjunction,                                  1m
+G1.4        for example:
+G3.4          •   Althoughit rained all afternoon, the picnic was a success.
+              •   Whileit rained all afternoon, the picnic was a success.
+              •   Even thoughit rained all afternoon, the picnic was a success.
+
+      Page 14 of 20
+===== PAGE 15 =====
+Qu.          Requirement                                                                                                                            Mark
+
+38           Award 1 mark for the correct word circled.                                                                                     1m
+G3.3         I started drawing a car, but then I changed my mind because
+
+             I had a better idea.
+
+39           Award 1 mark for both correct.                                                                                                 1m
+G1.7         The bird flew above the trees.
+
+             The children sang many songs in their concert.
+
+40           Award 1 mark for all three correct.                                                                                            1m
+G4.1a
+             I did  my homework on the computer.
+
+
+                     to do
+
+
+             I chose to do a project about horses.
+
+
+                 to choose
+
+
+             I began  by making notes about different breeds.
+
+
+                   to begin
+
+
+41           Award 1 mark for a correctly inserted hyphen.                                                                                  1m
+G5.13        We were very busy in the run-up to the school play.
+
+
+42           Award 1 mark for all four correct.                                                                                             1m
+G7.1
+                Sentence                                               Standard           Non-Standard
+                                                                       English                 English
+
+                I were going to keep the picture
+                to show you.                                                                            ✓
+
+                We was helping to design the
+                new school building.                                                                ✓
+
+                He doesn’t know nothing about
+                football.                                                                                    ✓
+
+                I have done all the washing-up.                   ✓
+
+
+
+
+
+                                                                                                                      Page 15 of 20
+===== PAGE 16 =====
+Qu.          Requirement                                                                                                                            Mark
+
+43           Award 1 mark for all three correct.                                                                                            1m
+G6.2         disobey
+
+             intolerant
+
+             impatient
+
+             Do not accept misspellings.
+
+44                                                                                                                                          1m
+G3.2
+
+
+              a noun phrase         ✓
+
+45           Award 1 mark for all four correct.                                                                                             1m
+G5.8
+
+                Sentence                                 The apostrophe shows that...              True              False
+
+                The boys’ lunch was                      there is only one
+                delicious.                               boy.                                                          ✓
+
+                Gina put out the cats’                   there is more than
+                food.                                    one cat.                             ✓
+
+                The girl’s party is this                 there is more than
+                afternoon.                               one girl.                                                    ✓
+
+                The trees’ leaves were                   there is only one
+                green.                                   tree.                                                         ✓
+
+
+46           Award 1 mark for a correctly punctuated sentence using the passive, for example:                                               1m
+G4.4           •   Vegetables were grown by the children.
+               •   Vegetables were grown.
+
+47           Award 1 mark for capital letters and full stops correctly inserted.                                                            1m
+G5.1                                        T
+G5.2         Frogs are amphibians. they live on land but they lay their
+             eggs in water. their eggs are called frogspawnT. during the      D
+
+
+             winter, frogs hibernate at the bottom of ponds or in
+
+             compost heaps.
+
+
+
+
+
+
+
+       Page 16 of 20
+===== PAGE 17 =====
+Qu.          Requirement                                                                                                                            Mark
+
+48           Award 1 mark for all three correct.                                                                                                 1m
+G1.6         Because it was raining hard, the driver was unable to see clearly
+
+             and almost crashed his shiny new car.
+
+49           Award 1 mark for all three correct.                                                                                                 1m
+G4.1b
+G4.1d           Sentence                           Simple past         Past
+G4.1a                                                                      progressive   Past perfect
+
+                Nathan had hoped for a
+                part in the school play.                                                              ✓
+
+                The children were
+                rehearsing their lines.                                                         ✓
+
+                Lots of parents came
+                to watch.                                     ✓
+
+
+50           Award 1 mark for the correct words circled.                                                                                         1m
+G1.8         In an hour, we will be getting on our train.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                          Page 17 of 20
+===== PAGE 18 =====
+6. Paper 2: spelling
+
+6.1 Content domain coverage for Paper 2: spelling
+
+This information is provided in Table 3.
+
+6.2 General marking guidance for Paper 2: spelling
+
+The following guidance applies to all questions in Paper 2. Please read this carefully before
+applying the individual mark schemes.
+  •    If the pupil makes more than one attempt, it must be clear which answer the pupil wishes
+       to be marked.
+  •    If the pupil makes two or more attempts and it is not clear which is to be considered, the
+       mark is not awarded.
+  •    The pupil can answer in upper or lower case, or a mixture of the two. The exception to this
+       is for days of the week, which must be written in lower-case letters with an initial capital
+       letter for the award of the mark.
+  •    If the pupil has answered with the correct sequence of letters but has incorrectly inserted
+       an apostrophe or a hyphen, the mark is not awarded.
+  •    If the pupil has answered with the correct sequence of letters but these have been
+       separated into clearly divided components, with or without a hyphen, the mark is not
+       awarded.
+6.3 Pupil version of Paper 2: spelling
+
+
+
+
+                            Spelling
+
+
+
+
+      1.    The children were           the objects from smallest to         11. Lola was the lead            in her school play.
+         largest.
+                                                                             12. Cross the busy road with          .
+      2.    Do not show             to anyone.
+                                                                             13. Maple                is sometimes poured on pancakes.
+      3.    I was given a            award.
+                                                                             14. My sister              gave me her favourite book.
+      4.    We spent a             of hours at the shops.
+                                                                             15. Amy borrowed a               book from the library.
+      5.    You should             your fabric carefully.
+                                                                             16. The comedian was dressed in a           costume.
+      6.    The dust in the air made me        .
+                                                                             17. We paused to look at the           view.
+      7.    Rosie used a sewing           to make her dress.
+                                                                             18. She based her research on the results of the    .
+      8.    The spy used             ink to write his message.
+                                                                             19. The football player was           to a different club.
+      9.    Chewing gum is             in school.
+                                                                             20. The till printed the         .
+      10. We watched a film on             last night.
+
+
+                                                                                                   END OF TEST
+
+
+
+
+
+
+       Page 2 of 4       K00040A0204                                                            K00040A0304                Page 3 of 4
+
+  Page 18 of 20
+===== PAGE 19 =====
+7. Mark schemes for Paper 2: spelling
+
+Information relating to the content domain reference codes in Table 3 can be found in the
+key stage 2 English grammar, punctuation and spelling test framework.
+
+Table 3: Mark schemes and content domain references for Paper 2
+
+   Qu.            Spelling           Mark                                   Content domain reference
+     1        ordering                   1        S38 – adding suffixes beginning with vowel letters to
+                                                 words of more than one syllable
+     2        disrespect               1        S41 – prefixes
+     3        special                     1        S54 – endings that sound like /ʃəl/
+     4        couple                      1        S40 – the /ʌ/ sound spelt ou
+     5        measure                  1        S44 – words with endings sounding like /ʒə/ or /tʃə/
+     6        cough                       1        S59 – words containing the letter string ough
+     7        machine                   1        S49 – words with the /ʃ                    / sound spelt ch
+     8        invisible                    1        S56 – words ending in -able and -ible
+                                                 words ending in -ably and -ibly
+     9        banned                    1        S61 – homophones and near homophones (Years 3 and
+                                                 4) homophones and other words that are often confused
+                                                 (Years 5 and 6)
+    10       television                 1        S45 – endings that sound like /ʒən/
+    11       character                 1        S48 – words with the /k/ sound spelt ch
+    12       caution                     1        S47 – endings that sound like /ʃən/, spelt -tion, -sion,
+                                                 -ssion, -cian
+    13       syrup                        1        S39 – the /i/ sound spelt y other than at the end of words
+    14       reluctantly               1        S43 – the suffix -ly
+    15       reference                 1        S57 – adding suffixes beginning with vowel letters to
+                                                 words ending in -fer
+    16       ridiculous                 1        S46 – the suffix -ous
+    17       scenic                      1        S51 – words with the /s/ sound spelt sc
+
+                                                 S60 – words with ‘silent’ letters (i.e. letters whose
+                                                 presence cannot be predicted from the pronunciation of
+                                                 the word)
+    18       survey                      1        S52 – words with the /eɪ         / sound spelt ei, eigh or ey
+    19       transferred              1        S57 – adding suffixes beginning with vowel letters to
+                                                 words ending in -fer
+    20       receipt                      1        S58 – words with the /i:/ sound spelt ei after c
+
+              Total                        20
+
+
+
+
+                                                                                                              Page 19 of 20
+===== PAGE 20 =====
+2022 key stage 2 English grammar, punctuation and spelling mark schemes
+Paper 1: questions and Paper 2: spelling
+Print PDF version product code: STA/22/8416/p   ISBN: 978-1-78957-264-3
+Electronic PDF version product code: STA/22/8416/e   ISBN: 978-1-78957-285-8
+For more copies
+Additional copies of this book are not available during the test window.
+They can be downloaded afterwards from
+https://www.gov.uk/government/collections/national-curriculum-assessments-practice-materials.
+
+© Crown copyright 2022
+
+Re-use of Crown copyright in test materials
+Subject to the exceptions listed below, the test materials on this website are Crown copyright and you may
+re-use them (not including logos) free of charge in any format or medium in accordance with the terms of the
+Open Government Licence v3.0 which can be found on the National Archives website and accessed via the
+following link: www.nationalarchives.gov.uk/doc/open-government-licence. When you use this information
+under the Open Government Licence v3.0, you should include the following attribution: ‘Contains material
+developed by the Standards and Testing Agency for 2022 national curriculum assessments and licensed
+under Open Government Licence v3.0’ and where possible provide a link to the licence.
+
+Exceptions – third-party copyright content in test materials
+You must obtain permission from the relevant copyright owners, as listed in the ‘2022 key stage 2 tests
+copyright report’, for re-use of any third-party copyright content which we have identified in the test materials,
+as listed below. Alternatively, you should remove the unlicensed third-party copyright content and/or replace it
+with appropriately licensed material.
+
+Third-party content
+These materials contain no third-party copyright content.
+
+If you have any queries regarding these test materials, contact the national curriculum assessments helpline on
+0300 303 3013 or email assessments@education.gov.uk.

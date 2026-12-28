@@ -1,0 +1,1890 @@
+
+===== PAGE 1 =====
+   LEVEL 6        MARK                     MATHEMATICS
+    TESTS        SCHEMES
+                                        MARK SCHEMES
+                                                      LEVEL 6 TESTS
+                  Ma
+
+
+
+
+
+
+Mark schemes
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+              © Qualifications and Curriculum Development Agency 2011
+===== PAGE 2 =====
+            We want our website and publications to be widely accessible,
+            so please contact us if we're not meeting your needs.
+
+            Qualiﬁcations and Curriculum            Telephone 0300 303 3013
+            Development Agency                                                              Textphone 0300 303 3012
+            53–55 Butts Road                                  Fax 0300 303 3014
+            Earlsdon Park                                        assessments@qcda.gov.uk
+            Coventry                                               www.qcda.gov.uk/tests
+            CV1 3BH
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            © Qualiﬁcations and Curriculum Development Agency 2011
+
+            Reproduction, storage or translation, in any form or by any means, of this
+            publication       is prohibited without prior written permission of the publisher,
+            unless within          the terms of the Copyright Licensing Agency. Excerpts may                       be
+            reproduced           for the p  urpose     of research, private study, criticism or review, or by
+            educational institutions solely               for e    ducational purposes, without permission,
+            provided full acknowledgement is                       given.
+
+
+
+
+Page 2 of 28                                                                                                                              Optional level 6 tests | Mathematics mark schemes
+===== PAGE 3 =====
+         Contents
+
+
+         Introduction 5
+
+         General guidance                                                                                5
+
+         Mark scheme for paper 1                                                                        12
+
+         Mark scheme for paper 2                                                                        18
+
+         Level threshold information                                                                    25
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Optional level 6 tests | Mathematics mark schemes                                                                                                                  Page 3 of 28
+===== PAGE 4 =====
+                                                                                          Blank Page
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Page 4 of 28                                                                                                                              Optional level 6 tests  | Mathematics mark schemes
+===== PAGE 5 =====
+          Introduction
+
+
+          This booklet contains the mark schemes for papers 1 and 2 of the Optional level 6 tests in
+          mathematics.
+          Each mark scheme was devised after trialling the tests with pupils and contains
+          examples of some frequently occurring correct and incorrect answers given in the trials.
+          Each mark scheme indicates the criteria against which judgements should be made.
+          The last section of this booklet provides information about interpreting the scores from the
+          tests.
+
+          General guidance
+          The structure of the mark schemes
+          The marking information for each question is set out in the form of tables, which start on
+          page 12 of this booklet. The ‘Q’ column on the left-hand side of each table provides a quick
+          reference to the question number. The ‘mark’ column indicates the total number of marks
+          available for each question part.
+          On some occasions the symbol   U1              may be shown in the mark column.
+          The ‘U’ indicates that there is a Using and applying mathematics element in the
+          question. The number, 1, shows the number of marks attributed to using and
+          applying mathematics in this question.
+          The ‘correct response’ column may include two types of information:
+          •	  a	statement	of	the	requirements	for	the	award	of	each	mark,	with
+              an indication of whether credit can be given for correct working
+          •	  examples	of	some	different	types	of	correct	response.
+          The ‘additional guidance’ column indicates alternative acceptable responses, and
+          provides details of specific types of response which are unacceptable. Other guidance,
+          such as the range of acceptable answers, or when ‘follow-through’ is allowed, is provided
+          as necessary.
+
+          Applying the mark schemes
+          In order to ensure consistency of marking, the most frequent procedural queries are
+          listed on pages 6 and 7 along with the action the marker will take. This is followed by
+          further guidance relating to the marking of questions that involve money, time and other
+          measures, coordinates, probability and algebra. Unless otherwise specified in the
+          mark scheme, markers should apply the following guidelines in all cases.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Optional level 6 tests | Mathematics mark schemes                                                                                                                  Page 5 of 28
+===== PAGE 6 =====
+  What if…                         Marking procedure
+
+  The pupil’s response is           Markers should award the mark unless the mark scheme states otherwise.
+  numerically equivalent
+  to the answer in the
+  mark scheme.
+
+  The pupil’s response              Markers should use their judgement in deciding whether the response
+  does not match                    corresponds with the statement of the requirements given in the ‘correct
+  closely any of the                response’ column. Reference will also be made to the ‘additional guidance’
+  examples given.                   and, if there is still uncertainty, markers should consult the supervising marker.
+
+  The pupil has                     Calculations, formulae and written responses do not have to be set out in
+  responded in a                    any particular format. Pupils may provide evidence in any form as long as its
+  non-standard way.                 meaning can be understood. Diagrams, symbols or words are acceptable for
+                                    explanations or for indicating a response. Any correct method of setting out
+                                    working, however idiosyncratic, should be accepted. Provided there is no
+                                    ambiguity, condone the continental practice of using a comma for a
+                                    decimal point.
+
+  There appears to be a             This is when the pupil misreads the information given in the question and uses
+  misreading affecting              different information without altering the original intention or difficulty level of
+  the working.                      the question. For each misread that occurs, deduct one mark only.
+
+  No answer is given in             Where a pupil has shown understanding of the question, the mark(s) should be
+  the expected place,               given. In particular, where a word or number response is expected, a pupil may
+  but the correct answer            meet the requirement by annotating a graph or labelling a diagram elsewhere
+  is given elsewhere.               in the question.
+
+  The response in the               Where appropriate, detailed guidance
+  answer box is wrong,              will be given in the mark scheme,
+  but the correct answer            which markers should follow. If no
+  is shown in the                   guidance is given, markers will need
+  working.                          to examine each case to decide
+                                    whether:
+                                    •	 the incorrect answer is due to                      If so, the mark should be awarded.
+                                       a transcription error
+                                    •	 in questions not testing accuracy,                  If so, the mark should be awarded.
+                                       the correct answer has been given
+                                       but then rounded or truncated
+                                    •	 the pupil has continued to give                     If so, the mark should be awarded.
+                                       redundant extra working which
+                                       does not contradict work
+                                       already done
+                                    •	 the pupil has continued to give                     If so, the mark should not be awarded.
+                                       redundant extra working which does                  Where a question part covers more
+                                       contradict work already done.                       than one mark, only the final mark
+                                                                                           should be withheld.
+
+
+
+
+
+
+
+
+
+
+Page 6 of 28                                                                                                                              Optional level 6 tests | Mathematics mark schemes
+===== PAGE 7 =====
+  What if…                         Marking procedure
+
+  The pupil’s answer is             A correct response should always be marked as correct unless the mark
+  correct but the wrong             scheme states otherwise.
+  working is shown.
+
+  The pupil has made a              In some questions, a method mark is available provided the pupil has made
+  conceptual error.                 a computational, rather than conceptual, error. A computational error is a
+                                    ‘slip’ such as writing 4 × 6 = 18 in an otherwise correct long multiplication.
+                                    A conceptual error is a more serious misunderstanding of the relevant
+                                    mathematics; when such an error is seen no method marks may be awarded.
+                                    Examples of conceptual errors are:
+                                    •	 misunderstanding of place value, such as multiplying by 2
+                                        rather than 20 when calculating 35 × 27
+                                    •	 subtracting the smaller value from the larger in calculations such as
+                                        45 – 26 to give the answer 21
+                                    •	 incorrect signs when working with negative numbers.
+
+  The correct response              Any legible crossed-out work that has not been replaced should be marked
+  has been crossed out              according to the mark scheme. If the work is replaced, then crossed-out work
+  and not replaced.                 should not be considered.
+
+  More than one answer              If all answers are correct (or a range of answers is given, all of which are
+  is given.                         correct), the mark should be awarded unless prohibited by the mark scheme.
+                                    If both correct and incorrect responses are given, no mark should be awarded.
+
+  The pupil’s answer                Follow-through marks may be awarded only when specifically stated in the
+  correctly follows                 mark scheme, but should not be allowed if the difficulty level of the question
+  through from earlier              has been lowered. Either the correct response or an acceptable follow-through
+  incorrect work.                   response should be marked as correct.
+
+  The answer is correct             A mark given for one part should not be disallowed for working or answers
+  but, in a later part of           given in a different part, unless the mark scheme specifically states otherwise.
+  the question, the pupil
+  has contradicted this
+  response.
+
+  The pupil’s accuracy is           Overlays can never be 100% accurate. However, provided the answer is within,
+  marginal according to             or touches, the boundaries given, the mark(s) should be awarded.
+  the overlay provided.
+
+  The pupil has drawn               Markers should interpret the phrase ‘slight inaccuracies in drawing’ to mean
+  lines which do not                ‘within or on a circle of radius 2mm with centre at the correct point’.
+  meet at the correct
+  point.
+
+
+
+
+
+
+                                      within the circ                     leon the circle                  outside the circle
+                                          accepted                           accepted                        not accepted
+
+
+
+
+
+
+Optional level 6 tests  | Mathematics mark schemes                                                                                                                  Page 7 of 28
+===== PAGE 8 =====
+Marking specific types of question
+
+Responses involving money
+
+
+                                         Accept                                                                         Do not accept
+
+  Where the £ sign                       £3.20
+  is given                               £7
+
+  for example: £3.20, £7                 £7.00
+                                         Any unambiguous indication of the correct                     Incorrect placement of pounds or pence, eg
+    £                                    amount, eg                                                    £320
+                                         £3.20p                                                        £320p
+                                         £3 20 pence                                                   Incorrect placement of decimal point,
+                                         £3 20                                                         or incorrect use or omission of 0, eg
+                                         £3,20                                                         £3.2
+                                         £3-20                                                         £3 200
+                                         £3:20                                                         £32 0
+                                         320p with £ sign crossed out                                  £3-2-0
+
+  Where the p sign                       40p
+  is given                               Any unambiguous indication of the correct                     Incorrect or ambiguous use of pounds
+  for example: 40p                       amount, eg                                                    or pence, eg
+                                         £0.40p                                                        0.40p
+                  p                      £.40p                                                         £40p
+                                         £0.40 with p sign crossed out
+
+  Where no sign                          £3.20
+  is given                               320p
+
+  for example:                           40p
+  £3.20, 40p                             £0.40
+
+                                         £3.20p
+                                         Any unambiguous indication of the correct                     Omission of final zero, eg
+                                         amount in £ or p as shown above                               3.2
+
+                                                                                                       0.4
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Page 8 of 28                                                                                                                              Optional level 6 tests | Mathematics mark schemes
+===== PAGE 9 =====
+Responses involving time
+
+                                       Accept                                                                         Do not accept
+
+  A time interval                      2 hours 30 minutes
+  for example:                         Any unambiguous, correct indication, eg                       Incorrect or ambiguous time interval, eg
+                                       21                                                            2.3 hours
+  2 hours 30 minutes                     2 hours
+                                       2.5 hours                                                     2.3h
+                                       2h 30                                                         2h 3
+                                       2h 30 min                                                     2.30 min
+                                       2 30                                                          2.30
+                                       Digital electronic time, ie                                   2-30
+                                       2:30                                                          2,30
+                                                                                                     2.3
+
+  A specific time                      8:40am
+  for example:                         8:40
+  8:40am, 17:20                        twenty to nine
+                                       Any unambiguous, correct indication, eg                       Incorrect time, eg
+                                       08.40                                                         8.4am
+                                       8.40                                                          8.40pm
+                                       0840                                                          Incorrect placement of separators, spaces, etc
+                                       8 40                                                          or incorrect use or omission of 0, eg
+                                       8-40                                                          840
+                                       8,40                                                          8:4:0
+                                       Unambiguous change to 12 or 24 hour clock,                    8.4
+                                       eg                                                            084
+                                       17:20 as 5:20pm or 17:20pm                                    84
+
+
+Responses involving measures
+
+
+                                       Accept                                                                         Do not accept
+
+  Where units                          8.6kg
+  are given                            Any unambiguous indication of the correct                     Incorrect or ambiguous use of units, eg
+  (eg kg, m, l)                        measurement, eg                                               8600kg
+  for example: 8.6kg                   8.60kg
+                                       8.6000kg
+               kg                      8kg 600g
+
+
+Note
+If a pupil leaves the answer box empty but writes the answer elsewhere on the page, then that answer
+must be consistent with the units given in the answer box and the conditions listed above.
+If a pupil changes the unit given in the answer box, then their answer must be equivalent to the correct
+answer using the unit they have chosen, unless otherwise indicated in the mark scheme.
+
+
+
+
+
+
+
+
+
+
+
+
+Optional level 6 tests     | Mathematics mark schemes                                                                                                                  Page 9 of 28
+===== PAGE 10 =====
+Responses involving coordinates
+
+                                          Accept                                                                         Do not accept
+
+  For example:                            Unconventional notation, eg                                      Incorrect or ambiguous notation, eg
+  (5, 7)                                  (05, 07)                                                         (7, 5)
+                                          (five, seven)                                                     y  x
+                                                                                                           (7, 5)
+                                            x  y                                                           (5x , 7y )
+                                          (5, 7)
+                                          ( x = 5 , y = 7)                                                 (5x , 7y )
+                                                                                                           (x - 5, y -7)
+
+
+
+Responses involving probability
+
+                                          Accept                                                                         Take care ! Do not accept 
+
+  A numerical probability                 Equivalent decimals, fractions and percentages,                  The first four categories of error below should
+  should be expressed as                  eg                                                               be ignored if accompanied by an acceptable
+  a decimal, fraction or                  0.700                                                            response, but should not be accepted on
+  percentage only.                         70                                                              their own.
+  For example:                            100                                                              However, to avoid penalising the first three
+            7                                                                                              types of error below more than once within
+  0.7            70%                       35                                                              each question, do not award the mark for
+           10                              50                                                              the first occurrence of each type of error
+                                          70.0%                                                            unaccompanied by an acceptable response.
+                                                                                                           Where a question part carries more than one
+                                                                                                           mark, only the final mark should be withheld.
+
+                                          A probability correctly expressed in one                         !   A probability that is incorrectly expressed,
+                                          acceptable form which is then incorrectly                            eg
+                                          converted, but is still less than 1 and greater                      7 in 10
+                                          than 0, eg                                                           7 over 10
+                                           70      18                                                          7 out of 10
+                                          100 = 25                                                             7 from 10
+
+                                                                                                           !   A probability expressed as a percentage
+                                                                                                               without a percentage sign.
+
+                                                                                                           !   A fraction with other than integers in the
+                                                                                                               numerator and/or denominator.
+
+                                                                                                           !   A probability expressed as a ratio, eg
+                                                                                                               7:10, 7:3, 7 to 10
+
+                                                                                                              A probability greater than 1
+                                                                                                               or less than 0
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Page 10 of 28                                                                                                                              Optional level 6 tests | Mathematics mark schemes
+===== PAGE 11 =====
+Responses involving the use of algebra
+
+                                          Accept                                                                         Take care ! Do not accept 
+
+  For example:                            Unambiguous use of a different case or                           !   Unconventional notation, eg
+                                          variable, eg                                                         n × 2,   or  2 × n,   or   n2
+  2 + n                                   N used for n
+  n + 2                                   x used for n                                                         or n + n    for 2n
+
+  2n                                                                                                           n × n for n2
+   n                                                                                                           n ÷ 2   for  n or   1
+   2                                                                                                                        2       2n
+                                                                                                               2 + 1n for 2 + n
+  n2                                                                                                           2 + 0n for 2
+
+                                                                                                           Within a question that demands simplification,
+                                                                                                           do not accept as part of a final answer involving
+                                                                                                           algebra. Accept within a method when
+                                                                                                           awarding partial credit, or within an explanation
+                                                                                                           or general working.
+
+                                                                                                              Embedded values given when solving
+                                                                                                               equations, eg
+
+                                                                                                               in solving 3x + 2 = 32,
+                                                                                                               3 × 10 + 2 = 32      for  x = 10
+
+                                                                                                           To avoid penalising the two types of error
+                                                                                                           below more than once within each question,
+                                                                                                           do not award the mark for the first occurrence
+                                                                                                           of each type within each question. Where a
+                                                                                                           question carries more than one mark, only the
+                                                                                                           final mark should be withheld.
+
+                                          Words used to precede or follow equations or                     !   Words or units used within equations or
+                                          expressions, eg                                                      expressions, eg
+                                          t =  n + 2 tiles or tiles =                           t =   n + 2    n tiles + 2
+                                          for     t =  n + 2                                                   n cm + 2
+
+                                                                                                           Do not accept on their own. Ignore if
+                                                                                                           accompanying an acceptable response.
+
+                                          Unambiguous letters used to indicate                                Ambiguous letters used to indicate
+                                          expressions, eg                                                      expressions, eg
+                                          t =  n + 2  for  n + 2                                               n =   n + 2   for  n + 2
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Optional level 6 tests       | Mathematics mark schemes                                                                                                                Page 11 of 28
+===== PAGE 12 =====
+Paper 1
+
+
+  Q          Mark        Correct response                                                                    Additional guidance
+
+  1          2m            Completes all 8 entries of the table correctly, ie
+
+                                         …do wear             …donot
+                                            glasses         wear glasses   Total
+
+                             …boys                1                     15               16
+
+
+                             … girls                3                     11               14
+
+
+                              Total              4                     26               30
+
+               or
+              1m           Completes at least four entries correctly
+
+              U2
+
+
+  2          2m            Indicates correct coordinates for both points, ie
+                           A as (7, 13) and B as (17, 13)
+
+               or
+              1m           Indicates correct coordinates for one point
+
+                           or
+
+                           Transposes the responses, ie
+                           A as (17, 13) and B as (7, 13)
+
+                           or
+
+                           The only error is to indicate incorrect, but consistent,
+                           y ordinates, provided y > 3
+              U2           eg
+                           •	  A as (7, 12) and B as (17, 12)
+
+  3          2m            16
+               or
+              1m           8
+
+                           or
+                           Answer of  17 with 50                                                                                                 50
+                                                       3  or equivalent seen                                 Answer of 17 without                3   or equivalent seen
+                           (the only error is to fail to subtract 1 at the start)
+
+                           or
+
+                           Shows understanding of a correct method even if
+                           there are computational errors
+                           eg
+              U1           •	   2
+                                3 × 24 = 12
+
+  4          1m            1 : 3
+
+              1m           28%                                                                   Equivalent fractions or decimals
+
+
+
+
+
+
+
+
+
+
+
+Page 12 of 28                                                                                                                              Optional level 6 tests | Mathematics mark schemes
+===== PAGE 13 =====
+Paper 1
+
+
+  Q          Mark        Correct response                                                                    Additional guidance
+
+  5          2m            Gives all three correct values, ie
+
+                               a = 16, b = 8, c = 6
+
+               or
+              1m           Gives at least one correct value
+
+                           or
+
+                           Gives three values that satisfy the second and third
+                           equations
+                           eg
+                           •	  a = 18, b = 6, c = 8
+                                (satisfies a + b = 24 and b + c = 14 :
+                                note that a – c = 10)
+
+  6          1m            Indicates the correct area                                                         Unambiguous indication
+                           eg
+                           •
+
+
+
+
+
+
+
+
+
+              1m           Indicates the correct area                                                         Unambiguous indication
+                           eg
+                           •
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Optional level 6 tests         | Mathematics mark schemes                                                                                                                Page 13 of 28
+===== PAGE 14 =====
+Paper 1
+
+
+  Q          Mark        Correct response                                                                    Additional guidance
+
+  7          1m         Gives a correct description for B that shows or                             Minimally acceptable description
+                        implies the link between the two variables                                 eg
+                        eg                                                                         •		More	computers,	less	watching
+                        •	 The	more	computers	a	person	has	in	their	home,	                         •		Fewer	computers,	more	TV
+                            the fewer hours they are likely to spend watching                      •		More	television,	less	computers
+                            television                                                             •			Less	TV,	more	computers
+                        •	 There	is	negative	correlation	between	the	                              •		Negative	correlation
+                            number of hours watched and the number of
+                            computers in the home                                               !  Number of hours watching interpreted
+                        •	 If	you	have	lots	of	computers	you	don’t	tend	to	                        incorrectly as number of televisions
+                            watch TV much                                                          Condone
+                                                                                                   eg, for the first mark accept
+                                                                                                   •		The	more	computers	people	have,	the	fewer
+                                                                                                      TVs they have
+
+                                                                                                 Incomplete description
+                                                                                                   eg
+                                                                                                   •		If	you	have	one	computer	you	watch	more	TV
+
+            1m           Gives a correct description for C that states or implies                Minimally acceptable description
+                        that the two variables are not linked                                      eg
+                        eg                                                                         •	 Mobiles	don’t	affect	watching
+                        •	 How	much	television	a	person	watches	is	                                •	 No	correlation
+                            independent of the number of mobile phones                             •	 Not	connected
+                            they have                                                              •	 No	relationship
+                        •	 There	is	no	correlation	between	the	number	of	                          •	 No	link
+                            hours watched and the number of phones                                 •	 No	pattern
+                        •	 Time	watching	is	not	dependent	on	the	amount                            •	 It’s	random
+                            of mobiles                                                             •	 More	or	less	phones	won’t	affect	hours
+                        •	 People	with	lots	of	mobile	phones	don’t	                                •	 Number	of	mobiles	doesn’t	affect	the	situation
+                            necessarily watch any more than those with                             •	 Someone	watching	1	hour	of	TV	might	have
+                            just one                                                                  as many mobiles as someone who watches 8
+                                                                                                      hours [generality implied]
+                                                                                                   •	 How	much	is	watched	depends	on	the	person
+                                                                                                      not on their mobile phones
+
+                                                                                                 Incomplete description
+                                                                                                   eg
+                                                                                                   •		There	is	a	range	of	numbers	of	mobile	phones
+                                                                                                      and the number of hours spent watching TV
+                                                                                                   •		It	doesn’t	make	much	difference
+
+                                                                                                !  Description of graph’s appearance
+                                                                                                   Accept alongside a correct response
+                                                                                                   eg, for C accept
+                                                                                                   •	 It’s	all	spread	out	so	there	is	no	link
+                                                                                                   eg, for C do not accept
+                                                                                                   •	 It’s	all	spread	out
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Page 14 of 28                                                                                                                              Optional level 6 tests | Mathematics mark schemes
+===== PAGE 15 =====
+Paper 1
+
+
+  Q          Mark        Correct response                                                                    Additional guidance
+
+  8          1m          Indicates	No	and	gives	a	correct	explanation                                Minimally acceptable explanation
+                         eg                                                                           eg
+                         •	 The	angles	are	not	the	same	size                                          •	 90	≠ 150
+                         •	 A	regular	pentagon	looks	like	this,	                                      •	 Different	angles
+                             with its angles all the same size                                        •	 A	regular	pentagon	doesn’t	have	right	angles
+                         •	 All	the	angles	should	be	108°                                                in it
+                         •	 It	doesn’t	have	rotation	symmetry                                         •	 A	regular	one	can’t	have	150°	angles
+                         •	 It’s	got	more	sides	than	a	square	so	all	its	angles	                      •	 	It	doesn’t	look	the	same	when	it’s	turned
+                             should be obtuse, but they’re not                                        •	 	Not	all	the	angles	are	obtuse
+
+                                                                                                   !  Incorrect angle size for a regular pentagon
+                                                                                                      given
+                                                                                                      Condone alongside a correct response
+                                                                                                      eg, accept
+                                                                                                      •		The	angles	are	different,	they	should	be
+                                                                                                         60°(error      , but all equal implied)
+                                                                                                      •		The	angles	should	all	be	70°(error)
+                                                                                                      eg, do not accept
+                                                                                                      •		The	90°	angles	should	be	60°	(does not imply
+                                                                                                         the angles should all be the same)
+
+                                                                                                     Incomplete explanation
+                                                                                                      eg
+                                                                                                      •	 Not	the	same
+                                                                                                      •	 It	has	two	right	angles
+                                                                                                      •	 Two	angles	are	the	same
+                                                                                                      •	 A	regular	pentagon	looks	like	this
+                                                                                                      •	 A	regular	pentagon	doesn’t	have	any
+                                                                                                          vertical lines
+
+                                                                                                   !  Indicates Yes, or no decision made, but
+                                                                                                      explanation clearly correct
+                                                                                                      Condone provided the explanation is more
+                                                                                                      than minimal
+             2m          60º
+
+             or
+             1m          Shows that the 150º angle can be split into
+                         90º and 60º
+                         or
+
+                         Divides the pentagon vertically and shows that
+                         half a is 30º
+                         or
+
+                         Draws triangles to show a rectangle, labelling the
+                         non-right angles on at least one side correctly
+                         eg
+                         •	                  60°
+
+
+                                             30°
+
+
+
+
+                         or
+                         Shows or implies that the angle sum of a pentagon
+                         is 540º
+
+
+
+Optional level 6 tests      | Mathematics mark schemes                                                                                                                Page 15 of 28
+===== PAGE 16 =====
+Paper 1
+
+
+  Q          Mark        Correct response                                                                    Additional guidance
+
+  9          1m           Indicates D
+
+                          then
+
+                          Indicates B
+
+
+
+             1m           Gives a correct equation                                                        Line not drawn or incorrect
+                          eg
+                          •	  y = 4                                                                       Follow-through from their incorrect line
+                          •	  y – 4 = 0
+
+ 10         1m            Joins dots to make a triangle that has only one side                          !  Lengths or angles shown on their triangle(s)
+                          of	4cm	and	only	one	angle	of	45°.                                                Ignore, even if incorrect
+
+              U1                                                                                          Dots not used
+
+
+
+ 11         1m            16
+
+             1m           800
+
+
+ 12         1m            Gives four numbers that sum to 16 and have a range                              Numbers given in any order
+                          of 4, ie                                                                         eg
+                                                                                                           •				3,	7,	3,	3
+                               1, 5, 5, 5
+                          or                                                                              Decimals or fractions used
+                               2, 2, 6, 6                                                                  eg
+                          or                                                                               •			1.5,	4,	5,	5.5
+                               2, 3, 5, 6
+                          or
+                               2, 4, 4, 6
+              U1          or
+                               3, 3, 3, 7
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Page 16 of 28                                                                                                                              Optional level 6 tests | Mathematics mark schemes
+===== PAGE 17 =====
+Paper 1
+
+
+  Q          Mark        Correct response                                                                    Additional guidance
+
+ 13         1m           19
+
+
+             U1
+
+
+ 14         1m           Indicates the answer could be positive or negative                           Minimally acceptable explanation
+                         and gives a correct explanation                                               eg
+                         eg                                                                            •	  10 becomes negative, but −10 becomes
+                         •	  A positive multiplied by −5 gives a negative                                  positive
+                             answer, but a negative multiplied by −5 gives a                           •	  +ve F –ve
+                             positive answer                                                               –ve F +ve
+                         •	  Positive numbers will become negative, negative                           •	  −5 × −3 = 15, −5 × 3 = −15
+                             numbers will become positive
+                         •	  If the number is 10 the answer will be –50, which is                     Incomplete explanation
+                             negative, but if the number is −10, the answer                            eg
+                             is 50, ie positive                                                        •	  –5 × 3 = −15
+                                                                                                       •	  The original number could be positive or
+                                                                                                           negative so the answer could be positive or
+                                                                                                           negative
+
+                                                                                                     ! Makes an incorrect decision, or no decision
+                                                                                                       made, but explanation clearly correct
+             U1                                                                                        Condone provided the explanation is more than
+                                                                                                       minimal
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Optional level 6 tests       | Mathematics mark schemes                                                                                                                Page 17 of 28
+===== PAGE 18 =====
+Paper 2
+
+
+  Q          Mark        Correct response                                                                    Additional guidance
+
+  1          1m           Shows the correct rotation, ie                                              !  Lines not ruled or accurate
+                                                                                                         Accept slight inaccuracies in drawing
+                                                                                                         (see general guidance)
+
+
+
+
+
+
+
+
+
+
+
+
+
+  2          1m           20
+
+             1m           33.125                                                                Equivalent fractions or decimals
+
+             U1
+
+
+  3          2m           Completes all three rows correctly, ie
+
+                               
+
+                                             
+
+                               
+
+                                             
+
+              or
+             1m           Completes two rows correctly
+
+  4          2m           26                                                                            Answer of £26
+
+              or
+             1m           Shows or implies a complete method with not more                              Answer of 27 without a correct method shown
+                          than one computational error or rounding error                                 or implied
+                          eg
+                          •	  35 x 24.75 = 860 (error)                                                 ! Method used for ÷ 12.5 is repeated subtraction
+                              1200 − 860 = 340                                                           Do not accept as a correct method
+                              340 ÷ 12.5 = 27.2
+                              Answer = 27
+                          •	  (1200 – 35 x 24.75) ÷ 12.5
+                          •	  1200 – 866.25 = 333.75
+                              333.75 ÷ 12.5
+
+                          or
+
+                          26.7 seen
+
+                          or
+
+                          Shows the correct total for the trees, ie
+                          £1191.25
+
+                          or
+
+                          Shows the correct change, ie
+                          £8.75
+
+
+
+
+Page 18 of 28                                                                                                                              Optional level 6 tests | Mathematics mark schemes
+===== PAGE 19 =====
+Paper 2
+
+
+  Q          Mark        Correct response                                                                    Additional guidance
+
+  5          1m         Indicates	Nik	and	gives	a	correct	explanation                             Minimally acceptable explanation
+                        eg                                                                         eg
+                        •	  1 sandwich, 2 apples and 1 banana is missing from                      •	  1 sandwich, 2 apples, 1 banana
+                            the	graph	and	that	is	what	Nik	had	in	his	lunch	box                    •	  Because the number of fruit bars is correct
+                        •	  The graph shows the correct number of fruit bars                       •	  1 banana missing
+                            and	Nik	is	the	only	one	who	does	not	have	a                            •	  7, 6, 5, 6 and 6, 4, 4, 6 seen
+                            fruit bar in his lunch box so his must be the
+                            missing one                                                           Incorrect or incomplete explanation
+                        •	  The totals from the table are 7, 6, 5, 6, and from                     eg
+                            the	graph	6,	4,	4,	6,	and	the	difference	is	Nik                        •	  1 sandwich, 2 apples
+            U1                                                                                     •	  There are 6 fruit bars
+                                                                                                   •	  2 apples are missing
+
+  6          3m         Completes the drawing according to the following                          Flag constructed ‘upside down’
+                        conditions, with a tolerance of 3mm in each case
+                                                                                                 ! Shading incorrect or omitted, or additional
+                            the circle has a diameter of 8cm                                       lines drawn
+                                                                                                   Condone, provided the response is unambiguous
+                            the highest point at which the circle crosses the
+                            central vertical line is 3cm from the top of the                     ! Compasses not used
+                            answer box                                                             For pupils who meet one or more of the
+                                                                                                   conditions without using compasses, deduct
+                            the lowest point at which the circle crosses the                       ONE	mark
+                            central vertical line is 7cm from the bottom of the
+                            answer box
+
+
+
+                                                3cm
+
+
+
+                                                8cm
+
+
+
+
+
+
+
+
+                                                7cm
+
+
+
+
+
+             or
+            2m          Any two of the three conditions given above are
+                        correct
+
+             or
+            1m          Any one of the three conditions given above is
+                        correct
+
+
+
+
+
+
+
+
+
+
+
+
+
+Optional level 6 tests      | Mathematics mark schemes                                                                                             Page 19 of 28
+===== PAGE 20 =====
+Paper 2
+
+
+  Q          Mark        Correct response                                                                    Additional guidance
+
+  7          3m           13 12  or equivalent
+
+              or
+             2m           Shows or implies a complete correct method with not
+                          more than one computational error
+
+                          The most common correct methods:
+
+                          Find the total area of the trapezia and divide by 8                          Squaring evaluated as × 2
+                          eg                                                                            eg
+                          •	 (122 − 62) ÷ 8                                                             •		(122 – 62) ÷ 8 = (24 – 12) ÷ 8
+                          •	 144	−	36	=	94(error)
+                             94 ÷ 8 = 11.75
+
+
+
+                          Find the dimensions of a trapezium and use the
+                          formula or component parts
+                          eg
+                          •   1 (3 + 6) × 3
+                              2
+                          •	 4 12  × 3
+                          •	 3	×	3	+	(3	×	3)	÷	2
+
+                          or
+
+                          The only error is to work with 4 congruent trapezia                          For 2m, 27 seen with no method
+                          (not 8), but correctly finds the area of one of them
+                          eg
+                          •	 (144	–	36)	÷	4	=	27
+                          •
+
+                                                              3
+
+
+                                      3              3              3              3
+
+                                                                   32 = 9, 9 × 3 = 27
+
+              or
+             1m           Shows or implies a correct method to find the total                        !  Brackets omitted
+                          area of the trapezia                                                          For 1m, condone
+                          eg                                                                            eg, accept
+                          •	 (122 − 62)                                                                 •		122 – 62 ÷ 8 = 139.5
+                          •	 144	−	36
+                          •	 108	seen
+
+                          or
+
+                          Show the parallel sides of the trapezium are 3(cm)
+                          and 6(cm), and the height is 3(cm)
+             U1           eg
+                          •	 Diagram	marked	correctly
+
+
+
+
+
+
+
+
+
+
+Page 20 of 28                                                                                                                              Optional level 6 tests | Mathematics mark schemes
+===== PAGE 21 =====
+Paper 2
+
+
+  Q          Mark        Correct response                                                                    Additional guidance
+
+   8          1m
+                                  The ﬁ rst                           multiples of                        add to 603                                 10
+
+
+
+
+                 1m               The ﬁ rst                           multiples of                        add to 604                                  6
+
+                                  or
+
+                                  The ﬁ rst                           multiples of                        add to 602                                 20
+
+                                  or
+
+                 U1               The ﬁ rst                           multiples of                        add to 601                                 60
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Optional level 6 tests               |  Mathematics mark schemes                                                                                                                                     Page 21 of 28
+===== PAGE 22 =====
+Paper 2
+
+
+  Q          Mark        Correct response                                                                    Additional guidance
+
+  9          2m            16.8p or 17p or equivalent                                                      !  Money
+                                                                                                              See general guidance on page 8
+               or
+              1m           Shows the digits 168 or 17
+
+                           or
+
+                           Shows a complete correct method with not more
+                           than one computational or rounding error
+                           eg
+                           •	 56	×	10	×	3	÷	100
+                           •	 5.6(0)	×	0.03
+                           •	 560	÷	100	=	5.6
+                               6p (premature rounding) × 3 = 18
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Page 22 of 28                                                                                                                              Optional level 6 tests | Mathematics mark schemes
+===== PAGE 23 =====
+Paper 2
+
+
+  Q          Mark        Correct response                                                                    Additional guidance
+
+ 10         1m           Gives correct information for x = 4                                         Incomplete information that does not link to
+                         eg                                                                           the value of 1
+                         •	 4,	too big                                                                eg
+                         •	 4,	too high                                                               •	 4,	too incorrect
+                         •	 4,	too much above 1
+
+             1m          Gives correct information for x                                  = 3.5    !  In both the first and second answers, shows
+                         eg                                                                           correct values but omits or gives incorrect
+                         •	 1.75,	too big                                                             further information
+                                                                                                      eg
+                                                                                                      •	 4,	too small
+                                                                                                         1.75, too                ––––––––
+                                                                                                      Do not award the first mark, but award the
+                                                                                                      second mark
+
+                                                                                                   !  Value rounded
+                                                                                                      Accept 1.8
+                                                                                                      Do not accept 1.7
+
+             1m          Gives a logical value for the next trial, and justifies                   !  Logical values
+                         their decision                                                               Accept any of the following:
+                         eg                                                                            3.1
+                         •	 3.2,	because	I	know	it	is	between	3	and	3.5                                3.2
+                         •	 3.25,	it	is	halfway	between	3	and	3	and	a	half                             3.3
+                         •	 3.3	because	it	is	bigger	than	3	which	was	too	small	                       3.4
+                            but smaller than 3.5 which was too big                                     3.25
+                         •	 3.4,	it	has	to	be	smaller	than	3.5	(that	it	is	greater	                   Also accept any value between 3.3 and 3.4
+                            than 3 is implicit)                                                       provided their justification shows why the
+                                                                                                      solution is between these values
+                                                                                                      eg, accept (since a further trial has clearly taken
+                                                                                                      place)
+                                                                                                      •	 3.35,	3.3	is	too	small
+                                                                                                      •	 3.302,	because	3.303	is	just	over	1
+                                                                                                      eg, do not accept
+                                                                                                      •	 3.35,	because	I	know	it	is	between	3	and	3.5
+
+                                                                                                     Minimally acceptable justification
+                                                                                                      eg
+                                                                                                      •	  3.2, 3.5 is too big
+
+                                                                                                     Incomplete justification
+                                                                                                      eg
+                                                                                                      •	  3.3, it gets closer to 1
+                                                                                                      •	  3.25 because it is at an appropriate interval
+
+                                                                                                   !  For the third part, follow-through
+                                                                                                      If their calculation in the second part for
+                                                                                                      x = 3.5 was too small, accept x = 3.6, 3.7, 3.75,
+                                                                                                      3.8 or 3.9 alongside an explanation comparable
+                                                                                                      with those given in the mark scheme
+
+
+
+
+
+
+
+
+
+
+
+
+
+Optional level 6 tests      | Mathematics mark schemes                                                                                                 Page 23 of 28
+===== PAGE 24 =====
+Paper 2
+
+
+  Q          Mark        Correct response                                                                    Additional guidance
+
+ 11         1m           105 ± 1
+
+                         then
+
+                         80 ± 1
+
+
+
+             1m          150 ± 1
+
+
+             U1
+
+
+ 12                      Describes the key features of the information
+
+                         2m are available, one from each of the categories
+                         A and B below:
+
+             1m          Category A                                                                  Minimally acceptable explanation
+                         States that the rate the mass of the dog increases                           eg, for category A
+                         slows as it gets older                                                       •	  Grows quickly then more slowly
+                         eg                                                                           •	  After a few months the amount it increases
+                         •	  They get heavier in their first few months but as                            by gets smaller [accept any value from 4 – 8
+                             they get older their weight doesn’t go up as much                            months inclusive within this type of response]
+                                                                                                      •	  They start by gaining about 5kg per month
+             1m          Category B                                                                       but this gets less and less
+                         Makes an observation that links the information in                           eg, for category B
+                         the bar chart to the adult mass                                              •	  Doesn’t get any fatter after it is a year old
+                         eg                                                                           •	  They stop at 12 months
+                         •	  It reaches adult size after the first year                               •	  At 6 months, it’s more than half-sized
+                         •	  A dog is about half grown when it is 4 months old                        eg, for both categories (ie 2m)
+                                                                                                      •	  It grows quickly then slowly until 12 months
+                                                                                                          when it stops
+
+                                                                                                    ! Values given
+                                                                                                      As this question is assessing understanding of
+                                                                                                      information presented graphically, condone
+                                                                                                      incorrect numbers for category A, but do not
+                                                                                                      accept for category B
+                                                                                                      eg, for category A, accept
+                                                                                                      •	  They increase by about 10kg per month but
+                                                                                                          not as much as they get older
+                                                                                                      eg, for category B, do not accept
+                                                                                                      •	  A dog is about half grown after half a year
+
+                                                                                                     Incomplete explanation
+                                                                                                      eg, for category A
+                                                                                                      •	  Dogs get heavier as they get older [doesn’t
+                                                                                                          say how rate of change alters]
+                                                                                                      eg, for category B
+                                                                                                      •	  A German Shepherd stops growing when it
+                                                                                                          reaches 35kg [no link to 12 months]
+                                                                                                      •	  It grows quickly then slowly until 12 months
+             U1                                                                                           [gains category A mark but no link to full
+                                                                                                          weight being reached for category B]
+
+
+
+
+
+
+
+
+
+Page 24 of 28                                                                                                                              Optional level 6 tests | Mathematics mark schemes
+===== PAGE 25 =====
+          Level threshold information
+
+
+          This section provides information about interpreting the scores from the Optonal level 6 tests
+          in mathematics.
+          In order to make use of the information in this section, you should administer the tests
+          according to the guidance given in the test administrators’ guide. The guide can be
+          downloaded from the NCA Tools website at: www.qcda.gov.uk/ncatools. It is particularly
+          important that you observe the time limits given in the test instructions, and mark questions
+          strictly according to the mark scheme. If not, the information derived from this section cannot
+          be used reliably.
+          The table below gives an indication of the national curriculum level for pupils, based on their
+          score in the test. In order to use this information, the total scores on paper 1 and paper 2
+          should be added together.
+
+
+          Mathematics test (maximum mark 50)
+
+                       Score                             Outcome
+
+                   0 - 24 marks                Level 6 not achieved
+
+                  25 - 50 marks                   Level 6 achieved
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Optional level 6 tests  | Mathematics mark schemes                                                                                                                Page 25 of 28
+===== PAGE 26 =====
+                                                                                         Blank Page
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Page 26 of 28                                                                                                                              Optional level 6 tests | Mathematics mark schemes
+===== PAGE 27 =====
+                                                                                        Blank Page
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Optional level 6 tests            |  Mathematics mark schemes                                                                                                                Page 27 of 28
+===== PAGE 28 =====
+                                                                 QCDA/11/5454
+
+
+
+                                             Optional level 6 tests    | Mathematics mark schemes
+
+
+
+
+
+Page 28 of 28

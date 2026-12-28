@@ -1,0 +1,1198 @@
+{
+ "english": {
+  "2016": {
+   "gps_paper1_admin": [
+    {
+     "pdf": "current/english/2016/2016_Key_stage_2_English_grammar_test_Paper_1_admin_instructions_PDFA.pdf",
+     "text": "text/current/english/2016/2016_Key_stage_2_English_grammar_test_Paper_1_admin_instructions_PDFA.txt"
+    }
+   ],
+   "gps_paper2_spelling_admin_script": [
+    {
+     "pdf": "current/english/2016/2016_Key_stage_2_English_grammar_test_Paper_2_admin_instructions.pdf",
+     "text": "text/current/english/2016/2016_Key_stage_2_English_grammar_test_Paper_2_admin_instructions.txt"
+    }
+   ],
+   "reading_admin": [
+    {
+     "pdf": "current/english/2016/2016_Key_stage_2_English_reading_test_RBandRAB_instructions_210116_PDFA.pdf",
+     "text": "text/current/english/2016/2016_Key_stage_2_English_reading_test_RBandRAB_instructions_210116_PDFA.txt"
+    }
+   ],
+   "copyright": [
+    {
+     "pdf": "current/english/2016/2016_copyright_ownership_-_key_stage_2_national_curriculum_tests_-_pdfa.pdf",
+     "text": "text/current/english/2016/2016_copyright_ownership_-_key_stage_2_national_curriculum_tests_-_pdfa.txt"
+    }
+   ],
+   "gps_mark_scheme": [
+    {
+     "pdf": "current/english/2016/2016_ks2_EnglishGPS_markscheme_PDFA.pdf",
+     "text": "text/current/english/2016/2016_ks2_EnglishGPS_markscheme_PDFA.txt"
+    }
+   ],
+   "gps_paper1_questions": [
+    {
+     "pdf": "current/english/2016/2016_ks2_EnglishGPS_paper1_questions_PDFA.pdf",
+     "text": "text/current/english/2016/2016_ks2_EnglishGPS_paper1_questions_PDFA.txt"
+    }
+   ],
+   "gps_paper2_spelling": [
+    {
+     "pdf": "current/english/2016/2016_ks2_EnglishGPS_paper2_spelling_PDFA.pdf",
+     "text": "text/current/english/2016/2016_ks2_EnglishGPS_paper2_spelling_PDFA.txt"
+    }
+   ],
+   "reading_mark_scheme": [
+    {
+     "pdf": "current/english/2016/2016_ks2_Englishreading_markscheme_PDFA.pdf",
+     "text": "text/current/english/2016/2016_ks2_Englishreading_markscheme_PDFA.txt"
+    }
+   ],
+   "reading_answer_booklet": [
+    {
+     "pdf": "current/english/2016/2016_ks2_Englishreading_readinganswerbooklet_04012016_PDFA.pdf",
+     "text": "text/current/english/2016/2016_ks2_Englishreading_readinganswerbooklet_04012016_PDFA.txt"
+    }
+   ],
+   "reading_booklet": [
+    {
+     "pdf": "current/english/2016/2016_ks2_Englishreading_readingbooklet_26012016_PDFA.pdf",
+     "text": "text/current/english/2016/2016_ks2_Englishreading_readingbooklet_26012016_PDFA.txt"
+    }
+   ]
+  },
+  "2016-sample": {
+   "commentary": [
+    {
+     "pdf": "current/english/2016-sample/2014_KS2_English_GPS_sample_materials.pdf",
+     "text": "text/current/english/2016-sample/2014_KS2_English_GPS_sample_materials.txt"
+    }
+   ],
+   "gps_mark_scheme": [
+    {
+     "pdf": "current/english/2016-sample/2016_Sample_ks2_EnglishGPS_markscheme.pdf",
+     "text": "text/current/english/2016-sample/2016_Sample_ks2_EnglishGPS_markscheme.txt"
+    }
+   ],
+   "gps_paper1_questions": [
+    {
+     "pdf": "current/english/2016-sample/2016_Sample_ks2_EnglishGPS_paper1_questions.pdf",
+     "text": "text/current/english/2016-sample/2016_Sample_ks2_EnglishGPS_paper1_questions.txt"
+    }
+   ],
+   "gps_paper1_admin": [
+    {
+     "pdf": "current/english/2016-sample/2016_Sample_ks2_EnglishGPS_paper1_questions_instructions.pdf",
+     "text": "text/current/english/2016-sample/2016_Sample_ks2_EnglishGPS_paper1_questions_instructions.txt"
+    }
+   ],
+   "gps_paper2_spelling": [
+    {
+     "pdf": "current/english/2016-sample/2016_Sample_ks2_EnglishGPS_paper2_spelling.pdf",
+     "text": "text/current/english/2016-sample/2016_Sample_ks2_EnglishGPS_paper2_spelling.txt"
+    }
+   ],
+   "gps_paper2_spelling_admin_script": [
+    {
+     "pdf": "current/english/2016-sample/2016_Sample_ks2_EnglishGPS_paper2_spelling_instructions.pdf",
+     "text": "text/current/english/2016-sample/2016_Sample_ks2_EnglishGPS_paper2_spelling_instructions.txt"
+    }
+   ],
+   "reading_admin": [
+    {
+     "pdf": "current/english/2016-sample/2016_Sample_ks2_Englishreading_instructions.pdf",
+     "text": "text/current/english/2016-sample/2016_Sample_ks2_Englishreading_instructions.txt"
+    }
+   ],
+   "reading_mark_scheme": [
+    {
+     "pdf": "current/english/2016-sample/2016_Sample_ks2_Englishreading_markscheme.pdf",
+     "text": "text/current/english/2016-sample/2016_Sample_ks2_Englishreading_markscheme.txt"
+    }
+   ],
+   "reading_answer_booklet": [
+    {
+     "pdf": "current/english/2016-sample/2016_Sample_ks2_Englishreading_readinganswerbooklet.pdf",
+     "text": "text/current/english/2016-sample/2016_Sample_ks2_Englishreading_readinganswerbooklet.txt"
+    }
+   ],
+   "reading_booklet": [
+    {
+     "pdf": "current/english/2016-sample/2016_Sample_ks2_Englishreading_readingbooklet.pdf",
+     "text": "text/current/english/2016-sample/2016_Sample_ks2_Englishreading_readingbooklet.txt"
+    }
+   ]
+  },
+  "2017": {
+   "copyright": [
+    {
+     "pdf": "current/english/2017/2017_copyright_ownership_-_key_stage_2_national_curriculum_tests.pdf",
+     "text": "text/current/english/2017/2017_copyright_ownership_-_key_stage_2_national_curriculum_tests.txt"
+    }
+   ],
+   "gps_mark_scheme": [
+    {
+     "pdf": "current/english/2017/2017_key_stage_2_English_grammar__punctuation_and_spelling_mark_schemes.pdf",
+     "text": "text/current/english/2017/2017_key_stage_2_English_grammar__punctuation_and_spelling_mark_schemes.txt"
+    }
+   ],
+   "gps_paper1_questions": [
+    {
+     "pdf": "current/english/2017/2017_key_stage_2_English_grammar__punctuation_and_spelling_paper_1_questions.pdf",
+     "text": "text/current/english/2017/2017_key_stage_2_English_grammar__punctuation_and_spelling_paper_1_questions.txt"
+    }
+   ],
+   "gps_paper1_admin": [
+    {
+     "pdf": "current/english/2017/2017_key_stage_2_English_grammar__punctuation_and_spelling_paper_1_questions_administration.pdf",
+     "text": "text/current/english/2017/2017_key_stage_2_English_grammar__punctuation_and_spelling_paper_1_questions_administration.txt"
+    }
+   ],
+   "gps_paper2_spelling": [
+    {
+     "pdf": "current/english/2017/2017_key_stage_2_English_grammar__punctuation_and_spelling_paper_2_spelling.pdf",
+     "text": "text/current/english/2017/2017_key_stage_2_English_grammar__punctuation_and_spelling_paper_2_spelling.txt"
+    }
+   ],
+   "gps_paper2_spelling_admin_script": [
+    {
+     "pdf": "current/english/2017/2017_key_stage_2_English_grammar__punctuation_and_spelling_paper_2_spelling_administration.pdf",
+     "text": "text/current/english/2017/2017_key_stage_2_English_grammar__punctuation_and_spelling_paper_2_spelling_administration.txt"
+    }
+   ],
+   "reading_answer_booklet": [
+    {
+     "pdf": "current/english/2017/2017_key_stage_2_English_reading_answer_booklet.pdf",
+     "text": "text/current/english/2017/2017_key_stage_2_English_reading_answer_booklet.txt"
+    }
+   ],
+   "reading_mark_scheme": [
+    {
+     "pdf": "current/english/2017/2017_key_stage_2_English_reading_mark_schemes.pdf",
+     "text": "text/current/english/2017/2017_key_stage_2_English_reading_mark_schemes.txt"
+    }
+   ],
+   "reading_booklet": [
+    {
+     "pdf": "current/english/2017/2017_key_stage_2_English_reading_prompt_booklet.pdf",
+     "text": "text/current/english/2017/2017_key_stage_2_English_reading_prompt_booklet.txt"
+    }
+   ],
+   "reading_admin": [
+    {
+     "pdf": "current/english/2017/2017_key_stage_2_English_reading_test_administration.pdf",
+     "text": "text/current/english/2017/2017_key_stage_2_English_reading_test_administration.txt"
+    }
+   ]
+  },
+  "2018": {
+   "scaled_scores": [
+    {
+     "pdf": "current/english/2018/2018_KS2_scaled_score_conversion_tables.pdf",
+     "text": "text/current/english/2018/2018_KS2_scaled_score_conversion_tables.txt"
+    }
+   ],
+   "copyright": [
+    {
+     "pdf": "current/english/2018/2018_copyright_ownership_-_key_stage_2_national_curriculum_tests.pdf",
+     "text": "text/current/english/2018/2018_copyright_ownership_-_key_stage_2_national_curriculum_tests.txt"
+    }
+   ],
+   "gps_paper1_admin": [
+    {
+     "pdf": "current/english/2018/2018_ks2_English_GPS_Administering_Paper1_questions.pdf",
+     "text": "text/current/english/2018/2018_ks2_English_GPS_Administering_Paper1_questions.txt"
+    }
+   ],
+   "gps_paper2_spelling_admin_script": [
+    {
+     "pdf": "current/english/2018/2018_ks2_English_GPS_Administering_Paper2_spelling.pdf",
+     "text": "text/current/english/2018/2018_ks2_English_GPS_Administering_Paper2_spelling.txt"
+    }
+   ],
+   "gps_mark_scheme": [
+    {
+     "pdf": "current/english/2018/2018_ks2_English_GPS_Mark_schemes.pdf",
+     "text": "text/current/english/2018/2018_ks2_English_GPS_Mark_schemes.txt"
+    }
+   ],
+   "gps_paper1_questions": [
+    {
+     "pdf": "current/english/2018/2018_ks2_English_GPS_Paper1_questions.pdf",
+     "text": "text/current/english/2018/2018_ks2_English_GPS_Paper1_questions.txt"
+    }
+   ],
+   "gps_paper2_spelling": [
+    {
+     "pdf": "current/english/2018/2018_ks2_English_GPS_Paper2_spelling.pdf",
+     "text": "text/current/english/2018/2018_ks2_English_GPS_Paper2_spelling.txt"
+    }
+   ],
+   "reading_admin": [
+    {
+     "pdf": "current/english/2018/2018_ks2_English_reading_Administering_the_reading_booklet_and_reading_answer_booklet.pdf",
+     "text": "text/current/english/2018/2018_ks2_English_reading_Administering_the_reading_booklet_and_reading_answer_booklet.txt"
+    }
+   ],
+   "reading_mark_scheme": [
+    {
+     "pdf": "current/english/2018/2018_ks2_English_reading_Mark_schemes.pdf",
+     "text": "text/current/english/2018/2018_ks2_English_reading_Mark_schemes.txt"
+    }
+   ],
+   "reading_answer_booklet": [
+    {
+     "pdf": "current/english/2018/2018_ks2_English_reading_Reading_answer_booklet.pdf",
+     "text": "text/current/english/2018/2018_ks2_English_reading_Reading_answer_booklet.txt"
+    }
+   ],
+   "reading_booklet": [
+    {
+     "pdf": "current/english/2018/2018_ks2_English_reading_Reading_booklet.pdf",
+     "text": "text/current/english/2018/2018_ks2_English_reading_Reading_booklet.txt"
+    }
+   ]
+  },
+  "2019": {
+   "gps_paper1_admin": [
+    {
+     "pdf": "current/english/2019/2018_ks2_English_GPS_Administering_Paper1_questions.pdf",
+     "text": "text/current/english/2019/2018_ks2_English_GPS_Administering_Paper1_questions.txt"
+    }
+   ],
+   "scaled_scores": [
+    {
+     "pdf": "current/english/2019/2019_English_Scaled_Scores.pdf",
+     "text": "text/current/english/2019/2019_English_Scaled_Scores.txt"
+    }
+   ],
+   "copyright": [
+    {
+     "pdf": "current/english/2019/2019_copyright_ownership_key_stage_2_national_curriculum_tests.pdf",
+     "text": "text/current/english/2019/2019_copyright_ownership_key_stage_2_national_curriculum_tests.txt"
+    }
+   ],
+   "gps_paper2_spelling_admin_script": [
+    {
+     "pdf": "current/english/2019/2019_ks2_English_GPS_Administering_Paper2_spelling.pdf",
+     "text": "text/current/english/2019/2019_ks2_English_GPS_Administering_Paper2_spelling.txt"
+    }
+   ],
+   "gps_mark_scheme": [
+    {
+     "pdf": "current/english/2019/2019_ks2_English_GPS_Mark_schemes.pdf",
+     "text": "text/current/english/2019/2019_ks2_English_GPS_Mark_schemes.txt"
+    }
+   ],
+   "gps_paper1_questions": [
+    {
+     "pdf": "current/english/2019/2019_ks2_English_GPS_Paper1_questions.pdf",
+     "text": "text/current/english/2019/2019_ks2_English_GPS_Paper1_questions.txt"
+    }
+   ],
+   "gps_paper2_spelling": [
+    {
+     "pdf": "current/english/2019/2019_ks2_English_GPS_Paper2_spelling.pdf",
+     "text": "text/current/english/2019/2019_ks2_English_GPS_Paper2_spelling.txt"
+    }
+   ],
+   "reading_admin": [
+    {
+     "pdf": "current/english/2019/2019_ks2_English_reading_Administering_the_reading_booklet_and_reading_answer_booklet.pdf",
+     "text": "text/current/english/2019/2019_ks2_English_reading_Administering_the_reading_booklet_and_reading_answer_booklet.txt"
+    }
+   ],
+   "reading_mark_scheme": [
+    {
+     "pdf": "current/english/2019/2019_ks2_English_reading_Mark_schemes.pdf",
+     "text": "text/current/english/2019/2019_ks2_English_reading_Mark_schemes.txt"
+    }
+   ],
+   "reading_answer_booklet": [
+    {
+     "pdf": "current/english/2019/2019_ks2_English_reading_Reading_answer_booklet.pdf",
+     "text": "text/current/english/2019/2019_ks2_English_reading_Reading_answer_booklet.txt"
+    }
+   ],
+   "reading_booklet": [
+    {
+     "pdf": "current/english/2019/2019_ks2_English_reading_Reading_booklet.pdf",
+     "text": "text/current/english/2019/2019_ks2_English_reading_Reading_booklet.txt"
+    }
+   ]
+  },
+  "2022": {
+   "copyright": [
+    {
+     "pdf": "current/english/2022/2022_copyright_ownership_-_key_stage_2_national_curriculum_tests.pdf",
+     "text": "text/current/english/2022/2022_copyright_ownership_-_key_stage_2_national_curriculum_tests.txt"
+    }
+   ],
+   "scaled_scores": [
+    {
+     "pdf": "current/english/2022/2022_key_stage_2_scaled_score_tables.pdf",
+     "text": "text/current/english/2022/2022_key_stage_2_scaled_score_tables.txt"
+    }
+   ],
+   "reading_answer_booklet": [
+    {
+     "pdf": "current/english/2022/STA228410e_2022_ks2_English_reading_Reading_answer_booklet.pdf",
+     "text": "text/current/english/2022/STA228410e_2022_ks2_English_reading_Reading_answer_booklet.txt"
+    }
+   ],
+   "reading_booklet": [
+    {
+     "pdf": "current/english/2022/STA228411e_2022_ks2_English_reading_Reading_booklet.pdf",
+     "text": "text/current/english/2022/STA228411e_2022_ks2_English_reading_Reading_booklet.txt"
+    }
+   ],
+   "reading_mark_scheme": [
+    {
+     "pdf": "current/english/2022/STA228412e_2022_ks2_English_reading_mark_schemes.pdf",
+     "text": "text/current/english/2022/STA228412e_2022_ks2_English_reading_mark_schemes.txt"
+    }
+   ],
+   "gps_paper1_questions": [
+    {
+     "pdf": "current/english/2022/STA228414e_2022_ks2_English_GPS_Paper1_questions.pdf",
+     "text": "text/current/english/2022/STA228414e_2022_ks2_English_GPS_Paper1_questions.txt"
+    }
+   ],
+   "gps_paper2_spelling": [
+    {
+     "pdf": "current/english/2022/STA228415e_2022_ks2_English_GPS_Paper2_spelling.pdf",
+     "text": "text/current/english/2022/STA228415e_2022_ks2_English_GPS_Paper2_spelling.txt"
+    }
+   ],
+   "gps_mark_scheme": [
+    {
+     "pdf": "current/english/2022/STA228416e_2022_ks2_English_GPS_Mark_schemes.pdf",
+     "text": "text/current/english/2022/STA228416e_2022_ks2_English_GPS_Mark_schemes.txt"
+    }
+   ],
+   "reading_admin": [
+    {
+     "pdf": "current/english/2022/STA228427e_2022_ks2_English_reading_Administering_the_reading_booklet_and_reading_answer_booklet.pdf",
+     "text": "text/current/english/2022/STA228427e_2022_ks2_English_reading_Administering_the_reading_booklet_and_reading_answer_booklet.txt"
+    }
+   ],
+   "gps_paper1_admin": [
+    {
+     "pdf": "current/english/2022/STA228428e_2022_ks2_English_GPS_Administering_Paper1_questions.pdf",
+     "text": "text/current/english/2022/STA228428e_2022_ks2_English_GPS_Administering_Paper1_questions.txt"
+    }
+   ],
+   "gps_paper2_spelling_admin_script": [
+    {
+     "pdf": "current/english/2022/STA228429e_2022_ks2_English_GPS_Administering_Paper2_spelling.pdf",
+     "text": "text/current/english/2022/STA228429e_2022_ks2_English_GPS_Administering_Paper2_spelling.txt"
+    }
+   ]
+  },
+  "2023": {
+   "copyright": [
+    {
+     "pdf": "current/english/2023/2023 English GPS Copyright ownership.pdf",
+     "text": "text/current/english/2023/2023 English GPS Copyright ownership.txt"
+    }
+   ],
+   "gps_mark_scheme": [
+    {
+     "pdf": "current/english/2023/2023 English GPS Marking Scheme.pdf",
+     "text": "text/current/english/2023/2023 English GPS Marking Scheme.txt"
+    }
+   ],
+   "gps_paper2_spelling_admin_script": [
+    {
+     "pdf": "current/english/2023/2023 English GPS Spelling Test paper 2 Administration.pdf",
+     "text": "text/current/english/2023/2023 English GPS Spelling Test paper 2 Administration.txt"
+    }
+   ],
+   "gps_paper2_spelling": [
+    {
+     "pdf": "current/english/2023/2023 English GPS Spelling Test paper 2.pdf",
+     "text": "text/current/english/2023/2023 English GPS Spelling Test paper 2.txt"
+    }
+   ],
+   "reading_booklet": [
+    {
+     "pdf": "current/english/2023/2023 English Reading Booklet.pdf",
+     "text": "text/current/english/2023/2023 English Reading Booklet.txt"
+    }
+   ],
+   "gps_paper1_admin": [
+    {
+     "pdf": "current/english/2023/2023_key_stage_2_English_grammar_punctuation_and_spelling_Administering_Paper_1_questions.pdf",
+     "text": "text/current/english/2023/2023_key_stage_2_English_grammar_punctuation_and_spelling_Administering_Paper_1_questions.txt"
+    }
+   ],
+   "gps_paper1_questions": [
+    {
+     "pdf": "current/english/2023/2023_key_stage_2_English_grammar_punctuation_and_spelling_paper_1_questions.pdf",
+     "text": "text/current/english/2023/2023_key_stage_2_English_grammar_punctuation_and_spelling_paper_1_questions.txt"
+    }
+   ],
+   "reading_admin": [
+    {
+     "pdf": "current/english/2023/2023_key_stage_2_English_reading_administering_the_reading_booklet_and_reading_answer_booklet.pdf",
+     "text": "text/current/english/2023/2023_key_stage_2_English_reading_administering_the_reading_booklet_and_reading_answer_booklet.txt"
+    }
+   ],
+   "reading_answer_booklet": [
+    {
+     "pdf": "current/english/2023/2023_key_stage_2_English_reading_answer_booklet.pdf",
+     "text": "text/current/english/2023/2023_key_stage_2_English_reading_answer_booklet.txt"
+    }
+   ],
+   "reading_mark_scheme": [
+    {
+     "pdf": "current/english/2023/2023_key_stage_2_English_reading_mark_schemes.pdf",
+     "text": "text/current/english/2023/2023_key_stage_2_English_reading_mark_schemes.txt"
+    }
+   ],
+   "scaled_scores": [
+    {
+     "pdf": "current/english/2023/2023_key_stage_2_scaled_score_tables.pdf",
+     "text": "text/current/english/2023/2023_key_stage_2_scaled_score_tables.txt"
+    }
+   ]
+  },
+  "2024": {
+   "scaled_scores": [
+    {
+     "pdf": "current/english/2024/2024 key stage 2 scaled score conversion tables - GOV.UK.pdf",
+     "text": "text/current/english/2024/2024 key stage 2 scaled score conversion tables - GOV.UK.txt"
+    }
+   ],
+   "copyright": [
+    {
+     "pdf": "current/english/2024/2024_Copyright_Year_6_SK2.pdf",
+     "text": "text/current/english/2024/2024_Copyright_Year_6_SK2.txt"
+    }
+   ],
+   "reading_answer_booklet": [
+    {
+     "pdf": "current/english/2024/STA248810e_2024_ks2_English_reading_Reading_answer_booklet.pdf",
+     "text": "text/current/english/2024/STA248810e_2024_ks2_English_reading_Reading_answer_booklet.txt"
+    }
+   ],
+   "reading_booklet": [
+    {
+     "pdf": "current/english/2024/STA248811e_2024_ks2_English_reading_Reading_booklet.pdf",
+     "text": "text/current/english/2024/STA248811e_2024_ks2_English_reading_Reading_booklet.txt"
+    }
+   ],
+   "reading_mark_scheme": [
+    {
+     "pdf": "current/english/2024/STA248812e_2024_ks2_English_reading_mark_schemes.pdf",
+     "text": "text/current/english/2024/STA248812e_2024_ks2_English_reading_mark_schemes.txt"
+    }
+   ],
+   "gps_paper1_questions": [
+    {
+     "pdf": "current/english/2024/STA248814e_2024_ks2_English_GPS_Paper1_questions.pdf",
+     "text": "text/current/english/2024/STA248814e_2024_ks2_English_GPS_Paper1_questions.txt"
+    }
+   ],
+   "gps_paper2_spelling": [
+    {
+     "pdf": "current/english/2024/STA248815e_2024_ks2_English_GPS_Paper2_spelling.pdf",
+     "text": "text/current/english/2024/STA248815e_2024_ks2_English_GPS_Paper2_spelling.txt"
+    }
+   ],
+   "gps_mark_scheme": [
+    {
+     "pdf": "current/english/2024/STA248816e_2024_ks2_English_GPS_Mark_schemes.pdf",
+     "text": "text/current/english/2024/STA248816e_2024_ks2_English_GPS_Mark_schemes.txt"
+    }
+   ],
+   "reading_admin": [
+    {
+     "pdf": "current/english/2024/STA248827e_2024_ks2_English_reading_Administering_the_reading_booklet_and_reading_answer_booklet.pdf",
+     "text": "text/current/english/2024/STA248827e_2024_ks2_English_reading_Administering_the_reading_booklet_and_reading_answer_booklet.txt"
+    }
+   ],
+   "gps_paper1_admin": [
+    {
+     "pdf": "current/english/2024/STA248828e_2024_ks2_English_GPS_Administering_Paper1_questions.pdf",
+     "text": "text/current/english/2024/STA248828e_2024_ks2_English_GPS_Administering_Paper1_questions.txt"
+    }
+   ],
+   "gps_paper2_spelling_admin_script": [
+    {
+     "pdf": "current/english/2024/STA248829e_2024_ks2_English_GPS_Administering_Paper2_spelling.pdf",
+     "text": "text/current/english/2024/STA248829e_2024_ks2_English_GPS_Administering_Paper2_spelling.txt"
+    }
+   ]
+  },
+  "2025": {
+   "gps_paper1_questions": [
+    {
+     "pdf": "current/english/2025/2025_KS2_English_GPS_Paper1_questions.pdf",
+     "text": "text/current/english/2025/2025_KS2_English_GPS_Paper1_questions.txt"
+    }
+   ],
+   "gps_paper2_spelling": [
+    {
+     "pdf": "current/english/2025/2025_KS2_English_GPS_Paper2_spelling.pdf",
+     "text": "text/current/english/2025/2025_KS2_English_GPS_Paper2_spelling.txt"
+    }
+   ],
+   "gps_paper1_admin": [
+    {
+     "pdf": "current/english/2025/2025_KS2_English_GPS_administering_Paper1_questions.pdf",
+     "text": "text/current/english/2025/2025_KS2_English_GPS_administering_Paper1_questions.txt"
+    }
+   ],
+   "gps_paper2_spelling_admin_script": [
+    {
+     "pdf": "current/english/2025/2025_KS2_English_GPS_administering_Paper2_spelling.pdf",
+     "text": "text/current/english/2025/2025_KS2_English_GPS_administering_Paper2_spelling.txt"
+    }
+   ],
+   "gps_mark_scheme": [
+    {
+     "pdf": "current/english/2025/2025_KS2_English_GPS_mark_schemes.pdf",
+     "text": "text/current/english/2025/2025_KS2_English_GPS_mark_schemes.txt"
+    }
+   ],
+   "reading_admin": [
+    {
+     "pdf": "current/english/2025/2025_KS2_English_reading_administering_the_reading_Paper.pdf",
+     "text": "text/current/english/2025/2025_KS2_English_reading_administering_the_reading_Paper.txt"
+    }
+   ],
+   "reading_answer_booklet": [
+    {
+     "pdf": "current/english/2025/2025_KS2_English_reading_answer_booklet.pdf",
+     "text": "text/current/english/2025/2025_KS2_English_reading_answer_booklet.txt"
+    }
+   ],
+   "reading_booklet": [
+    {
+     "pdf": "current/english/2025/2025_KS2_English_reading_booklet.pdf",
+     "text": "text/current/english/2025/2025_KS2_English_reading_booklet.txt"
+    }
+   ],
+   "reading_mark_scheme": [
+    {
+     "pdf": "current/english/2025/2025_KS2_English_reading_mark_schemes.pdf",
+     "text": "text/current/english/2025/2025_KS2_English_reading_mark_schemes.txt"
+    }
+   ],
+   "copyright": [
+    {
+     "pdf": "current/english/2025/2025_copyright_ownership_Key_Stage_2_national_curriculum_tests.pdf",
+     "text": "text/current/english/2025/2025_copyright_ownership_Key_Stage_2_national_curriculum_tests.txt"
+    }
+   ]
+  },
+  "2026": {
+   "gps_paper1_questions": [
+    {
+     "pdf": "current/english/2026/2026_KS2_English_GPS_Paper1_questions.pdf",
+     "text": "text/current/english/2026/2026_KS2_English_GPS_Paper1_questions.txt"
+    }
+   ],
+   "gps_paper2_spelling": [
+    {
+     "pdf": "current/english/2026/2026_KS2_English_GPS_Paper2_spelling.pdf",
+     "text": "text/current/english/2026/2026_KS2_English_GPS_Paper2_spelling.txt"
+    }
+   ],
+   "gps_paper1_admin": [
+    {
+     "pdf": "current/english/2026/2026_KS2_English_GPS_administering_Paper1_questions.pdf",
+     "text": "text/current/english/2026/2026_KS2_English_GPS_administering_Paper1_questions.txt"
+    }
+   ],
+   "gps_paper2_spelling_admin_script": [
+    {
+     "pdf": "current/english/2026/2026_KS2_English_GPS_administering_Paper2_spelling.pdf",
+     "text": "text/current/english/2026/2026_KS2_English_GPS_administering_Paper2_spelling.txt"
+    }
+   ],
+   "gps_mark_scheme": [
+    {
+     "pdf": "current/english/2026/2026_KS2_English_GPS_mark_schemes.pdf",
+     "text": "text/current/english/2026/2026_KS2_English_GPS_mark_schemes.txt"
+    }
+   ],
+   "reading_admin": [
+    {
+     "pdf": "current/english/2026/2026_KS2_English_reading_administering_the_reading_Paper.pdf",
+     "text": "text/current/english/2026/2026_KS2_English_reading_administering_the_reading_Paper.txt"
+    }
+   ],
+   "reading_answer_booklet": [
+    {
+     "pdf": "current/english/2026/2026_KS2_English_reading_answer_booklet.pdf",
+     "text": "text/current/english/2026/2026_KS2_English_reading_answer_booklet.txt"
+    }
+   ],
+   "reading_booklet": [
+    {
+     "pdf": "current/english/2026/2026_KS2_English_reading_booklet.pdf",
+     "text": "text/current/english/2026/2026_KS2_English_reading_booklet.txt"
+    }
+   ],
+   "reading_mark_scheme": [
+    {
+     "pdf": "current/english/2026/2026_KS2_English_reading_mark_schemes.pdf",
+     "text": "text/current/english/2026/2026_KS2_English_reading_mark_schemes.txt"
+    }
+   ],
+   "copyright": [
+    {
+     "pdf": "current/english/2026/2026_copyright_ownership_KS2_national_curriculum_tests.pdf",
+     "text": "text/current/english/2026/2026_copyright_ownership_KS2_national_curriculum_tests.txt"
+    }
+   ]
+  }
+ },
+ "maths": {
+  "2016": {
+   "framework": [
+    {
+     "pdf": "current/maths/2016/2016_KS2_Mathematics_framework_PDFA_V2.pdf",
+     "text": "text/current/maths/2016/2016_KS2_Mathematics_framework_PDFA_V2.txt"
+    }
+   ],
+   "copyright": [
+    {
+     "pdf": "current/maths/2016/2016_Key_stage_2_copyright_ownership_-_key_stage_2_national_curriculum_tests_-_pdfa.pdf",
+     "text": "text/current/maths/2016/2016_Key_stage_2_copyright_ownership_-_key_stage_2_national_curriculum_tests_-_pdfa.txt"
+    }
+   ],
+   "paper1_arithmetic_admin": [
+    {
+     "pdf": "current/maths/2016/2016_Key_stage_2_mathematics_test_Paper_1_admin_instructions_PDFA.pdf",
+     "text": "text/current/maths/2016/2016_Key_stage_2_mathematics_test_Paper_1_admin_instructions_PDFA.txt"
+    }
+   ],
+   "paper2_reasoning_admin": [
+    {
+     "pdf": "current/maths/2016/2016_Key_stage_2_mathematics_test_Paper_2_admin_instructions_PDFA.pdf",
+     "text": "text/current/maths/2016/2016_Key_stage_2_mathematics_test_Paper_2_admin_instructions_PDFA.txt"
+    }
+   ],
+   "paper3_reasoning_admin": [
+    {
+     "pdf": "current/maths/2016/2016_Key_stage_2_mathematics_test_Paper_3_admin_instructions_PDFA.pdf",
+     "text": "text/current/maths/2016/2016_Key_stage_2_mathematics_test_Paper_3_admin_instructions_PDFA.txt"
+    }
+   ],
+   "mark_scheme": [
+    {
+     "pdf": "current/maths/2016/2016_ks2_mathematics_markschemes_PDFA.pdf",
+     "text": "text/current/maths/2016/2016_ks2_mathematics_markschemes_PDFA.txt"
+    }
+   ],
+   "paper1_arithmetic": [
+    {
+     "pdf": "current/maths/2016/2016_ks2_mathematics_paper1_arithmetic_PDFA.pdf",
+     "text": "text/current/maths/2016/2016_ks2_mathematics_paper1_arithmetic_PDFA.txt"
+    }
+   ],
+   "paper2_reasoning": [
+    {
+     "pdf": "current/maths/2016/2016_ks2_mathematics_paper2_reasoning_PDFA.pdf",
+     "text": "text/current/maths/2016/2016_ks2_mathematics_paper2_reasoning_PDFA.txt"
+    }
+   ],
+   "paper3_reasoning": [
+    {
+     "pdf": "current/maths/2016/2016_ks2_mathematics_paper3_reasoning_PDFA.pdf",
+     "text": "text/current/maths/2016/2016_ks2_mathematics_paper3_reasoning_PDFA.txt"
+    }
+   ]
+  },
+  "2016-sample": {
+   "framework": [
+    {
+     "pdf": "current/maths/2016-sample/2016_KS2_Mathematics_framework_PDFA_V2.pdf",
+     "text": "text/current/maths/2016-sample/2016_KS2_Mathematics_framework_PDFA_V2.txt"
+    }
+   ],
+   "copyright": [
+    {
+     "pdf": "current/maths/2016-sample/2016_Key_stage_2_copyright_ownership_-_key_stage_2_national_curriculum_tests_-_pdfa.pdf",
+     "text": "text/current/maths/2016-sample/2016_Key_stage_2_copyright_ownership_-_key_stage_2_national_curriculum_tests_-_pdfa.txt"
+    }
+   ],
+   "mark_scheme": [
+    {
+     "pdf": "current/maths/2016-sample/2016_Sample_ks2_mathematics_markschemes.pdf",
+     "text": "text/current/maths/2016-sample/2016_Sample_ks2_mathematics_markschemes.txt"
+    }
+   ],
+   "paper1_arithmetic": [
+    {
+     "pdf": "current/maths/2016-sample/2016_Sample_ks2_mathematics_paper1_arithmetic.pdf",
+     "text": "text/current/maths/2016-sample/2016_Sample_ks2_mathematics_paper1_arithmetic.txt"
+    }
+   ],
+   "paper1_arithmetic_admin": [
+    {
+     "pdf": "current/maths/2016-sample/2016_Sample_ks2_mathematics_paper1_arithmetic_instructions.pdf",
+     "text": "text/current/maths/2016-sample/2016_Sample_ks2_mathematics_paper1_arithmetic_instructions.txt"
+    }
+   ],
+   "paper2_reasoning": [
+    {
+     "pdf": "current/maths/2016-sample/2016_Sample_ks2_mathematics_paper2_reasoning.pdf",
+     "text": "text/current/maths/2016-sample/2016_Sample_ks2_mathematics_paper2_reasoning.txt"
+    }
+   ],
+   "paper2_reasoning_admin": [
+    {
+     "pdf": "current/maths/2016-sample/2016_Sample_ks2_mathematics_paper2_reasoning_instructions.pdf",
+     "text": "text/current/maths/2016-sample/2016_Sample_ks2_mathematics_paper2_reasoning_instructions.txt"
+    }
+   ],
+   "paper3_reasoning": [
+    {
+     "pdf": "current/maths/2016-sample/2016_Sample_ks2_mathematics_paper3_reasoning.pdf",
+     "text": "text/current/maths/2016-sample/2016_Sample_ks2_mathematics_paper3_reasoning.txt"
+    }
+   ],
+   "paper3_reasoning_admin": [
+    {
+     "pdf": "current/maths/2016-sample/2016_Sample_ks2_mathematics_paper3_reasoning_instructions.pdf",
+     "text": "text/current/maths/2016-sample/2016_Sample_ks2_mathematics_paper3_reasoning_instructions.txt"
+    }
+   ]
+  },
+  "2017": {
+   "copyright": [
+    {
+     "pdf": "current/maths/2017/2017_copyright_ownership_-_key_stage_2_national_curriculum_tests.pdf",
+     "text": "text/current/maths/2017/2017_copyright_ownership_-_key_stage_2_national_curriculum_tests.txt"
+    }
+   ],
+   "mark_scheme": [
+    {
+     "pdf": "current/maths/2017/2017_key_stage_2_mathematics_mark_schemes.pdf",
+     "text": "text/current/maths/2017/2017_key_stage_2_mathematics_mark_schemes.txt"
+    }
+   ],
+   "paper1_arithmetic": [
+    {
+     "pdf": "current/maths/2017/2017_key_stage_2_mathematics_paper_1_arithmetic.pdf",
+     "text": "text/current/maths/2017/2017_key_stage_2_mathematics_paper_1_arithmetic.txt"
+    }
+   ],
+   "paper1_arithmetic_admin": [
+    {
+     "pdf": "current/maths/2017/2017_key_stage_2_mathematics_paper_1_arithmetic_administration.pdf",
+     "text": "text/current/maths/2017/2017_key_stage_2_mathematics_paper_1_arithmetic_administration.txt"
+    }
+   ],
+   "paper2_reasoning": [
+    {
+     "pdf": "current/maths/2017/2017_key_stage_2_mathematics_paper_2_reasoning.pdf",
+     "text": "text/current/maths/2017/2017_key_stage_2_mathematics_paper_2_reasoning.txt"
+    }
+   ],
+   "paper2_reasoning_admin": [
+    {
+     "pdf": "current/maths/2017/2017_key_stage_2_mathematics_paper_2_reasoning_administration.pdf",
+     "text": "text/current/maths/2017/2017_key_stage_2_mathematics_paper_2_reasoning_administration.txt"
+    }
+   ],
+   "paper3_reasoning": [
+    {
+     "pdf": "current/maths/2017/2017_key_stage_2_mathematics_paper_3_reasoning.pdf",
+     "text": "text/current/maths/2017/2017_key_stage_2_mathematics_paper_3_reasoning.txt"
+    }
+   ],
+   "paper3_reasoning_admin": [
+    {
+     "pdf": "current/maths/2017/2017_key_stage_2_mathematics_paper_3_reasoning_administration.pdf",
+     "text": "text/current/maths/2017/2017_key_stage_2_mathematics_paper_3_reasoning_administration.txt"
+    }
+   ]
+  },
+  "2018": {
+   "scaled_scores": [
+    {
+     "pdf": "current/maths/2018/2018_KS2_scaled_score_conversion_tables.pdf",
+     "text": "text/current/maths/2018/2018_KS2_scaled_score_conversion_tables.txt"
+    }
+   ],
+   "copyright": [
+    {
+     "pdf": "current/maths/2018/2018_copyright_ownership_-_key_stage_2_national_curriculum_tests.pdf",
+     "text": "text/current/maths/2018/2018_copyright_ownership_-_key_stage_2_national_curriculum_tests.txt"
+    }
+   ],
+   "paper1_arithmetic_admin": [
+    {
+     "pdf": "current/maths/2018/2018_ks2_mathematics_Administering_Paper1_Arithmetic.pdf",
+     "text": "text/current/maths/2018/2018_ks2_mathematics_Administering_Paper1_Arithmetic.txt"
+    }
+   ],
+   "paper2_reasoning_admin": [
+    {
+     "pdf": "current/maths/2018/2018_ks2_mathematics_Administering_Paper2_reasoning.pdf",
+     "text": "text/current/maths/2018/2018_ks2_mathematics_Administering_Paper2_reasoning.txt"
+    }
+   ],
+   "paper3_reasoning_admin": [
+    {
+     "pdf": "current/maths/2018/2018_ks2_mathematics_Administering_Paper3_reasoning.pdf",
+     "text": "text/current/maths/2018/2018_ks2_mathematics_Administering_Paper3_reasoning.txt"
+    }
+   ],
+   "mark_scheme": [
+    {
+     "pdf": "current/maths/2018/2018_ks2_mathematics_Mark_schemes.pdf",
+     "text": "text/current/maths/2018/2018_ks2_mathematics_Mark_schemes.txt"
+    }
+   ],
+   "paper1_arithmetic": [
+    {
+     "pdf": "current/maths/2018/2018_ks2_mathematics_Paper1_arithmetic.pdf",
+     "text": "text/current/maths/2018/2018_ks2_mathematics_Paper1_arithmetic.txt"
+    }
+   ],
+   "paper2_reasoning": [
+    {
+     "pdf": "current/maths/2018/2018_ks2_mathematics_Paper2_reasoning.pdf",
+     "text": "text/current/maths/2018/2018_ks2_mathematics_Paper2_reasoning.txt"
+    }
+   ],
+   "paper3_reasoning": [
+    {
+     "pdf": "current/maths/2018/2018_ks2_mathematics_Paper3_reasoning.pdf",
+     "text": "text/current/maths/2018/2018_ks2_mathematics_Paper3_reasoning.txt"
+    }
+   ]
+  },
+  "2019": {
+   "scaled_scores": [
+    {
+     "pdf": "current/maths/2019/2019_Maths_Scaled_Scores.pdf",
+     "text": "text/current/maths/2019/2019_Maths_Scaled_Scores.txt"
+    }
+   ],
+   "copyright": [
+    {
+     "pdf": "current/maths/2019/2019_copyright_ownership_key_stage_2_national_curriculum_tests.pdf",
+     "text": "text/current/maths/2019/2019_copyright_ownership_key_stage_2_national_curriculum_tests.txt"
+    }
+   ],
+   "paper1_arithmetic_admin": [
+    {
+     "pdf": "current/maths/2019/2019_ks2_mathematics_Administering_Paper1_Arithmetic.pdf",
+     "text": "text/current/maths/2019/2019_ks2_mathematics_Administering_Paper1_Arithmetic.txt"
+    }
+   ],
+   "paper2_reasoning_admin": [
+    {
+     "pdf": "current/maths/2019/2019_ks2_mathematics_Administering_Paper2_reasoning.pdf",
+     "text": "text/current/maths/2019/2019_ks2_mathematics_Administering_Paper2_reasoning.txt"
+    }
+   ],
+   "paper3_reasoning_admin": [
+    {
+     "pdf": "current/maths/2019/2019_ks2_mathematics_Administering_Paper3_reasoning.pdf",
+     "text": "text/current/maths/2019/2019_ks2_mathematics_Administering_Paper3_reasoning.txt"
+    }
+   ],
+   "mark_scheme": [
+    {
+     "pdf": "current/maths/2019/2019_ks2_mathematics_Mark_schemes.pdf",
+     "text": "text/current/maths/2019/2019_ks2_mathematics_Mark_schemes.txt"
+    }
+   ],
+   "paper1_arithmetic": [
+    {
+     "pdf": "current/maths/2019/2019_ks2_mathematics_Paper1_arithmetic.pdf",
+     "text": "text/current/maths/2019/2019_ks2_mathematics_Paper1_arithmetic.txt"
+    }
+   ],
+   "paper2_reasoning": [
+    {
+     "pdf": "current/maths/2019/2019_ks2_mathematics_Paper2_reasoning.pdf",
+     "text": "text/current/maths/2019/2019_ks2_mathematics_Paper2_reasoning.txt"
+    }
+   ],
+   "paper3_reasoning": [
+    {
+     "pdf": "current/maths/2019/2019_ks2_mathematics_Paper3_reasoning.pdf",
+     "text": "text/current/maths/2019/2019_ks2_mathematics_Paper3_reasoning.txt"
+    }
+   ]
+  },
+  "2022": {
+   "copyright": [
+    {
+     "pdf": "current/maths/2022/2022_copyright_ownership_-_key_stage_2_national_curriculum_tests.pdf",
+     "text": "text/current/maths/2022/2022_copyright_ownership_-_key_stage_2_national_curriculum_tests.txt"
+    }
+   ],
+   "scaled_scores": [
+    {
+     "pdf": "current/maths/2022/2022_key_stage_2_scaled_score_tables.pdf",
+     "text": "text/current/maths/2022/2022_key_stage_2_scaled_score_tables.txt"
+    }
+   ],
+   "paper1_arithmetic": [
+    {
+     "pdf": "current/maths/2022/STA228417e_2022_ks2_mathematics_Paper1_arithmetic.pdf",
+     "text": "text/current/maths/2022/STA228417e_2022_ks2_mathematics_Paper1_arithmetic.txt"
+    }
+   ],
+   "paper2_reasoning": [
+    {
+     "pdf": "current/maths/2022/STA228418e_2022_ks2_mathematics_Paper2_reasoning.pdf",
+     "text": "text/current/maths/2022/STA228418e_2022_ks2_mathematics_Paper2_reasoning.txt"
+    }
+   ],
+   "paper3_reasoning": [
+    {
+     "pdf": "current/maths/2022/STA228419e_2022_ks2_mathematics_Paper3_reasoning.pdf",
+     "text": "text/current/maths/2022/STA228419e_2022_ks2_mathematics_Paper3_reasoning.txt"
+    }
+   ],
+   "mark_scheme": [
+    {
+     "pdf": "current/maths/2022/STA228420e_2022_ks2_mathematics_Mark_schemes.pdf",
+     "text": "text/current/maths/2022/STA228420e_2022_ks2_mathematics_Mark_schemes.txt"
+    }
+   ],
+   "paper1_arithmetic_admin": [
+    {
+     "pdf": "current/maths/2022/STA228430e_2022_ks2_mathematics_Administering_Paper1_arithmetic.pdf",
+     "text": "text/current/maths/2022/STA228430e_2022_ks2_mathematics_Administering_Paper1_arithmetic.txt"
+    }
+   ],
+   "paper2_reasoning_admin": [
+    {
+     "pdf": "current/maths/2022/STA228431e_2022_ks2_mathematics_Administering_Paper2_reasoning.pdf",
+     "text": "text/current/maths/2022/STA228431e_2022_ks2_mathematics_Administering_Paper2_reasoning.txt"
+    }
+   ],
+   "paper3_reasoning_admin": [
+    {
+     "pdf": "current/maths/2022/STA228432e_2022_ks2_mathematics_Administering_Paper3_reasoning.pdf",
+     "text": "text/current/maths/2022/STA228432e_2022_ks2_mathematics_Administering_Paper3_reasoning.txt"
+    }
+   ]
+  },
+  "2023": {
+   "copyright": [
+    {
+     "pdf": "current/maths/2023/2023_copyright_ownership_key_stage_2_national_curriculum_tests.pdf",
+     "text": "text/current/maths/2023/2023_copyright_ownership_key_stage_2_national_curriculum_tests.txt"
+    }
+   ],
+   "paper1_arithmetic_admin": [
+    {
+     "pdf": "current/maths/2023/2023_key_stage_2_mathematics_Administering_Paper_1_arithmetic__10_pack_.pdf",
+     "text": "text/current/maths/2023/2023_key_stage_2_mathematics_Administering_Paper_1_arithmetic__10_pack_.txt"
+    }
+   ],
+   "paper2_reasoning_admin": [
+    {
+     "pdf": "current/maths/2023/2023_key_stage_2_mathematics_Administering_Paper_2_reasoning__10_pack_.pdf",
+     "text": "text/current/maths/2023/2023_key_stage_2_mathematics_Administering_Paper_2_reasoning__10_pack_.txt"
+    }
+   ],
+   "paper3_reasoning_admin": [
+    {
+     "pdf": "current/maths/2023/2023_key_stage_2_mathematics_Administering_Paper_3_reasoning__10_pack_.pdf",
+     "text": "text/current/maths/2023/2023_key_stage_2_mathematics_Administering_Paper_3_reasoning__10_pack_.txt"
+    }
+   ],
+   "paper1_arithmetic": [
+    {
+     "pdf": "current/maths/2023/2023_key_stage_2_mathematics_Paper_1_arithmetic.pdf",
+     "text": "text/current/maths/2023/2023_key_stage_2_mathematics_Paper_1_arithmetic.txt"
+    }
+   ],
+   "paper2_reasoning": [
+    {
+     "pdf": "current/maths/2023/2023_key_stage_2_mathematics_Paper_2_reasoning.pdf",
+     "text": "text/current/maths/2023/2023_key_stage_2_mathematics_Paper_2_reasoning.txt"
+    }
+   ],
+   "paper3_reasoning": [
+    {
+     "pdf": "current/maths/2023/2023_key_stage_2_mathematics_Paper_3_reasoning.pdf",
+     "text": "text/current/maths/2023/2023_key_stage_2_mathematics_Paper_3_reasoning.txt"
+    }
+   ],
+   "mark_scheme": [
+    {
+     "pdf": "current/maths/2023/2023_key_stage_2_mathematics_mark_schemes.pdf",
+     "text": "text/current/maths/2023/2023_key_stage_2_mathematics_mark_schemes.txt"
+    }
+   ],
+   "scaled_scores": [
+    {
+     "pdf": "current/maths/2023/2023_key_stage_2_scaled_score_tables.pdf",
+     "text": "text/current/maths/2023/2023_key_stage_2_scaled_score_tables.txt"
+    }
+   ]
+  },
+  "2024": {
+   "scaled_scores": [
+    {
+     "pdf": "current/maths/2024/2024 key stage 2 scaled score conversion tables - GOV.UK.pdf",
+     "text": "text/current/maths/2024/2024 key stage 2 scaled score conversion tables - GOV.UK.txt"
+    }
+   ],
+   "copyright": [
+    {
+     "pdf": "current/maths/2024/2024_Copyright_Year_6_SK2.pdf",
+     "text": "text/current/maths/2024/2024_Copyright_Year_6_SK2.txt"
+    }
+   ],
+   "paper1_arithmetic": [
+    {
+     "pdf": "current/maths/2024/STA248817e_2024_ks2_mathematics_Paper1_arithmetic.pdf",
+     "text": "text/current/maths/2024/STA248817e_2024_ks2_mathematics_Paper1_arithmetic.txt"
+    }
+   ],
+   "paper2_reasoning": [
+    {
+     "pdf": "current/maths/2024/STA248818e_2024_ks2_mathematics_Paper2_reasoning.pdf",
+     "text": "text/current/maths/2024/STA248818e_2024_ks2_mathematics_Paper2_reasoning.txt"
+    }
+   ],
+   "paper3_reasoning": [
+    {
+     "pdf": "current/maths/2024/STA248819e_2024_ks2_mathematics_Paper3_reasoning.pdf",
+     "text": "text/current/maths/2024/STA248819e_2024_ks2_mathematics_Paper3_reasoning.txt"
+    }
+   ],
+   "mark_scheme": [
+    {
+     "pdf": "current/maths/2024/STA248820e_2024_ks2_mathematics_Mark_schemes.pdf",
+     "text": "text/current/maths/2024/STA248820e_2024_ks2_mathematics_Mark_schemes.txt"
+    }
+   ],
+   "paper1_arithmetic_admin": [
+    {
+     "pdf": "current/maths/2024/STA248830e_2024_ks2_mathematics_Administering_Paper1_arithmetic.pdf",
+     "text": "text/current/maths/2024/STA248830e_2024_ks2_mathematics_Administering_Paper1_arithmetic.txt"
+    }
+   ],
+   "paper2_reasoning_admin": [
+    {
+     "pdf": "current/maths/2024/STA248831e_2024_ks2_mathematics_Administering_Paper2_reasoning.pdf",
+     "text": "text/current/maths/2024/STA248831e_2024_ks2_mathematics_Administering_Paper2_reasoning.txt"
+    }
+   ],
+   "paper3_reasoning_admin": [
+    {
+     "pdf": "current/maths/2024/STA248832e_2024_ks2_mathematics_Administering_Paper3_reasoning.pdf",
+     "text": "text/current/maths/2024/STA248832e_2024_ks2_mathematics_Administering_Paper3_reasoning.txt"
+    }
+   ]
+  },
+  "2025": {
+   "paper1_arithmetic": [
+    {
+     "pdf": "current/maths/2025/2025_KS2_mathematics_Paper1_arithmetic.pdf",
+     "text": "text/current/maths/2025/2025_KS2_mathematics_Paper1_arithmetic.txt"
+    }
+   ],
+   "paper2_reasoning": [
+    {
+     "pdf": "current/maths/2025/2025_KS2_mathematics_Paper2_reasoning.pdf",
+     "text": "text/current/maths/2025/2025_KS2_mathematics_Paper2_reasoning.txt"
+    }
+   ],
+   "paper3_reasoning": [
+    {
+     "pdf": "current/maths/2025/2025_KS2_mathematics_Paper3_reasoning.pdf",
+     "text": "text/current/maths/2025/2025_KS2_mathematics_Paper3_reasoning.txt"
+    }
+   ],
+   "paper1_arithmetic_admin": [
+    {
+     "pdf": "current/maths/2025/2025_KS2_mathematics_administering_Paper1_arithmetic.pdf",
+     "text": "text/current/maths/2025/2025_KS2_mathematics_administering_Paper1_arithmetic.txt"
+    }
+   ],
+   "paper2_reasoning_admin": [
+    {
+     "pdf": "current/maths/2025/2025_KS2_mathematics_administering_Paper2_reasoning.pdf",
+     "text": "text/current/maths/2025/2025_KS2_mathematics_administering_Paper2_reasoning.txt"
+    }
+   ],
+   "paper3_reasoning_admin": [
+    {
+     "pdf": "current/maths/2025/2025_KS2_mathematics_administering_Paper3_reasoning.pdf",
+     "text": "text/current/maths/2025/2025_KS2_mathematics_administering_Paper3_reasoning.txt"
+    }
+   ],
+   "mark_scheme": [
+    {
+     "pdf": "current/maths/2025/2025_KS2_mathematics_mark_schemes.pdf",
+     "text": "text/current/maths/2025/2025_KS2_mathematics_mark_schemes.txt"
+    }
+   ],
+   "copyright": [
+    {
+     "pdf": "current/maths/2025/2025_copyright_ownership_KS2_national_curriculum_tests.pdf",
+     "text": "text/current/maths/2025/2025_copyright_ownership_KS2_national_curriculum_tests.txt"
+    }
+   ]
+  },
+  "2026": {
+   "paper1_arithmetic": [
+    {
+     "pdf": "current/maths/2026/2026_KS2_mathematics_Paper1_arithmetic.pdf",
+     "text": "text/current/maths/2026/2026_KS2_mathematics_Paper1_arithmetic.txt"
+    }
+   ],
+   "paper2_reasoning": [
+    {
+     "pdf": "current/maths/2026/2026_KS2_mathematics_Paper2_reasoning.pdf",
+     "text": "text/current/maths/2026/2026_KS2_mathematics_Paper2_reasoning.txt"
+    }
+   ],
+   "paper3_reasoning": [
+    {
+     "pdf": "current/maths/2026/2026_KS2_mathematics_Paper3_reasoning.pdf",
+     "text": "text/current/maths/2026/2026_KS2_mathematics_Paper3_reasoning.txt"
+    }
+   ],
+   "paper1_arithmetic_admin": [
+    {
+     "pdf": "current/maths/2026/2026_KS2_mathematics_administering_Paper1_arithmetic.pdf",
+     "text": "text/current/maths/2026/2026_KS2_mathematics_administering_Paper1_arithmetic.txt"
+    }
+   ],
+   "paper2_reasoning_admin": [
+    {
+     "pdf": "current/maths/2026/2026_KS2_mathematics_administering_Paper2_reasoning.pdf",
+     "text": "text/current/maths/2026/2026_KS2_mathematics_administering_Paper2_reasoning.txt"
+    }
+   ],
+   "paper3_reasoning_admin": [
+    {
+     "pdf": "current/maths/2026/2026_KS2_mathematics_administering_Paper3_reasoning.pdf",
+     "text": "text/current/maths/2026/2026_KS2_mathematics_administering_Paper3_reasoning.txt"
+    }
+   ],
+   "mark_scheme": [
+    {
+     "pdf": "current/maths/2026/2026_KS2_mathematics_mark_schemes.pdf",
+     "text": "text/current/maths/2026/2026_KS2_mathematics_mark_schemes.txt"
+    }
+   ],
+   "copyright": [
+    {
+     "pdf": "current/maths/2026/2026_copyright_ownership_KS2_national_curriculum_tests.pdf",
+     "text": "text/current/maths/2026/2026_copyright_ownership_KS2_national_curriculum_tests.txt"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,1742 @@
+
+===== PAGE 1 =====
+2012_L6_LIVE_MathsMarkScheme_paper1+2.indd   1                                                                                                                                                                                                26/01/2012   10:41:09
+===== PAGE 2 =====
+2012_L6_LIVE_MathsMarkScheme_paper1+2.indd   2                                                                                                                                                                                                26/01/2012   10:41:09
+===== PAGE 3 =====
+                                                Marking the Level 6
+                                                mathematics tests
+
+
+
+                                                The Standards and Testing Agency (STA) is responsible for the development and
+                                                delivery of statutory tests and assessments in 2012. The STA is an executive agency of
+                                                the Department for Education (DfE). The test papers will be marked by external markers
+                                                employed by the external marking agency under contract to the STA.
+
+                                                This booklet contains the mark schemes for the level 6 mathematics Paper 1 and
+                                                Paper 2. Level threshold table will be available at www.education.gov.uk/ks2 from
+                                                10 July 2012.
+
+                                                General guidance
+
+
+                                                The structure of the mark schemes
+
+                                                The marking information for each question is set out in the form of tables, which start on
+                                                page 10 of this booklet.
+
+                                                The ‘Question’ column on the left-hand side of each table provides a quick reference to
+                                                the question number and the question part.
+
+                                                The ‘Mark’ column indicates the total number of marks available for each question
+                                                part. On some occasions the symbol                 may be shown in the ‘Mark’ column. The ‘U’
+                                                indicates that there is a Using and applying mathematics element in the question. The
+                                                number, 1, shows the number of marks attributed to using and applying mathematics in
+                                                this question.
+
+                                                The ‘Requirement’ column may include two types of information:
+
+                                                 	a statement of the requirements for the award of each mark, with an indication of
+                                                    whether credit can be given for correct working
+
+                                                    examples of some different types of correct response.
+
+                                                The ‘Additional guidance’ column indicates alternative acceptable responses, and
+                                                provides details of specific types of response which are unacceptable. Other guidance,
+                                                such as the range of acceptable answers, is provided as necessary.
+
+                                                Applying the mark schemes
+
+                                                In order to ensure consistency of marking, the most frequent procedural queries are
+                                                listed on pages 4 and 5 along with the action the marker will take. This is followed by
+                                                further guidance on pages 6 and 7 relating to the marking of questions that involve
+                                                money, time and other measures. Specific guidance on marking responses involving
+                                                coordinates, probability and algebra is given on pages 8 and 9. Unless otherwise
+                                                specified in the mark scheme, markers will apply the following guidelines in all cases.
+
+
+
+
+
+                                                                                                                                                                    3
+
+
+
+
+
+
+2012_L6_LIVE_MathsMarkScheme_paper1+2.indd   3                                                                                                                26/01/2012   10:41:09
+===== PAGE 4 =====
+        What if…                                  Marking procedure
+
+       The pupil’s response is                    Markers will award the mark unless the mark scheme states otherwise.
+       numerically equivalent to the
+       answer in the mark scheme.
+
+
+
+        The pupil’s response does                 Markers will use their judgement in deciding whether the response corresponds with the
+        not match closely any of the              statement of the requirements given in the ‘Requirement’ column. Reference will also be
+        examples given.                           made to the additional guidance and, if there is still uncertainty, markers will contact the
+                                                  supervising marker.
+
+
+        The pupil has responded                   Calculations, formulae and written responses do not have to be set out in any particular format.
+        in a non-standard way.                    Pupils may provide evidence in any form as long as its meaning can be understood. Diagrams,
+                                                  symbols or words are acceptable for explanations or for indicating a response. Any correct
+                                                  method of setting out working, however idiosyncratic, will be accepted.
+
+
+        There appears to be a                     This is when the pupil misreads the information given in the question and uses different
+        misreading affecting                      information without altering the original intention or difficulty level of the question. For each
+        the working.                              misread that occurs, one mark only will be deducted.
+
+
+
+        No answer is given in                     Where a pupil has shown understanding of the question, the mark(s) will be given. In particular,
+        the expected place, but                   where a word or number response is expected, a pupil may meet the requirement by annotating
+        the correct answer is                     a graph or labelling a diagram elsewhere in the question.
+        given elsewhere.
+
+
+        The pupil’s answer is correct             A correct response will always be marked as correct.
+        but the wrong working is
+        shown.
+
+
+        The response in the answer                Where appropriate, detailed guidance will be
+        box is wrong, but the                     given in the mark scheme, which markers will
+        correct answer is shown                   follow. If no guidance is given, markers will
+        in the working.                           examine each case to decide whether:
+
+                                                     the incorrect answer is due to a                            If so, the mark will be awarded.
+                                                      transcription error
+                                                     the pupil has continued to give redundant                   If so, the mark will be awarded.
+                                                      extra working which does not contradict
+                                                      work already done
+                                                     the pupil has continued to give redundant                   If so, the mark will not be awarded.
+                                                      extra working which does contradict work
+                                                      already done.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        4
+
+
+
+
+
+
+2012_L6_LIVE_MathsMarkScheme_paper1+2.indd   4                                                                                                                      26/01/2012   10:41:09
+===== PAGE 5 =====
+        What if…                                   Marking procedure
+
+        The correct response has                   Any legible crossed-out work that has not been replaced will be marked according to the mark
+        been crossed out and                       scheme. If the work is replaced, then crossed-out work will not be considered.
+        not replaced.
+
+
+        More than one answer                       If all answers are correct (or a range of answers is given, all of which are correct), the mark will be
+        is given.                                  awarded unless prohibited by the mark scheme. If both correct and incorrect responses are given,
+                                                   no mark will be awarded.
+
+
+        The answer is correct                      A mark given for one part will not be disallowed for working or answers given in a different part,
+        but, in a later part of the                unless the mark scheme specifically states otherwise.
+        question, the pupil has
+        contradicted this response.
+
+
+        The pupil has drawn lines                  Markers will interpret the phrase ‘slight inaccuracies in drawing’ to mean ‘within or on a circle of
+        which do not meet at the                   radius 2mm with centre at the correct point’.
+        correct point.
+
+
+
+
+
+
+
+
+                                                      within the circle                on the circle              outside the circle
+                                                          accepted                      accepted                    not accepted
+
+
+
+
+
+                                                   Recording marks awarded
+
+                                                   Marking will take place on-screen with markers viewing scanned images of pupil scripts. Marks
+                                                   should be input on screen in accordance with the guidance given on the use of the on-screen
+                                                   marking software.
+
+                                                   For multiple marked questions markers will record the award of 3, 2, 1 or 0 as appropriate according
+                                                   to the mark scheme criteria. There will be provision in the software to record questions not
+                                                   attempted (NR: no response). The software will aggregate mark totals automatically.
+
+                                                   Further details on recording of marks and the use of the online system will be given at
+                                                   marker training.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                                             5
+
+
+
+
+
+
+2012_L6_LIVE_MathsMarkScheme_paper1+2.indd   5                                                                                                                         26/01/2012   10:41:10
+===== PAGE 6 =====
+      Marking specific types of question – summary of additional guidance
+
+
+
+
+      Responses involving money
+
+                             Accept                                                         Do not accept
+
+
+      Where the £           £3.20 £7
+      sign is given          £7.00
+
+      for example:          Any unambiguous indication of the correct amount, eg            Incorrect placement of pounds or pence, eg
+      £3.20, £7             £3.20p                                                          £320
+                            £3 20 pence                                                     £320p
+       £                    £3 20                                                           Incorrect placement of decimal point, or incorrect use
+
+                            £3,20                                                           or omission of 0, eg
+                            £3-20                                                           £3.2
+                            £3:20                                                           £3 200
+
+                                                                                            £32 0
+                                                                                            £3-2-0
+
+      Where the p           40p
+      sign is given         Any unambiguous indication of the correct amount, eg            Incorrect or ambiguous use of pounds or pence, eg
+
+      for example:          £0.40p                                                          0.40p
+      40p                                                                                   £40p
+
+                  p
+
+
+      Where no              £3.20                    40p
+      sign is given         320p                  £0.40
+
+      for example:          Any unambiguous indication of the correct amount, eg            Incorrect or ambiguous use of pounds or pence, eg
+      £3.20, 40p            £3.20p £0.40p                                                   £320                      £40
+
+                            £3 20 pence            £.40p                                    £320p £40p
+                            £3 20                   £.40                                    £3.2                      0.4
+                            £3,20                     40                                    3.20p                    0.40p
+                            £3-20                   0.40
+                            £3:20
+                            3.20
+                            320
+                            3 pounds 20
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+       6
+
+
+
+
+
+
+2012_L6_LIVE_MathsMarkScheme_paper1+2.indd   6                                                                                                   26/01/2012   10:41:10
+===== PAGE 7 =====
+       Responses involving time
+
+                                Accept                                                                Do not accept
+
+
+       A time                  2 hours 30 minutes
+       interval                Any unambiguous, correct indication, eg                                Incorrect or ambiguous time interval, eg
+       for example:            21 hours                                                               2.30
+       2 hours 30                2
+                               2.5 hours                                                              2-30
+       minutes                                                                                        2,30
+                               2h 30
+                               2h 30 min                                                              230
+                               2 30                                                                   2.3
+                               150 minutes                                                            2.3 hours
+                               150                                                                    2.3h
+                               Digital electronic time, ie                                            2h 3
+                               2:30                                                                   2.30 min
+
+
+       A specific              8:40am
+       time                    8:40
+
+       for example:            twenty to nine
+       8:40am, 17:20           Any unambiguous, correct indication, eg                                Incorrect time, eg
+                               08.40                                                                  8.4am
+                               8.40                                                                   8.40pm
+                               0840                                                                   Incorrect placement of separators, spaces, etc or
+                               8 40                                                                   incorrect use or omission of 0, eg
+                               8-40                                                                   840
+                               8,40                                                                   8:4:0
+                               Unambiguous change to 12 or 24 hour clock, eg                          8.4
+                               17:20 as 5:20pm or 17:20pm                                             084
+
+
+
+       Responses involving measures
+
+                                Accept                                                                Do not accept
+
+
+       Where units             8.6kg
+       are given               Any unambiguous indication of the correct                              Incorrect or ambiguous use of units, eg
+       (eg kg, m, l)           measurement, eg                                                        8600kg
+       for example:            8.60kg
+       8.6kg                   8.6000kg
+
+                               8kg 600g
+                  kg
+
+
+
+
+         Note
+
+         If a pupil leaves the answer box empty but writes the answer elsewhere on the page, then that answer must be consistent with the
+         units given in the answer box and the conditions listed above.
+
+         If a pupil changes the unit given in the answer box, then their answer must be equivalent to the correct answer using the unit they
+         have chosen, unless otherwise indicated in the mark scheme.
+
+                                                                                                                                                                      7
+
+
+
+
+
+
+2012_L6_LIVE_MathsMarkScheme_paper1+2.indd   7                                                                                                                  26/01/2012   10:41:11
+===== PAGE 8 =====
+       Responses involving coordinates
+
+
+                                 Accept                                                                  Do not accept
+
+
+       For example:             Unconventional notation, eg                                              Incorrect or ambiguous notation, eg
+       (5, 7)                   (05, 07)                                                                 (7, 5)
+
+                                (five, seven)                                                             y  x
+                                  x  y                                                                   (7, 5)
+
+                                 (5, 7)                                                                  (5x, 7y)
+                                (x = 5, y = 7)                                                           (5x, 7y)
+
+                                                                                                         (x – 5, y – 7)
+
+
+
+
+
+
+     Responses involving probability
+
+
+                                 Accept                                                                  Condone!          Do not accept 
+
+
+       A numerical              Equivalent decimals, fractions and percentages,                          The first four categories of error below should be
+       probability              eg                                                                       ignored if accompanied by an acceptable response,
+       should be                0.700                                                                    but should not be accepted on their own.
+       expressed as                                                                                      However, to avoid penalising the first three types of
+       a decimal,                70                                                                      error below more than once within each question,
+       fraction or              100                                                                      do not award the mark for the first occurrence of
+       percentage only.          35                                                                      each type of error unaccompanied by an acceptable
+       For example:              50                                                                      response. Where a question part carries more than one
+                7               70.0%                                                                    mark, only the final mark should be withheld.
+       0.7     10   70%
+
+
+                                A probability correctly expressed in one acceptable                      !   A probability that is incorrectly expressed,
+                                form, which is then incorrectly converted but is still less                  eg
+                                than 1 and greater than 0, eg                                                7 in 10
+                                                                                                             7 over 10
+                                 70      18                                                                  7 out of 10
+                                100 = 25                                                                     7 from 10
+
+                                                                                                         !   A fraction with other than integers in the numerator
+                                                                                                             and/or denominator.
+
+                                                                                                            A probability expressed as a percentage without a
+                                                                                                             percentage sign.
+
+                                                                                                            A probability expressed as a ratio, eg
+                                                                                                             7:10, 7:3, 7 to 10
+
+                                                                                                            A probability greater than 1
+                                                                                                             or less than 0
+
+
+
+
+
+
+
+
+
+
+        8
+
+
+
+
+
+
+2012_L6_LIVE_MathsMarkScheme_paper1+2.indd   8                                                                                                                       26/01/2012   10:41:11
+===== PAGE 9 =====
+     Responses involving algebra
+
+                                Accept                                                                   Condone!          Do not accept 
+
+
+       For example:             Unambiguous use of a different case or variable, eg                      !  Unconventional notation, eg:
+       2 + n                    N used for n                                                                n × 2   or  2 × n, or n2
+       n + 2                    x used for n
+       2n                                                                                                 or n + n      for 2n
+
+        n                                                                                                   n × n for n2
+        2                                                                                                                 n       1
+                                                                                                            n ÷ 2   for   2   or  2 n
+       n2
+                                                                                                            2 + 1n for 2 + n
+
+                                                                                                            2 + 0n for 2
+
+                                                                                                         Within a question that demands simplification, do
+                                                                                                         not accept as part of a final answer involving algebra.
+                                                                                                         Accept within a method when awarding partial credit,
+                                                                                                         or within an explanation or general working.
+
+                                                                                                           Embedded values given when solving equations, eg
+
+                                                                                                            in solving 3x + 2 = 32,
+                                                                                                            3 × 10 + 2 = 32      for  x = 10
+
+                                                                                                         To avoid penalising the two types of error below more
+                                                                                                         than once within each question, do not award the
+                                                                                                         mark for the first occurrence of each type within each
+                                                                                                         question. Where a question carries more than one
+                                                                                                         mark, only the final mark should be withheld.
+
+                                Words used to precede or follow equations or                             !  Words or units used within equations or
+                                expressions, eg                                                             expressions, eg
+
+                                t = n + 2 tiles or tiles = t = n + 2                                        n tiles + 2
+
+                                for t = n + 2                                                               n cm + 2
+
+                                                                                                         Do not accept on their own. Ignore if accompanying an
+                                                                                                         acceptable response.
+
+                                Unambiguous letters used to indicate expressions, eg                       Ambiguous letters used to indicate expressions, eg
+
+                                t = n + 2   for  n + 2                                                      n = n + 2    for  n + 2
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                                           9
+
+
+
+
+
+
+2012_L6_LIVE_MathsMarkScheme_paper1+2.indd   9                                                                                                                       26/01/2012   10:41:11
+===== PAGE 10 =====
+      Paper 1 - Calculator not allowed
+
+         Question         Requirement                                                               Mark         Additional guidance
+
+              1
+                             –1             4              9             14             19                   1m
+
+
+              2             Fulfills all four of the conditions:                                     2m               		Do not allow, for 2m or 1m, anything
+                          •	  No 1s                                                                                     other than eight numbers given, eg
+                          •	  Four 2s                                                                                   one section left blank
+                          •	  More 3s than 4s
+                          •	  The same number of 4s and 5s
+
+                          eg:
+
+                          •	  2 2 2 2 3 3 4 5
+
+                                         2
+                                 5              2
+
+                              4                    2
+
+                                 3              2
+                                         3
+
+
+
+                          OR
+
+                          •	  2 2 2 2 3 3 3 3
+
+                          OR
+
+                          •	  2 2 2 2 3 7 8 9
+
+                          OR
+
+                          •	  2 2 2 2 3 3 3 9
+
+                                                                                                      or
+
+                          Gives a combination of numbers that fulfils three                          1m
+                          of the four conditions above
+
+              3             25 %                                                                                   1m   		Equivalent fractions or decimals
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        10
+
+
+
+
+
+
+2012_L6_LIVE_MathsMarkScheme_paper1+2.indd   10                                                                                                                            26/01/2012   10:41:13
+===== PAGE 11 =====
+          Question          Requirement                                                               Mark         Additional guidance
+
+               4             5 cm                                                                                 2m
+
+
+                                                                                                          U1
+
+
+                                                                                                           or
+
+                           Answer of 2.5                                                                  1m
+
+                           OR
+
+                           Shows understanding of a correct method even if
+                           there are computational errors, eg
+
+                           •	  90 ÷ 3 = 36 (error)
+                               12 ÷ 2 = 6
+                               36 ÷ 6 = 6
+
+               5             Gives a correct explanation with a number x such                             1m             	✓	 Minimally acceptable explanation, eg:
+                           that 50 ≤ x < 55, or -5 < x < 5, as an example, eg:
+                                                                                                          U1                  •	  51 rounds to 50 and 100
+                           •	  53 to the nearest hundred is 100, and to the                                                   •	  54        50 and 54           100
+                               nearest ten is 50 and 2 × 50 = 100                                                             •	  50 rounds to 100
+                           •	  If it’s 50 or more but less than 55 it will round to                                           •	  0 rounds to 0
+                               100 (nearest hundred) and 50 (nearest ten) and
+                               100 is double 50                                                                             		Incomplete or incorrect explanation, eg:
+                           •	  0 is 0 to the nearest 100 and 0 to the nearest 10
+                               and twice 0 is 0                                                                               •	  They used 51
+                                                                                                                              •	  50 x 2 = 100
+                                                                                                                              •	  They could use between 50 and 55, which
+                                                                                                                                  round to 100
+
+               6             103                                                                                 2m
+
+                                                                                                           or
+
+                           Shows a complete correct method with not more                                  1m
+                           than one computational error, eg:
+
+                           •	  152 + 197 = 339 (error)
+                               339 –  246 =       93
+                           •	  349 –  246 =       97 (error)
+                           •	  152 + 197 = 349
+                               349 –  246
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                                                          11
+
+
+
+
+
+
+2012_L6_LIVE_MathsMarkScheme_paper1+2.indd   11                                                                                                                                     26/01/2012   10:41:13
+===== PAGE 12 =====
+          Question          Requirement                                                               Mark         Additional guidance
+
+              7a            Indicates Yes                  and gives a correct explanation, eg:          1m            ✓	Minimally acceptable explanation, eg:
+
+
+                               1    3, 3     4                                                           U1                  •	   3
+                           •	   3 =  9   9 <  9                                                                                  9
+                                                                                                                             •	   9    12
+                           •	                                                                                                    27 , 27
+                                                                                                                             •	  4 is over a third of 9
+                                                                                                                             •	   1
+                                                                                                                                 3 of 9 is 3
+                                                                                                                             •	   4
+                               1                                                                                                 9 is closer to a half than a third
+                           •	   3 of 9 is 3 not 4                                                                            •	  0.33, 0.44
+                           •	   4                1.333..., not  1                                                            •	  It is one ninth bigger
+                               9 should be         3           3
+                           •	  0.33... < 0.44...                                                                             •	  If you divide  4            1            4
+                                                                                                                                                   9 by a   3 you get 3
+                               1     4 ,  4     4                                                                            •	   4
+                           •	   3 =  12   12 <  9                                                                                 12
+
+                           •	   1                    4
+                               3 of 27 = 9 and 9 of 27 = 12                                                            !     Inaccuracies in diagrams
+                                                                                                                             Throughout the question, condone provided
+                                                                                                                             the pupil’s intention to divide into thirds,
+                                                                                                                             ninths and/or eighteenths is clearly shown,
+                                                                                                                             and the correct sections are shaded
+
+                                                                                                                       !     Indicates No, or no decision made, but
+                                                                                                                             explanation clearly correct
+                                                                                                                             Condone provided the explanation is more
+                                                                                                                             than minimal
+                                                                                                                       	Incomplete or incorrect explanation, eg:
+
+                                                                                                                             •	  If you draw a pie chart for 4, more than  1
+                                                                                                                                 shaded                              9                 3 is
+
+                                                                                                                             •	  Put them into 27ths and   274          >   271
+
+                                                                                                                             •	  1          3
+                                                                                                                                  3 × 3 =  9
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        12
+
+
+
+
+
+
+2012_L6_LIVE_MathsMarkScheme_paper1+2.indd   12                                                                                                                                   26/01/2012   10:41:14
+===== PAGE 13 =====
+         Question         Requirement                                                               Mark         Additional guidance
+
+             7b            Indicates No and gives a correct explanation, eg:                        1m            ✓	Minimally acceptable explanation, eg:
+
+
+                          •	  The fractions are equal; if you multiply the                           U1                •	  Equal
+                              numerator and denominator by the same                                                    •	  Equivalent
+                              number the fractions are equivalent
+                          •	   4   8                                                                                   •	  Same
+                              9 = 18                                                                                       4              8
+                          •	   4        8       8                                                                      •	   9 is half of  9
+                              9 x 2 = 9 not 18                                                                              4               8
+                          •	   8 ÷ 2 =  4               2       4                                                      •	   18 is half of  18
+                              18         18 which is 9 not 9
+                          •	  To double the fraction, you don’t double the                                             •	  You only double the top number
+                              numerator and the denominator, you just                                                  •	  You only halve the top number
+                              double the numerator
+                          •	  To halve the fraction, you don’t halve the                                          !     Indicates Yes, or no decision made, but
+                              denominator, only the numerator                                                           explanation clearly correct
+                                                                                                                       Condone provided the explanation is more
+                                                                                                                       than minimal
+                                                                                                                  	Incomplete explanation, eg
+
+
+                                                                                                                       •	  If you double the top and the bottom
+                                                                                                                           number of 4, you get         8
+                                                                                                                                          9              18
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                                                13
+
+
+
+
+
+
+2012_L6_LIVE_MathsMarkScheme_paper1+2.indd   13                                                                                                                           26/01/2012   10:41:14
+===== PAGE 14 =====
+         Question          Requirement                                                               Mark         Additional guidance
+
+             8a            Gives both correct values, ie                                             1m
+
+                               700 (or 701) and 1000 (or 999)
+                                                       (in either order)
+
+             8b            Indicates Elementary and gives a correct                                  1m           ✓Minimally acceptable explanation, eg:
+                          explanation that places the speed clearly within
+                          the correct section on the graph, eg:                                      U1                •	  300 every 10
+                                                                                                                       •	  Point equivalent to 30 words per minute (eg
+                          •	  30 words in one minute is 300 words in ten                                                  300 words in 10 minutes) clearly indicated
+                              minutes                                                                                     on the graph
+                          •	  30wpm = 900 words in 30 minutes                                                          •	  25-35, same as Darren
+                          •	  Darren is between 25 and 35 words per minute                                             •	  20 × 30 = 600
+                              so she is the same as Darren
+
+                                                                                                                  !     Small number of minutes used, where
+                                                                                                                       regions are closer together
+                                                                                                                       Accept points equivalent to 30 words per
+                                                                                                                       minute where the number of minutes is 2.5
+                                                                                                                       or greater
+                                                                                                                       eg, accept
+                                                                                                                       •	  30 words in one minute is 75 words in 1
+                                                                                                                          22 minutes
+                                                                                                                       eg, do not accept
+                                                                                                                       •	  I looked at 1 minute on the graph and
+                                                                                                                          found where 30 words is on the graph
+
+
+                                                                                                                  Incomplete explanation
+                                                                                                                       eg:
+                                                                                                                       •	  I read up from 10 minutes
+                                                                                                                       •	  Between 25 and 30 words per minute
+                                                                                                                       •	  Same as Darren
+
+             9a            Gives a value for y such that 10y + 2 is a                                1m
+                          prime number, eg:
+
+                          •	  0
+                          •	   1
+                              2
+                          •	  1.7
+
+             9b            Gives a value for y such that 10y + 2 is a                                1m
+                          square number, eg:
+
+                          •	  −0.1
+                          •	  0.2
+                          •	  0.7
+                          •	  1.4
+
+
+
+
+
+
+
+
+
+
+
+        14
+
+
+
+
+
+
+2012_L6_LIVE_MathsMarkScheme_paper1+2.indd   14                                                                                                                           26/01/2012   10:41:14
+===== PAGE 15 =====
+          Question          Requirement                                                               Mark         Additional guidance
+
+             10a           Gives three integers other than 2, 2, 6 (in any                                   1m          !     Non-integer(s) used
+                            order) whose product is 24, eg:                                                                      As this shows understanding of volume,
+                                                                                                                                 condone provided the three values given
+                            •	  1, 1, 24                                                                                         have a product of 24
+                            •	  1, 24, 1                                                                                         eg, accept
+                            •	  1, 2, 12                                                                                         •	  1.5, 2, 8
+                            •	  1, 3, 8
+                            •	  1, 4, 6
+                            •	  2, 3, 4
+
+             10b           7                                                                                    1m
+
+              11            Divides the pie chart into two correct sectors and                               1m            ✓   Unambiguous indication of
+                            shades/labels correctly, eg                                                                           shading/labelling
+                                                                                                                                   eg
+                            •	                                                                                                   •
+
+
+
+                                                                                                                                                Other
+
+
+
+                                                                                                                           !     Given key ignored
+                                                                                                                                 Condone incorrect shading provided their
+                                                                                                                                 labelling is unambiguous
+                                                                                                                                 eg, accept
+                                                                                                                                 •
+
+
+
+                                                                                                                                               11 year-old
+                                                                                                                                               girls
+
+
+
+
+
+                                                                                                                           !     Additional sectors shown
+                                                                                                                                 Ignore provided the sector(s) for 11 year-old
+                                                                                                                                 girls are clearly indicated
+                                                                                                                                 eg, accept
+                                                                                                                                 •
+
+
+
+                                                                                                                                       Boys
+
+
+
+                                                                                                                                       Not
+                                                                                                                                       11 year-old
+                                                                                                                                       girls
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                                                              15
+
+
+
+
+
+
+2012_L6_LIVE_MathsMarkScheme_paper1+2.indd   15                                                                                                                                         26/01/2012   10:41:19
+===== PAGE 16 =====
+           Question            Requirement                                                               Mark         Additional guidance
+
+               12a           5 : 1                                                                                1m         Ratio not simplified, eg
+
+                                                                                                                                             •	  15 : 3
+
+              12b           2006                                                                               2m
+
+
+                                                                                                                        U1
+
+
+                                                                                                                        or
+
+                               Identifies that Tom will be 18 and Ben will                                              1m
+                               be 6, eg:
+
+                               •	  3 : 1 = 18 : 6
+                               •	  13 : 1
+                                   14 : 2 = 7 : 1
+                                   15 : 3 = 5 : 1
+                                   16 : 4 = 4 : 1
+                                   17 : 5
+                                   18 : 6
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+         16
+
+
+
+
+
+
+2012_L6_LIVE_MathsMarkScheme_paper1+2.indd   16                                                                                                                                                           26/01/2012   10:41:19
+===== PAGE 17 =====
+         Question          Requirement                                                               Mark         Additional guidance
+
+             13            Shows a correct quadrilateral, eg                                            2m            !     Shading omitted
+                                                                                                                           Accept provided the quadrilateral drawn is
+                           •	                                                                           U1                 unambiguous
+
+                                                                                                                      !     Lines not ruled or accurate
+                                                                                                                           Accept slight inaccuracies in drawing
+                                                                                                                           provided the pupil's intention is clear
+
+
+
+
+
+
+
+
+                           OR
+                           •
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                         or
+
+                           Shows a quadrilateral with an area of 24cm2 but                              1m
+                           not a perimeter of 26cm, eg
+
+                           •
+
+
+
+
+
+                           OR
+                           •
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                                                      17
+
+
+
+
+
+
+2012_L6_LIVE_MathsMarkScheme_paper1+2.indd   17                                                                                                                                 26/01/2012   10:41:27
+===== PAGE 18 =====
+          Question          Requirement                                                               Mark         Additional guidance
+
+              14            Completes both fractions correctly, ie                                         2m
+
+
+                                     2  53                  173 20
+
+
+
+                                                                                                            or
+
+                            Completes one of the fractions correctly                                       1m
+
+                            OR
+
+                            Shows both correct values, even if they are not
+                            fractions in their simplest forms, eg
+
+                            •	 2 6    3.85 seen
+                                 10 and
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        18
+
+
+
+
+
+
+2012_L6_LIVE_MathsMarkScheme_paper1+2.indd   18                                                                                                                                      26/01/2012   10:41:30
+===== PAGE 19 =====
+      Paper 2 - Calculator allowed
+
+          Question          Requirement                                                               Mark         Additional guidance
+
+              1a            10  years old                                                                   1m
+
+              1b            3  cm                                                                              1m         ✓Answers in the range of 2.9 – 3.1 inclusive
+
+                                                                                                                           !    Change of unit, eg
+                                                                                                                               0.03m
+                                                                                                                               Condone, provided cm is replaced by m
+
+               2             2.089 in first box                                                             1m         ✓		      Equivalent fractions
+
+                            2.095 in second box                                                        1m
+
+              3a            Gives a correct probability, eg:                                               1m           !    A probability that is incorrectly expressed
+                                                                                                                           Condone
+                                1                                                                                              eg:
+                            •	   2                                                                                             •	  3 in 6
+                            •	   3                                                                                             •	  3 over 6
+                                6                                                                                              •	  3 out of 6
+                            •	  0.5                                                                                            •	  3 from 6
+
+                            •	  50%
+                                                                                                                           A probability expressed as a percentage
+                            •	  Half                                                                                           without a percentage sign
+
+
+                                                                                                                           A fraction with other than integers in the
+                                                                                                                               numerator and/or denominator
+
+                                                                                                                           A probability expressed as a ratio
+                                                                                                                               eg:
+                                                                                                                               •	  3:6
+                                                                                                                               •	  3:3
+                                                                                                                               •	  1 to 2
+
+                                                                                                                           !    Do not accept 'equal' or 'even chance'
+                                                                                                                           without an acceptable answer
+                                                                                                                               eg, accept
+                                                                                                                               •	  equal, so half
+                                                                                                                               •	  evens, because it is 3 in 6
+
+                                                                                                                               eg, do not accept
+                                                                                                                               •	  equal
+                                                                                                                               •	  even chance
+
+              3b            4                                                                                    1m
+
+
+                                                                                                            U1
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                                                            19
+
+
+
+
+
+
+2012_L6_LIVE_MathsMarkScheme_paper1+2.indd   19                                                                                                                                       26/01/2012   10:41:30
+===== PAGE 20 =====
+           Question           Requirement                                                               Mark         Additional guidance
+
+                4              B                                                                                    1m          	✓Unambiguous indication
+
+                5             13                                                                                  2m        ✓	£13
+
+                                                                                                                     or
+
+                              Shows the value 9.5 or equivalent                                                     1m          !13g
+                                                                                                                                   For 1m, accept as evidence of correct method
+                              OR
+
+                              Shows a complete correct method with not more
+                              than one computational error, eg:
+
+                              •	     123.5
+                                     190    × 20
+                              •	     190  error)           , 123.5
+                                     20    = 9 (              9    ≈ 14
+
+
+                6              1024                                                                               1m                 ✓32        2
+
+                                                                                                                                    !32 × 32
+                                                                                                                                         Condone
+
+                                                                                                                                    	      32
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+         20
+
+
+
+
+
+
+2012_L6_LIVE_MathsMarkScheme_paper1+2.indd   20                                                                                                                                                     26/01/2012   10:41:30
+===== PAGE 21 =====
+          Question          Requirement                                                               Mark         Additional guidance
+
+               7             Gives all three possible values for k, in any order,                         1m
+                           eg
+                                15, 16, 17
+
+                           Gives both possible values for w, in either order,                             1m
+                           eg
+                                6, 7
+
+                           As evidence of a correct method:                                               1m
+
+                           Gives a completely correct response to at least
+                           one question part
+
+                           OR
+
+                           Makes not more than three errors or omissions
+                           throughout the question, eg:
+
+                           •	  For the 1st part: 15, 16, 17, 18 [one error]
+                               For the 2nd part: 7 [one omission]
+                           •	  For the 1st part: 14, 15, 16 [one error, one
+                               omission]
+                               For the 2nd part: 6, 7, 8 [one error]
+                           •	  For the 1st part: 15 [two omissions]
+                               For the 2nd part: 7 [one omission]
+
+                           OR                                                                                           Ignores exclusivity of inequality, eg:
+
+                           Includes non-integers within an otherwise correct                                                •	  For the 1st part: 14.5, 15, 15.5, 16, 16.5, 17,
+                           response for at least one question part, eg:                                                         17.5
+
+                           •	  For the 1st part: 15, 15.5, 16, 16.5, 17
+                           •	  For the 1st part: 14.5 < k <17.5
+
+               8             6                                                                                    1m
+
+
+                                                                                                          U1
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                                                         21
+
+
+
+
+
+
+2012_L6_LIVE_MathsMarkScheme_paper1+2.indd   21                                                                                                                                    26/01/2012   10:41:30
+===== PAGE 22 =====
+          Question            Requirement                                                               Mark         Additional guidance
+
+                9             b = 50                                                                            1m
+
+                             a = 20                                                                            1m
+
+
+                                                                                                                U1
+
+
+                             As evidence of a correct method, in either part,                                   1m          !  Incomplete or no working shown
+                             shows or implies that the angles in one of the                                                   Provided at least one correct angle is credited,
+                             triangles are a, b and b                                                                              award this mark
+                             eg, in the first question part
+                             •	  80, 50, 50 seen                                                                              !In the second question part 80, 80, 20 is
+                             •	  (180 – 80) ÷ 2                                                                                    insufficient without any indication of the
+                             •	  (360 – 160) ÷ 2 ÷ 2                                                                               position of the equal angles
+                             eg, in the second question part
+                             •	  180 – 2 × 80
+                             •	  (360 – 160 × 2) ÷ 2
+                             eg, correct answers transposed
+
+               10            Equation circled as shown:                                                         1m        ✓	Unambiguous indication
+
+
+                              b=2       a                  a=2       b+3        c                 a=5        c
+
+
+                                         a = 6  c                        a +b=5
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+         22
+
+
+
+
+
+
+2012_L6_LIVE_MathsMarkScheme_paper1+2.indd   22                                                                                                                                             26/01/2012   10:41:32
+===== PAGE 23 =====
+         Question         Requirement                                                               Mark         Additional guidance
+
+             11            Draws a correct view of the prism in any                                 2m           ✓	Some or all internal lines drawn, eg
+                          orientation, using the isometric grid, eg:                                                  •
+
+                          •
+
+
+
+
+
+                                                                                                                 !     Lines not ruled or accurate
+                          •	                                                                                          Accept provided the pupil's intention is clear
+                             )
+                                                                                                                 !     Extended edges
+                                                                                                    or                Condone
+
+                          Draws a correct view, using the isometric grid, but                       1m           !Prism enlarged
+                          the only error is either to omit one external line or                                       For 2m or 1m, accept provided a consistent
+                          to show some incorrectly indicated hidden lines, eg                                         scale factor has been used for all lengths
+
+                          •	                                                                                     !For 2m, some or all hidden lines shown
+                                                                                                                      Do not accept unless hidden lines are dotted
+                                                                                                                      or otherwise shown as hidden
+                                                                                                                      eg, do not accept
+                                                                                                                      •
+                          OR
+
+                          Draws a view of a prism with an L-shaped cross
+                          section, using the isometric grid with all external
+                          lines and no incorrectly indicated hidden lines
+                          shown, but with incorrect dimensions
+                          OR                                                                                      	For 2m, any external line omitted
+
+                                                                                                                  !For 1m, L-shaped cross-section
+                          Shows an understanding that the net forms a                                                 The cross-section must have a line of
+                          prism with an L-shaped cross-section, showing all                                           symmetry eg, for 1m do not accept
+                          external lines and no incorrectly indicated hidden
+                          lines, but does not use the isometric grid, eg                                              •
+
+
+                          •
+
+
+
+
+
+
+                          OR
+
+                          Draws a correct view of the cross-section, using                                        !For 1m, additional lines shown with correct
+                          the isometric grid, eg                                                                      cross-section
+                                                                                                                      Ignore
+                          •
+
+
+
+
+
+
+
+
+                                                                                                                                                                              23
+
+
+
+
+
+
+2012_L6_LIVE_MathsMarkScheme_paper1+2.indd   23                                                                                                                          26/01/2012   10:41:44
+===== PAGE 24 =====
+         Question          Requirement                                                               Mark         Additional guidance
+
+             12            Completes the table for Zhang correctly with                                 2m
+                           frequencies of 7 (for 9 points) and 4 (for 10 points),
+                           ie                                                                           U1
+
+
+                                    7
+                                    4
+
+
+
+                                                                                                         or
+
+                           Shows one of the values 109, 110, 102 or 103                                 1m          !For 1m, a total that uses less than 12 arrows
+                                                                                                                          for Zhang
+                           OR                                                                                             Condone
+
+                           Shows a correct method for Zhang that scores one                                          !For 1m, accept a follow through for their
+                           more than the total for Park.                                                                  incorrect total for Park
+
+             13            4                                                                                    3m
+
+
+                                                                                                        U1
+
+
+                                                                                                         or
+
+                           Shows or implies at least two of these three steps                           2m         Ambiguous implication for method
+                           correctly:                                                                                      eg, 6.284 to imply 1 and 3
+
+                             1. A correct method for evaluating the area of
+                                the circle in which the squaring is interpreted
+                                correctly
+                             2. A correct method for finding 60% of a quantity
+                             3. Division by 450
+
+                           eg:
+                           •	  Shows the value 3.7(...) or 3.8 [1, 2 and 3 but
+                               rounding omitted]
+                           •	  Shows the value 1696.(...) or 1697 [1 and 2]
+                           •	  π × 900 × 6 ÷ 10 [1 and 2]
+                           •	  3.142 × 302 × 60 ÷ 100 ÷ 450 [2 and 3]
+                           •	  3.142 × 302 = 188.52 (error)
+                               188.52 × 0.6 ÷ 450 = 0.25(...) [2 and 3]
+                           •	  2827.(...) ÷ 450 [1 and 3]
+
+                                                                                                         or
+
+                           Shows or implies one of the three steps above                                1m
+                           correctly, eg:
+
+                           •	  Shows the value 2827.(...) or 2828 [1]
+                           •	  3.142 × 900 [1]
+                           •	  π × 30 × 30 [1]
+                           •	  60% of 188.52 (error) = 113.(...) [2]
+                           •	  3.142 × 30 = 94.26 (error)
+                               94.26 ÷ 450 = 0.2(...) [3]
+
+
+
+        24
+
+
+
+
+
+
+2012_L6_LIVE_MathsMarkScheme_paper1+2.indd   24                                                                                                                                 26/01/2012   10:41:44
+===== PAGE 25 =====
+                                                                                                                                                                                                                                                  25
+
+
+
+
+
+
+2012_L6_LIVE_MathsMarkScheme_paper1+2.indd   25                                                                                                                                                                                           26/01/2012   10:41:44
+===== PAGE 26 =====
+           26
+
+
+
+
+
+
+2012_L6_LIVE_MathsMarkScheme_paper1+2.indd   26                                                                                                                                                                                           26/01/2012   10:41:44
+===== PAGE 27 =====
+                                                                                                                                                                                                                                                  27
+
+
+
+
+
+
+2012_L6_LIVE_MathsMarkScheme_paper1+2.indd   27                                                                                                                                                                                           26/01/2012   10:41:44
+===== PAGE 28 =====
+2012_L6_LIVE_MathsMarkScheme_paper1+2.indd   28                                                                                                                                                                                               26/01/2012   10:41:44

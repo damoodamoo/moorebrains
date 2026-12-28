@@ -1,0 +1,15 @@
+
+===== PAGE 1 (OCR) =====
+Level threshold tables for the externally marked level 3-5 tests
+English: Reading    English: Writing    Mathematics    Science
+Level    Mark Range    Mark Range    Mark Range    Mark Range
+N    0-10    0-10    0-14    0-19
+2    15-17    20-22
+11-17    11-22    18-45    23-39
+4    18-32    23-35    46-78    40-60
+5    33-50    36-50    79-100    61-80
+Level threshold tables for the externally marked level 6 tests
+nglish: Readin    Mathematics
+Level 6 Achieved?    Mark Range    Mark Range
+No    0-18    0-33
+Yes    19-30    34-50

@@ -1,0 +1,1008 @@
+
+===== PAGE 1 =====
+
+===== PAGE 2 =====
+2    2013 Key Stage 2 levels 3–5 mathematics tests mark schemes
+===== PAGE 3 =====
+                                2013 Key Stage 2 levels 3–5 mathematics tests mark schemes    3
+
+Introduction
+
+The Standards and Testing Agency (STA) is responsible for the development and delivery
+of statutory tests and assessments in 2013. STA is an executive agency of the Department for
+Education. The test papers will be marked by markers employed by the external marking agency
+under contract to STA. The markers will follow the mark schemes in this booklet, which is
+supplied to teachers for information.
+
+This booklet contains the mark schemes for the levels 3–5 tests A, B and mental mathematics.
+Level threshold tables will be available at www.education.gov.uk/KS2 by Tuesday 9 July 2013.
+
+Test A carries a total of 40 marks. Test B also carries a total of 40 marks.
+The mental mathematics test carries a total of 20 marks.
+
+The mark schemes were written alongside the questions, but many examples used in the mark
+schemes were taken from trialling scripts. The mark schemes indicate the criteria on which
+judgements should be made. In areas of uncertainty however, markers should use professional
+judgement based on the training they have received.
+
+The 2013 Key Stage 2 mathematics tests and mark schemes were produced by the Key Stage 2
+mathematics test development team at the STA.
+
+General guidance
+
+The marking information for each question is set out in the form of tables, which start on page 8
+of this booklet.
+
+The ‘Question’ column on the left-hand side of each table provides a quick reference to the
+question number and the question part.
+The ‘Mark’ column indicates the total number of marks available for each question part. On
+some occasions the symbol              may be shown in the ‘Mark’ column. The ‘U’ indicates that there
+is a Using and applying mathematics element in the question. The number, 1, shows the number
+of marks attributed to Using and applying mathematics in this question.
+The ‘Requirement’ column may include two types of information:
+
+
+     ■    a statement of the requirements for the award of each mark, with an indication of
+          whether credit can be given for correct working
+
+
+     ■    examples of some different types of correct response.
+The ‘Additional guidance’ column indicates alternative acceptable responses, and provides
+details of specific types of response which are unacceptable. Other guidance, such as the range
+of acceptable answers, is provided as necessary.
+
+Additionally, for the mental mathematics test, general guidance on marking is given on page 20,
+followed by the marking information for each question.
+Applying the mark schemes
+
+In order to ensure consistency of marking, the most frequent procedural queries are listed
+on pages 4 and 5 along with the action the marker will take. This is followed by further guidance
+on pages 6 and 7 relating to the marking of questions that involve money, time and other
+measures. Unless otherwise specified in the mark scheme, markers will apply the following
+guidelines in all cases.
+===== PAGE 4 =====
+4    2013 Key Stage 2 levels 3–5 mathematics tests mark schemes
+===== PAGE 5 =====
+                                                 2013 Key Stage 2 levels 3–5 mathematics tests mark schemes    5
+
+
+
+
+What if…                                                    Marking procedure
+
+The correct response has been                       Any legible crossed-out work that has not been replaced will be marked according to
+crossed out and not replaced.                       the mark scheme. If the work is replaced, then crossed-out work will not be considered.
+
+
+More than one answer is given.               If all answers are correct (or a range of answers is given, all of which are correct),
+                                                    the mark will be awarded unless prohibited by the mark scheme. If both correct and
+                                                    incorrect responses are given, no mark will be awarded.
+
+
+The answer is correct but, in a later               A mark given for one part will not be disallowed for working or answers given in a
+part of the question, the pupil has                 different part, unless the mark scheme specifically states otherwise.
+contradicted this response.
+
+
+The child has drawn lines which do                  Markers will interpret the phrase ‘slight inaccuracies in drawing’ to mean ‘within or on a
+not meet at the correct point.                      circle of radius 2mm with its centre at the correct point’.
+
+
+
+
+
+
+
+
+                                                     within the circle               on the circle                outside the circ                      le
+                                                         accepted                      accepted                     not accepted
+===== PAGE 6 =====
+    6    2013 Key Stage 2 levels 3–5 mathematics tests mark schemes
+
+Marking specific types of question – summary of
+additional guidance
+
+Responses involving money
+
+                                    Accept                                                                         Do not accept
+
+  Where the £ sign                  £3.20                               £7
+  is given                                                    £7.00
+
+  for example: £3.20, £7            Any unambiguous indication of the correct                      Incorrect placement of pounds or pence, eg:
+                                    amount, eg:                                                    £320
+   £                                £3.20p
+                                                                                                   £320p
+                                    £3 20 pence                                                    Incorrect placement of decimal point, or
+                                    £3 20                                                          incorrect use or omission of 0, eg:
+
+                                    £3,20                                                          £3.2
+
+                                    £3-20                                                          £3 200
+                                    £3:20                                                          £32 0
+
+                                                                                                   £3-2-0
+
+  Where the p sign                  40p
+  is given                          Any unambiguous indication of the correct                      Incorrect or ambiguous use of pounds or pence,
+  for example: 40p                  amount, eg                                                     eg:
+                                    £0.40p                                                         0.40p
+               p                                                                                   £40p
+
+
+  Where no sign is given            £3.20                                 40p
+
+  for example: £3.20, 40p           320p                             £0.40
+                                    Any unambiguous indication of the correct                      Incorrect or ambiguous use of pounds or pence,
+                                    amount, eg:                                                    eg:
+                                    £3.20p         £0.40p                                          £320                           £40
+
+                                    £3 20 pence                               £.40p                £320p       £40p
+
+                                    £3 20                              £.40                        £3.2                            0.4
+                                    £3,20                                 40                       3.20p     0.40p
+
+                                    £3-20                               0.40
+
+                                    £3:20
+                                    3.20
+
+                                    320
+
+                                    3 pounds 20
+===== PAGE 7 =====
+                                                  2013 Key Stage 2 levels 3–5 mathematics tests mark schemes    7
+
+
+
+Responses involving time
+
+                                    Accept                                                                         Do not accept
+
+  A time interval                   2 hours 30 minutes
+  for example:                      Any unambiguous, correct indication, eg:                        Incorrect or ambiguous time interval, eg:
+  2 hours 30 minutes                21                                                              2.30
+                                      2 hours
+                                    2.5 hours                                                       2-30
+                                    2h 30                                                           2,30
+
+                                    2h 30 min                                                       230
+
+                                    2 30                                                            2.3
+                                    150 minutes                                                     2.3 hours
+
+                                    150                                                             2.3h
+
+                                    Digital electronic time, ie                                     2h 3
+                                    2:30                                                            2.30 min
+
+  A specific time                   8:40am
+
+  for example:                      8:40
+  8:40am, 17:20                     twenty to nine
+
+                                    Any unambiguous, correct indication, eg:                        Incorrect time, eg:
+
+                                    08.40                                                           8.4am
+                                    8.40                                                            8.40pm
+
+                                    0840                                                            Incorrect placement of separators, spaces, etc
+                                    8 40                                                            or incorrect use or omission of 0, eg:
+
+                                    8-40                                                            840
+                                    8,40                                                            8:4:0
+
+                                    Unambiguous change to 12- or 24-hour                            8.4
+
+                                    clock, eg:                                                      084
+                                    17:20 as 5:20pm or 17:20pm
+
+
+Responses involving measures
+
+                                    Accept                                                                         Do not accept
+
+  Where units are given             8.6kg
+  (eg: kg, m, l)                    Any unambiguous indication of the correct                       Incorrect or ambiguous use of units, eg
+  for example: 8.6kg                measurement, eg:                                                8600kg
+
+                                    8.60kg
+              kg                    8.6000kg
+
+                                    8kg 600g
+===== PAGE 8 =====
+    8    2013 Key Stage 2 levels 3–5 mathematics tests mark schemes
+
+
+Test A: Calculator           not allowed
+
+
+  Question      Requirement                                                                    Mark         Additional guidance
+
+       1a                                                                                 1m
+
+
+
+
+                                            130130
+
+
+
+
+
+       1b                                                                                 1m
+
+
+
+
+
+
+
+                           9595
+
+
+        2             Diagram completed as shown:                                         1m           Accept inaccurate shading, provided the intention
+                                                                                                       is clear.
+                                                                                                       Accept alternative unambiguous indications.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                    mirror line
+        3             Number circled as shown:                                            1m           Accept alternative unambiguous indications.
+
+                    338        3030      288      313       130
+
+
+        4             Grid completed as shown:                                            1m           Accept alternative unambiguous indications, eg
+
+                         ×       1        2        3       4        5                                  20 written only in the correct squares.
+
+
+                          1
+
+                          2
+
+                         3
+
+                          4
+
+                          5             ✓✓
+===== PAGE 9 =====
+                                                    2013 Key Stage 2 levels 3–5 mathematics tests mark schemes    9
+
+
+
+
+
+
+
+
+Question      Requirement                                                                    Mark         Additional guidance
+
+     5             Award TWO marks for three diagrams completed                         Up to 2m         Accept alternative unambiguous indications.
+                 as shown:
+                                                                                            U1
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                 If the answer is incorrect, award ONE mark for
+                 two diagrams correct.
+
+    6a            4                                                                                         1m
+    6b           Gives an answer in the range 41                      1                     1m           Do not accept 4       1OR 5     1
+                                                          2 km to 52 km                                                        2         2
+                 exclusive.
+    6c            D                                                                                         1m
+
+     7             Award TWO marks for a correct answer of £47                       Up to 2m
+                 If the answer is incorrect, award ONE mark for                                          Working must be carried through to reach an
+                 evidence of appropriate working, eg                                                     answer for the award of ONE mark.
+
+                 £39 + £55 = £94
+
+                 £94 ÷ 2 = wrong answer
+
+     8             £18.85                                                                                1m
+
+     9             Award ONE mark for three boxes ticked or                                 1m           Accept alternative unambiguous indications.
+                 crossed correctly as shown:
+                 £1.03 can be made with exactly 1 coin.                         
+
+
+                 £1.03 can be made with exactly 2 coins.                  
+
+                 £1.03 can be made with exactly 3 coins.                  
+
+                 £1.03 can be made with exactly 4 coins.                  
+===== PAGE 10 =====
+    10    2013 Key Stage 2 levels 3–5 mathematics tests mark schemes
+
+
+Test A: Calculator           not allowed
+
+
+  Question      Requirement                                                                    Mark         Additional guidance
+
+       10            Award TWO marks for the correct answer of                              Up to 2m      Accept alternative unambiguous indication.
+                    A AND B
+                    If the answer is incorrect, award ONE mark for:
+
+                    ■   A only
+
+                    OR
+
+                    ■   B only
+                    OR
+
+                    ■   A AND B AND not more than one
+                        incorrect letter.
+
+       11            Award TWO marks for all values correct as                              Up to 2m
+                    shown:
+
+                        Number              Rounded to the nearest whole number
+
+                          5.05                             5
+
+                          5.55                             6
+
+                          4.45                             4
+
+                          4.54                             5
+
+
+                    If the answer is incorrect, award ONE mark for
+                    three numbers correctly rounded.
+
+       12            Award TWO marks for all four values correct                            Up to 2m
+                    as shown:
+
+                            15       ×    100    =     1500
+
+                           150      ×     10     =     1500
+
+                         15000    ÷    100    =      150
+
+                           150      ÷     10     =       15
+
+                    If the answer is incorrect, award ONE mark for
+                    three values correct.
+
+       13            (2, 4)                                                                                    1m
+===== PAGE 11 =====
+                                                    2013 Key Stage 2 levels 3–5 mathematics tests mark schemes    11
+
+
+
+
+
+
+
+
+Question      Requirement                                                                    Mark         Additional guidance
+
+    14            Diagram ticked correctly as shown:                                           1m           Accept alternative unambiguous indications.
+
+
+                                                                      ✓
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                      ✓
+
+
+
+    15            Megan, Chen, Alfie, Nina                                                                                       1mAccept other unambiguous abbreviations or
+                                                                                                             recognisable misspellings.
+                                                                                               U1
+
+
+    16            Award TWO marks for the correct answer                                   Up to 2m
+                  of £3.85
+                  If the answer is incorrect, award ONE mark for                                             Working must be carried through to reach an
+                  evidence of appropriate working, eg                                                        answer for the award of ONE mark.
+
+                  £10 – £2.30 = £7.70
+
+                  £7.70 ÷ 2 = wrong answer
+
+   17a           4km                                                                                    1m
+
+   17b          4:15pm                                                                               1m           The answer is a specific time (see general
+                                                                                                             guidance on page 7).
+===== PAGE 12 =====
+    12    2013 Key Stage 2 levels 3–5 mathematics tests mark schemes
+
+
+Test A: Calculator           not allowed
+
+
+  Question      Requirement                                                                    Mark         Additional guidance
+
+       18            An arrangement where each section contains                         1m          Numbers may be repeated any number of times,
+                  either 1 OR 3, eg                                                                 in any order.
+                                                                                        U1          Accept negative odd numbers.
+                                  3                                                                 Do not accept answers that leave sections blank
+                          1                1                                                        or use zero.
+
+
+                          3                1
+                                  3
+
+
+
+       19            Award TWO marks for the correct answer of 34                      Up to 2m
+                  If the answer is incorrect, award ONE mark for                                    In all cases accept follow-through of ONE error
+                  evidence of appropriate working which contains                                    in working.
+                  no more than ONE arithmetical error, eg:                                          Working must be carried through to reach
+
+                  ■   repeated addition/subtraction methods, eg                                     an answer for the award of ONE mark.
+
+                          816                                                                       Variations on algorithms are acceptable, provided
+                         –240    10 × 24                                                            they represent a viable and complete method.
+                          576                                                                       Do not award any marks if the final answer
+                         –240    10 × 24                                                            is missing.
+                          336
+                         –240    10 × 24
+                            96
+                          –48      2 × 24
+                            48
+                          –48      2 × 24                                                           No mark is awarded for repeated addition/
+                             0     wrong answer                                                     subtraction the wrong number of times.
+
+                  ■   factor/multiple methods, eg
+                      816 ÷ 8 = 102
+
+                      102 ÷ 3 = wrong answer
+
+                  ■   short division algorithm                                                      Short division methods must be supported
+                                                                                                    by evidence of appropriate carrying figures
+                           wrong answer                                                             to indicate use of a division algorithm.
+                      24    8196
+
+                  ■   long division algorithm
+
+                           wrong answer
+                      24    816
+                           –720
+                              96
+                             –96
+                                0
+
+                  ■   fraction method
+                      816     408    204
+                       24  =   12  =   6   = wrong answer
+===== PAGE 13 =====
+                                               2013 Key Stage 2 levels 3–5 mathematics tests mark schemes    13
+
+
+
+
+
+
+
+
+Question      Requirement                                                                    Mark         Additional guidance
+
+    20            Award TWO marks for the correct answer of 300                    Up to 2m      Answer must be in grams for the award of
+                                                                                                    TWO marks.
+                                                                                                    Do not accept 0.3kg.
+                If the answer is incorrect, award ONE mark for                                      Working must be carried through to reach
+                evidence of appropriate working, eg                                                 an answer for the award of ONE mark.
+                11
+                  2 kg = 1500g
+                1.2 kg = 1200g
+
+                1500g – 1200g = wrong answer
+
+    21            Award TWO marks for the correct answer of 160                    Up to 2m
+                If the answer is incorrect, award ONE mark for                                      Working must be carried through to reach
+                evidence of appropriate working, eg:                                   U1           an answer for the award of ONE mark.
+
+                ■   64 ÷ 2 = 32
+                    64 + 64 + 32 = wrong answer
+
+                OR
+
+                ■   64 × 5 = 320
+                    320 ÷ 2 = wrong answer
+
+    22            Numbers in order, as shown:                                          1m           Accept equivalent decimals, percentages
+                     0.5        3                 2                                                 or fractions.
+                               5        0.65        3
+===== PAGE 14 =====
+    14    2013 Key Stage 2 levels 3–5 mathematics tests mark schemes
+
+
+Test A: Calculator           not allowed
+
+
+  Question      Requirement                                                                    Mark         Additional guidance
+
+       23            Award TWO marks for the correct answer of 54                      Up to 2m
+                  If the answer is incorrect, award ONE mark for                                   Working must be carried through to reach
+                  evidence of appropriate working, eg                                              an answer for the award of ONE mark.
+
+                  8 × 4 = 32
+                  3 × 4 = 12
+
+                  5 × 2 = 10
+
+                  32 + 12 + 10 = wrong answer
+
+       24            Award TWO marks for the correct answer of                     Up to 2m
+
+                   cake        40  p     AND     biscuit       25  p                   U1
+
+
+                  If the answer is incorrect, award ONE mark for:                                  Accept for ONE mark 0.40p OR £40
+                  ■   answers reversed, ie:                                                        AND 0.25p OR £25 as evidence of
+                                                                                                   appropriate working.
+                      cake = 25p AND biscuit = 40p                                                 Working must be carried through to reach
+                  OR                                                                               an answer for the award of ONE mark.
+
+                  ■   one of the two costs correct
+
+                  OR
+
+                  ■   for evidence of appropriate working, eg
+
+                      cost of cake + biscuit + biscuit = 90p
+
+                      cake = biscuit + 15p
+                      90p – 15p = 75p
+
+                      75p ÷ 3 + 15p = wrong answer
+
+       25            An explanation which recognises that Chen is                      1m          No mark is awarded for circling ‘Yes’ alone.
+                  more likely than Megan to choose a 4, eg:                                        Do not accept vague or incomplete
+
+                  ■   ‘Chen and Megan both have one 4,                                 U1          explanations, eg:
+                      but Megan has more other numbers’                                            ■   ‘Megan has more counters’
+
+                  ■   ‘Chen has 1 out of 4, but Megan only                                         ■   ‘Megan can choose a 5 but Chen can’t’
+                      1 out of 5’
+                  ■   ‘Megan has four counters that aren’t 4                                       If ‘No’ is circled but a correct, unambiguous
+                      but Chen only has three’                                                     explanation is given, then award the mark.
+
+
+                  ■   ‘Megan has a 20% chance and Chen
+                      has a 25% chance’.
+===== PAGE 15 =====
+2013 Key Stage 2 levels 3–5 mathematics tests mark schemes    15
+===== PAGE 16 =====
+     16    2013 Key Stage 2 levels 3–5 mathematics tests mark schemes
+
+
+Test B: Calculator allowed
+
+
+   Question      Requirement                                                                    Mark         Additional guidance
+
+         1             7.2                                                                                      1m
+
+         2             16                                                                                       1m
+
+         3              1    4     +    2    6   =  40                                                      1m             Numbers may be given in either order.
+
+                       OR                                                                                    U1
+
+                        1    6     +    2    4   =  40
+
+
+        4a            C                                                                                         1m           Accept alternative unambiguous indications.
+
+        4b           E                                                                                         1m           Accept alternative unambiguous indications.
+
+        5a            15                                                                                       1m
+
+        5b           130                                                                                     1m
+
+        6a            C and A OR C and D                                                                             1m
+
+        6b           A line of 10.5cm                                                                 1m           Accept slight inaccuracies in drawing (see page 5
+                                                                                                                           for guidance).
+
+         7             Award TWO marks for the correct answer of                                       Up to 2m
+                       65p or £0.65
+                       If the answer is incorrect, award ONE mark for                                                      Accept for ONE mark £65 OR £65p OR 0.65p
+                       evidence of an appropriate method, eg                                                               as evidence of an appropriate method.
+                       12 × 25p = £3.00                                                                                    Answer need not be obtained for the award
+                       £3.00 – £2.35                                                                                       of ONE mark.
+
+
+         8                187      ÷     11     =     17                                                 1m
+
+
+        9a            8 hours                                                                               1m           The answer is a time interval (see page 7
+                                                                                                                           for guidance).
+
+        9b           1 hour 30 minutes                                                              1m           The answer is a time interval (see page 7
+                                                                                                                           for guidance).
+
+        10            11                                                                                       1m           Accept 11cm2
+===== PAGE 17 =====
+                                                    2013 Key Stage 2 levels 3–5 mathematics tests mark schemes    17
+
+
+
+
+
+
+
+
+Question      Requirement                                                                    Mark         Additional guidance
+
+    11a           3                                                                                         1m           Do not accept a list of names.
+
+   11b          Chen                                                                                   1m     Accept unambiguous abbreviations or
+                                                                                                              recognisable misspellings.
+                                                                                                U1            Accept 9
+
+
+    12            All three digits correct, as shown:                                           1m
+
+                   4    6     <           62
+
+                   5    6     >           50
+
+
+                   7    6     <           77
+
+    13a           –7˚C                                                                                    1m           Do not accept 7−
+
+   13b          13˚C                                                                                    1m           If 13a is negative allow follow through in part b
+                                                                                                              for ONE mark.
+
+    14            Diagram completed so that totals across and                                   1m
+                  down are both 13 OR both 17, eg:
+                                                                                                U1
+                                    5                5
+
+                        3         1         9      OR       1         9         7
+
+
+                                  7                                   3
+
+
+    15            Award TWO marks for the correct answer of 12                      Up to 2m
+
+                  If the answer is incorrect, award ONE mark for                                              Answer need not be obtained for the award
+                  evidence of an appropriate method, eg                                                       of ONE mark.
+
+                  6 litres = 6000ml
+                  6000ml ÷ 500ml
+
+    16            87.62                                                                                  1m
+
+    17            Award TWO marks for the correct answer                                   Up to 2m
+                  of £1.55
+                  If the answer is incorrect, award ONE mark for                                              Accept for ONE mark £155 OR £155p OR 1.55p
+                  evidence of an appropriate method, eg                                                       as evidence of an appropriate method.
+                  £5.40 – £0.75 = £4.65                                                                       Answer need not be obtained for the award
+                  £4.65 ÷ 3                                                                                   of ONE mark.
+===== PAGE 18 =====
+    18    2013 Key Stage 2 levels 3–5 mathematics tests mark schemes
+
+
+Test B: Calculator allowed
+
+
+  Question      Requirement                                                                    Mark         Additional guidance
+
+       18            2   9    ×    6   9   =  2001                                                  1m    Numbers may be given in either order.
+
+
+                                                                                             U1
+
+
+       19            Award TWO marks for the diagram completed                           Up to 2m      Accept slight inaccuracies in drawing (see page 5
+                    as shown:                                                                             for guidance).
+
+                                                                                                          Shape need not be shaded.
+
+
+
+
+
+
+
+
+
+                                         A
+
+
+
+
+
+
+
+                    If the answer is incorrect, award ONE mark for
+
+                    ■   the shape rotated 90° (in either direction)
+
+                    OR
+
+                    ■   shape correctly rotated but with top left vertex
+                        not positioned at point A
+
+                    OR
+
+
+
+
+
+
+
+
+
+
+
+                                         A
+
+
+
+
+
+
+
+
+
+       20            9                                                                                         1m
+
+       21            Award TWO marks for correct answer of 170˚                         Up to 2m
+
+                    If the answer is incorrect, award ONE mark for                                        Answer need not be obtained for the award
+                    evidence of an appropriate method, eg:                                                of ONE mark.
+
+                    ■   50 + 50 + 90 = 190
+                        360 – 190
+                    OR
+
+                    ■   360 – 50 – 50 – 90
+===== PAGE 19 =====
+                                               2013 Key Stage 2 levels 3–5 mathematics tests mark schemes    19
+
+
+
+
+
+
+
+
+Question      Requirement                                                                    Mark         Additional guidance
+
+    22            Award TWO marks for the correct answer of 16                      Up to 2m
+
+                If the answer is incorrect, award ONE mark for                                     Answer need not be obtained for the award
+                evidence of an appropriate method, eg                                              of ONE mark.
+
+                45 ÷ 1.25 = 36
+                45 ÷ 2.25 = 20
+
+                36 – 20
+
+    23            49 AND 81                                                            1m          Numbers may be given in either order.
+
+                OR
+                121 AND 9                                                              U1
+
+
+    24            Award TWO marks for the correct answer of 378                    Up to 2m
+
+                If the answer is incorrect, award ONE mark for                         U1          Answer need not be obtained for the award of
+                evidence of an appropriate method, eg:                                             ONE mark.
+
+                ■   366   369   372   375   378   381
+
+                    364   371   378   385
+
+                OR
+
+                ■   Factorisation/calculator method, eg
+
+                    7 × 3 = 21
+
+                    21 × 18
+
+   25a           An explanation that shows that one quarter                            1m          No mark is awarded for circling ‘No’ alone.
+                of 240 is more than one half of 80, eg:                                            Do not accept vague or incomplete
+
+                ■   ‘Because only 40 are walking to Foxwood                            U1          explanations, eg:
+                    and 60 are walking to Midtown’                                                 ■   ‘Because at Foxwood it’s a half and at
+
+                ■   ‘Half of the people who walk is 40 and                                             Midtown it’s a quarter’
+                    a quarter of the people who walk is 60’                                        ■   ‘Because there are 80 children at Foxwood
+
+                                                                                                       and 240 children at Midtown’
+                                                                                                   If ‘Yes’ is circled but a correct unambiguous
+                                                                                                   explanation is given then award the mark.
+
+   25b          Award TWO marks for the correct answer of 50                      Up to 2m
+                If the answer is incorrect, award ONE mark for                                     Answer need not be obtained for the award
+                evidence of an appropriate method, eg                                              of ONE mark.
+
+                240 ÷ 3 = 80
+
+                240 – 80 – 60 = 100
+                100 ÷ 2
+===== PAGE 20 =====
+20    2013 Key Stage 2 levels 3–5 mathematics tests mark schemes
+
+
+      Mark scheme for the
+      mental mathematics test
+
+      Applying the mark scheme
+
+      Please note that children will not be penalised if they record any information given in the
+      question or show their working. Markers will ignore any annotation, even if in the answer
+      space, and mark only the answer. Markers will accept an unambiguous answer written in
+      the stimulus box, or elsewhere on the page.
+
+      Full mark scheme information is given on page 22. In addition, a ‘quick reference’ mark
+      scheme is provided on page 21. This is presented in a similar format to the children’s
+      answer sheet.
+
+      General guidance
+      The general guidance for marking the written tests also applies to marking the mental
+      mathematics test. In addition, the following principles apply.
+
+            1.      Unless stated otherwise in the mark scheme, accept answers written in words,
+                or a combination of words and figures.
+
+            2.      Where units are specified, they are given on the answer sheet. Children are not
+                penalised for writing in the units again.
+
+            3.      Where answers are required to be ringed, do not accept if more than one answer
+                is ringed, unless it is clear which is the child’s intended answer. Accept also any
+                other way of indicating the correct answer, eg underlining.
+===== PAGE 21 =====
+                                           2013 Key Stage 2 levels 3–5 mathematics tests mark schemes    21
+
+
+
+
+2013 mental mathematics
+Quick reference mark scheme
+
+
+    Practice question
+
+
+
+
+
+   Time:           5 seconds
+
+   1              7203                                                                              11                                                   Any multiple eg   320, 360, 400...of 40 > 300
+                                                                   1                                                                             11
+
+   2                  9                                                          12     £         1.80
+                                                                   2                                                                             12
+
+   3      £        5.50                                                          13     £        37.50
+                                                                   3                                                                             13
+
+   4              11:45                                                          14               500
+                                                                   4                                                                             14
+
+   5                                                        oC4                  15                                                  Do not 60accept
+                                                                   5                                                          60%                15
+
+   Time:           10 seconds                                              Time:           15 seconds
+
+   6              1200
+                                                                   6
+                                                                                 16              12.5
+                                                                                                                                                 16
+   7                                                       Accept r44
+                                                                   7
+                                                                                 17                                                   o45
+                                                                                                                                                 17
+   8                154
+                                                                   8
+                                                                                 18                70
+                                                                                                                                                 18
+   9                0.8
+                                                                   9
+                                                                                 19               605
+                                                                                                                                                 19
+  10              30 ml    300                ml     3                  l
+                           30 l     300             l                            20                14
+                                                                  10                                                                             20
+===== PAGE 22 =====
+      22    2013 Key Stage 2 levels 3–5 mathematics tests mark schemes
+
+
+Mental mathematics: Questions 1–20
+
+
+   Question      Requirement                                                                    Mark         Additional guidance
+
+          1             7203                                                                                   1m
+
+          2             9                                                                                         1m
+
+          3             £5.50                                                                                  1m
+
+          4             11:45                                                                                  1m
+
+          5             4oC                                                                                     1m
+
+          6             1200                                                                                   1m
+
+          7             4                                                                                         1m           Accept r4
+
+          8             154                                                                                     1m
+
+          9             0.8                                                                                      1m
+
+         10                      30 ml    300                ml     300 ml3                  l                             1m
+                                                         30 l     300             l
+
+         11            eg 320, 360, 400 etc                                                          1m           Accept any multiple of 40 > 300
+
+         12            £1.80                                                                                  1m
+
+         13            £37.50                                                                                1m
+
+         14            500                                                                                     1m
+
+         15            60                                                                                       1m           Do not accept 60%
+
+         16            12.5                                                                                    1m
+
+         17            45o                                                                                      1m
+
+         18            70                                                                                       1m
+
+         19            605                                                                                     1m
+
+         20            14                                                                                       1m
+===== PAGE 23 =====
+2013 Key Stage 2 levels 3–5 mathematics tests mark schemes    23
+===== PAGE 24 =====

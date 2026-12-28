@@ -1,0 +1,798 @@
+
+===== PAGE 1 =====
+
+===== PAGE 2 =====
+2    2014 key stage 2 level 6 mathematics tests mark schemes
+===== PAGE 3 =====
+2014 key stage 2 level 6 mathematics tests mark schemes    3
+===== PAGE 4 =====
+4    2014 key stage 2 level 6 mathematics tests mark schemes
+===== PAGE 5 =====
+                                                       2014 key stage 2 level 6 mathematics tests mark schemes    5
+
+
+
+
+What if…                                            Marking procedure
+
+The correct response has been                      Any legible crossed-out work that has not been replaced will be marked according to
+crossed out and not replaced.                      the mark scheme. If the work is replaced, then crossed-out work will not be considered.
+
+
+More than one answer is given.                     If all answers are correct (or a range of answers is given, all of which are correct),
+                                                   the mark will be awarded unless prohibited by the mark scheme. If both correct and
+                                                   incorrect responses are given, no mark will be awarded.
+
+
+The answer is correct but, in a later              A mark given for one part will not be disallowed for working or answers given in a
+part of the question, the child has                different part, unless the mark scheme specifically states otherwise.
+contradicted this response.
+
+
+The child has drawn lines which do                 Markers will interpret the phrase ‘slight inaccuracies in drawing’ to mean ‘within or on a
+not meet at the correct point.                     circle of radius 2mm with its centre at the correct point’.
+
+
+
+
+
+
+
+
+                                                    within the circle               on the circle              outside the circ                      le
+                                                       accepted                       accepted                   not accepted
+===== PAGE 6 =====
+    6    2014 key stage 2 level 6 mathematics tests mark schemes
+
+Marking specific types of question: summary of
+additional guidance
+
+Responses involving money
+
+                                    Accept                                                         Do not accept
+
+  Where the £ sign                  £3.20                               £7
+  is given                                                    £7.00
+
+  for example: £3.20, £7            Any unambiguous indication of the correct                      Incorrect placement of pounds or pence, eg:
+                                    amount, eg:                                                    £320
+   £                                £3.20p
+                                                                                                   £320p
+                                    £3 20 pence                                                    Incorrect placement of decimal point or
+                                    £3 20                                                          incorrect use or omission of 0, eg:
+
+                                    £3,20                                                          £3.2
+
+                                    £3-20                                                          £3 200
+                                    £3:20                                                          £32 0
+
+                                                                                                   £3-2-0
+
+  Where the p sign                  40p
+  is given                          Any unambiguous indication of the correct                      Incorrect or ambiguous use of pounds or pence,
+  for example: 40p                  amount, eg:                                                    eg:
+                                    £0.40p                                                         0.40p
+               p                                                                                   £40p
+
+
+  Where no sign is given            £3.20                                 40p
+
+  for example: £3.20, 40p           320p                             £0.40
+                                    Any unambiguous indication of the correct                      Incorrect or ambiguous use of pounds or pence,
+                                    amount, eg:                                                    eg:
+                                    £3.20p         £0.40p                                          £320                           £40
+
+                                    £3 20 pence                               £.40p                £320p       £40p
+
+                                    £3 20                              £.40                        £3.2                            0.4
+                                    £3,20                                 40                         3.20p                             0.40p
+
+                                    £3-20                               0.40
+
+                                    £3:20
+                                      3.20
+
+                                      320
+
+                                      3 pounds 20
+===== PAGE 7 =====
+                                                      2014 key stage 2 level 6 mathematics tests mark schemes    7
+
+
+
+Responses involving time
+
+                                  Accept                                                       Do not accept
+
+  A time interval                 2 hours 30 minutes
+  for example:                    Any unambiguous, correct indication, eg:                     Incorrect or ambiguous time interval, eg:
+  2 hours 30 minutes              21 hours                                                     2.30
+                                    2
+                                  2.5 hours                                                    2-30
+                                  2h 30                                                        2,30
+
+                                  2h 30 min                                                    230
+
+                                  2 30                                                         2.3
+                                  150 minutes                                                  2.3 hours
+
+                                  150                                                          2.3h
+
+                                  Digital electronic time, ie:                                 2h 3
+                                  2:30                                                         2.30 min
+
+  A specific time                 8:40am
+
+  for example:                    8:40
+  8:40am, 17:20                   twenty to nine
+
+                                  Any unambiguous, correct indication, eg:                     Incorrect time, eg:
+
+                                  08.40                                                        8.4am
+
+                                  8.40                                                         8.40pm
+                                  0840                                                         Incorrect placement of separators, spaces etc
+                                  8 40                                                         or incorrect use or omission of 0, eg:
+
+                                  8-40                                                         840
+
+                                  8,40                                                         8:4:0
+                                                                                               8.4
+
+                                                                                               084
+                                  Unambiguous change to 12- or 24-hour clock,
+                                  eg:
+                                  17:20 as 5:20pm or 17:20pm
+
+
+Responses involving measures
+
+                                  Accept                                                       Do not accept
+
+  Where units are given           8.6kg
+  (eg: kg, m, l)                  Any unambiguous indication of the correct                    Incorrect or ambiguous use of units, eg:
+  for example: 8.6kg              measurement, eg:                                             8600kg
+
+                                  8.60kg
+             kg                   8.6000kg
+
+                                  8kg 600g
+===== PAGE 8 =====
+    8    2014 key stage 2 level 6 mathematics tests mark schemes
+
+
+
+Responses involving coordinates
+
+                                     Accept                                                          Do not accept
+
+  Responses involving                Unconventional notation, eg:                                    Incorrect or ambiguous notation, eg:
+  coordinates                        (05, 07)                                                        (7, 5)
+  for example:                       (five, seven)                                                    y  x
+  (5, 7)                                                                                             (7, 5)
+                                       x  y
+                                      (5, 7)                                                         (5x, 7y)
+                                     (x = 5, y = 7)                                                  (5x, 7y)
+
+                                                                                                     (x – 5, y – 7)
+
+
+Responses involving probability
+
+                                     Accept                                                          Do not accept
+
+  A numerical                        Equivalent decimals, fractions and percentages,                 The following categories should not be credited
+  probability should be              eg:                                                             if given as the final answer to a question.
+  expressed as                       0.7000                                                          However, in a multiple-mark question, sight
+  a decimal, fraction or                                                                             of these can be awarded partial credit in an
+  percentage only                    70                                                              otherwise correct method.
+  for example:                       100
+                                                                                                     !       Probability that is incorrectly expressed,
+  0.7      7    70%                  35                                                                    eg:
+          10                         50                                                                    7 in 10
+
+                                     70.0%                                                                 7 over 10
+                                                                                                           7 out of 10
+                                                                                                           7 from 10
+
+                                                                                                     !       Fraction with non-integers in the numerator
+                                                                                                           and/or denominator.
+
+                                                                                                     !       Probability expressed as a percentage
+                                                                                                           without a percentage sign.
+                                                                                                     !       Probability expressed as a ratio, eg:
+                                                                                                           7 : 10, 7 : 3, 7 to 10
+
+                                                                                                     In a multiple-part question, do not award the
+                                                                                                     mark for the first occurrence of each category
+                                                                                                     if unaccompanied by an acceptable response;
+                                                                                                     award the mark for subsequent occurrences.
+
+                                     A probability correctly expressed in one
+                                     acceptable form, which is then incorrectly
+                                     converted or incorrectly expressed, but is less
+                                     than one and greater than zero, eg:
+
+
+                                     70   = 18
+                                     100    25
+
+
+                                     70   = 7%
+                                     100
+
+
+                                     70   is 7:10
+                                     100
+===== PAGE 9 =====
+                                                             2014 key stage 2 level 6 mathematics tests mark schemes    9
+
+
+
+Responses involving algebra
+
+                                       Accept                                                              Do not accept
+
+  Responses involving                  Unambiguous use of a different case or variable,                    !       Unconventional notation, eg:
+  algebra                              eg:                                                                        n × 2,         or     2 × n, or n2, or n + n  for 2n
+  for example:                         N used for n                                                               n × nfor    n2
+
+  2 + n                                x used for n                                                               n ÷ 2,         for nor1n
+  n  + 2                                                                                                                       2      2
+                                                                                                                  2 + 1nfor2 +      n
+  2n                                                                                                              2 + 0nfor2
+   n                                                                                                       Within a question that demands simplification,
+   2
+    2                                                                                                      do not accept unconventional notation as part of
+  n                                                                                                        a final answer involving algebra. Accept within a
+
+                                                                                                           method when awarding partial credit, or within an
+                                                                                                           explanation or general working.
+
+
+                                                                                                           ✗      Embedded values given when solving
+                                                                                                                  equations (since this provides insufficient
+                                                                                                                  indication that the child recognises the answer
+                                                                                                                  within the equation), eg:
+
+                                                                                                                  in solving 3x + 2 = 32,
+                                                                                                                  3 × 10 + 2 = 32                         for x = 10
+
+                                                                                                           To avoid penalising the two types of error below
+                                                                                                           more than once within each question, do not award
+                                                                                                           the mark for the first occurrence of each type within
+                                                                                                           each question. Where a question carries more than
+                                                                                                           one mark, only the final mark should be withheld.
+
+                                       Words used to precede or follow equations or                        !       Words or units used within equations or
+                                       expressions, eg:                                                           expressions, eg:
+                                       t = n + 2 tiles, or tiles = t = n + 2 for t = n + 2                        n tiles + 2
+                                                                                                                  n cm + 2
+                                                                                                                  Do not accept the above on its own. Ignore if
+                                                                                                                  accompanying an acceptable response.
+
+
+                                       Unambiguous letters used to indicate expressions,                   ✗      Ambiguous letters used to indicate
+                                       eg:                                                                        expressions, eg:
+                                       t = n + 2        for n + 2                                                 n = n + 2        for n + 2
+===== PAGE 10 =====
+   10    2014 key stage 2 level 6 mathematics tests mark schemes
+
+
+Paper 1: Calculator not allowed
+
+
+  Question       Requirement                                                   Mark         Additional guidance
+
+      1a         4                                                               1m         !    Algebra
+                                                                                                 See guidance (page 9)
+
+      1b         0                                                               1m
+
+       2         6.8                                                             2m         ✓    Accept equivalent fractions and decimals,
+                                                                                                 eg:
+                                                                                                 •	 6 4
+                                                                                                      5
+                                                                                                 •	 34
+                                                                                                     5
+                                                                                 or
+
+                 Shows or implies a complete, correct method, eg:                1m         ✗    Incorrect methods, eg:
+                 •	 5d = 3 × 10 + 4                                                              where the perimeter of the pentagon is
+                    5d = 34                                                                      treated as being 4cm less than the perimeter
+                      d = 34 ÷ 5                                                                 of the triangle:
+                 •	 3 × 10 = 40 (error)                                                          •	 30 – 4 = 26
+                    40 + 4 = 44                                                                     26 ÷ 5 = 5.2
+
+                    44 ÷ 5 = 8.4 (error)
+
+                 •	 30 + 4 = 34
+                    34 ÷ 5
+===== PAGE 11 =====
+                                                      2014 key stage 2 level 6 mathematics tests mark schemes    11
+
+
+Paper 1: Calculator not allowed
+
+
+  Question        Requirement                                                       Mark         Additional guidance
+
+      3a          3                                                                  1m
+      3b          Gives an explanation that justifies why the range                  1m          ✓     Minimally acceptable explanation
+                  cannot be 2, eg:                                                                     (1) Includes the following:
+
+                  •	 The difference between the smallest and the                                       range or 4 – 1 or highest – lowest
+                     largest would be 2 but here it is 3 even before                                   and
+                     you put any number in                                                             is 3 or greater than 2, eg:
+                  •	 It must be at least 3 because 4 − 1 = 3                                           •	The range is 3
+                  •	 The range is already 3                                                            •	4 – 1 = 3
+
+                  •	 The range is at least the difference between                                      OR
+                     1 and 4. So the range is more than 2
+                                                                                                       (2) Shows one of the given numbers as the
+                                                                                                       smallest / largest number
+                                                                                                       and
+                                                                                                       shows how the number at either end of the
+                                                                                                       range should change to make range 2, eg:
+                                                                                                       •	The highest would need to be 3, but 4 is
+                                                                                                         the highest
+                                                                                                       •	The lowest would need to be 2,
+                                                                                                         but 1 is the lowest
+                                                                                                       •	Because the highest is 4, the lowest would
+                                                                                                         need to be 2
+
+                                                                                                 ✗     Incomplete or ambiguous explanation, eg:
+                                                                                                       •	It must be bigger than 2
+                                                                                                       •	Lowest is 1, highest 4
+                                                                                                       •	Range is difference between highest and
+                                                                                                         lowest
+                                                                                                       •	The range is already too great between
+                                                                                                         1 and 4
+
+                                                                                                 !     Condone responses that assume 1 is
+                                                                                                       always the lowest possible number,
+                                                                                                       provided the remainder of the explanation
+                                                                                                       is correct
+
+                                                                                                 !     Condone creditworthy explanations that
+                                                                                                       indicate the blank card is the child's value
+                                                                                                       from part (a)
+===== PAGE 12 =====
+    12    2014 key stage 2 level 6 mathematics tests mark schemes
+
+
+Paper 1: Calculator not allowed
+
+
+  Question        Requirement                                                       Mark          Additional guidance
+
+      4a          Gives a correct interpretation of the graph, eg:                    1m          ✓     Minimally acceptable explanation, eg:
+                  •	 It is a straight line                                                             •	 It is straight
+                  •	 It goes up steadily                                                               •	 It doesn’t bend
+                  •	 The angle of the line stays the same                                              •	 It is a diagonal
+
+                  •	 The gradient of the line is constant                                         ✗     Incomplete or ambiguous explanations
+                                                                                                        that do not sufficiently imply a constant
+                                                                                                        speed and / or do not demonstrate the
+                                                                                                        relationship holds for the entire graph, eg:
+
+                                                                                                       •	 The line goes straight up
+                                                                                                       •	 It is not wobbly
+                                                                                                       •	 It is level
+                                                                                                       •	 Every 5 mins he walks the same distance
+                                                                                                       •	 He walks 1km in the first 15 mins and
+                                                                                                          1km in the second 15 mins
+
+                                                                                                  !     Values read from graph
+                                                                                                        Accept, provided it is clear the relationship
+                                                                                                        holds for the entire graph.
+
+                                                                                                        Values should be accurate within +/| 0.1km
+                                                                                                        and / or +/| 2 minutes, eg:
+                                                                                                       •	 0.7km every 10 minutes
+                                                                                                       •	 Every 7.5 minutes he walks about half a km
+
+                                                                                                  !     Calculation of kilometres per hour
+                                                                                                        Accept values in the range 3.7 to 4.3km per
+                                                                                                        hour inclusive.
+
+      4b          08:10                                                               1m          !     Accept values between 08:09 and 08:11
+                                                                                                        inclusive
+
+                                                                                                  !     Time
+                                                                                                        See guidance (page 7)
+===== PAGE 13 =====
+                                                      2014 key stage 2 level 6 mathematics tests mark schemes    13
+
+
+Paper 1: Calculator not allowed
+
+
+  Question        Requirement                                                      Mark          Additional guidance
+
+      5a          15                                                                 1m
+      5b          40                                                                 2m          ✓    For 2m, correct follow-through answer
+                                                                                                      from their answer to part (a) as
+                                                                                                      (4 × ‘their a’ − 20)
+
+                                                                                     or
+
+                                                                                     1m          ✓    For 1m, correct follow-through from their
+                                                                                                      answer to part (a) as
+                  45 seen (total number of black counters)                                            (3 × ‘their a’) seen
+                                                                                                      (total number of black counters)
+
+                  OR                                                                                  OR
+
+                  60 seen (total number of counters)                                                  (4 × ‘their a’) seen
+                  OR                                                                                  (total number of counters)
+
+                  Shows or implies a complete, correct method, eg:
+
+                  •	 0.75 of 20 = 15 (white)
+                     20 − 15 = 5 (black)
+                     15 × 4 = 50 (error)
+                     50 − 15 = 35 (black)
+                     35 − 5
+                  •	 3 of 20 is 15
+                     4
+                     15 × 4 − 20
+
+                  •	 15 × 4 − 20
+
+       6          All four pairs of prime numbers listed, ie:                        2m          ✓    For 2m, accept all prime numbers listed in
+                  •	 5 and 31                                                                         pair order, ie:
+                     7 and 29                                                                         •	 5, 31, 7, 29, 13, 23, 17, 19
+                     13 and 23
+                     17 and 19
+
+                                                                                     or
+                  Three or four correct pairs of prime numbers                       1m          ✓    For 1m, all eight prime numbers listed, and
+                  listed and not more than one incorrect pair of                                      no other numbers, without any indication
+                  numbers                                                                             of how the numbers are paired, eg:
+                                                                                                      •	 5, 7, 13, 17, 19, 23, 29, 31
+===== PAGE 14 =====
+    14    2014 key stage 2 level 6 mathematics tests mark schemes
+
+
+Paper 1: Calculator not allowed
+
+
+  Question        Requirement                                                       Mark         Additional guidance
+
+       7          r = 150 and t = 110                                                2m          ✓     Values must be unambiguously associated
+                                                                                                       with the correct letter for the award of 2m
+                                                                                                       or 1m
+
+                                                                                      or
+
+                  r or t correct                                                     1m          !     Answers for r and t transposed
+                  OR                                                                                   If r is 110 and t is 150, then award 1m
+
+                  Shows or implies a complete, correct method for                                !     Follow-through from incorrect base angle
+                  both angles, eg:                                                                     seen on the diagram
+                  •	 40 + 50 + 50 = 180 (error)                                                        Award 1m if both r and t correctly follow
+                     360 − 50 − 50 − 50 = 210                                                          through from an incorrect angle seen at base
+                     180 − 50 = 130                                                                    of an isosceles triangle, eg:
+
+                                                                                                       •
+
+
+                                                                                                                                r
+                                                                                                                         60˚
+                                                                                                                t    60˚   60˚     60˚    60˚
+
+                                                                                                                           60˚
+                                                                                                                                  40˚
+
+
+
+                                                                                                         r = 360 − 180 = 180
+                                                                                                         t = 180 − 60 = 120
+
+      8a          Gives a pair of numbers to make the calculation                    1m          ✓     Accept the following
+                   correct, eg:
+                                                                                                       •	  1   +   4
+                  •	   1  +   1                                                                           -10      5
+                       2      5
+
+                       1      3                                                                        •	  1   +   6
+                  •	  10 +    5                                                                            -2      5
+
+                                                                                                  ✗    Use of non-integers, eg:
+
+                                                                                                       •	    1   +   2
+                                                                                                           3.33...   5
+
+      8b          Gives a different pair of numbers to make the                      1m
+                  calculation correct
+
+       9          8 faces and 12 edges                                               1m
+
+      10          2.5                                                                1m          ✓     Equivalent fractions or decimals
+
+      11          12                                                                 2m
+
+                                                                                      or
+
+                  Shows or implies a complete correct method, eg:                    1m
+                  •	 4 × 6 ÷ 2 = 13 (error)
+                  •	 60 − (10 × 6 ÷ 2) – (6 × 6 ÷ 2)
+                  •	 60 − 48
+===== PAGE 15 =====
+                                                     2014 key stage 2 level 6 mathematics tests mark schemes    15
+
+
+Paper 1: Calculator not allowed
+
+
+  Question       Requirement                                                      Mark         Additional guidance
+
+      12         216                                                               3m
+                                                                                    or
+
+                 54 seen (angle for mushroom soup)                                 2m
+
+                 OR
+                 Shows or implies a correct method for tomato
+                 soup with not more than one computational
+                 error, eg:
+
+                 •	  360 − 90 = 240 (error)
+                     240 ÷ 5 = 48
+                     48 × 4 = 192
+
+                 •	  0.6 × 360
+                 •	  25% = chicken
+                     75% ÷ 5 = 15%
+                     15% of 360° = 54°
+                     54° × 4
+
+                                                                                    or
+
+                 Shows the angle representing tomato soup                          1m          ✗    Tomato soup is 270°
+                 and mushroom soup is 270                                                      ✗    Methods involving drawings of pie charts,
+
+                 OR                                                                                 without any values given
+                 60% or 3 seen (as evidence of a correct method                                ✓    Accept equivalent fractions or decimals,
+                 for tomato soup)5                                                                  eg:
+
+                 OR                                                                                 •	  6
+                                                                                                        10
+                 Shows or implies a correct method for finding the                                  •	 0.6
+                 angle required to represent mushroom soup, eg:                                ✗    Do not accept 60 or 60° for 60%
+
+                 •	  360° − 90° = 260° (error)
+                     260° ÷ 5 = 40° (error)
+
+                 OR
+
+                 Shows or implies a correct method for tomato
+                 soup with more than one computational error, eg:
+                 •	  360° − 90° = 240° (error)
+                     240° × 4 ÷ 5 = 200° (error)
+
+     13a         P is (−12, −30)                                                   1m          !    Coordinates
+                                                                                                    See guidance (page 8)
+                                                                                               ✓    Unambiguous answers written on the
+                                                                                                    diagram
+
+     13b         Q is (38, −30)                                                    1m          !    Answers for P and Q transposed
+                                                                                                    Award 1 mark for Q only, ie:
+                                                                                                    •	 P is (38, –30)
+                                                                                                       Q is (–12, –30)
+
+                                                                                               !    Answer for Q correctly follows through
+                                                                                                    from an incorrect answer for P
+                                                                                                    Award 1m for Q for follow-through from P as
+                                                                                                    (‘their x’ + 50, ‘their y’)
+===== PAGE 16 =====
+    16    2014 key stage 2 level 6 mathematics tests mark schemes
+
+
+Paper 2: Calculator allowed
+
+
+  Question       Requirement                                                      Mark         Additional guidance
+
+      1a         n + 3 or 3 + n                                                    1m          !    Algebra
+                                                                                                    See guidance (page 9)
+
+                                                                                               !    Alternative letter used, eg, for part (a),
+                                                                                                    accept m used instead of n, if the expression
+                                                                                                    is otherwise correct:
+                                                                                                    •	 m + 3
+
+      1b         2m – 5                                                            1m          !    Condone unsimplified or unconventional
+                                                                                                    algebra, eg, for part (b):
+                                                                                                    •	 m + m – 5
+                                                                                                    •	 m2 – 5
+
+      2a         Draws an arrow pointing to 12                                     1m          ✓     Unambiguous indication of 12, eg:
+                                                                                                    •	 an arrow drawn within 2mm of the mark
+                                                                                                       for 12
+                                                                                                    •	 12 circled
+
+      2b         Draws a cross on 7                                                1m          ✓     Unambiguous indication of 7, eg:
+                                                                                                    •	 a cross drawn within 2mm of the mark
+                                                                                                       for 7
+                                                                                                    •	 7 circled
+
+      3a         178                                                               1m
+
+      3b         5                                                                 1m
+
+       4         75 and 48 in either order                                         2m          !    Ratios given in each box, ie:
+                                                                                                    48 : 60 and 60 : 75
+                                                                                                    Condone, for 2m or 1m
+
+                                                                                    or
+
+                 Gives one correct value                                           1m
+
+      5a         Gives an answer in the range 1.8 to 2.2                           1m          ✓    Accept correct values given in hours and
+                 inclusive                                                                          minutes, ie:
+                                                                                                    Accept answers in the range
+                                                                                                    1 hour 48 minutes to
+                                                                                                    2 hours 12 minutes inclusive
+
+      5b         Gives an answer in the range 0.35 to 0.45                         1m          !    Time
+                 inclusive                                                                          See guidance (page 7)
+===== PAGE 17 =====
+                                                     2014 key stage 2 level 6 mathematics tests mark schemes    17
+
+
+Paper 2: Calculator allowed
+
+
+  Question        Requirement                                                      Mark         Additional guidance
+
+      6a          5.50                                                              2m          !    Money
+                                                                                                     See guidance (page 6)
+
+                                                                                                ✗    For 2m and 1m, do not accept misreads of
+                                                                                                     numbers given as words, eg:
+                                                                                                     •	 four instead of five
+                                                                                     or
+                  22 seen                                                           1m          !    For 1m, accept answers with incorrect or
+                  OR                                                                                 ambiguous units as evidence of a correct
+                                                                                                     method, eg:
+                  Shows or implies a complete, correct method, eg:                                   •	 £550
+                  •	 c = £4.50 + £3.50 × 5                                                           •	 £550p
+                       = £4.50 + £17.50 = £21 (error)                                                •	 £5.5
+                           £21 ÷ 4
+                                                                                                !    Correct embedded solutions
+                                                                                                     For 1m, condone a response which shows
+                                                                                                     £5.50 embedded irrespective of how it is
+                                                                                                     obtained
+                                                                                                ✗    Incomplete methods, eg:
+                                                                                                     •	 3.50 × 5 = 17.50
+                                                                                                     •	 14.50 ÷ 4 = 3.63
+      6b          3                                                                 1m
+
+      7a          36                                                                1m          ✗    Equivalent fractions or decimals
+
+      7b          46                                                                1m          ✗    Equivalent fractions or decimals
+
+       8          Gives a correct explanation that converts                         1m          ✓    For 4 accept:
+                  the given fractions to decimals or fractions                                            7
+                  with a common denominator / numerator or                                           •	  0.57(...) or 57(. ...%)
+                  percentages, eg:                                                              ✓    For 5 accept:
+                     4    36       5    35                                                                9
+                  •	 7 = 63  but  9 = 63                                                             •	 0.56 or 0.55(...) or 56(%) or 55(. ...%)
+
+                  •	 0.57142… > 0.55555                                                         ✓    Minimally acceptable explanations, eg:
+                  •	 Because there is a     1  difference between the                                   36   35
+                                           63                                                        •	 63    63
+                     two
+                                                                                                     •	 0.56  0.57
+
+                                                                                                ✗    Incomplete explanations that fail to convert
+                                                                                                     both fractions to a common format, eg:
+                                                                                                     •	  4 is 0.57 so it is bigger
+                                                                                                         7
+                                                                                                     •	 9ths are smaller than 7ths and there is only
+                                                                                                        one more 9th than 7th so 4 is greater
+                                                                                                                                      7
+
+                                                                                                !    Condone method of conversion
+                                                                                                     incorrectly expressed in an otherwise
+                                                                                                     correct explanation, eg:
+                                                                                                     •	 4 × 9 = 36
+                                                                                                        7        63
+===== PAGE 18 =====
+    18    2014 key stage 2 level 6 mathematics tests mark schemes
+
+
+Paper 2: Calculator allowed
+
+
+  Question       Requirement                                                      Mark        Additional guidance
+
+       9         Gives two numbers which differ by 1, the lower of                 2m         ✓     Numbers may be given in either order
+                 which is in the range 2.5 to 2.5823 exclusive, eg:
+                 •	  2.55 and 3.55
+
+                                                                                   or
+
+                 Gives at least one number in the range                            1m
+                 2.5 to 2.5823 exclusive
+                 or
+                 3.5 to 3.5823 exclusive
+
+      10         32                                                                2m
+                                                                                   or
+
+                 160 seen (the total children in the school)                       1m         ✗     Do not accept 160° or 160%
+
+                 OR
+                 Shows or implies a complete, correct method, eg:
+
+                 •	  35 + 45 = 90 (error)
+                     100 − 90 = 10
+                     56 ÷ 35 = 1.6
+                     1.6 × 10 = 16
+
+                 •	  35% of children = 56
+                     total children = 56 × 100 ÷ 35 = 150 (error)
+                     Reception = 100 – (45 + 35)% = 20%
+                     Reception = 20% of 150
+                     0.2 × 150 = 40 (error)
+                 •	  35% is 56
+                     5% is 8
+                     20% is 4 × 8 = 24 (error)
+===== PAGE 19 =====
+                                                     2014 key stage 2 level 6 mathematics tests mark schemes    19
+
+
+Paper 2: Calculator allowed
+
+
+  Question        Requirement                                                      Mark         Additional guidance
+
+      11          25.7                                                              2m          !     Measures
+                                                                                                      See guidance (page 7)
+
+                                                                                                ✓     Equivalent fractions or decimals, eg:
+                                                                                                      •	25  7
+                                                                                                           10
+                                                                                                ✓     Accept 25 or 26 (an answer that has been
+                                                                                                      rounded or truncated)
+                                                                                                ✓     For 2m, use of π other than 3 or 3.14
+                                                                                                      (the given approximation), ie:
+                                                                                                      •	25.71
+                                                                                                      •	25.7(...)
+                                                                                                      •	25.5
+                                                                                                      •	10 + 55 π
+                                                                                                      •	25  7
+                                                                                     or
+
+                  15.7 seen (half the perimeter of the circle, without              1m          ✓     For 1m, use of π other than 3 or 3.14
+                  the straight edge added)                                                            (the given approximation), ie:
+                  OR                                                                                  •	15.71
+                                                                                                      •	15.7(...)
+                  Shows or implies a complete, correct method, eg:                                    •	15.5
+                     1                                                                                •	5π5
+                  •	 2 (3.14 × 10) + 10                                                               •	15  7
+
+      12          11 OR 12 OR                                                       2m
+                  any value between 11.5 and 11.6 inclusive
+
+                                                                                     or
+
+                  Any value between 277 and 288 inclusive seen                      1m
+                  (value takes account of seconds in a minute and
+                  minutes in an hour)
+                  OR
+
+                  Any value between 694 and 695 inclusive seen
+                  (value takes account of hours in a day and either
+                  seconds in a minute or minutes in an hour)
+
+                  OR
+                  Shows or implies a complete, correct method, eg:                              ✗     Place value errors in the value taken
+                  •	 1 000 000 ÷ 60 ÷ 60 ÷ 24                                                         for one million in an otherwise correct
+                                                                                                      method, eg:
+                  •	 1 000 000 ÷ 86 400                                                               •	100 000 ÷ 60 ÷ 60 ÷ 24
+                  •	 16 666 ÷ 60 ÷ 24
+===== PAGE 20 =====

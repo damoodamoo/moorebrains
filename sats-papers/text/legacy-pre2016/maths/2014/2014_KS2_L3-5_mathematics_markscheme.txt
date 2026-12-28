@@ -1,0 +1,958 @@
+
+===== PAGE 1 =====
+
+===== PAGE 2 =====
+2    2014 key stage 2 levels 3–5 mathematics tests mark schemes
+===== PAGE 3 =====
+                                 2014 key stage 2 levels 3–5 mathematics tests mark schemes    3
+
+Introduction
+
+The Standards and Testing Agency (STA) is responsible for the development and delivery
+of statutory tests and assessments. The STA is an executive agency of the Department for
+Education (DfE).
+This booklet contains the mark schemes for the assessment of levels 3–5 mathematics. Level
+threshold tables will be available at www.education.gov.uk/ks2 from Tuesday 8 July, 2014.
+The levels 3–5 mathematics test is made up of three papers and contains a total of 100 marks.
+Mathematics              Paper 1 and Paper 2 (40 marks each).
+         Mental mathematics paper (20 marks).
+From 2014 calculators can no longer be used by any children sitting the levels 3–5 mathematics
+test. Calculators are still permitted in paper 2 of the level 6 mathematics test.
+As in previous years, external markers will mark the key stage 2 national curriculum tests. The
+mark schemes are made available to teachers after the tests have been taken.
+The mark schemes were written and developed alongside the questions. Children’s responses
+from trialling have been added as examples to the mark schemes to ensure they reflect how
+children respond to the questions. The mark schemes indicate the criteria on which judgements
+should be made. In applying these principles, markers use professional judgement based on the
+training they have received.
+The mathematics test mark schemes
+
+The marking information for each question is set out in the form of tables, which start on page 8
+of this booklet.
+The ‘Question’ column on the left-hand side of each table provides a quick reference to the
+question number and the question part.
+The ‘Requirement’ column may include two types of information:
+
+     ■    a statement of the requirements for the award of each mark, with an indication of
+          whether credit can be given for correct working
+
+     ■    examples of some different types of correct response.
+The ‘Mark’ column indicates the total number of marks available for each question part. On
+some occasions the symbol              may be shown in the ‘Mark’ column. The ‘U’ indicates that there
+is a Using and applying mathematics element in the question. The number, 1, shows the number
+of marks attributed to Using and applying mathematics in this question.
+The ‘Additional guidance’ column indicates alternative acceptable responses, and provides
+details of specific types of response which are unacceptable. Other guidance, such as the range
+of acceptable answers, is provided as necessary.
+Additionally, for the mental mathematics test, general guidance on marking is given on page 18,
+followed by the marking information for each question.
+Applying the mark schemes
+To ensure consistency of marking, the most frequent queries about applying the mark schemes
+are listed on pages 4 and 5 along with the action the marker will take. This is followed by
+further guidance on pages 6 and 7 relating to the marking of questions that involve money, time
+and other measures. Unless otherwise specified in the mark schemes, markers will apply the
+following guidelines in all cases.
+===== PAGE 4 =====
+4    2014 key stage 2 levels 3–5 mathematics tests mark schemes
+===== PAGE 5 =====
+                                                 2014 key stage 2 levels 3–5 mathematics tests mark schemes    5
+
+
+
+
+What if…                                            Marking procedure
+
+The correct response has been                      Any legible crossed-out work that has not been replaced will be marked according
+crossed out and not replaced.                      to the mark schemes. If the work is replaced, then crossed-out work will not be
+                                                   considered.
+
+
+More than one answer is given.                     If all answers are correct (or a range of answers is given, all of which are correct), the
+                                                   mark will be awarded unless prohibited by the mark schemes. If both correct and
+                                                   incorrect responses are given, no mark will be awarded.
+
+
+The answer is correct but, in a later              A mark given for one part will not be disallowed for working or answers given in a
+part of the question, the pupil has                different part, unless the mark schemes specifically states otherwise.
+contradicted this response.
+
+
+The child has drawn lines which do                 Markers will interpret the phrase ‘slight inaccuracies in drawing’ to mean ‘within or on a
+not meet at the correct point.                     circle of radius 2mm with its centre at the correct point’.
+
+
+
+
+
+
+
+
+                                                    within the circle               on the circle              outside the circ                      le
+                                                       accepted                      accepted                    not accepted
+===== PAGE 6 =====
+    6    2014 key stage 2 levels 3–5 mathematics tests mark schemes
+
+Marking specific types of question – summary of
+additional guidance
+
+Responses involving money
+
+                                   Accept                                                        Do not accept
+
+  Where the £ sign                 £3.20                               £7
+  is given                                                   £7.00
+
+  for example: £3.20, £7           Any unambiguous indication of the correct                     Incorrect placement of pounds or pence, eg:
+                                   amount, eg:                                                   £320
+   £                               £3.20p
+                                                                                                 £320p
+                                   £3 20 pence                                                   Incorrect placement of decimal point, or
+                                   £3 20                                                         incorrect use or omission of 0, eg:
+
+                                   £3,20                                                         £3.2
+
+                                   £3-20                                                         £3 200
+                                   £3:20                                                         £32 0
+
+                                                                                                 £3-2-0
+
+  Where the p sign                 40p
+  is given                         Any unambiguous indication of the correct                     Incorrect or ambiguous use of pounds or pence,
+  for example: 40p                 amount, eg                                                    eg:
+                                   £0.40p                                                        0.40p
+               p                                                                                 £40p
+
+
+  Where no sign is given           £3.20                                 40p
+
+  for example: £3.20, 40p          320p                             £0.40
+                                   Any unambiguous indication of the correct                     Incorrect or ambiguous use of pounds or pence,
+                                   amount, eg:                                                   eg:
+                                   £3.20p         £0.40p                                         £320                           £40
+
+                                   £3 20 pence                               £.40p               £320p       £40p
+
+                                   £3 20                              £.40                       £3.2                            0.4
+                                   £3,20                                 40                      3.20p     0.40p
+
+                                   £3-20                               0.40
+
+                                   £3:20
+                                   3.20
+
+                                   320
+
+                                   3 pounds 20
+===== PAGE 7 =====
+                                                 2014 key stage 2 levels 3–5 mathematics tests mark schemes    7
+
+
+
+Responses involving time
+
+                                  Accept                                                       Do not accept
+
+  A time interval                 2 hours 30 minutes
+  for example:                    Any unambiguous, correct indication, eg:                     Incorrect or ambiguous time interval, eg:
+  2 hours 30 minutes              21 hours                                                     2.30
+                                    2
+                                  2.5 hours                                                    2-30
+                                  2h 30                                                        2,30
+
+                                  2h 30 min                                                    230
+
+                                  2 30                                                         2.3
+                                  150 minutes                                                  2.3 hours
+
+                                  150                                                          2.3h
+
+                                  Digital electronic time, ie                                  2h 3
+                                  2:30                                                         2.30 min
+
+  A specific time                 8:40am
+
+  for example:                    8:40
+  8:40am, 17:20                   twenty to nine
+
+                                  Any unambiguous, correct indication, eg:                     Incorrect time, eg:
+
+                                  08.40                                                        8.4am
+
+                                  8.40                                                         8.40pm
+                                  0840                                                         Incorrect placement of separators, spaces, etc
+                                  8 40                                                         or incorrect use or omission of 0, eg:
+
+                                  8-40                                                         840
+
+                                  8,40                                                         8:4:0
+                                  Unambiguous change to 12- or 24-hour                         8.4
+
+                                  clock, eg:                                                   084
+
+                                  17:20 as 5:20pm or 17:20pm
+
+
+Responses involving measures
+
+                                  Accept                                                       Do not accept
+
+  Where units are given           8.6kg
+  (eg: kg, m, l)                  Any unambiguous indication of the correct                    Incorrect or ambiguous use of units, eg
+  for example: 8.6kg              measurement, eg:                                             8600kg
+
+                                  8.60kg
+             kg                   8.6000kg
+
+                                  8kg 600g
+===== PAGE 8 =====
+    8    2014 key stage 2 levels 3–5 mathematics tests mark schemes
+
+
+Paper 1: Calculator not allowed
+
+
+  Question        Requirement                                                       Mark         Additional guidance
+
+       1          C                                                                  1m          Accept alternative unambiguous indications, eg
+                                                                                                 correct shape ticked or circled.
+
+      2a          570 in the first box.                                              1m
+      2b          730 in the last box                                                1m
+
+      3a          blue AND white                                                     1m          Colours may be given in either order.
+
+      3b          600                                                                1m          Accept unambiguous abbreviations or
+      3c          75                                                                 1m          recognisable misspellings.
+
+
+      4a          13                                                                 1m          The answer is a time interval (see page 7 for
+                                                                                                 guidance).
+
+      4b          11:10                                                              1m          The answer is a specific time (see page 7 for
+                                                                                                 guidance).
+
+       5          Award TWO marks for all three numbers correct                  Up to 2m
+                  as shown:
+
+                     ×         8         5         7
+
+
+                     4        32       20       28
+
+
+                     5        40       25       35
+
+
+                     3        24       15       21
+
+                  If the answer is incorrect, award ONE mark for
+                  two numbers correct.
+
+      6a          C AND E                                                            1m          Letters may be given in either order.
+
+      6b          B                                                                  1m
+
+       7          Award TWO marks for the correct answer of 18                   Up to 2m
+
+                  If the answer is incorrect, award ONE mark for                                 Accept for ONE mark 0.18 as evidence of
+                  evidence of appropriate working, eg:                                           appropriate working.
+
+                  ■   100 − 64 = 36                                                              Working must be carried through to reach an
+                      36 ÷ 2 = wrong answer                                                      answer for the award of ONE mark.
+
+
+       8          Correct angle indicated as shown:                                  1m          Accept alternative unambiguous indications, eg
+                                                                                                 correct angle crossed or circled.
+
+
+
+
+                                     ✓
+===== PAGE 9 =====
+                                                 2014 key stage 2 levels 3–5 mathematics tests mark schemes    9
+
+
+Paper 1: Calculator not allowed
+
+
+  Question       Requirement                                                      Mark         Additional guidance
+
+       9         Award TWO marks for all four numbers correctly                Up to 2m        Do not accept numbers written in more than one
+                 placed as shown:                                                              region.
+
+                      two-digit           multiples           three-digit                      Accept alternative unambiguous indications, eg
+                      numbers                of 5              numbers                         lines drawn from the numbers to the appropriate
+                                                                                               regions of the diagram.
+
+
+                                     20                              2012000
+
+
+
+
+                                              2
+
+                 If the answer is incorrect, award ONE mark for
+                 three numbers correctly placed.
+
+     10a         2                                                                 1m
+
+     10b         99                                                                1m
+
+     11a         6                                                                 1m
+
+     11b         8                                                                 1m
+
+                                                                                   U1
+
+
+     12a         Wednesday                                                         1m          Accept unambiguous abbreviations or
+                                                                                               recognisable misspellings.
+
+     12b         6                                                                 1m          Do not accept −6
+
+      13         Award TWO marks for the correct answer of 80p                 Up to 2m
+                 OR £0.80
+                 If the answer is incorrect, award ONE mark for                                Accept for ONE mark £80 OR £80p OR 0.80p as
+                 evidence of appropriate working, eg:                                          evidence of appropriate working.
+
+                 ■   £2.00 − £0.05 = £1.95                                                     Working must be carried through to reach an
+                     £5.00 − £2.25 = £2.75                                                     answer for the award of ONE mark.
+
+                     £2.75 − £1.95 = wrong answer
+===== PAGE 10 =====
+    10    2014 key stage 2 levels 3–5 mathematics tests mark schemes
+
+
+Paper 1: Calculator not allowed
+
+
+  Question        Requirement                                                      Mark         Additional guidance
+
+      14          Award TWO marks for all four boxes ticked or                  Up to 2m        Accept alternative unambiguous indications
+                  crossed correctly as shown:                                                   eg Y or N.
+                                                                                               For TWO marks accept:
+
+                                                                                                 
+                   
+                   
+                                                                                                
+
+                  If the answer is incorrect, award ONE mark for
+                  three boxes ticked or crossed correctly.
+
+      15          Award TWO marks for the correct answer of 42                  Up to 2m
+
+                  If the answer is incorrect award ONE mark for                                 Working must be carried through to reach an
+                  evidence of appropriate working, eg:                                          answer for the award of ONE mark.
+
+                  ■  28 ÷ 4 = 7
+
+                     7 × 6 = wrong answer
+
+                  OR
+
+                  ■  28 ÷ 2 = 14
+                     14 + 28 = wrong answer
+
+      16          Award TWO marks for the correct answer of                     Up to 2m
+                  24180
+                  If the answer is incorrect, award ONE mark for                                In all cases accept follow-through of ONE error in
+                  evidence of appropriate working which contains                                working.
+                  no more than ONE arithmetical error, eg:                                      Do not award any marks if:
+
+                  ■  long multiplication algorithm, eg                                          ■   the error is in the place value, eg the omission
+
+                         465                                                                        of the zero when multiplying by tens, eg
+                      ×      52                                                                           465
+                       23250                                                                           ×      52
+                         930                                                                             2325
+                     wrong answer                                                                         930
+
+                  ■  grid method, eg                                                                  wrong answer
+
+                               400       60       5                                             ■   the final (answer) line of digits is missing.
+                       50   20000     3000      250                                             Variations on algorithms are acceptable, provided
+                        2      800     120       10                                             they represent viable and complete methods.
+
+                         = wrong answer                                                         Working must be carried through to reach an
+                                                                                                answer for the award of ONE mark.
+                  ■  partitioning method, eg
+                     465 × 10 =   4650
+                     465 × 20 =   9300
+                     465 × 20 =   9300
+                     465 ×   2 =  930
+                                        wrong answer
+===== PAGE 11 =====
+                                               2014 key stage 2 levels 3–5 mathematics tests mark schemes    11
+
+
+Paper 1: Calculator not allowed
+
+
+  Question       Requirement                                                     Mark         Additional guidance
+
+      17         Numbers in order, as shown:                                      1m
+
+                 1.28    1.8  8.118   8.12   8.2
+
+     18a         6 1                                                              1m          Accept equivalent fractions.
+                   4                                                                                             5
+                                                                                              Do not accept 5    4
+
+     18b         1 1                                                              1m          Accept equivalent fractions, eg
+                   2                                                                           2  3
+                                                                                              1 4, 2, 1.5, 150%
+
+      19         An explanation which recognises that 10% of 55                   1m          Do not accept vague or incomplete explanations,
+                 is not a whole number, eg:                                                   eg:
+                 ■   ‘10% of 55 is 51, and you can’t have 51                      U1          ■  ‘You can’t get 10% of 55’
+                                      2                          2
+                     people’                                                                  ■  ‘Some children write with both hands’.
+
+                 ■   ‘It wouldn’t be a whole number of people’
+
+                 ■   ‘No whole number out of 55 will give you 10%’
+
+                 ■   ‘If it was 5 people, 5 out of 55 isn’t 10%.
+                     6 out of 55 isn’t 10% either’
+
+                 ■   ‘Because you can’t have half a person.’
+                 ■   ‘51’
+                       2
+
+      20         Award TWO marks for the correct answer                       Up to 2m        Do not accept 1050g
+                 of 1.05kg
+
+                 If the answer is incorrect, award ONE mark for                               Accept for ONE mark 10.5 or 105 as evidence
+                 evidence of appropriate working, eg:                                         of appropriate working.
+
+                 ■   12 ÷ 4 = 3                                                               Working must be carried through to reach
+                     350 × 3 = 1050                                                           an answer for the award of ONE mark.
+
+                     1050 ÷ 1000 = wrong answer
+
+      21         2 AND 2 AND 7                                                    1m          Numbers may be given in any order.
+
+                 OR
+                                                                                  U1
+                 2 AND 2 AND −3
+
+      22         Award TWO marks for four numbers correct as                  Up to 2m        Numbers may be given in any order.
+                 shown:
+                  16 AND 17 AND 18 AND 19                                         U1
+
+                 If the answer is incorrect, award ONE mark for:
+
+                 ■   three numbers correct and none incorrect
+
+                 OR
+
+                 ■   all four numbers correct and one incorrect
+===== PAGE 12 =====
+    12    2014 key stage 2 levels 3–5 mathematics tests mark schemes
+
+
+Paper 2: Calculator not allowed
+
+
+  Question       Requirement                                                      Mark         Additional guidance
+
+       1         38                                                                1m
+
+      2a         Vertical axis completed correctly as shown.                       1m
+      2b         Horizontal axis completed correctly as shown.                     1m          Accept unambiguous abbreviations or
+                                                                                               recognisable misspellings.
+                           16                                                      U1
+
+                           14
+
+                           12
+
+
+                  Number   10
+                  of pets  8
+
+
+                           6
+
+                           4
+
+                           2
+
+                             0
+                                  cat            dog            ﬁsh          rabbit
+                                                    Pet
+
+       3         Diagram completed as shown:                                       1m          Accept slight inaccuracies in drawing (see page 5
+                                                                                               for guidance).
+
+                                                                                               Diagram need not be shaded.
+
+
+
+
+
+                                                        mirror line
+
+
+
+
+
+
+
+
+       4         Three numbers circled as shown:                                   1m          Accept alternative unambiguous indications, eg
+                   450       350    250       150     50                                       numbers ticked, crossed or underlined.
+
+                 OR
+
+                 450      350       250       150       50
+===== PAGE 13 =====
+                                               2014 key stage 2 levels 3–5 mathematics tests mark schemes    13
+
+
+Paper 2: Calculator not allowed
+
+
+  Question       Requirement                                                     Mark         Additional guidance
+
+      5a         43                                                               1m
+      5b         Award TWO marks for the correct answer of 24                 Up to 2m
+                 If the answer is incorrect, award ONE mark for                               Working must be carried through to reach an
+                 evidence of appropriate working, eg:                                         answer for the award of ONE mark.
+
+                 ■   77 − 18 − 35 = wrong answer
+                 OR
+
+
+                 ■   35 + 18 = 53
+                     77 − 53 = wrong answer
+
+
+      6a         8    −   7     +    6     −   5=2                                1m
+
+
+                                                                                  U1
+
+
+                                           −
+      6b         8    +   7     −    6         5=4                                1m
+
+                                                                                  U1
+
+
+       7           20p     20p     20p     10p     10p     10p     10p            1m          Coins may be listed in any order.
+
+                                                                                              Accept coins with missing units.
+                                                                                  U1
+
+
+      8a         Two numbers from the sequence that total 96, eg:                 1m          Numbers may be given in either order.
+
+                 43 AND 53                                                                    Accept negative numbers, eg –7 AND 103
+
+                 OR
+                 23 AND 73
+
+      8b         An explanation that recognises that adding three                 1m          Do not accept vague or incomplete explanations,
+                 numbers ending in 3 will produce a number                                    eg:
+                 ending in a 9 eg:                                                U1          ■  ‘All the numbers end in three’
+
+                 ■   ‘They all end in 3 so adding three will give a                           ■  ‘It only works with two numbers’
+                     number ending in 9’
+                 ■   ‘If you add three numbers in the sequence you                            ■  ‘3 odds add to make an even’
+
+                     will always get a number ending in 9’
+
+                 ■   ‘All the numbers are odd and 96 is even’
+===== PAGE 14 =====
+    14    2014 key stage 2 levels 3–5 mathematics tests mark schemes
+
+
+Paper 2: Calculator not allowed
+
+
+  Question       Requirement                                                     Mark         Additional guidance
+
+       9         Fractions connected correctly to decimals                        1m
+                 as shown:
+
+                   3                    0.03
+                  10
+
+                   3                    0.06
+                   5
+
+                   3                     0.3
+                 100
+
+
+                   3                     0.6
+                  50
+
+      10         Award TWO marks for the correct answer of                     Up to 2m       Letters may be given in either order.
+                 B AND C
+                 If the answer is incorrect, award ONE mark for:
+
+                 ■    B only
+
+                 OR
+
+                 ■   C only
+
+      11         24.56                                                            1m
+
+      12         Award TWO marks for all three values correct                  Up to 2m       Accept alternative unambiguous indications, eg
+                 as shown:                                                                    correct value filled in.
+
+                 banana
+                    2cm       20cm        2mm         2m         20m
+
+                 apple
+                     2g       20kg      200kg        200g        2kg
+
+                 fruit juice
+                    2ml         2l       20ml       200ml        20l
+
+                 If the answer is incorrect, award ONE mark for
+                 two correct measurements.
+
+      13         Award TWO marks for the diagram completed                     Up to 2m       Accept inaccurate drawing, provided the intention
+                 correctly as shown:                                                          is clear.
+                                                                                              Orientation of the triangle must be unambiguous.
+
+                                                                                              Dots need not be shaded.
+
+
+
+
+
+
+
+
+
+
+                 If the answer is incorrect, award ONE mark for
+                 three shapes positioned correctly.
+===== PAGE 15 =====
+                                              2014 key stage 2 levels 3–5 mathematics tests mark schemes    15
+
+
+Paper 2: Calculator not allowed
+
+
+  Question       Requirement                                                    Mark         Additional guidance
+
+     14a                                                                          1m
+                     A       50           B       15
+
+
+
+                     C       20           D       25
+
+
+
+     14b                                                                          1m
+                     A      110           B       45
+                                                                                  U1
+
+                     C       50           D       55
+
+
+      15         Award TWO marks for a correct answer of 30                   Up to 2m
+
+                 If the answer is incorrect, award ONE mark for                              Working must be carried through to reach an
+                 evidence of appropriate working, eg:                                        answer for the award of ONE mark.
+
+                 ■   10% of 200 = 20
+                     25% of 200 = 50
+
+                     50 – 20 = wrong answer
+
+                 OR
+
+                 ■   25% – 10% = 15%
+
+                     15% of 200 = wrong answer
+
+     16a         109                                                              1m
+
+     16b         An explanation that recognises that 100 people                   1m         Do not accept vague or incomplete explanations,
+                 get up before 9am which is two-thirds of the                                eg:
+                 total (150).                                                     U1         ■   ‘One-third are 9 o’clock or later’
+
+                 ■   ‘13 + 28 + 59 = 100 which is two-thirds of the                          ■   ‘100 got up at 9am’
+                     total’
+                 ■   ‘1  of 150 = 50 and 2 × 50 = 100’                                       ■   ‘Twice as many got up before 9am.’
+                      3
+                      2                                                                      ■   ‘13 + 28 + 59 = 100’
+                 ■   ‘3  of 150 is 100’
+
+                 ■   ‘36 + 14 = 50 which is one-third after 9am’
+
+      17         Any two numbers which total 40, eg:                              1m         Accept negative numbers and decimals.
+
+                 ■   10 and 30
+
+                 ■   20 and 20
+
+                 ■     0 and 40
+
+                 ■     1 and 39
+===== PAGE 16 =====
+    16    2014 key stage 2 levels 3–5 mathematics tests mark schemes
+
+
+Paper 2: Calculator not allowed
+
+
+  Question        Requirement                                                     Mark         Additional guidance
+
+     18a          Accept answers in the range 22.2 to 22.8                          1m         Do not accept 22.2 or 22.8
+                  exclusive.
+     18b          Accept answers in the range 2:48pm to 2:52pm                      1m         The answer is a specific time (see page 7 for
+                  inclusive.                                                                   guidance).
+
+     18c          5                                                                 1m
+
+      19          Award TWO marks for the correct answer of                     Up to 2m       Numbers may be given in either order.
+                  45 AND 35
+                  If the answer is incorrect, award ONE mark for:                   U1         Working must be carried through to reach
+
+                  ■  either 35 OR 45                                                           an answer for the award of ONE mark.
+
+                  OR
+
+                  ■  evidence of appropriate working, eg
+
+                  80 – 10 = 70
+
+                  70 ÷ 2 = 35
+                  35 + 10 = wrong answer
+
+     20a          A is  (12, 6)                                                     1m         Coordinates must be given in the correct order.
+
+     20b          B is  (19, 3)                                                     1m         If the answer to 20a is (19, 3) AND the answer
+                                                                                               to 20b is (12, 6) then award ONE mark for 20b
+
+                                                                                               Accept unambiguous answers written on
+                                                                                               the diagram.
+
+      21          Award TWO marks for the correct answer of 15                  Up to 2m
+
+                  If the answer is incorrect, award ONE mark for                               Working must be carried through to reach an
+                  evidence of appropriate working, eg:                                         answer for the award of ONE mark.
+
+                  ■  61 ÷ 2 = 30.5
+
+                     30.5 + 0.5 = 31
+
+                     31 ÷ 2 = 15.5
+                     15.5 − 0.5 = wrong answer
+
+                  OR
+
+                  ■  61 ÷ 2 = 30.5
+                     30.5 – 0.5 = 30 (step error)
+
+                     30 ÷ 2 = 15
+
+                     15 − 0.5 = 14.5 (wrong answer)
+===== PAGE 17 =====
+                                                2014 key stage 2 levels 3–5 mathematics tests mark schemes    17
+
+
+Paper 2: Calculator not allowed
+
+
+  Question        Requirement                                                       Mark         Additional guidance
+
+      22          Award TWO marks for a triangle drawn with an                   Up to 2m        Accept drawings where any side has been
+                  angle in the range 53° to 57° inclusive AND length                             extended past a vertex.
+                  of base line in the range 8.2cm to 8.4cm inclusive                             Accept drawings which do not use the given 6cm
+                  (ie lower vertex of the triangle within the inner box                          line, provided they have used a line with a length
+                  on the diagram, see overlay).                                                  in the range 5.9cm to 6.1cm inclusive.
+
+
+                  If the answer is incorrect, award ONE mark for:                                Accept for ONE mark drawings not using the
+                  ■   a completed triangle drawn with an angle in                                given 6cm line which have used a line outside
+                      the range 53° to 57° inclusive.                                            the range 5.9cm to 6.1cm inclusive, provided they
+                                                                                                 have an angle in the range 53° to 57° inclusive
+                  OR                                                                             AND a base line in the range 8.2cm to 8.4cm
+                  ■   a completed triangle drawn with an angle in                                inclusive.
+                      the range 52° to 58° inclusive AND length of                               Accept for ONE mark drawings of incomplete
+                      base line 8.1cm to 8.5cm inclusive.                                        triangles, provided they have an angle in the
+                                                                                                 range 53° to 57° inclusive AND a base line in the
+                                                                                                 range 8.2cm to 8.4cm inclusive.
+
+      23          3 AND 5 AND 7                                                      1m          Numbers may be given in any order.
+
+
+Paper 2: question 22 copy of overlay
+
+Markers will use a transparent overlay of this diagram to mark children’s answers to question 22. The overlay is attached to the
+printed version of this mark scheme.
+
+
+
+
+
+
+
+
+
+
+
+                                        6cm
+===== PAGE 18 =====
+18    2014 key stage 2 levels 3–5 mathematics tests mark schemes
+
+
+      Mark scheme for the
+      mental mathematics test
+
+      Applying the mark scheme
+
+      Please note that children will not be penalised if they record any information given in the
+      question or show their working. External markers will ignore any annotation, even if in the
+      answer space, and mark only the answer. External markers will accept an unambiguous
+      answer written in the stimulus box, or elsewhere on the page.
+
+      Full mark scheme information is given on page 20. In addition, a ‘quick reference’ mark
+      scheme is provided on page 19. This is presented in a similar format to the children’s
+      answer sheet.
+
+      General guidance
+      The general guidance for marking the written tests also applies to marking the mental
+      mathematics test. In addition, the following principles apply.
+
+           1.  Unless stated otherwise in the mark scheme, accept answers written in words,
+               or a combination of words and figures.
+
+           2.  Where units are specified, they are given on the answer sheet. Children are not
+               penalised for writing in the units again.
+
+           3.  Where answers are required to be ringed, do not accept if more than one answer
+               is ringed, unless it is clear which is the child’s intended answer. Accept also any
+               other way of indicating the correct answer, eg underlining.
+===== PAGE 19 =====
+                          2014 key stage 2 levels 3–5 mathematics tests mark schemes    19
+
+
+
+
+2014 mental mathematics
+Quick reference mark scheme
+
+
+  Practice question
+
+
+
+
+  Time:           5 seconds                         11    0.120.210.4        0.46   0.55
+
+                                                                                              11
+
+  1           31
+                                             1      12          24   cm
+                                                                                              12
+  2         3020           Answer must be                        5            Do not accept
+                              in figures     2      13                          equivalent
+                                                                 6              fractions     13
+
+  3           81
+                                             3      14
+                                                                56
+                                                                                              14
+  4          205
+                                             4      15          23
+
+                                                                                              15
+  5          100cm
+                                             5
+                                                    Time:           15 seconds
+
+  Time:           10 seconds                        16          72
+
+                                                                                              16
+
+  6     £  10.19
+                                             6      17      12    3  4         5  6
+                                                                                              17
+  7          3pm                                                        30
+                                             7
+
+  8            9                                    18          2.6
+                                             8                                                18
+
+  9                           Accept 7              19
+               7                    2                          180
+                                             9                                                19
+
+ 10          50p                                    20         60p
+                                            10                                                20
+===== PAGE 20 =====
+   20    2014 key stage 2 levels 3–5 mathematics tests mark schemes
+
+
+Mental mathematics: Questions 1–20
+
+
+  Question      Requirement                                               Mark       Additional guidance
+
+      1         31                                                         1m
+
+      2         3020                                                       1m        Answer must be in figures.
+
+      3         81                                                         1m
+
+      4         205                                                        1m
+
+      5         100cm                                                      1m
+
+      6         £10.19                                                     1m
+
+      7         3 pm                                                       1m        The answer is a specific time
+                                                                                     (see page 7 for guidance).
+
+      8         9                                                          1m
+
+      9         7                                                          1m        Accept   7
+                                                                                               2
+
+      10        50p                                                        1m
+
+                                                                           1m        Accept alternative unambiguous indications,
+      11        0.120.210.4                   0.46    0.55                           eg number ticked, crossed or underlined.
+
+
+      12        24cm                                                       1m
+
+      13         5                                                         1m        Do not accept equivalent fractions.
+                 6
+
+
+      14        56                                                         1m
+
+      15        23                                                         1m
+
+      16        72                                                         1m
+
+                                                                           1m        Accept alternative unambiguous indications,
+      17        123                       4    56                                    eg number ticked, crossed or underlined.
+
+
+      18        2.6                                                        1m
+
+      19        180                                                        1m
+
+      20        60p                                                        1m
+===== PAGE 21 =====
+2014 key stage 2 levels 3–5 mathematics tests mark schemes    21
+===== PAGE 22 =====
+22    2014 key stage 2 levels 3–5 mathematics tests mark schemes
+===== PAGE 23 =====
+2014 key stage 2 levels 3–5 mathematics tests mark schemes    23
+===== PAGE 24 =====

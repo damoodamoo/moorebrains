@@ -1,0 +1,188 @@
+
+===== PAGE 1 =====
+2006 Level thresholds
+
+Key stage 2
+
+English
+
+Reading
+  Level Mark range
+N 0-9
+3 10-17
+4 18-32
+5 33-50
+
+Writing
+  Level Mark range
+N 0-12
+3 13-24
+4 25-36
+5 37-50
+
+English overall
+  Level Mark range
+N 0-19
+2 20-22
+3 23-42
+4 43-69
+5 70-100
+
+Mathematics
+
+  Level Mark range
+N 0-15
+2 16-18
+3 19-45
+4 46-77
+5 78-100
+
+Science
+
+  Level Mark range
+N 0-17
+2 18-20
+3 21-39
+===== PAGE 2 =====
+4 40-61
+5 62-80
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+===== PAGE 3 =====
+Key stage 3
+
+English
+
+Writing
+            Level Mark range
+N                                           0 - 6
+4                                            7 - 13
+5                                            14 - 24
+6                                            25 - 33
+7                                            34 - 50
+
+Reading
+            Level Mark range
+N                                           0 - 9
+4                                            10 - 15
+5                                            16 - 25
+6                                            26 - 33
+7                                            34 - 50
+
+English overall
+            Level Mark range
+N                                           0 - 11
+3                                            12 - 16
+4                                            17 - 29
+5                                            30 - 50
+6                                            51 - 67
+7                                            68 - 100
+
+Mathematics
+
+Subject level
+Tier 3 - 5
+            Level Mark range
+N                                           0 - 23
+2                                            24 - 29
+3                                            30 - 62
+4                                            63 - 98
+5                                            99 - 150
+
+Tier 4 - 6
+            Level Mark range
+N                                           0 - 25
+===== PAGE 4 =====
+3                                            26 - 31
+4                                            32 - 55
+5                                            56 - 82
+6                                            83 - 150
+
+Tier 5 - 7
+              Level Mark range
+N                                           0 - 25
+4                                            26 - 31
+5                                            32 - 53
+6                                            54 - 86
+7                                            87 - 151
+
+Tier 6 - 8
+              Level Mark range
+N                                           0 - 32
+5                                            33 - 38
+6                                            39 - 60
+7                                            61 - 98
+8                                            99 - 150
+
+Science
+
+Subject level
+Tier 3 - 6
+              Level Mark range
+N                                           0 - 29
+2                                            30 - 36
+3                                            37 - 65
+4                                            66 - 101
+5                                            102 - 133
+6                                            134 - 180
+
+Tier 5 - 7
+              Level Mark range
+N                                           0 - 41
+4                                            42 - 47
+5                                            48 - 76
+6                                            77 - 102
+7                                            103 - 150
+

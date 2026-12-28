@@ -1,0 +1,1590 @@
+
+===== PAGE 1 =====
+Ma           Mathematics tests
+
+
+KEY STAGE    Mark schemes
+2            Test A, Test B and
+
+
+LEVELS       mental mathematics
+3–5
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+             National curriculum assessments
+===== PAGE 2 =====
+QCDA wishes to make its publications widely accessible.
+Please contact us if you have any specific accessibility requirements.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+First published 2011
+
+© Qualifications and Curriculum Development Agency 2011
+
+ISBN 978-1-84962-791-7
+
+Reproduction, storage, adaptation or translation, in any form or by any means, of
+this publication is prohibited without prior written permission of the publisher, unless
+within the terms of licences issued by the Copyright Licensing Agency. Excerpts may
+be reproduced for the purpose of research, private study, criticism or review, or by
+educational institutions solely for educational purposes, without permission, provided
+full acknowledgement is given.
+
+Printed in Great Britain by QCDA under the authority and superintendence of the
+Controller of Her Majesty’s Stationery Office and Queen’s Printer of Acts of Parliament.
+
+Qualifications and Curriculum Development Agency
+53-55 Butts Road
+Earlsdon Park
+Coventry CV1 3BH
+www.qcda.gov.uk
+===== PAGE 3 =====
+2011 KS2 Mathematics tests mark schemes
+
+
+
+
+                                       Marking the mathematics tests
+
+
+
+
+
+
+                                       As in 2010, external markers, employed by the external marking agencies under contract
+                                       to QCDA, will mark the test papers. The markers will follow the mark schemes in this
+                                       booklet, which is supplied to teachers for information.
+
+                                       This booklet contains the mark schemes for the levels 3–5 tests A, B and mental
+                                       mathematics. Level threshold tables will be available from the Pupil results section of the
+                                       QCDA website at www.qcda.gov.uk/tests from Tuesday 5 July 2011.
+
+                                       General guidance
+
+
+                                       The structure of the mark schemes
+
+                                       The marking information for each question is set out in the form of tables, which start on
+                                       page 6 of this booklet.
+
+                                       The ‘Question’ column on the left-hand side of each table provides a quick reference to
+                                       the question number and the question part.
+
+                                       The ‘Mark’ column indicates the total number of marks available for each question
+                                       part. On some occasions the symbol                may be shown in the ‘Mark’ column. The ‘U’
+                                       indicates that there is a Using and applying mathematics element in the question. The
+                                       number, 1, shows the number of marks attributed to using and applying mathematics in
+                                       this question.
+
+                                       The ‘Requirement’ column may include two types of information:
+
+                                          a statement of the requirements for the award of each mark, with an indication of
+                                          whether credit can be given for correct working
+
+                                          examples of some different types of correct response.
+
+                                       The ‘Additional guidance’ column indicates alternative acceptable responses, and
+                                       provides details of specific types of response which are unacceptable. Other guidance,
+                                       such as the range of acceptable answers, is provided as necessary.
+
+                                       Additionally, for the mental mathematics test, general guidance on marking is given on
+                                       page 18, followed by the marking information for each question.
+
+                                       Applying the mark schemes
+
+                                       In order to ensure consistency of marking, the most frequent procedural queries are
+                                       listed on pages 2 and 3 along with the action the marker will take. This is followed by
+                                       further guidance on pages 4 and 5 relating to the marking of questions that involve
+                                       money, time and other measures. Unless otherwise specified in the mark scheme,
+                                       markers will apply the following guidelines in all cases.
+
+
+
+
+
+                                                                                                                                                          1
+===== PAGE 4 =====
+ 2011 KS2 Mathematics tests mark schemes                                                                                                   General guidance
+
+
+
+
+What if…                                  Marking procedure
+
+The pupil’s response is                  Markers will award the mark unless the mark scheme states otherwise.
+numerically or algebraically
+equivalent to the answer in
+the mark scheme.
+
+
+The pupil’s response does                 Markers will use their judgement in deciding whether the response corresponds with the
+not match closely any of the              statement of the requirements given in the ‘Requirement’ column. Reference will also be
+examples given.                           made to the additional guidance and, if there is still uncertainty, markers will contact the
+                                          supervising marker.
+
+
+The pupil has responded                   Calculations, formulae and written responses do not have to be set out in any particular format.
+in a non-standard way.                    Pupils may provide evidence in any form as long as its meaning can be understood. Diagrams,
+                                          symbols or words are acceptable for explanations or for indicating a response. Any correct
+                                          method of setting out working, however idiosyncratic, will be accepted.
+
+
+There appears to be a                     This is when the pupil misreads the information given in the question and uses different
+misreading affecting                      information without altering the original intention or difficulty level of the question. For each
+the working.                              misread that occurs, one mark only will be deducted.
+                                          In one-mark questions – 0 marks are awarded.
+                                          In two-mark questions that have a method mark – 1 mark will be awarded if the correct method is
+                                          correctly implemented with the misread number.
+
+
+No answer is given in                     Where a pupil has shown understanding of the question, the mark(s) will be given. In particular,
+the expected place, but                   where a word or number response is expected, a pupil may meet the requirement by annotating
+the correct answer is                     a graph or labelling a diagram elsewhere in the question.
+given elsewhere.
+
+
+The pupil’s answer is correct             A correct response will always be marked as correct.
+but the wrong working is
+shown.
+
+
+The response in the answer                Where appropriate, detailed guidance will be
+box is wrong, but the                     given in the mark scheme, which markers will
+correct answer is shown                   follow. If no guidance is given, markers will
+in the working.                           examine each case to decide whether:
+
+                                             the incorrect answer is due to a                           If so, the mark will be awarded.
+                                             transcription error
+                                             the pupil has continued to give redundant                  If so, the mark will be awarded.
+                                             extra working which does not contradict
+                                             work already done
+                                             the pupil has continued to give redundant                  If so, the mark will not be awarded.
+                                             extra working which does contradict work
+                                             already done.
+
+
+
+
+
+
+
+
+
+
+
+
+2
+===== PAGE 5 =====
+ 2011 KS2 Mathematics tests mark schemes                                                                                                    General guidance
+
+
+
+
+What if…                                  Marking procedure
+
+The correct response has                  Any legible crossed-out work that has not been replaced will be marked according to the mark
+been crossed out and                      scheme. If the work is replaced, then crossed-out work will not be considered.
+not replaced.
+
+
+More than one answer                      If all answers are correct (or a range of answers is given, all of which are correct), the mark will be
+is given.                                 awarded unless prohibited by the mark scheme. If both correct and incorrect responses are given,
+                                          no mark will be awarded.
+
+
+The answer is correct                     A mark given for one part will not be disallowed for working or answers given in a different part,
+but, in a later part of the               unless the mark scheme specifically states otherwise.
+question, the pupil has
+contradicted this response.
+
+
+The pupil has drawn lines                 Markers will interpret the phrase ‘slight inaccuracies in drawing’ to mean ‘within or on a circle of
+which do not meet at the                  radius 2mm with centre at the correct point’.
+correct point.
+
+
+
+
+
+
+
+                                          within the circle                 on the circle               outside the circle
+                                              accepted                       accepted                     not accepted
+
+
+
+
+                                          Recording marks awarded on the test paper
+
+                                          In the margin there is a marking space alongside each question part.
+
+                                          For the mental mathematics test, the external marker will record ‘1’ for a correct response or
+                                          ‘0’ otherwise.
+
+                                          For the written tests, the external marker will record one of the following in each marking space:
+
+                                          ‘1’ for a correct response
+                                          ‘0’ for an incorrect response
+                                          ‘−‘ if no response is made.
+
+                                          A two-mark question which is correct will have ‘1’ entered in both marking spaces. A two-mark
+                                          question which is incorrect, but which has sufficient evidence of working or method as required by
+                                          the mark scheme, will have ‘1’ entered in the first marking space and ‘0’ in the second. Otherwise
+                                          ‘0’ will be entered in both marking spaces, unless no response is made in which case ‘−’ will be
+                                          entered in both marking spaces.
+
+                                          For the written tests, the total number of marks gained on each double page will be written in the
+                                          space at the bottom of the right-hand page. For all of the tests, the total number of marks gained
+                                          on each paper will be recorded on the front of the test paper.
+
+                                          Test A carries a total of 40 marks. Test B also carries a total of 40 marks. The mental mathematics
+                                          test carries a total of 20 marks.
+
+
+
+                                          The 2011 key stage 2 mathematics tests and mark schemes were developed by the
+                                          Test Development Team at Pearson Research and Assessment on behalf of QCDA.
+
+
+                                                                                                                                                                  3
+===== PAGE 6 =====
+ 2011 KS2 Mathematics tests mark schemes                                                                                           General guidance
+
+Marking specific types of question – summary of additional guidance
+
+
+
+Responses involving money
+
+                       Accept                                                                           Do not accept
+
+
+Where the £            £3.20                  £7
+sign is given                                 £7.00
+
+for example:           Any unambiguous indication of the correct amount, eg                Incorrect placement of pounds or pence, eg
+£3.20, £7              £3.20p                                                              £320
+                       £3 20 pence                                                         £320p
+ £                     £3 20                                                               Incorrect placement of decimal point, or incorrect use
+
+                       £3,20                                                               or omission of 0, eg
+                       £3-20                                                               £3.2
+                       £3:20                                                               £3 200
+                                                                                           £32 0
+                                                                                           £3-2-0
+
+Where the p            40p
+sign is given          Any unambiguous indication of the correct amount, eg                Incorrect or ambiguous use of pounds or pence, eg
+
+for example:           £0.40p                                                              0.40p
+40p                                                                                        £40p
+
+            p
+
+
+Where no               £3.20                     40p
+sign is given          320p                   £0.40
+
+for example:           Any unambiguous indication of the correct amount, eg                Incorrect or ambiguous use of pounds or pence, eg
+£3.20, 40p             £3.20p                 £0.40p                                       £320                       £40
+
+                       £3 20 pence             £.40p                                       £320p                      £40p
+                       £3 20                    £.40                                       £3.2                      0.4
+                       £3,20                      40                                       3.20p                     0.40p
+                       £3-20                    0.40
+                       £3:20
+                       3.20
+                       320
+                       3 pounds 20
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 4
+===== PAGE 7 =====
+  2011 KS2 Mathematics tests mark schemes                                                                                                   General guidance
+
+
+Responses involving time
+
+                         Accept                                                                           Do not accept
+
+
+A time                  2 hours 30 minutes
+interval                Any unambiguous, correct indication, eg                                 Incorrect or ambiguous time interval, eg
+
+for example:            21                                                                      2.30
+                          2 hours
+2 hours 30              2.5 hours                                                               2-30
+minutes                 2h 30                                                                   2,30
+
+                        2h 30 min                                                               230
+                        2 30                                                                    2.3
+                        150 minutes                                                             2.3 hours
+                        150                                                                     2.3h
+                        Digital electronic time, ie                                             2h 3
+                                                                                                2.30 min
+                        2:30
+
+A specific              8:40am
+time                    8:40
+for example:            twenty to nine
+8:40am, 17:20           Any unambiguous, correct indication, eg                                 Incorrect time, eg
+
+                        08.40                                                                   8.4am
+                        8.40                                                                    8.40pm
+                        0840                                                                    Incorrect placement of separators, spaces, etc or
+                        8 40                                                                    incorrect use or omission of 0, eg
+                        8-40                                                                    840
+                        8,40                                                                    8:4:0
+                        Unambiguous change to 12 or 24 hour clock, eg                           8.4
+                        17:20 as 5:20pm or 17:20pm                                              084
+
+
+
+Responses involving measures
+
+                         Accept                                                                           Do not accept
+
+
+Where units             8.6kg
+are given               Any unambiguous indication of the correct                               Incorrect or ambiguous use of units, eg
+(eg kg, m, l)           measurement, eg
+                                                                                                8600kg
+for example:            8.60kg
+8.6kg                   8.6000kg
+                        8kg 600g
+           kg
+
+
+
+
+ Note
+
+ If a pupil leaves the answer box empty but writes the answer elsewhere on the page, then that answer must be consistent with the
+ units given in the answer box and the conditions listed above.
+
+ If a pupil changes the unit given in the answer box, then their answer must be equivalent to the correct answer using the unit they
+ have chosen, unless otherwise indicated in the mark scheme.
+
+                                                                                                                                                                  5
+===== PAGE 8 =====
+    2011 KS2 Mathematics tests mark schemes
+
+
+Test A questions 1–8
+
+   Question      Requirement                                                               Mark         Additional guidance
+
+        1             845                                                                                 1m
+
+        2                5       ×       6      −       30                                     1m
+
+
+                    OR
+
+                         5       ×       8      −       40
+
+       3a           450                                                                        1m           Accept an answer in the range 440 to 460
+                                                                                                            inclusive.
+
+       3b           125                                                                        1m
+
+        4             Five coins which total £1.60, ie                                         1m           Coins may be given in any order.
+                    £1    20p     20p     10p    10p                                           U1
+
+                    OR
+
+                    50p     50p     20p    20p     20p
+                    OR
+
+                    50p     50p     50p    5p     5p
+
+        5             A AND D AND E                                                                                   1m            Letters may be given in any order.
+
+       6a           54                                                                         1m
+
+       6b           63                                                                         1m
+
+       7a           7:55am                                                                     1m           The answer is a specific time
+                                                                                                            (see page 5 for guidance).
+
+       7b           40 minutes                                                                 1m           The answer is a time interval
+                                                                                                            (see page 5 for guidance).
+
+        8             Award TWO marks for all three pairs of numbers                      Up to 2m          Numbers within pairs may be given in either order.
+                    correct as shown:
+                                                                                               U1
+                         5      +       6
+
+                         3       +       7
+
+                         1       +       8
+
+                         2       +       4
+
+                    If the answer is incorrect, award ONE mark for two
+                    pairs of numbers correct.
+
+
+
+
+
+
+
+
+
+
+
+
+   6
+===== PAGE 9 =====
+   2011 KS2 Mathematics tests mark schemes
+
+
+Test A questions 9–13
+
+   Question      Requirement                                                               Mark         Additional guidance
+
+       9             Two numbers circled as shown:                                        1m            Accept alternative unambiguous indications, eg
+                                                                                                       numbers ticked, crossed or underlined.
+                     255       650       735        900      995
+
+
+       10            Diagram completed as shown:                                          1m            Accept inaccurate drawing provided the intention
+                                                                                                       is clear.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+       11            Award TWO marks for all four symbols correct, as                 Up to 2m
+                   shown:
+                     <
+
+                     >
+
+                     =
+
+                     >
+
+                   If the answer is incorrect, award ONE mark for
+                   three symbols correct.
+
+       12            Award TWO marks for the correct answer of £3.05                  Up to 2m
+
+                   If the answer is incorrect, award ONE mark for                                      Accept for ONE mark £305 OR £305p as evidence
+                   evidence of appropriate working, eg:                                                of appropriate working.
+                     £5.00 – £1.05 = £3.95                                                            Working must be carried through to reach an
+                       £7.00 – £3.95 = wrong answer                                                    answer for the award of ONE mark.
+
+                   OR
+                     7 – 5 = 2
+
+                       2 + 1.05 = wrong answer
+
+      13a          14                                                                     1m
+
+      13b          C                                                                      1m            Accept 5
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                                   7
+===== PAGE 10 =====
+    2011 KS2 Mathematics tests mark schemes
+
+
+Test A questions 14–18
+
+   Question      Requirement                                                               Mark         Additional guidance
+
+       14            Arrow drawn to 640, as shown:                                            1m            Arrow should be closer to 640 than to 620 or 660
+
+                                                                                                            Accept any unambiguous indication of the
+                                        0                                                                   correct point on the scale, including an arrow not
+                              900              100                                                          originating from the centre of the dial.
+
+                                     grams             200                                                  Accept answer given on upper diagram provided
+                         800
+                                                                                                            no answer is given on lower diagram.
+
+                         700                        300
+
+
+                              600             400
+                                      500
+
+
+       15            An explanation which recognises that the shaded                          1m            No mark is awarded for circling ‘Yes’ alone.
+                    area is equivalent to one-third, eg:                                                    Do not accept vague or incomplete explanations,
+                        2                                              1                       U1
+                     ‘ 6 is shaded and that is equivalent to 3‘                                            eg:
+                     ‘2 out of 6 is the same as 1 out of 3’                                                 ’It’s equivalent to     1
+                                                                                                                                      3‘
+                     ‘2 out of 6’                                                                           ‘ 1                   2
+                                                                                                               3 is shaded and 3 is not shaded’
+                     ‘ 2                   4                                                                ‘The two parts shaded add up to             1
+                        6 is shaded and 1   6 is not shaded, which is the 2                                                                               3‘
+                        same as 3 shaded and 3 not shaded’                                                   ‘Half of 2 squares are shaded’.
+
+                     ‘There are 3 squares, and 2 halves are shaded,                                        If ‘No’ is circled but a correct, unambiguous
+                        and 2 halves make one whole’                                                        explanation is given, then award the mark.
+                     ‘The two shaded triangles are the same as one
+                        square and that is one out of three squares’
+
+                     ’1 square out of 3’
+
+                     ‘If you add the shaded parts together it makes
+                        one square’
+                    
+
+
+
+
+      16a           2                                                                         1m            Do not accept nuts and fruit bar.
+
+      16b           4                                                                         1m
+
+      16c           banana                                                                    1m            Accept unambiguous abbreviations or
+                                                                                                            recognisable misspellings.
+
+       17            22.11                                                                              1m
+
+       18            4                                                                                    1m            Accept 21 AND 22 AND 23 AND 24
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   8
+===== PAGE 11 =====
+   2011 KS2 Mathematics tests mark schemes
+
+
+Test A questions 19–21
+
+   Question      Requirement                                                               Mark         Additional guidance
+
+      19a          16                                                                    1m
+
+      19b          A whole number in the range 180 to 190 inclusive                      1m
+
+       20           47  ÷    100            0.47                                         1m            Numbers within calculations may be given in
+                                       =                                                              either order.
+                   AND
+
+                     4.07      ×     10       =  40.7
+
+
+       21          Award TWO marks for the correct answer of 17                      Up to 2m
+
+                   If the answer is incorrect, award ONE mark for                                     In all cases accept follow-through of ONE error in
+                   evidence of appropriate working which contains no                                  working.
+                   more than ONE arithmetical error, eg:                                              Working must be carried through to reach an
+
+                     repeated addition/subtraction methods, eg                                       answer for the award of ONE mark.
+                        544                                                                           Do not award any marks if the final answer is
+                      −320    10 × 32                                                                 missing.
+                        224                                                                           Variations on algorithms are acceptable, provided
+                      −160      5 × 32                                                                they represent a viable and complete method.
+                         64
+                        −64     2 × 32                                                                No mark is awarded for repeated addition/
+                           0    wrong answer                                                          subtraction/halving the wrong number of times.
+
+                     repeated halving, eg
+                      544 ÷ 2 = 272
+                      272 ÷ 2 = 136
+                      136 ÷ 2 = 68
+                        68 ÷ 2 = 34
+                        34 ÷ 2 = wrong answer
+
+                     fraction method, eg
+                      544    136     34 = wrong answer
+                       32  =   8   = 2
+
+                     short division algorithm                                                        Short division methods must be supported
+                           wrong answer                                                               by evidence of appropriate carrying figures to
+                                                                                                      indicate use of a division algorithm.
+                      32   5  4224
+
+                     long division algorithm
+                           wrong answer
+                      32    544
+                            320
+                           −224224
+
+                               0
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                                 9
+===== PAGE 12 =====
+   2011 KS2 Mathematics tests mark schemes
+
+
+Test A questions 22–23
+
+   Question      Requirement                                                               Mark         Additional guidance
+
+      22a          Triangle drawn on the diagram as shown:                              1m           Accept inaccurate drawing provided the intention
+                                                                                                     is clear.
+
+                                                                                                     Triangle must be shaded.
+
+
+
+
+
+
+
+
+
+
+      22b          Quarter circle drawn on the diagram as shown                         1m           Accept inaccurate drawing provided the intention
+                   above.                                                                            is clear.
+
+                                                                                                     The size of the quarter circle is not important,
+                                                                                                     provided it does not touch the shaded rectangle.
+
+                                                                                                     Quarter circle need not be shaded.
+
+      23a          13 for the x coordinate                                              1m           Accept unambiguous answers written on the
+                                                                                        U1           diagram.
+
+      23b          15 for the y coordinate                                              1m           Accept unambiguous answers written on the
+                                                                                                     diagram.
+
+                                                                                                     If the answer to 23a is 15 AND the answer to 23b
+                                                                                                     is 13, then award ONE mark for 23b.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  10
+===== PAGE 13 =====
+   2011 KS2 Mathematics tests mark schemes
+
+
+Test A question 24
+Markers will use a transparent overlay of this page to mark pupils’ answers to this question. A copy is enclosed.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                           6cm
+
+
+
+
+
+
+                                                                                   8cm
+
+
+
+   Question     Requirement                                                               Mark         Additional guidance
+
+       24            Award TWO marks for a quadrilateral drawn with                   Up to 2m      Accept drawings where any side has been
+                   an angle in the range 73° to 77° inclusive AND                                      extended past a vertex.
+                   length of sloping line in the range 9.1cm to 9.3cm                                  Accept drawings which do not use the given 8cm
+                   inclusive (ie upper vertex of quadrilateral within                                  base line, provided they have used a line with a
+                   inner box on diagram).                                                              length in the range 7.8cm to 8.2cm inclusive.
+
+                   If the answer is incorrect, award ONE mark for:                                     Accept for ONE mark drawings not using the
+                     a completed quadrilateral drawn with an angle                                    given 8cm base line which have a base line
+                       in the range 73° to 77° inclusive                                               outside the range 7.8cm to 8.2cm, provided they
+                                                                                                       have an angle in the range 73° to 77° inclusive
+                   OR                                                                                  AND a sloping line in the range 9.1cm to 9.3cm
+                     a completed quadrilateral drawn with an angle                                    inclusive.
+                       in the range 72° to 78° inclusive AND length of                                 Accept for ONE mark drawings of incomplete
+                       sloping line in the range 9.0cm to 9.4cm                                        quadrilaterals, provided they have an angle in the
+                       inclusive.                                                                      range 73° to 77° inclusive AND a sloping line in
+                                                                                                       the range 9.1cm to 9.3cm inclusive.
+
+
+
+
+                                                                                                                                                                   11
+===== PAGE 14 =====
+   2011 KS2 Mathematics tests mark schemes
+
+
+Test A question 25
+
+   Question      Requirement                                                               Mark         Additional guidance
+
+       25            Award TWO marks for the correct answer of 39                    Up to 2m
+
+                   If the answer is incorrect, award ONE mark for                        U1           Accept for ONE mark an answer of 42 supported
+                   evidence of appropriate working, eg:                                               by appropriate working, eg
+
+                     36 ÷ 3 = 12                                                                     36 + 3 + 3
+                       36 ÷ 4 = 9                                                                     Working must be carried through to reach an
+                       12 + 9 + 9 + 9 = wrong answer                                                  answer for the award of ONE mark.
+
+                   OR
+                         12
+
+                             9
+
+                      12 − 9 = 3
+
+                      36 + 3 = wrong answer
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  12
+===== PAGE 15 =====
+   2011 KS2 Mathematics tests mark schemes
+
+
+Test B questions 1–5
+
+   Question      Requirement                                                               Mark         Additional guidance
+
+        1             Number circled as shown:                                             1m            Accept alternative unambiguous indications, eg
+                                                                                                        number ticked, crossed or underlined.
+                      70       120        85        111       909
+
+
+        2             Calculations completed as shown:                                     1m            Calculations may be given in either order.
+
+                                                                                                        The first two numbers within each calculation may
+                    10    +   30    =   40                                                              be given in either order.
+
+
+                    20    +   30    =   50
+
+
+        3             Award TWO marks for one line of symmetry                         Up to 2m      For the first diagram, accept slight inaccuracies in
+                   positioned correctly on each diagram as shown:                                       drawing (see page 3 for guidance).
+
+                                                                                                        For the second and third diagrams, accept
+                                                                                                        inaccurate drawing provided the intention is clear.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                   If the answer is incorrect, award ONE mark for two
+                   diagrams completed correctly.
+
+        4             Award TWO marks for four rows correct as shown:                  Up to 2m      Accept alternative unambiguous indications, eg
+                                                                                                        û or Y.
+
+
+
+
+
+
+
+
+
+
+
+                   If the answer is incorrect, award ONE mark for
+                   three rows correct.
+
+       5a          2.5 OR 2   1                                                            1m
+                              2
+
+       5b          5                                                                       1m
+
+
+
+
+
+                                                                                                                                                                    13
+===== PAGE 16 =====
+    2011 KS2 Mathematics tests mark schemes
+
+
+Test B questions 6–13
+
+   Question      Requirement                                                               Mark         Additional guidance
+
+        6a           £63.25                                                                         1m
+
+       6b            28                                                                             1m
+
+        7a           11OR 1.5                                                                       1m
+                       2
+
+       7b            1                                                                              1m
+
+        8            3
+                     4                                                                                    1m            Accept equivalent fractions or decimals.
+
+        9             A AND D                                                                                  1m            Letters may be given in either order.
+
+       10a           19                                                                             1m
+
+      10b            14                                                                             1m
+
+       11            1                                                                                                                                        3
+                     5                                                                                    1m            Accept equivalent fractions, eg 15
+                                                                                                                  Accept 0.2 OR 20%
+
+       12            5                                                                                    1m          Do not accept a list of dates.
+
+       13            Award TWO marks for the correct answer of 75                              Up to 2m
+                     If the answer is incorrect, award ONE mark for                                               Answer need not be obtained for the award of
+                     evidence of appropriate method, eg:                                                          ONE mark.
+
+                       30 × 50 = 1500
+
+                         1500 ÷ 20
+                     OR
+
+                       30 × 50p = £15
+
+                         5 20p coins make £1
+                         5 × 15
+
+                     OR
+
+                       50p ÷ 20p = 2.5
+                         30 × 2.5
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  14
+===== PAGE 17 =====
+   2011 KS2 Mathematics tests mark schemes
+
+
+Test B questions 14–18
+
+   Question      Requirement                                                               Mark         Additional guidance
+
+      14a           E                                                                        1m
+
+      14b           D                                                                        1m
+
+       15            Award TWO marks for a multiple of 15 which is                       Up to 2m      Accept more than one answer if all are correct.
+                    greater than 100, eg
+                    105 OR 120 OR 135 OR 150 OR 300
+
+                    If the answer is incorrect, award ONE mark for                                        Accept for ONE mark 30, 45, 60, 75 OR 90
+                    evidence of appropriate method, eg:
+
+                      90    93    96    99    102    105     108  …                                                 Not spotting matching number (105)
+                       90    95    100    105     110    115   …
+
+                      90    93    96    98    101    104     107    110    …                                          One step size incorrect (96 to 98)
+                       90    95    100    105    110     115   …
+
+                      15    30    45    60    75    80    95   110    125                                             One step size incorrect (75 to 80)
+
+
+                      3 × 5 × 20                                                                               Multiple greater than 100 but not calculated
+                       OR
+                       15 × 10
+                                                                                                          Answer need not be obtained for the award of
+                                                                                                          ONE mark.
+
+       16            Masses in order, as shown:                                              1m            Accept answers with missing or incorrect units.
+
+                        1             800g            2kg           1 tonne
+                        2 kg
+
+       17                                                                                    1m            Numbers may be given in either order.
+                        1        1        ×        1        6
+
+
+       18            An explanation which gives a counter-example                            1m           No mark is awarded for circling ‘No’ alone.
+                    to illustrate that halving a number that ends in 8                                    Do not accept vague or incomplete explanations,
+                    does not always give a number ending in 4, eg:                           U1           eg:
+
+                     ’18 doesn’t work’                                                                    ‘Half of them don’t’
+
+                     ‘It could end in a 9’                                                                ‘Half of 28 is 14’
+                     ‘Double 49 is 98’                                                                    ‘Double 44 is 88’
+
+                     ’58 ÷ 2 = 29’                                                                       If ‘Yes’ is circled but a correct, unambiguous
+
+                     ‘Half of 8 is 4 but half of 18 doesn’t end in 4’                                    explanation is given, then award the mark.
+                     ’18, 28, 38, 48, 58, 68 – only half of them work’
+
+                     ‘It has to have an even number of 10s, like 28
+                       or 88’
+
+                     ‘38’
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                                       15
+===== PAGE 18 =====
+   2011 KS2 Mathematics tests mark schemes
+
+
+Test B questions 19–22
+
+   Question      Requirement                                                               Mark         Additional guidance
+
+       19            Award TWO marks for the correct answer of 16                      Up to 2m
+
+                   If the answer is incorrect, award ONE mark for                                       Answer need not be obtained for the award of
+                   evidence of appropriate method, eg:                                                  ONE mark.
+
+                     56 ÷ 7 = 8
+                       2 × 8
+
+                   OR
+
+                       7 quarter-circles        2 triangles
+                       14 quarter-circles        4 triangles
+
+                       28 quarter-circles        8 triangles
+
+                       56 quarter-circles …
+
+      20a          07:33                                                                   1m           The answer is a specific time
+                                                                                                        (see page 5 for guidance).
+
+      20b          07:35                                                                   1m           The answer is a specific time
+                                                                                                        (see page 5 for guidance).
+
+       21            An explanation which recognises that there are                        1m           No mark is awarded for circling ‘Yes’ alone.
+                   two counters labelled 35 and only one counter                                        Do not accept vague or incomplete explanations,
+                   labelled 45, eg:                                                         U1          eg:
+
+                     ‘For 35 there’s a white and a green, but for 45                                    ‘There are more counters below 40’
+                       there’s only a green’
+                     ‘There are two 35s and one 45’                                                     ’45 is green’
+
+                     ‘There are twice as many 35s as 45s’                                               ‘White goes up to 40’
+                     ‘The only 45 is green’                                                             ‘There are more greens’.
+
+                     ‘There is only one 45’                                                            If ‘No’ is circled but a correct, unambiguous
+                                                                                                        explanation is given, then award the mark.
+                     ‘White counters only go up to 40,
+                       so 35 would be more likely to win’
+
+                         35          35          45
+
+                           W           G           G
+
+
+       22            Award TWO marks for all four letters in the correct               Up to 2m
+                   order as shown:
+
+                     99	     J
+
+                     29     G
+                   –83      A
+
+                   –15      E
+
+                     44     H
+                   If the answer is incorrect, award ONE mark for
+                   three letters correct.
+
+
+
+
+
+
+
+  16
+===== PAGE 19 =====
+   2011 KS2 Mathematics tests mark schemes
+
+
+Test B questions 23–26
+
+   Question     Requirement                                                               Mark         Additional guidance
+
+       23            Diagram completed correctly as shown:                                 1m            Accept slight inaccuracies in drawing
+                                                                                                        (see page 3 for guidance).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+       24            60%                                                                                1m
+
+                                                                                           U1
+
+       25            Award TWO marks for                                               Up to 2m
+
+                   Joe       10   AND      16                                              U1           Joe’s even numbers may be given in either order.
+
+
+                   AND
+
+                   Dev       9    AND      15                                                           Dev’s odd numbers may be given in either order.
+
+                   If the answer is incorrect, award ONE mark for:
+
+                     three numbers correctly attributed
+                   OR
+
+                     9 AND 10 AND 15 AND 16 with some or all
+                       attributed to the wrong child.
+
+       26            Award TWO marks for the correct answer of 3.6                     Up to 2m      Answer must be in metres for the award of TWO
+                                                                                                        marks.
+
+                   If the answer is incorrect, award ONE mark for                                       Accept for ONE mark 360 centimetres.
+                   evidence of an appropriate method, eg:                                               If the answer is incorrect, accept for ONE mark an
+                     10 ÷ 0.05 = 200                                                                   answer of 36 multiplied by any power of 10 with
+                       200 × 1.8 = 360                                                                  no evidence of an incorrect method.
+
+                       360 ÷ 100                                                                        Answer need not be obtained for the award of
+                                                                                                        ONE mark.
+                   OR
+
+                     20 5p coins make £1
+
+                       200 5p coins make £10
+                       200 × 0.018
+
+
+
+
+
+
+
+
+                                                                                                                                                                   17
+===== PAGE 20 =====
+ 2011 KS2 Mathematics tests mark schemes
+
+
+
+
+                                       Mark scheme for the mental
+                                       mathematics test
+
+
+
+
+                                       Applying the mark scheme
+
+                                       Please note that pupils will not be penalised if they record any information given in the
+                                       question or show their working. Markers will ignore any annotation, even if in the answer
+                                       space, and mark only the answer. Markers will accept an unambiguous answer written in
+                                       the stimulus box, or elsewhere on the page.
+
+                                       Full mark scheme information is given on page 20. In addition, a ‘quick reference’ mark
+                                       scheme is provided on page 19. This is presented in a similar format to the pupil’s
+                                       answer sheet.
+
+                                       General guidance
+
+                                       The general guidance for marking the written tests also applies to marking the mental
+                                       mathematics test. In addition, the following principles apply.
+
+                                       1.  Unless stated otherwise in the mark scheme, accept answers written in words, or
+                                           a combination of words and figures.
+
+                                       2.  Where units are specified, they are given on the answer sheet. Pupils are not
+                                           penalised for writing in the units again.
+
+                                       3.  Where answers are required to be ringed, do not accept if more than one answer is
+                                           ringed, unless it is clear which is the pupil’s intended answer. Accept also any other
+                                           way of indicating the correct answer, eg underlining.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+18
+===== PAGE 21 =====
+                     Mental mathematics 2011
+                 quick reference mark scheme
+
+
+
+
+Practice question
+                                                             10           1.3
+
+
+                                                             11           416
+Time:    5 seconds
+
+1           6204                                             12      15       20      25      40     45
+
+
+
+2             28                                             13           621
+
+
+3           4250                                             14           200                          Do notaccept 200%
+
+
+4            7.5                            Accept 71        15            41
+                                        2
+
+
+5            65     mm                                        Time:    15 seconds
+
+                                                             16         £1.10
+Time:    10 seconds
+
+6      £     5                                              17           18        cm
+
+
+7            180                                             18           114
+
+
+8            75    min                                       19            21
+
+
+9              3                               Accept 9r3  or remainder 320         0.999
+
+
+
+
+                                                                                                               19
+===== PAGE 22 =====
+     2011 KS2 Mathematics tests mark schemes
+
+
+
+Mental mathematics questions 1–20
+
+    Question     Requirement                                                               Mark         Additional guidance
+
+          1             6204                                                                               1m            Answer must be in figures.
+
+          2             28                                                                                  1m
+
+          3             4250                                                                               1m
+
+          4             7.5                                                                                 1m            Accept 71
+                                                                                                                                                      2
+
+          5             65mm                                                                             1m
+
+          6             £5                                                                                  1m
+
+          7             180                                                                                 1m
+
+          8             75 minutes                                                                      1m
+
+          9             3                                                                                    1m            Accept 9r3
+
+                                                                                                                                        Accept remainder 3
+
+         10            1.3                                                                                 1m
+
+         11            416                                                                                 1m
+
+         12                    15              20           25           40           45                  1m            Accept alternative unambiguous indications,
+                                                                                                                                        eg underlining.
+                                                                                                                                        Do not accept if more than one answer is
+                                                                                                                                        indicated unless the intention is clear.
+
+         13            621                                                                                 1m
+
+         14            200                                                                                 1m          Do not accept 200%
+
+         15            41                                                                                  1m
+
+         16            £1.10                                                                              1m
+
+         17            18cm                                                                              1m
+
+         18            114                                                                                 1m
+
+         19            21                                                                                  1m
+
+         20            0.999                                                                              1m
+
+
+
+
+
+
+
+
+
+
+
+
+
+  20
+===== PAGE 23 =====
+
+===== PAGE 24 =====
+                                               Qualifications and Curriculum
+                                               Development Agency
+                                               53−55 Butts Road
+                                               Earlsdon Park
+                                               Coventry CV1 3BH
+                                               Telephone 0300 303 3013
+                                               Textphone 0300 303 3012
+                                               Fax: 0300 303 3014
+                                               Email: assessments@qcda.gov.uk
+                                               www.qcda.gov.uk/tests
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+For more copies
+QCDA Orderline, PO Box 29, Norwich NR3 1GN
+Tel: 0300 303 3015  Fax: 0300 303 3016
+Email: orderline@qcda.gov.uk
+Website: orderline.qcda.gov.uk
+QCDA/11/5231 (Mark schemes pack)                                                    1070.01

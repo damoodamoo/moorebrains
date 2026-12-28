@@ -1,0 +1,2400 @@
+
+===== PAGE 1 =====
+2026 national curriculum tests
+Key stage 2
+
+
+    Mathematics test
+    mark schemes
+    Paper 1: arithmetic
+    Paper 2: reasoning
+    Paper 3: reasoning
+===== PAGE 2 =====
+Key stage 2 mathematics test mark schemes
+
+
+    Contents
+
+    1. Introduction                                                                                                                 3
+
+    2. Structure of the test                                                                                                    3
+
+    3. Content domain coverage                                                                                          3
+
+    4. Explanation of the mark schemes                                                                             5
+
+    5. General marking guidance                                                                                         5
+    5.1 Applying the mark schemes                                                                                          5
+    5.2 General marking principles                                                                                           6
+    6. Marking speci/f_ic types of question: summary of additional guidance                14
+    6.1 Answers involving money                                                                                           14
+    6.2 Answers involving time                                                                                               15
+    6.3 Answers involving measures                                                                                       16
+    7. Mark schemes for Paper 1: arithmetic                                                                    17
+
+    8. Mark schemes for Paper 2: reasoning                                                                    23
+
+    9. Mark schemes for Paper 3: reasoning                                                                    31
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      Page 2 of 40
+===== PAGE 3 =====
+                                                            Key stage 2 mathematics test mark schemes
+
+
+1. Introduction
+
+The Standards and Testing Agency (STA) is responsible for the development and delivery
+of key stage 1 and 2 statutory and optional tests. STA is an executive agency of the
+Department for Education.
+
+The 2026 tests assess the national curriculum. This test has been developed to meet the
+speci/f_ication set out in the test framework        1 for mathematics at key stage 2.
+
+A new test and new mark schemes will be produced each year.
+
+Key stage 2 tests are marked by external markers, who receive training to ensure the mark
+schemes are applied consistently and fairly. The mark schemes are provided to show teachers
+how the tests are marked. The pupil examples are based on responses gathered from the test
+trialling process.
+
+Scaled score conversion tables are not included in this document. Conversion tables will be
+produced as part of the standards maintenance process. Scaled score conversion tables2 for
+the 2026 tests will be published in July 2026. The standards con/f_irmation meeting will take
+place in July 2026.
+2. Structure of the test
+
+The key stage 2 mathematics test comprises:
+  •   Paper 1: arithmetic (40 marks)
+  •   Paper 2: reasoning (35 marks)
+  •   Paper 3: reasoning (35 marks)
+3. Content domain coverage
+
+The 2026 test meets the speci/f_ication in the test framework. Table 1 sets out the areas of the
+content domain that are assessed in Papers 1, 2 and 3.
+
+The references are taken from the test framework. A question assessing 4C7, for example, sets
+out to ‘multiply two-digit and three-digit numbers by a one-digit number using a formal written
+layout’ and is taken from the year 4 programme of study.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+1    www.gov.uk/government/publications/key-stage-2-mathematics-test-framework
+2    www.gov.uk/guidance/scaled-scores-at-key-stage-2
+
+                                                                                                Page 3 of 40
+===== PAGE 4 =====
+Key stage 2 mathematics test mark schemes
+
+
+
+
+
+    Table 1: Content domain coverage of the 2026 key stage 2 mathematics test
+
+    Where 2 or more references are given, the primary reference is given /f_irst.
+
+            Paper 1: arithmetic                   Paper 2: reasoning                    Paper 3: reasoning
+
+          Qu.         Content domain reference               Qu.          Content domain reference                Qu.          Content domain reference
+
+            1                   3C2                        1               4N2a/4N3a                    1                     4F8
+            2                   4C2                        2                     4S1                          2                3S2/3M4f
+            3                  4C6b                       3                    3G3b                      3a                    5N5
+            4                   3C7                         4                 5S1/4C4                   3b                    5N5
+            5                   4C2                        5               4M9/4F10b                    4                 3C2/3C4
+            6                  4C6a                       6                     4C8                          5               4M9/4F10b
+            7                   4C2                        7                     5P2                          6                     6F3
+            8                  4C6b                       8              6M7b/5M7b                   7            4N6/4C6a/3C8
+            9                  3N2b                       9               5C8a/5C6a                 8a                    5S2
+           10                  6N3                       10                6R1/4C8                   8b                    5S2
+            11                   4F4                        11                   4M7a                         9                     4F7
+           12                  5C7b                       12                    5N4                         10               3C4/4N4b
+           13                  5F10                       13                    6F11                         11               6C7a/6C8
+           14                   3C7                        14               6C8/5M9a                  12a                  4P3a
+           15                   4C7                        15               5C6a/5F10                  12b                  4P3b
+           16                  6F5a                      16a                   5F3                        13a                   6R1
+           17                   5F5                       16b                   6F3                        13b                   6R1
+           18                   3C6                        17                    6M6                         14              5C8b/5C8a
+           19                   5F4                        18              6G4b/5G4b                  15               6C8/5C7a
+           20                  6C7a                       19                   6M9                         16              5C5a/5C5c
+           21                 5C6b                    20                    6A4                         17                    5F6a
+           22                  5F10                       21               6R4/6F9c                    18                    6R4
+           23                  6F9a                    22a              5N5/4N4a                   19a                   6A5
+           24                  6F9b                    22b              6N5/4N4a                   19b                   6A5
+           25                 6C7b                     23                6S1/5F12                  20a                  6G4a
+           26                  6F5b                                                                        20b                  6G4b
+           27                  6C7a                                                                                 21         6M7b/5M7b/5C7a
+           28                  6R2
+           29                 5C5d
+           30                  6R2
+           31                  6C7b
+           32                   6F4
+           33                  6F9b
+           34                  6R2
+           35                   6F4
+           36                   5F5
+
+
+
+       Page 4 of 40
+===== PAGE 5 =====
+                                                           Key stage 2 mathematics test mark schemes
+
+
+4. Explanation of the mark schemes
+
+The marking information for each question is set out in the form of tables (sections 7, 8 and 9).
+
+The purpose of the mark scheme is to de/f_ine the acceptable answers for each question within
+the test. Answers other than those listed may be acceptable if they meet the marking criteria.
+
+The ‘Qu.’ column on the left-hand side of each table provides a quick reference to the question
+number and part.
+
+The ‘Requirement’ column may include two types of information:
+  •   a statement of the requirements for the award of each mark, with an indication of whether
+     credit can be given for an appropriate method
+  •   examples of some different types of correct answer
+
+The ‘Mark’ column indicates the total number of marks available for each question part.
+
+The ‘Additional guidance’ column indicates alternative acceptable answers and guidance,
+such as the range of acceptable answers, where necessary. This column may also provide
+details of speci/f_ic types of answer which are unacceptable. For most questions, there will be
+unacceptable answers that are not listed.
+5. General marking guidance
+
+5.1 Applying the mark schemes
+
+To ensure consistency of marking, the most frequent procedural queries are listed in
+section 5.2 along with the action the marker will take. This is followed by further guidance in
+section 6 relating to marking questions involving money, time and other measures. Unless
+otherwise speci/f_ied in the mark scheme, markers will apply these guidelines in all cases.
+
+Recording marks awarded
+
+Pupils’ test papers are scanned so that marking can be conducted on screen by trained markers.
+
+For each question, markers record the award of 3, 2, 1 or 0 marks as appropriate, according to
+the mark scheme criteria. There is provision in the software to record questions not attempted.
+The software aggregates marks automatically.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                              Page 5 of 40
+===== PAGE 6 =====
+Key stage 2 mathematics test mark schemes
+
+
+
+   5.2 General marking principles
+
+   Table 2: General marking principles for all papers
+
+     1.    The answer does not              Markers will use their judgement to decide whether the
+          closely match any of              answer corresponds with details in the ‘Requirement’
+          the examples given in             column of the mark scheme. Reference will also be made to
+          the mark scheme.                  the ‘Additional guidance’ column.
+
+     2.   The answer is                     Pupils may provide evidence in any form as long as its
+          provided in a non-                meaning can be understood. Diagrams, symbols or words
+          standard way.                     are acceptable for explanations or for presenting an answer.
+
+     3.   The correct answer                The mark(s) will not be awarded for crossed-out or erased
+          or working has been               answers or working.
+          crossed out or erased
+          and not replaced.
+
+     4.   More than one answer              If all answers given are correct (or a range of answers is
+          is given.                         given, all of which are correct), the mark(s) will be awarded
+                                            unless the mark scheme states otherwise. If both correct
+                                            and incorrect answers are given, the mark(s) will not be
+                                            awarded unless the mark scheme states otherwise.
+
+     5.   No answer is given                Where a pupil has unambiguously indicated the correct
+          in the expected                   answer, the mark(s) will be awarded. In particular, where
+          place, but the correct            a word or number is expected, a pupil may meet the
+          answer is given                   requirement by annotating a graph or labelling a diagram
+          elsewhere.                        elsewhere in the question.
+
+     6.   The answer is correct,            A correct /f_inal answer will be awarded the mark(s).
+          but the wrong
+          working is shown.
+
+     7.    The pupil has used               No alternative notation is accepted as representing a
+          alternative notation              decimal point in a number, for example, a comma.
+          for a decimal point in            Refer to section 6 for guidance on marking speci/f_ic types
+          a number.                         of question.
+
+
+     8.   The pupil has used                If the pupil has used a comma as a thousands separator
+          a symbol as a                     (positioned either correctly or incorrectly) and the digits are
+          thousands separator.              in the correct order, then the mark(s) will be awarded.
+
+                                            If any other symbol, for example, a decimal point or
+                                            apostrophe, is used, the mark(s) will not be awarded,
+                                            although method marks may still be available.
+
+
+
+
+
+     Page 6 of 40
+===== PAGE 7 =====
+                                                            Key stage 2 mathematics test mark schemes
+
+
+
+
+
+
+9.   The answer in the                 A transcription error occurs when a pupil miscopies their
+     answer box is wrong               answer from the end of their working into the answer box.
+     due to a transcription            Each part (integer, numerator, denominator) of a mixed
+     error.                            number is considered separately when applying
+
+                                       transcription error rules.
+
+                                       Where appropriate, detailed guidance will be given in the
+                                       mark scheme. For questions with no guidance, marks
+                                       will only be awarded for a transcription error if the wrong
+                                       answer is due to:
+                                          •   transposed digits in a number (for example, 243 is
+                                             written as 324)
+                                         OR
+                                          •   one digit changed in a number of 4 or more digits
+                                             (for example, 2,345 is written as 2,845)
+                                       The mark(s) will not be awarded for any other transcription
+                                       error including:
+                                          •   a decimal point positioned incorrectly (for example,
+                                             12.34 is written as 1.234 or 1234)
+                                          •   a change by a power of 10 (for example, 200 is written
+                                             as 20 or 2,000)
+                                          •   a digit added or removed (for example, 123,456 written
+                                             as 1233,456 or 12,456)
+                                          •   a negative sign added or removed
+
+10.  The answer is                     Answers should be given as single values in their simplest
+     numerically or                    form unless the mark scheme states otherwise, for example,
+     algebraically                     for        = 536 − 30, the answer 500 + 6 will not be awarded
+     equivalent to the                 the mark.
+     answer in the                     For integer answers, for example, 20, the answer 20
+     mark scheme.                      awarded the mark; 80                                         1  will be
+                                                                4  will not be awarded the mark.
+                                       For decimal answers that include recurring digit(s), there
+                                       must be an unambiguous indication of the recurring digit(s). .
+                                       For example, for 1
+                                                 .      .   6, 0.16 or 0.16 will be awarded the mark and
+                                       for 10.1  42857 or 0.142857 will be awarded the mark.
+                                            7,
+                                       For fraction answers that can be expressed as a mixed
+                                       number, the fraction paired with the integer must be a
+                                       proper fraction, for example, 1        6
+                                                                              4 will not be awarded the
+                                       mark although method marks may still be available.
+
+                                       Where alternative responses are acceptable, this will be
+                                       indicated in the ‘Additional guidance’ column.
+
+
+
+                                                                                                  Page 7 of 40
+===== PAGE 8 =====
+Key stage 2 mathematics test mark schemes
+
+
+
+
+
+   Table 3: General marking principles for paper 1 only (arithmetic)
+
+     11.  The answer in the                  Misreads are not allowed in Paper 1; the mark(s) will not
+          answer box is wrong                be awarded.
+          due to a misread of
+          numbers given in
+          the question.
+
+     12.  The pupil has not                  If a pupil carries out their working somewhere on the page
+          recorded their                     other than beneath the given question as expected, then
+          working beneath                    the pupil must start by rewriting the original question in
+          the given long                     order for it to be considered as a formal method.
+          multiplication or                  Please note that the operation sign does not need to be
+          long division.                     given for long multiplication, provided the pupil’s working
+
+                                             shows the intention to multiply.
+
+     13.  The answer to                      If a pupil reaches an integer answer using a formal method
+          the long division                  with no more than one arithmetic error, for example, 25,
+          question expresses a               then the mark(s) will be awarded for 25 r0 or 25.0, but the
+          remainder.                         mark(s) will not be awarded for an answer of 250
+
+                                             For answers with a remainder, the remainder must be
+                                             expressed correctly.
+
+                                             If a pupil shows a remainder that is the same size as the
+                                             divisor or larger, for example, a remainder of 28 or 29 when
+                                             dividing by 28, the mark(s) will not be awarded because the
+                                             method is incomplete.
+
+                                             If a pupil reaches a non-integer answer using a formal
+                                             method with no more than one arithmetic error, for
+                                             example, when dividing by 28, the pupil reaches the answer
+                                             6 r14, then the mark(s) will be awarded for 614
+                                                                                       14          28 or 6.5, but the
+                                             mark(s) will not be awarded for 6 r28 or 6.14 or 614
+
+     14.  The long division                  If a pupil’s formal method involves subtracting chunks, it is
+          method involves                    not necessary to show a separate addition of the chunks.
+          subtracting chunks                 If the answer is not the correct total for their chunks, then
+          of different sizes.                that is treated as one arithmetic error.
+
+                                             A method is considered as chunking when the size of the
+                                             chunks are shown alongside the algorithm.
+
+                                             It should be noted that this method will only be accepted if
+                                             all chunks are of different sizes.
+
+
+
+
+
+
+
+     Page 8 of 40
+===== PAGE 9 =====
+                                                             Key stage 2 mathematics test mark schemes
+
+
+
+
+
+Table 4: General marking principles for papers 2 and 3 only (reasoning)
+
+  15.  More than one                     If a pupil gives more than one method, then the intended
+       method is given.                  method is taken as the one which leads to the answer in the
+                                         answer box or an identi/f_ied answer elsewhere. If no answer
+                                         is given, then all methods must be appropriate for the
+                                         method mark(s) to be awarded.
+
+  16.  There appears to be               This occurs when a pupil misreads a number given in the
+       a misread of numbers              question and consistently uses a different number that
+       or information given              does not alter the original intention or dif/f_iculty of the
+       in the question that              question. For example, if 243 is misread and written as 248,
+       affects the pupil’s               both numbers may be regarded as comparable in dif/f_iculty.
+       working and/or                    However, if 243 is misread and written as 245 or 240, the
+       explanation.                      misread number may be regarded as making the question
+                                         easier. The misread of a number may affect the award of
+                                         marks. Any misread number must be seen, not implied.
+
+                                         Where appropriate, detailed guidance will be given in the
+                                         mark scheme. If no guidance is given, markers will examine
+                                         each case to decide whether the mark(s) will be awarded.
+
+                                         The mark(s) will not be awarded if:
+                                           •   it is a ONE-mark question
+                                           •   there is more than one misread number in a question
+                                           •   the mathematics is simpli/f_ied
+                                           •   it is an ‘explain’ question
+                                           •   it is a misread of other information (not numbers)
+                                           •   the misread number is the same as any other number
+                                              in the question
+
+                                         For TWO-mark questions that have a method mark,
+                                         one mark will be awarded if an appropriate method is
+                                         correctly followed through with the misread number to
+                                         give the correct follow-through answer, provided the
+                                         mathematics has not been simpli/f_ied.
+
+                                         For THREE-mark questions, refer to the additional
+                                         guidance.
+
+  17.  A misread or an                   In some instances, a misread or an arithmetic error in
+       arithmetic error                  a method leads to an answer with one or more decimal
+       results in an answer              places. In such cases, the method mark(s) will be awarded
+       with multiple decimal             for an answer that is correctly truncated or rounded
+       places.                           provided the method is appropriate and the additional
+                                         guidance does not specify otherwise. For example, 1.2345
+                                         is truncated to 1.2
+
+
+
+
+                                                                                                  Page 9 of 40
+===== PAGE 10 =====
+Key stage 2 mathematics test mark schemes
+
+
+
+
+
+
+     18.  The pupil has                       When values within the calculation are reversed, the mark(s)
+           reversed values                    will only be awarded when the answer corresponds to the
+           within a calculation               correct calculation. For example, if the correct calculation is
+           involving subtraction              12 ÷ 4, the method mark(s) may be awarded for 4 ÷ 12 = 3,
+           or division.                       but not for an answer other than 3
+
+                                              Reversed values within a calculation are not acceptable in
+                                              ‘explain’ questions.
+
+     19.  The pupil omits an                  If the correct sign of +, − , ×, or ÷ for an arithmetic operation
+           operation sign within              is missing, then the mark(s) will only be awarded if the
+           their working.                     working shown by the pupil is clear enough to indicate that
+                                              the required operation has been performed. This applies
+                                              even if the results of the required operation are incorrect.
+                                              Where carrying or decomposition /f_igures are seen, this is
+                                              evidence of intention. For example, where the following is
+                                              seen in working, the layout of the response implies addition
+                                              or subtraction:
+
+                                                456
+                                                123
+
+
+                                                •   if the answer is larger than the greater of the given
+                                                    values, for example, 679, then addition is implied
+                                                •   if the answer is less than the /f_irst given value, for
+                                                    example, 323, then subtraction is implied
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+     Page 10 of 40
+===== PAGE 11 =====
+                                                           Key stage 2 mathematics test mark schemes
+
+
+
+
+
+
+20. The pupil has used ‘an             For some questions, the mark scheme allows the award of
+    appropriate method’.               the method mark(s) for ‘evidence of an appropriate method’,
+                                       even if the answer is missing or incorrect. Refer to the
+                                       ‘Additional guidance’ column where appropriate.
+
+                                       For the award of the method mark(s) for an appropriate
+                                       method, there must be evidence of all   the steps of the
+                                       appropriate method (any method that would lead to the
+                                       correct answer if there were no arithmetic errors and no
+                                       additional steps).
+
+                                       This means that, for every step, either:
+                                         •   the appropriate calculation to be carried out must
+                                            be shown
+                                         OR
+                                         •   if the calculation has not been written down, the
+                                            correct answer or correct follow-through answer must
+                                            be shown
+                                       Where the calculation shown would lead to a correct /f_inal
+                                       answer, even if the processed numbers do not appear to be
+                                       taken from the question, a method mark may be awarded
+                                       unless the mark scheme speci/f_ies otherwise.
+
+21.  The pupil has used a              ‘Trial and improvement’ is regarded as an acceptable
+    trial and improvement              method, unless the mark scheme states otherwise.
+    method.                            For a ‘trial and improvement’ method to be awarded the
+
+                                       method mark(s):
+                                         •   there must be at least 3 trials, carried out correctly,
+                                            which all reduce the range in which the answer is
+                                            known to lie
+                                         •   there can be additional trials, which are correctly or
+                                            incorrectly carried out, and which may not reduce the
+                                            range in which the answer is known to lie
+                                         •   a /f_inal answer is not needed, unless the mark scheme
+                                            states otherwise
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                Page 11 of 40
+===== PAGE 12 =====
+Key stage 2 mathematics test mark schemes
+
+
+
+
+
+
+     22. The answer in the                  Extra working occurs when a pupil writes the correct
+          answer box is wrong               answer in their working, and then continues to process the
+          but the correct                   information further.
+          answer is reached in              When the answer in the answer box is wrong and does not
+          the working.                      match the answer reached in the working, it is impossible
+
+                                            to know why the pupil has written a different answer and
+                                            it is assumed that extra working has occurred. GMP 9 on
+                                            transcription errors still applies.
+
+                                            If the extra working does not contradict the pupil's
+                                            appropriate method, the method mark(s) will be awarded.
+
+                                            If the extra working contradicts the pupil's appropriate
+                                            method, the method mark(s) will not be awarded.
+
+     23. The pupil miscopies a              There will be instances when a pupil reaches a value in their
+          value from one part of            working, then restarts from a different value.
+          their method into the             The mark(s) will not be awarded if:
+          next part.
+                                               •   it is a ONE-mark question
+                                               •   there is more than one miscopy in the working
+                                               •   the miscopy does not follow transcription error rules
+                                                  (see GMP 9)
+
+                                            The method mark(s) will only be awarded if an appropriate
+                                            method is correctly shown using the miscopied number
+                                            (which must follow transcription error rules).
+
+     24. The correct answer                 An embedded answer occurs when a pupil shows the
+          is embedded in the                correct answer within their working but then selects the
+          working.                          wrong answer from their working as their /f_inal answer or
+                                            leaves the answer box blank. For example, if a pupil shows
+                                            2.5 { 6 = 3 { 5 in the last line of their working and writes 5
+                                            in the answer box, whereas the correct answer is 3, then
+                                            this will affect the award of marks.
+
+                                            Where appropriate, detailed guidance will be given in the
+                                            mark scheme. If no guidance is given, markers will examine
+                                            each case to decide whether the mark(s) will be awarded.
+
+                                            For ONE-mark questions, the mark will not be awarded.
+
+                                            For TWO-mark questions that have a method mark,
+                                            one mark will be awarded, provided the pupil does not give
+                                            redundant extra working that contradicts work already done
+                                            or which adds to their appropriate method.
+
+                                            For THREE-mark questions, refer to the additional
+                                            guidance.
+
+
+     Page 12 of 40
+===== PAGE 13 =====
+                                                            Key stage 2 mathematics test mark schemes
+
+
+
+
+
+
+25. The phrase ‘sight of’              For some questions, the mark scheme allows the mark(s)
+     is used in the mark               to be awarded for sight of a particular number or numbers
+     scheme.                           within a method. Such numbers are the correct answers to
+                                       partial steps within a method.
+
+26. The answer correctly               ‘Follow-through’ marks for an answer will only be awarded
+     follows through from              when speci/f_ically stated in the mark scheme.
+     earlier incorrect work.
+
+27.  The pupil has drawn               Where the mark scheme states that ‘slight inaccuracies in
+     lines which do not                drawing’ should be accepted, this means that the mark(s)
+     meet at the correct               will be awarded for responses marked within or on a circle
+     point.                            of radius 2mm with its centre at the correct point.
+
+
+
+
+
+
+
+
+
+                                       within the circle            on the circle             outside the circ                      le
+                                          – accepted                 – accepted                – not accepted
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                               Page 13 of 40
+===== PAGE 14 =====
+Key stage 2 mathematics test mark schemes
+
+
+   6. Marking speci/f_ic types of question:
+        summary of additional guidance
+
+   6.1 Answers involving money
+
+                                              Accept                                     Do not accept
+
+     Where the £ sign            £3.20               £7
+     is given, for example:
+     £3.20, £7                   £7.00
+
+     £                           Any unambiguous indication of         Incorrect placement of pounds
+                                 the correct amount,                   or pence, for example:
+                                 for example:                          £320
+
+                                 £3.20p                                £320p
+
+                                 £3  20 pence                          Incorrect placement of decimal
+
+                                 £3  20                                point or incorrect use or
+                                 £3-20                                 omission of 0 or use of comma
+                                                                       as a decimal point,
+                                 £3:20                                 for example:
+
+                                 £3;20                                 £3.2
+
+                                                                       £3  200
+
+                                                                       £32  0
+
+                                                                       £3-2-0
+
+                                                                       £3,20
+
+     Where the p sign            40p
+     is given, for example:      Any unambiguous indication of         Incorrect or ambiguous use
+
+     40p                         the correct amount,                   of pounds or pence or use of
+               p                 for example:                          comma as a decimal point,
+                                 £0.40p                                for example:
+
+                                 0  40p                                0.40p
+
+                                 £0-40p                                £40p
+
+                                 0:40p                                 £0,40p
+
+                                 £0;40p
+
+
+
+
+
+    Page 14 of 40
+===== PAGE 15 =====
+                                                              Key stage 2 mathematics test mark schemes
+
+
+
+
+
+
+                                                Accept                                     Do not accept
+
+  Where a unit is not             £3.20               40p
+  given, for example:             320p             £0.40
+
+  £3.20, 40p
+                                  Any unambiguous indication of             Incorrect or ambiguous use
+                                  the correct amount,                       of pounds or pence or use of
+                                  for example:                              comma as a decimal point,
+                                  £3.20p  £0.40 pence                       for example:
+
+                                  £3  20 pence       £0  40p                £320             £40
+
+                                  £3  20                  £0-40             £320p                   £40p
+
+                                  £3-20                   £0:40             £3.2           0.4
+
+                                  £3:20                   £0;40             3.20p                0.40p
+
+                                  £3;20                   £.40              £3,20               0,40
+
+                                  3.20                     0.40             £0,40p
+
+                                  320                      40
+
+                                  3 pounds 20
+
+6.2 Answers involving time
+
+                                                Accept                                     Do not accept
+
+  A time interval,                2 hours 30 minutes
+  for example:                    Any unambiguous, correct                  Incorrect or ambiguous time
+  2 hours 30 minutes              indication, for example:                  interval or use of comma as a
+                                                                            decimal point, for example:
+
+                                  (0)2h 30             150 minutes          2.30                  230
+
+                                  (0)2h 30min          150                  2.3                   2.30 min
+
+                                  (0)2 30              2.5 hours            2.3 hours             2,5 hours
+                                  (0)2-30              21                   2.3 h                 2,30
+                                                         2 hours
+                                  Digital electronic time,                  2h  3                 1 h 90 min
+                                  for example:
+                                  (0)2:30                (0)2;30
+
+
+
+
+
+
+                                                                                                 Page 15 of 40
+===== PAGE 16 =====
+Key stage 2 mathematics test mark schemes
+
+
+
+
+
+
+                                                    Accept                                     Do not accept
+
+     A speci/f_ic time,               (0)8:40 am
+     for example:                     (0)8:40
+
+     8:40 am, 17:20                   twenty to nine
+
+                                      Any unambiguous, correct                   Incorrect time, for example:
+                                      indication, for example:                   8.4am
+
+                                      (0)8.40                                    8.40pm
+
+                                      (0)8;40                                    Incorrect placement of
+
+                                      0840                                       separators, spaces, etc. or
+                                      (0)8  40                                   incorrect use or omission of 0
+                                                                                 or use of a comma as a
+                                      (0)8-40                                    decimal point, for example:
+
+                                      Unambiguous change to                      840
+                                      12 or 24-hour clock,                       8:4:0
+                                      for example:
+                                      17:20 as 5:20 pm or 17:20pm                8.4
+
+                                                                                 084
+
+                                                                                 8,40
+
+   6.3 Answers involving measures
+
+                                                    Accept                                     Do not accept
+
+     Where units are                  8.6 kg
+     given, for example:
+                                      Any unambiguous indication of              Incorrect or ambiguous use
+     8.6 kg                           the correct measurement,                   of units or use of comma as a
+                kg                    for example:                               decimal point, for example:
+
+                                      8.60 kg                                    8600kg
+                m                     8.6000kg                                   8kg 600
+
+                  l                   8kg 600g                                   8,60kg
+
+                                                                                 8,6000kg
+
+
+   If a pupil gives an answer with a unit different from the unit in the answer box, then their answer must
+   be equivalent to the correct answer provided, unless otherwise indicated in the mark scheme.
+   If a pupil leaves the answer box empty but writes the answer elsewhere on the page without
+   any units, then that answer is assumed to have the units given in the answer box, subject to the
+   conditions listed above.
+
+     Page 16 of 40
+===== PAGE 17 =====
+                                                                                             Key stage 2 mathematics test mark schemes
+7. Mark schemes for Paper 1: arithmetic
+
+
+ Qu.    Requirement                                                       Mark     Additional guidance
+
+   1      414                                                                           1m
+
+   2      6,165                                                                        1m
+
+   3      67                                                                             1m
+
+   4      69                                                                            1m
+
+   5      3,600                                                                       1m
+
+   6      11                                                                             1m
+
+   7      2,092                                                                        1m
+
+   8      70                                                                             1m
+
+   9      1,994                                                                        1m
+
+  10     30,000                                                                     1m
+
+  11      1    4                                                                           1m       Accept equivalent mixed numbers,
+               5                                                                                       fractions or the exact      decimal equivalent,
+            OR                                                                                         i.e. 1.8
+
+
+            9
+            5
+
+  12      1,600                                                                        1m
+
+  13      55.892                                                                     1m
+
+  14      18                                                                             1m
+
+  15      612                                                                           1m
+
+  16         4                                                                             1m       Accept equivalent fractions or the exact.
+            45                                                                                         decimal equivalent, e.g.                8     0.0  8
+                                                                                                       (accept any unambiguous indication of the 90 or
+
+                                                                                                       recurring digits).
+                                                                                                       Do not accept rounded or truncated
+                                                                                                       decimals.
+
+  17      125                                                                           1m
+
+  18      96                                                                            1m
+
+
+
+
+
+                                                                                                                                           Page 17 of 40
+===== PAGE 18 =====
+  Key stage 2 mathematics test mark schemes
+
+
+Qu.    Requirement                                                       Mark     Additional guidance
+
+19        7                                                                    1m       Accept equivalent fractions or the exact
+         10                                                                              decimal equivalent, e.g.           14    0.7
+                                                                                                                            20 or
+
+20     Award TWO     marks for the correct answer                            Up to
+         of 21,022                                                             2m
+
+         If the answer is incorrect, award ONE     mark                                  Working must be carried through to reach
+         for the formal method of long multiplication                                    a /f_inal answer for the award of ONE mark.
+         with no more than ONE    arithmetic error, e.g.                                 Do not award any marks if the error is in
+
+           •            457                                                              the place value, e.g. the omission of the
+                ×        46                                                              zero when multiplying by tens.
+                      2742                                                                             457
+                    18280                                                                        ×      46
+                    20022  (error)                                                                   2742
+
+         OR                                                                                          1828  (place value error)
+           •            457                                                                          4570
+                ×        46
+                      2744  (error)
+                    18280
+                    21024
+
+21     9,809,000                                                                1m
+
+22     7.86                                                                          1m
+
+23     2.024                                                                       1m
+
+24     15.12                                                                        1m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        Page 18 of 40
+===== PAGE 19 =====
+                                                                           Key stage 2 mathematics test mark schemes
+
+
+Qu.    Requirement                                                       Mark     Additional guidance
+
+25     Award TWO marks for a correct answer of 14                 Up to
+                                                                         2m
+        If the answer is incorrect, award ONE     mark                             Working must be carried through to reach
+        for the formal methods of division with no                                 a /f_inal answer for the award of ONE mark.
+        more than ONE    arithmetic error, e.g.
+          •   long division algorithm, e.g.
+
+                         14  r2
+                  51   714
+                    −   51(0)
+                        204
+                    −   202  (error)
+                            2
+
+        OR
+
+                          13  (error)
+                  51    714
+                    −   510     10 × 51
+                        204
+                    −   153       3 × 51
+                          51
+                          51       1 × 51
+                           0
+
+          •   short division algorithm, e.g.                                       Short division methods must    be
+                                                                                   supported by evidence of appropriate
+                            13 (error)                                             carrying /f_igures to indicate the use
+                  51   71204                                                       of a division algorithm and be a
+                                                                                   complete method.
+
+                                                                                   The carrying /f_igure must be less than
+                                                                                   the divisor.
+
+26       3                                                               1m       Accept equivalent fractions or the exact
+        12                                                                         decimal equivalent, e.g.       1   0.25
+                                                                                                                  4 or
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                Page 19 of 40
+===== PAGE 20 =====
+  Key stage 2 mathematics test mark schemes
+
+
+Qu.    Requirement                                                       Mark     Additional guidance
+
+27     Award TWO     marks for a correct answer of                          Up to
+        362,610                                                               2m
+
+        If the answer is incorrect, award ONE     mark                                  Working must be carried through to reach
+        for the formal method of long multiplication                                    a /f_inal answer for the award of ONE mark.
+        with no more than ONE    arithmetic error, e.g.                                 Do not award any marks if the error is in
+
+           •            6715                                                            the place value, e.g. the omission of the
+                ×         54                                                            zero when multiplying by tens.
+                     26860                                                                 •           6715
+                   335750                                                                       ×        54
+                   362510  (error)                                                                  26860
+
+        OR                                                                                          33575  (place value error)
+                                                                                                    60435
+           •            6715
+                ×         54
+                     27860  (error)
+                   335750
+                   363610
+
+28     696                                                                          1m       Do not accept 696%
+
+29     16                                                                             1m
+
+30     388                                                                          1m       Do not accept 388%
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        Page 20 of 40
+===== PAGE 21 =====
+                                                                           Key stage 2 mathematics test mark schemes
+
+
+Qu.    Requirement                                                       Mark     Additional guidance
+
+31     Award TWO marks for a correct answer of 136     Up to
+                                                                          2m
+        If the answer is incorrect, award ONE     mark                              Working must be carried through to reach
+        for the formal methods of division with no                                  a /f_inal answer for the award of ONE mark.
+        more than ONE    arithmetic error, e.g.
+          •   long division algorithm, e.g.
+
+                           135 r4
+                   16     2176
+                    −     16(00)
+                            57(6)
+                    −       48(0)
+                             96
+                             92   (error)
+                               4
+
+        OR
+
+                          135   (error)
+                   16   2176
+                    −   1600            100 × 16
+                          576
+                    −     480              30 × 16
+                           96
+                           64                4 × 16
+                           32
+                           32                2 × 16
+                             0
+
+
+          •   short division algorithm, e.g.                                        Short division methods must    be
+                                                                                    supported by evidence of appropriate
+                            135 (error)                                             carrying /f_igures to indicate the use
+                   16   215796                                                      of a division algorithm and be a
+                                                                                    complete method.
+
+                                                                                    The carrying /f_igure must be less than
+                                                                                    the divisor.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                 Page 21 of 40
+===== PAGE 22 =====
+  Key stage 2 mathematics test mark schemes
+
+
+Qu.    Requirement                                                       Mark     Additional guidance
+
+32     3    3                                                                    1m       Accept equivalent fractions or the exact
+            8                                                                               decimal equivalent, i.e. 3.375
+
+         OR
+
+         27
+          8
+
+33     2.16                                                                         1m
+
+34     442                                                                          1m       Do not accept 442%
+
+35        9                                                                      1m       Accept equivalent fractions or the exact
+         20                                                                                 decimal equivalent, e.g.           18     0.45
+                                                                                                                               40 or
+
+36     175                                                                          1m       Do not accept        350
+                                                                                                                    2
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        Page 22 of 40
+===== PAGE 23 =====
+                                                                           Key stage 2 mathematics test mark schemes
+8. Mark schemes for Paper 2: reasoning
+
+
+ Qu.    Requirement                                                      Mark     Additional guidance
+
+   1      Award ONE     mark for the correct order, as                   1m       Misreads and miscopies are not    allowed.
+         shown:                                                                   Accept numbers in reverse order AND   the
+
+            1,005          1,050          1,500          1,505                    label ‘least’ changed to follow suit.
+
+          least
+
+   2      Award ONE     mark for drawing the bar in the                  1m       Ignore the width of the bar.
+         range of 7.5 – 8.5 pupils, e.g.
+
+
+
+            20
+            19
+            18
+            17
+            16
+            15
+            14
+            13
+            12
+Number of   11
+  pupils    10
+             9
+             8
+             7
+             6
+             5
+             4
+             3
+             2
+             1
+             0
+                    cycle                     car                      walk
+                             Method of travel
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                              Page 23 of 40
+===== PAGE 24 =====
+  Key stage 2 mathematics test mark schemes
+
+
+Qu.    Requirement                                                      Mark     Additional guidance
+
+ 3      Award ONE     mark for all /f_ive shapes matched                  1m       Lines need not touch the shapes or
+        correctly, as shown:                                                        shape names, provided the intention
+                                                                                    is clear.
+                                     triangle-based pyramid                         Do not accept any shape that has been
+                                                                                    matched to more than one shape name.
+
+                                     cylinder
+
+
+
+                                     sphere
+
+
+
+                                     triangular prism
+
+
+
+                                     cone
+
+
+ 4      114                                                                           1m
+
+ 5      (£)3.21                                                                     1m       Refer to section 6.1 on pages 14 and
+                                                                                    15 for additional guidance on marking
+                                                                                    answers involving money.
+
+ 6      Award TWO     marks for the correct answer of 74      Up to
+                                                                          2m
+        If the answer is incorrect, award ONE     mark                              Answer need not be obtained for the
+        for evidence of an appropriate method, e.g.                                 award of ONE   mark.
+          •   14 + 1 = 15                                                           Misreads are not    allowed.
+              14 + 15 = 29
+              15 × 3 = 45
+              29 + 45
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        Page 24 of 40
+===== PAGE 25 =====
+                                                                              Key stage 2 mathematics test mark schemes
+
+
+Qu.    Requirement                                                      Mark     Additional guidance
+
+ 7      Award ONE     mark for the correct shape                            1m       Accept alternative unambiguous positive
+        circled, as shown:                                                             indication of the correct answer.
+
+
+                                           y
+
+                                          5
+
+                                          4
+
+                                          3
+
+                                          2
+
+                                          1
+
+           _8     _7_6 _5     _4     _3     _2    _101      2      3       4      5x
+                                          _1
+
+                                          _2
+
+                                          _3
+                             Shape A      _4
+
+
+                                          _5
+
+
+
+ 8      Award ONE     mark for a rectangle drawn                            1m       Accept slight inaccuracies in drawing,
+        correctly with an area of 15 square units, e.g.                                provided the intention is clear.
+
+                                                                                       Shape need not be shaded for the award
+                                                                                       of ONE mark.
+
+                                                                                       See page 13 for guidance.
+
+
+
+
+
+        OR
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                    Page 25 of 40
+===== PAGE 26 =====
+  Key stage 2 mathematics test mark schemes
+
+
+Qu.    Requirement                                                      Mark     Additional guidance
+
+ 9      Award ONE     mark for two boxes ticked                           1m       Accept alternative unambiguous positive
+        correctly, as shown:                                                        indication of the correct answer.
+
+         All multiples of 9 are multiples of 6
+
+         All multiples of 20 are multiples of 10             ✓
+
+         All multiples of 5 are multiples of 10
+
+         All multiples of 10 are multiples of 5              ✓
+
+
+10      Award TWO     marks for the correct answer of 48     Up to
+                                                                          2m
+        If the answer is incorrect, award ONE     mark                              Answer need not be obtained for the
+        for evidence of an appropriate method, e.g.                                 award of ONE   mark.
+          •   30 ÷ 5 = 6
+              6 × 3 = 18
+              30 + 18
+
+        Award ONE     mark for sight of 18
+        (as evidence of /f_inding the number of
+        red beads).
+
+11      9                                                                              1m
+
+12      Award TWO     marks for three boxes completed                   Up to
+        correctly, as shown:                                              2m
+
+
+         to the nearest 10             349,910
+
+
+         to the nearest 100           349,900
+
+
+         to the nearest 1,000        350,000
+
+
+        If the answer is incorrect, award ONE     mark
+        for any two boxes completed correctly.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        Page 26 of 40
+===== PAGE 27 =====
+                                                                       Key stage 2 mathematics test mark schemes
+
+
+Qu.    Requirement                                                      Mark     Additional guidance
+
+13      Award TWO     marks for all four groups                     Up to      Lines need not touch the groups or
+        matched correctly, as shown:                                 2m        proportions, provided the intention is clear.
+
+                                                                               Do not accept any group that has been
+                                                         0.6                   matched to more than one proportion.
+
+
+
+
+
+                                                           2
+                                                           3
+
+
+
+
+
+                                                        50%
+
+
+
+
+
+                                                        0.75
+
+
+
+        Award ONE     mark for any two groups
+        matched correctly.
+
+14      Award TWO     marks for the correct answer of               Up to
+        (£)1.49                                                      2m
+
+        If the answer is incorrect, award ONE     mark                         Answer need not be obtained for the
+        for evidence of an appropriate method, e.g.                            award of ONE   mark.
+
+          •   36p × 3 = 108p                                                   Accept for ONE   mark an answer of
+             £4.06 – 108p = £3.98 (error)                                      £149, £149p or £1,49 as evidence of an
+             £3.98 ÷ 2                                                         appropriate method.
+
+        OR                                                                     Refer to section 6.1 on pages 14 and
+          •   36p × 3 = £1.18 (error)                                          15 for additional guidance on marking
+             £4.06 – £1.18 = £2.88                                             answers involving money.
+             £2.88 ÷ 2 = £1.44
+
+        Award ONE     mark for sight of
+        (£)2.98 OR 298(p)
+        (as evidence of /f_inding the total cost of the
+        two pineapples).
+
+
+
+                                                                                                          Page 27 of 40
+===== PAGE 28 =====
+  Key stage 2 mathematics test mark schemes
+
+
+Qu.    Requirement                                                      Mark     Additional guidance
+
+15      Award TWO     marks for three boxes                             Up to
+        completed correctly, as shown:                                    2m
+
+
+          24 ÷            10           = 2.4
+
+
+          24 ÷           20          = 1.2
+
+
+         2.4 ÷             2           = 1.2
+
+
+        If the answer is incorrect, award ONE     mark
+        for any two boxes completed correctly.
+
+16a    Award ONE     mark for three correct fractions                     1m       Accept alternative unambiguous positive
+        circled, as shown:                                                          indication of the correct answer.
+
+             5          4           7          8          3
+             9          9           9          9          9
+
+
+16b    Award ONE     mark for three correct fractions                     1m       Accept alternative unambiguous positive
+        circled, as shown:                                                          indication of the correct answer.
+
+             5          3           2          6          4
+             8          8           8          8          8
+
+17      200                                                                          1m
+
+18      55                                                                            1m
+
+19      Award TWO     marks for the correct answer of                   Up to       For the award of TWO   marks, the answer
+        415                                                               2m        must be in grams.
+
+        If the answer is incorrect, award ONE     mark                              Answer need not be obtained for the
+        for evidence of an appropriate method, e.g.                                 award of ONE   mark.
+
+          •   2.49 × 1000 = 2490                                                    Accept for ONE   mark 0.415(g) in the
+              2490 ÷ 6                                                              answer box OR    as the /f_inal answer in the
+
+        OR                                                                          working and answer box blank.
+          •   2.49 ÷ 6 = 0.414  (error)                                             Conversion of units must show an
+              0.414 × 1000                                                          intention to multiply by 1000 OR    show
+
+                                                                                    a correctly converted value.
+
+                                                                                    If the pupil's evaluation to their decimal
+                                                                                    division is a decimal with a remainder,
+                                                                                    the method is not        assured and a mark
+                                                                                    is not awarded.
+
+
+        Page 28 of 40
+===== PAGE 29 =====
+                                                                           Key stage 2 mathematics test mark schemes
+
+
+Qu.    Requirement                                                      Mark     Additional guidance
+
+20     Award TWO     marks for three rows completed                    Up to       Rows may be completed in any order.
+        correctly, as shown:                                             2m
+
+                5p                   2p
+                 1                    18
+                 3                    13
+                 5                     8
+                 7                     3
+
+
+        If the answer is incorrect, award ONE     mark
+        for any two rows completed correctly.
+
+21     Award TWO     marks for the correct answer of                   Up to
+        5.25                                                             2m
+
+        If the answer is incorrect, award ONE     mark                             Answer need not be obtained for the
+        for evidence of an appropriate method, e.g.                                award of ONE   mark.
+          •   3.5 ÷ 2 = 1.85  (error)                                              Misreads are not    allowed.
+              1.85 × 3                                                             If the pupil's evaluation to their decimal
+        OR                                                                         division is a decimal with a remainder,
+          •   3 × 3.5 = 10.5                                                       the method is not        assured and a mark
+              10.5 ÷ 2                                                             is not awarded.
+
+
+        Award ONE     mark for sight of 1.75 or equivalent                         Award ONE     mark for a /f_inal answer
+        (as evidence of /f_inding one-/f_ifth of the paint                         of 5,250
+        in litres).
+
+22a    Award ONE     mark for the number written                         1m       Do not accept 4−
+        correctly, as shown:
+
+
+             –4                      3                      10
+
+
+
+22b    Award ONE     mark for the number written                         1m       Do not accept 40−
+        correctly, as shown:
+
+                                  –40
+
+          _100                                            20
+
+
+
+
+
+
+
+                                                                                                               Page 29 of 40
+===== PAGE 30 =====
+  Key stage 2 mathematics test mark schemes
+
+
+Qu.    Requirement                                                      Mark     Additional guidance
+
+23     Award TWO     marks for the correct answer of 60     Up to
+                                                                    2m
+       If the answer is incorrect, award ONE     mark                         Answer need not be obtained for the
+       for evidence of an appropriate method, e.g.                            award of ONE   mark.
+
+         •   30% + 20% = 50%                                                  Any conversion of fractions, decimals or
+             1                1                                               percentages must be a correct method of
+             4 = 25%        5 = 20%                                           conversion seen OR a correct conversion
+             50% + 25% + 20% = 95%                                            for the award of ONE   mark.
+
+             95% + 5% = 100%
+             5% = 3 children
+             100 ÷ 5 × 3
+
+       OR
+
+         •   30% =     3                 1
+                      10         20% = 5
+             1    1     3    1
+             5 + 4 + 10 + 5
+
+              4     5     6      4    19
+             20 + 20 + 20 + 20 = 20
+
+             20    19     1
+             20 − 20 = 20
+
+              1
+             20 = 3 (children)
+
+             20 × 3
+
+       Award ONE     mark for sight of 5% OR      0.05
+
+       OR    1
+            20  OR equivalent fraction
+       (as evidence of /f_inding the correct proportion
+       of those who favoured swimming).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+       Page 30 of 40
+===== PAGE 31 =====
+                                                                          Key stage 2 mathematics test mark schemes
+9. Mark schemes for Paper 3: reasoning
+
+
+ Qu.    Requirement                                                      Mark     Additional guidance
+
+   1      Award ONE     mark for two boxes ticked                       1m       Accept alternative unambiguous positive
+         correctly, as shown:                                                     indication of the correct answer.
+
+              1.03
+
+
+              1.2        ✓
+
+              0.95
+
+
+              1.51       ✓
+
+
+              0.15
+
+   2      75 minutes                                                    1m       Refer to section 6.2 on page 15 for
+         OR                                                                       additional guidance on marking answers
+                                                                                  involving time intervals.
+         1 hour 15 minutes
+
+  3a     13                                                                             1m
+
+
+  3b     −1                                                                             1m       Do not accept 1−
+
+   4      Award ONE     mark for both boxes completed                   1m
+         correctly, as shown:
+
+
+                 7     0     8
+
+           −     1     6     2
+
+                 5     4     6
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                               Page 31 of 40
+===== PAGE 32 =====
+  Key stage 2 mathematics test mark schemes
+
+
+Qu.    Requirement                                                      Mark     Additional guidance
+
+ 5      Award TWO     marks for the correct answer of                   Up to
+        (£)3.92                                                           2m
+
+        If the answer is incorrect, award ONE     mark                              Accept for ONE   mark an answer of
+        for evidence of an appropriate, complete                                    £392, £392p, £3,92 as evidence of an
+        method, e.g.                                                                appropriate method.
+          •   6 × 28p = 164 (error)                                                 Refer to section 6.1 on pages 14 and
+              7 × 32p = 224                                                         15 for additional guidance on marking
+              £1.64 + 224 = £3.88                                                   answers involving money.
+
+        Award ONE     mark for sight of:                                            Within an appropriate, complete method,
+                                                                                    the /f_inal answer must be provided using
+          •   168(p) AND 224(p)                                                     acceptable notation as in accordance with
+        OR                                                                          section 6.1.
+
+          •   (£)1.68 AND (£)2.24
+
+        OR
+          •   Mixed units e.g. (£)1.68 AND 224(p)
+
+ 6      Award ONE     mark for the correct order, as                      1m       Misreads and miscopies are not    allowed.
+        shown:                                                                      Accept equivalent fractions and exact
+
+                                                                                    decimal equivalents provided they are
+            9               1 3             1 5              15                     given in the correct order.
+            8                 8               8               8
+                                                                                    Accept numbers in reverse order AND   the
+          least                                                                     label ‘least’ changed to follow suit.
+
+
+
+ 7      9                                                                              1m
+
+8a     14                                                                             1m
+
+
+8b     March                                                                      1m       Accept alternative unambiguous positive
+                                                                                    indications of the correct month, e.g. Mar.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        Page 32 of 40
+===== PAGE 33 =====
+                                                                          Key stage 2 mathematics test mark schemes
+
+
+Qu.    Requirement                                                      Mark     Additional guidance
+
+ 9      Award ONE     mark for an explanation that                      1m       Do not accept responses that restate the
+        demonstrates why rounding 3.7 to the                                     question, e.g.
+        nearest whole number is not 3, e.g.                                         •   3.7 rounded to the nearest whole
+          •   Olivia is wrong because if the number                                    number is not 3
+              ends in 5,6,7,8 or 9 you round up.                                 Do not accept vague or incomplete
+          •   If the number ends in 7 you round up to                            explanations, e.g.
+              the next whole number.
+          •   3.7 is greater than 3.5, therefore you                                •   3 is much smaller than 3.7
+              round up.                                                             •   3.7 is nearer to the whole number
+        OR                                                                          •   3.7 is more than 3.5
+
+        An explanation that corrects Olivia’s                                    Do not accept explanations which
+        statement, e.g.                                                          include incorrect mathematics or
+                                                                                 incorrect information that is relevant to the
+          •   3.7 rounds up to 4 (not 3)                                         explanation, e.g.
+          •   3.7 is closer to 4 than 3                                             •   3.7 rounds down to 4
+          •   3.7 is more than 3.5, therefore it is closer
+              to 4 (not 3)
+
+10      Award ONE     mark for two correct numbers                      1m       Accept alternative unambiguous positive
+        circled, as shown:                                                       indication of the correct answer.
+
+          16               17               25               28
+
+
+11      Award TWO     marks for the correct answer of                 Up to
+        1,684                                                           2m
+
+        If the answer is incorrect, award ONE     mark                           Answer need not be obtained for the
+        for evidence of an appropriate method, e.g.                              award of ONE   mark.
+          •   14 × 46 = 544 (error)
+              10 × 62 = 620
+              6 × 70 = 420
+              544 + 620 + 420
+
+        Award ONE     mark for sight of 644
+        (as evidence of 14 × 46 completed correctly).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                             Page 33 of 40
+===== PAGE 34 =====
+   Key stage 2 mathematics test mark schemes
+
+
+Qu.    Requirement                                                       Mark     Additional guidance
+
+12a     (4,2)                                                                          1m
+
+12b     Award ONE     mark for a cross drawn on the                                                        1m       The right-angled triangle does not need to
+            grid at the correct co-ordinate for point C, e.g.                                                            be completed for the award of the mark.
+
+                   (10,2)                 y                                                                              Accept alternative unambiguous positive
+
+                                         12
+                                         11                                                                              indication of the correct answer.
+
+
+                                         10
+
+                                          9
+                                          8              Ax
+
+
+                                          7
+
+                                          6
+
+                                          5
+
+                                          4
+
+                                          3
+
+                                          2              Bx                   x
+
+                                          1
+
+
+                                          0    1   2       3       4       5       6       7       8       9      10     11    12x
+
+            OR (10,8)                     y
+
+                                         12
+
+                                         11
+
+                                         10
+
+                                          9
+                                          8              Ax
+                                                                                x
+                                          7
+
+                                          6
+
+                                          5
+
+                                          4
+
+                                          3
+
+                                          2              Bx
+
+                                          1
+
+
+                                          0    1   2       3       4       5       6       7       8       9      10     11    12x
+
+            OR (7,5)                      y
+
+                                         12
+
+                                         11
+
+                                         10
+
+                                          9
+                                          8              Ax
+
+
+                                          7
+
+                                          6
+
+                                          5                          x
+
+                                          4
+
+                                          3
+
+                                          2              Bx
+
+                                          1
+
+
+                                          0    1   2       3       4       5       6       7       8       9      10     11    12x
+
+            OR (1,5)                      y
+
+                                         12
+
+                                         11
+
+                                         10
+
+                                          9
+                                          8              Ax
+
+
+                                          7
+
+                                          6
+
+                                          5    x
+
+                                          4
+
+                                          3
+
+                                          2              Bx
+
+                                          1
+
+
+                                          0    1   2       3       4       5       6       7       8       9      10     11    12x
+
+
+
+           Page 34 of 40
+===== PAGE 35 =====
+                                                                              Key stage 2 mathematics test mark schemes
+
+
+Qu.    Requirement                                                      Mark     Additional guidance
+
+13a    150                                                                           1m
+
+13b    450                                                                          1m
+
+14      Award ONE     mark for the calculation                              1m       The correct numbers can be completed in
+        completed correctly, e.g.                                                     any order, e.g.
+
+                                                                                      1 AND    18
+        126 ÷       1        =      18       × 7
+                                                                                      OR
+        OR                                                                            18 AND 1
+
+        126 ÷       2        =       9       × 7
+
+        OR
+
+        126 ÷       3        =       6       × 7
+
+        OR
+
+        126 ÷       9        =       2       × 7
+
+
+15      Award TWO     marks for the correct answer of                     Up to
+        250                                                                 2m
+
+        If the answer is incorrect, award ONE     mark                                Answer need not be obtained for the
+        for evidence of an appropriate method, e.g.                                   award of ONE   mark.
+           •   1,250 × 8 = 10,000
+               10,000 ÷ 40
+
+        OR
+           •   1,250 × 8 = 9,750 (error)
+               9,750 ÷ 40
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                    Page 35 of 40
+===== PAGE 36 =====
+  Key stage 2 mathematics test mark schemes
+
+
+Qu.    Requirement                                                      Mark     Additional guidance
+
+16      Award TWO     marks for the three numbers                   Up to
+       completed correctly, as shown:                                2m
+
+
+
+        a prime    number       2            3                                 Also accept a single digit prime number.
+
+
+
+
+        a square    number      3            6
+
+
+
+
+        a multiple    of 7        6          3
+
+
+
+       If the answer is incorrect, award ONE     mark
+       for any two numbers completed correctly.
+
+17      Award TWO     marks for three boxes ticked                  Up to      Accept alternative unambiguous positive
+       correctly, as shown:                                          2m        indication of the correct answer.
+
+               1                  ✓
+               2  =  0.5
+
+               2
+               5  =  0.2
+
+              7
+             10  =  0.07
+
+              9                   ✓
+             20  =  0.45
+
+             27                   ✓
+            100  =  0.27
+
+       If the answer is incorrect, award ONE mark for:
+          •   three correct boxes ticked and one
+             incorrect box ticked.
+
+       OR
+          •   two correct boxes ticked and no
+             incorrect boxes ticked.
+
+
+
+
+
+
+
+       Page 36 of 40
+===== PAGE 37 =====
+                                                                         Key stage 2 mathematics test mark schemes
+
+
+Qu.    Requirement                                                      Mark     Additional guidance
+
+18      Award TWO     marks for the correct answer                    Up to
+        of (£)48                                                       2m
+
+        If the answer is incorrect, award ONE     mark                           Answer need not be obtained for the
+        for evidence of an appropriate method, e.g.                              award of ONE   mark.
+          •   60 ÷ 5 = 13  (error)
+              13 × 4
+
+        Award ONE     mark for sight of (£)12
+        (as evidence of /f_inding mum’s contribution).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                             Page 37 of 40
+===== PAGE 38 =====
+  Key stage 2 mathematics test mark schemes
+
+
+Qu.    Requirement                                                      Mark     Additional guidance
+
+19a    Award ONE     mark for one pair of correct                            1m
+        values for A and B, i.e.
+
+
+
+        A =                                      111B =
+
+
+        OR
+
+
+
+        A =                                      49B =
+
+
+        OR
+
+
+
+        A =                                     105B =
+
+
+        OR
+
+
+
+        A =                                     133B =
+
+
+        OR
+
+
+
+        A =                                     161B =
+
+
+
+
+19b    Award ONE     mark for a different pair of                            1m       Do not award the mark, if a correct pair of
+        correct values for A and B, e.g.                                                values for A and B has been repeated
+                                                                                        from the /f_irst part of the question (19a).
+
+        A =                                     133B =                                  If the answer to (19a) is incorrect, award
+                                                                                        ONE mark for one pair of correct values
+                                                                                        for A and B given in (19b).
+
+
+        A =                                     161B =
+
+
+
+
+
+
+
+
+
+        Page 38 of 40
+===== PAGE 39 =====
+                                                                          Key stage 2 mathematics test mark schemes
+
+
+Qu.    Requirement                                                      Mark     Additional guidance
+
+20a    45                                                                            1m
+
+
+20b    135                                                                           1m       If a and b are incorrect, award ONE mark
+                                                                                  when a + b = 180, where a is acute and
+                                                                                  b is obtuse.
+
+21     Award THREE     marks for the correct answer                    Up to
+        of 974                                                          3m
+
+        If the answer is incorrect, award TWO     marks
+        for:
+
+          •   evidence of an appropriate, complete
+              method which contains no more than
+              one arithmetic error, e.g
+
+              38 × 27 = 1028  (error)
+              8 × 13 ÷ 2 = 52
+              1028 − 52 = 976
+
+        OR
+          •   sight of 1026 AND    52
+              (as evidence of the areas of both
+              the rectangle and the triangle
+              calculated correctly).
+
+
+        Award ONE     mark for:                                                   Answer need not be obtained for the
+          •   evidence of an appropriate method with                              award of ONE   mark.
+              more than one error.                                                A misread of a number may affect the
+        OR                                                                        award of marks. No marks are awarded
+                                                                                  if there is more than one misread or if the
+          •   sight of 1026 OR    52                                              mathematics is simpli/f_ied.
+
+                                                                                  TWO marks will be awarded for an
+                                                                                  appropriate method with the misread
+                                                                                  number followed through correctly.
+
+                                                                                  ONE mark will be awarded for evidence of
+                                                                                  an appropriate method using the misread
+                                                                                  number followed through correctly with no
+                                                                                  more than one error.
+
+
+
+
+
+
+
+
+
+
+                                                                                                               Page 39 of 40
+===== PAGE 40 =====
+Key stage 2 mathematics test mark schemes
+Paper 1: arithmetic, Paper 2: reasoning and Paper 3: reasoning
+Electronic PDF version product code: STA/26/9020/e     ISBN: 978-1-83507-471-8
+
+For more copies
+Printed copies of this booklet are not available. It can be downloaded after the test window from
+www.gov.uk/government/collections/national-curriculum-assessments-past-test-materials.
+
+© Crown copyright
+
+The materials in this booklet are Crown copyright. You may re-use them (not including logos) free of charge
+in any format or medium in accordance with the terms of the Open Government Licence v3.0, which can be
+found on the National Archives website and accessed via the following link: www.nationalarchives.gov.uk/
+doc/open-government-licence.
+
+If you have any queries regarding these test materials, please contact the national curriculum assessments helpline on
+0300 303 3013 or email assessments@education.gov.uk.

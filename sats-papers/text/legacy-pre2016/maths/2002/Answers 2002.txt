@@ -1,0 +1,2040 @@
+
+===== PAGE 1 =====
+                                PANTONE 300 CVU Black Plate   ASSET REF 2
+R                                                                                                                   R
+
+
+          Ma
+
+          KEY STAGE
+          2                             Mathematics tests
+
+           LEVELS
+          3–6                           Mark schemes
+          2002
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                        Test A, levels 3–5
+                                        Test B, levels 3–5
+                                        Mental arithmetic test, levels 3–5
+                                        Extension test C, level 6
+                                           2
+
+
+
+
+
+
+
+
+
+
+
+               2
+
+
+
+
+
+
+
+          Asset Graphics: 127059/05   Client: COI   Job No. 01-8613/5   Job Title: Maths KS2 MS COVER 01-8613/5   First Proof: 8.2.02
+R                                                                                                                   R
+===== PAGE 2 =====
+First published in 2002
+
+© Qualifications and Curriculum Authority 2002
+
+Reproduction, storage, adaptation or translation, in any form or by any means, of this publication is
+prohibited without prior written permission of the publisher, unless within the terms of licences issued
+by the Copyright Licensing Agency. Excerpts may be reproduced for the purpose of research, private
+study, criticism or review, or by educational institutions solely for educational purposes, without
+permission, provided full acknowledgement is given.
+
+Produced in Great Britain by the Qualifications and Curriculum Authority under the authority and
+superintendence of the Controller of Her Majesty’s Stationery Office and Queen’s Printer of Acts
+of Parliament.
+
+The Qualifications and Curriculum Authority is an exempt charity under Schedule 2 of the Charities
+Act 1993.
+
+Qualifications and Curriculum Authority
+83 Piccadilly
+London
+W1J 8QA
+
+www.qca.org.uk/
+===== PAGE 3 =====
+Marking the mathematics tests
+
+
+
+
+
+As in 2001, external markers, employed by the external marking agencies under
+contract to QCA, will mark the test papers. The markers will follow the mark schemes
+in this booklet, which is supplied to teachers for information.
+
+This booklet contains the mark schemes for the levels 3–5 tests A, B and mental
+arithmetic and the level 6 extension test C. Level threshold tables will be available on
+the QCA website on Wednesday 26 June (www.qca.org.uk/).
+
+General guidance
+
+The structure of the mark schemes
+
+The marking information for each question is set out in the form of tables, which start
+on page 4 of this booklet. The ‘question’        column on the left-hand side of each table
+provides a quick reference to the question number and the question part. The ‘mark’
+column indicates the total number of marks available for each question part.
+
+The ‘requirement’ column may include two types of information:
+
+
+
+I   a statement of the requirements for the award of each mark, with an indication of
+    whether credit can be given for correct working;
+
+
+
+I   examples of some different types of correct response.
+
+The ‘additional guidance’ column indicates alternative acceptable responses, and
+provides details of specific types of response which are unacceptable. Other guidance,
+such as the range of acceptable answers, is provided as necessary.
+
+Additionally, for the mental arithmetic test, general guidance on marking is given on
+page 20, together with a ‘quick reference’ mark scheme.
+
+Applying the mark schemes
+
+In order to ensure consistency of marking, the most frequent procedural queries are
+listed on pages 2 and 3 with the action the marker will take. Unless otherwise specified
+in the mark scheme, markers will apply the following guidelines in all cases.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                       1
+===== PAGE 4 =====
+  What if …                            Marking procedure
+
+
+  The child’s response is              Markers will award the mark unless the mark scheme states otherwise.
+  numerically or
+  algebraically equivalent
+  to the answer in the
+  mark scheme.
+
+
+  The child’s response does            Markers will use their judgement in deciding whether the response corresponds with
+  not match closely any of             the statement of the requirements given in the ‘Requirement’ column. Reference will
+  the examples given.                  also be made to the additional guidance and, if still uncertain, markers will contact
+                                       the supervising marker.
+
+
+  The child has responded              Calculations, formulae and written responses do not have to be set out in any
+  in a non-standard way.               particular format. Children may provide evidence in any form as long as its meaning
+                                       can be understood. Diagrams, symbols or words are acceptable for explanations or
+                                       for indicating a response. Any correct method of setting out working, however
+                                       idiosyncratic, will be accepted.
+
+
+  There appears to be a                This is when the child misreads the information given in the question and uses
+  misreading affecting                 different information without altering the original intention or difficulty level of the
+  the working.                         question. For each misread that occurs, one mark only will be deducted.
+                                       In one-mark questions – 0 marks are awarded.
+                                       In two-mark questions that have a method mark – 1 mark will be awarded if the
+                                       correct method is correctly implemented with the misread number(s).
+
+
+  No answer is given in                Where a child has shown understanding of the question, the mark(s) will be given.
+  the expected place, but              In particular, where a word or number response is expected, a child may meet the
+  the correct answer is                requirement by annotating a graph or labelling a diagram elsewhere in the question.
+  given elsewhere.
+
+
+  The response in the                   Where appropriate, detailed guidance will
+  answer box is wrong, but              be given in the mark scheme, which markers
+  the correct answer is                 will follow. If no guidance is given, markers
+  shown in the working.                 will examine each case to decide whether:
+
+                                        the incorrect answer is due to a transcription               If so, the mark will    be awarded.
+                                        error;
+
+                                        the child has continued to give redundant                    If so, the mark will    be awarded.
+                                        extra working which does not          contradict
+                                        work already done;
+
+                                        the child has continued to give redundant                    If so, the mark will not     be awarded.
+                                        extra working which does         contradict work
+                                        already done.
+
+
+
+
+
+
+
+
+2
+===== PAGE 5 =====
+What if …                                    Marking procedure
+
+
+The child’s answer is                        A correct response will always be marked as correct.
+correct but the wrong
+working is shown.
+
+
+The correct response has                     Any legible crossed out work that has not been replaced will be marked
+been crossed out and                         according to the mark scheme. If the work is replaced, then crossed out work
+not replaced.                                will not be considered.
+
+
+More than one answer                         If all answers are correct (or a range of answers is given, all of which are
+is given.                                    correct), the mark will be awarded unless prohibited by the mark scheme.
+                                             If both correct and incorrect responses are given, no mark will be awarded.
+
+
+The answer is correct but,                   A mark given for one part will not be disallowed for working or answers given
+in a later part of the                       in a different part, unless the mark scheme specifically states otherwise.
+question, the child has
+contradicted this response.
+
+
+
+                                             Recording marks awarded on the test paper
+
+                                             In the grey margin there is a mark box for each question part. For the written
+                                             tests, the number of marks gained on each double page will be written in the
+                                             total box at the bottom of the right-hand page. For all of the tests, the total
+                                             number of marks gained on each paper will be recorded on the front of the test
+                                             paper, and on the mark sheet.
+
+                                             All questions in the written tests, even those not attempted by the child, will be
+                                             marked with a ‘2’, ‘1’ or ‘0’ entered in the mark box. A two-mark question
+                                             which is correct has ‘2’ entered in the mark box. A two-mark question which is
+                                             incorrect, but which has sufficient evidence of working or method as required by
+                                             the mark scheme, will have ‘1’ entered in the mark box. Otherwise, ‘0’ will be
+                                             entered in the mark box. For questions in the mental arithmetic tests, marks of
+                                             either ‘1’ or ‘0’ are possible.
+
+                                             Test A carries a total of 40 marks. Test B also carries a total of 40 marks. The
+                                             mental arithmetic test carries a total of 20 marks. There is a total of 30 marks
+                                             available in Test C.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                             The 2002 key stage 2 mathematics tests and mark schemes were developed by
+                                             the Mathematics Test Development Team at QCA.
+
+                                                                                                                                                 3
+===== PAGE 6 =====
+                                     Test A questions 1–3
+
+ Question         Requirement                                        Mark               Additional guidance
+
+       1            Award TWO       marks for the 2 lines                 Up to          Do not    award any marks if two or
+                    drawn as shown:                                        2m            more incorrect lines are drawn.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    If the answer is incorrect, award ONE
+                    mark for at least one correct line
+                    drawn AND      not more than one
+                    incorrect line drawn.
+
+      2a            570350                                                 1m
+
+
+      2b            4                               20050                  1m
+
+       3            Diagram completed as shown:                            1m            Accept slight inaccuracies in drawing
+                                                                                         provided the intention is clear.
+                                                                                         Accept answers without shading.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+4
+===== PAGE 7 =====
+                                   Test A questions 4–5
+
+Question         Requirement                                        Mark               Additional guidance
+
+     4a           80p OR    £0.80                                       1m             Accept £0.80p OR      0.80 OR   80 OR
+                                                                                       £.80 OR   £.80p OR    £0 80 OR .80
+                                                                                       OR  0 80
+                                                                                       Do not   accept £80p OR      £80 OR
+                                                                                       £0.8 OR   0.80p
+     4b           £2.25 OR    225p                                      1m             Accept £2.25p OR      2.25 OR   225 OR
+                                                                                       £2 25
+                                                                                       Do not   accept £225p OR      £225
+
+      5           Award TWO       marks for the 3 shapes               Up to           Lines need not touch shapes or area
+                  matched correctly as shown:                           2m             boxes exactly provided the intention
+                                                                                       is clear.
+                                                                                       Do not   accept shapes on the left
+                                                                                       which have been matched to more
+                                                                                       than one area on the right.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                  If the answer is incorrect, award ONE
+                  mark for any two shapes correctly
+                  matched.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                  5
+===== PAGE 8 =====
+                             Test A questions 6–9
+
+ Question         Requirement                                        Mark               Additional guidance
+
+     6a         £2.45                                      1m         Accept £2.45p OR  £2 45
+                                                                      Do not  accept £245 OR  £245p
+
+     6b         CC                                         1m         Accept ‘C’.
+                                                                      Do not  accept £1.55
+
+      7         All three numbers circled as shown:        1m            Do notaward the mark if additional
+                                                                      incorrect numbers are circled.
+                                                                      Accept unambiguous alternatives, eg
+                                                                      ticks, numbers crossed or underlined.
+
+      8         Two cards ticked as shown:                 1m         Accept alternative unambiguous
+                                                                      indications such as circling or a line
+                                                                      joining a correct pair of cards.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      91m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+6
+===== PAGE 9 =====
+                                    Test A questions 10–11
+
+Question         Requirement                                        Mark               Additional guidance
+
+    10a            Answer in the range 44p to 46p                          1m
+                   inclusive.
+
+    10b            20p                                                     1m            Accept £0.20p OR       £0 20
+                                                                                         Do not    accept 0.20p OR      £20p
+
+    11a            Award TWO       marks for the correct                 Up to           Accept £21.80p OR        £21 80
+                   answer of £21.80                                        2m
+
+                   If the answer is incorrect, award ONE                                 Accept for ONE      mark £2180p OR
+                   mark for evidence of appropriate                                      £2180 OR      £21.8 as evidence of
+                   working, eg                                                           appropriate working.
+                   3.50 ×   4 = 14.00
+                   1.95 ×   4 = 7.80                                                     Calculation must be performed for
+                   14.00 + 7.80 = wrong answer                                           the award of ONE       mark.
+
+
+    11b            An explanation which recognises that                    1m            Do not    accept vague or arbitrary
+                   each square slab costs more than half                                 explanations, eg
+                   a rectangular slab or equivalent, eg                                  I   ‘Because he would need more
+
+                   I   ‘Half of £3.50 is £1.75, which is                                     slabs’;
+                       less than £1.95’;                                                 I   ‘Because square slabs are cheaper
+
+                   I   ‘Two square slabs cost more than                                      than rectangular slabs’;
+                       one rectangular slab’;                                            I   ‘Because it costs more’;
+
+                   I   ‘Because 12 squares cost £23.40’;                                 I   ‘He is right because the square
+
+                   I   ‘Because it would cost £1.60                                          slabs are £1.95 each and the
+                       more’.                                                                rectangular slabs are £3.50 each’.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                       7
+===== PAGE 10 =====
+                                    Test A questions 12–15
+
+ Question         Requirement                                        Mark               Additional guidance
+
+      12            Digits written in boxes as shown:                    1m
+
+
+
+
+
+      13a           83mm OR     8cm 3mm                                  1m            Do not   accept 8.3mm
+
+
+     13b            29mm OR     2cm 9mm                                  1m            Do not   accept 2.9mm
+
+      14            8340                                                 1m
+
+
+      15            Award TWO      marks for the table                  Up to
+                    completed as shown:                                  2m
+
+
+
+
+
+
+
+                                                                                       For 0.25, accept .25 OR     1
+                                                                                                                   4
+
+
+
+                    If the answer is incorrect, award ONE
+                    mark for two of the three numbers
+                    completed correctly.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+8
+===== PAGE 11 =====
+                                     Test A questions 16–18
+
+Question         Requirement                                        Mark               Additional guidance
+
+     16            0.21                                                     1m             Accept .21
+
+
+     17            (40, 27)                                                 1m             Coordinates must be written in the
+                                                                                           correct order.
+                                                                                           Accept unambiguous answers written
+                                                                                           on the diagram.
+
+    18a            Award TWO       marks for correct answer               Up to            Both   numbers must be correct for
+                   as shown:                                                2m             the award of the marks.
+
+
+
+
+
+
+
+
+                   If the answer is incorrect, award ONE                                   Calculation must be performed for
+                   mark for evidence of appropriate                                        the award of ONE       mark.
+                   working, eg
+                   Listing of cost of apples:
+                        75      90
+                       150    180
+                       225    270
+
+
+    18b            An explanation that shows how it is                      1m             Do not    accept vague or arbitrary
+                   possible to buy more apples but                                         explanations, eg
+                   spend less money, eg                                                    I   ‘She got bigger bags than he did’;
+
+                   I   ‘Nika buys 2 bags of red apples,                                    I   ‘She bought a lot of small ones’.
+                       giving 20 apples for £1.80, and
+                       Hassan buys 3 bags of green                                         Ignore slight errors in arithmetic that
+                       apples, giving 18 apples for                                        do not contradict the explanation.
+                       £2.25’.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                         9
+===== PAGE 12 =====
+                                      Test A questions 19–21
+
+ Question         Requirement                                        Mark               Additional guidance
+
+       19            5 and 6 written in the boxes in either                  1m
+                     order as shown:
+
+
+
+
+
+
+
+
+
+       20            –60 in first box.                                      Up to           Accept ‘minus 60’
+                                                                             2m             Do not    accept ‘60–’
+
+
+                     –140 in second box                                                     Accept ‘minus 140’
+                     OR                                                                     Do not    accept ‘140–’
+                     a number 80 less than the answer
+                     given in the first box provided both
+                     numbers are less than 0
+                                                                                            If the answers given are ‘60–’ and
+                                                                                            ‘140–’ respectively, award ONE        mark
+                                                                                            only.
+
+       21            Award TWO       marks for boxes ticked                 Up to           Accept alternative unambiguous
+                     and crossed as shown:                                   2m             indications such as Y     and N.
+                                                                                            Accept blank boxes as crosses.
+
+
+
+
+
+
+
+
+
+                     If the answer is incorrect, award ONE
+                     mark for three out of four boxes
+                     correctly completed.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+10
+===== PAGE 13 =====
+                                     Test A question 22
+
+Question         Requirement                                        Mark               Additional guidance
+
+     22            Award TWO        marks for the correct                  Up to
+                   answer of 42                                              2m
+                   If the answer is incorrect award ONE                                    Calculation must be performed for
+                   mark for evidence of appropriate                                        the award of ONE       mark.
+                   working containing no more than one
+                   arithmetic error, eg
+
+                   I   long division algorithm
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                   I   short division algorithm                                            Short division methods must be
+                                                                                           supported by evidence of appropriate
+                                                                                           carrying figures to indicate use of a
+                                                                                           division algorithm.
+
+
+
+                   I   repeated addition / subtraction                                     No mark      is awarded for repeated
+                       methods                                                             addition / subtraction the wrong
+                                                                                           number of times.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                   I   factor / multiple methods, eg
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                        11
+===== PAGE 14 =====
+                                      Test A questions 23–24
+
+ Question         Requirement                                        Mark               Additional guidance
+
+      23a                                                                     1m
+
+
+      23b                  145                                                1m
+                                                                                            If the answers for 23a and 23b are
+                                                                                            transposed, but otherwise correct,
+                                                                                            award ONE      mark only, in the 23b
+                                                                                            box.
+
+       24            An appropriate explanation which                         1m            No mark is awarded for writing
+                     recognises that:                                                        2 alone.
+                     1  = and = 5    2     6                                                 5
+                     3     15        5    15
+                                                                                            Do not    accept vague or arbitrary
+                     OR                                                                     explanations, eg
+
+                     1  =     which is less than 2  2                                       I   ‘Because     is bigger than    ’;21
+                     3     6                        5                                                       5                   3
+                     OR                                                                     I   ‘Because     comes first on a 1
+                                                                                                            3
+                           1                2                 2                                 number line’.
+                     that     is less than     because 3 35×  5
+                     is greater than 1
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+12
+===== PAGE 15 =====
+                                    Test B questions 1–3
+
+Question         Requirement                                        Mark               Additional guidance
+
+                   Diagram completed correctly as                                         Lines need not touch boxes or
+                   shown:                                                                 number line provided the intention
+                                                                                          is clear.
+
+
+                                                                                          Do not    accept two or more lines
+                                                                                          emanating from the same left-hand
+                                                                                          box.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+     1a            29 ×   18 joined to the number line in                   1m
+                   the range 500 to 600 exclusive.
+
+
+     1b            720 ÷ 45 joined to the number line in                    1m
+                   the range 0 to 100 exclusive.
+
+
+     1c            759 – 484 joined to the number line                      1m
+                   in the range 200 to 300 exclusive.
+
+     2a                                                                     1m
+
+
+     2b                                                                     1m
+
+
+     3a            7                                                        1m
+
+
+     3b            15                                                       1m            Accept ‘9 and 6’ or similar.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                      13
+===== PAGE 16 =====
+                                       Test B questions 4–5
+
+ Question         Requirement                                        Mark               Additional guidance
+
+        4             Triangles without a right angle drawn                     1m            Do not     penalise lines drawn without
+                      in any orientation on the grid, eg                                       a ruler, provided the intention is clear.
+
+
+                                                                                               Accept only triangles which have
+                                                                                               vertices at dots.
+
+
+
+
+
+
+
+
+
+
+
+
+        5             Award TWO       marks for one line of                   Up to            Accept slight inaccuracies in drawing
+                      symmetry drawn correctly on each                          2m             provided intention is clear.
+                      diagram as shown:
+
+                                                                                               Accept diagrams with more than one
+                                                                                               line drawn, provided all the lines are
+                                                                                               correct.
+
+
+                                                                                               The length of the line is unimportant
+                                                                                               provided the intention is clear.
+
+
+
+
+
+
+
+
+
+
+
+
+
+                      If the answer is incorrect, award ONE
+                      mark for lines of symmetry drawn
+                      correctly on any two diagrams.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+14
+===== PAGE 17 =====
+                                    Test B questions 6–11
+
+Question         Requirement                                        Mark               Additional guidance
+
+     6a            74p OR    £0.74                                        1m             Accept 74 OR     0.74 OR    £0.74p
+                                                                                         OR  0 74 OR    £.74 OR    £.74p OR
+                                                                                         £0 74 OR    .74
+                                                                                         Do not   accept £74p OR      £74
+                                                                                         OR  0.74p
+
+
+     6b            Award TWO       marks for the correct                 Up to           Accept for TWO      marks £4.38p
+                   answer of £4.38                                        2m             OR  £4 38
+
+                   If the answer is incorrect, award ONE                                 Accept for ONE     mark £438 OR
+                   mark for evidence of an appropriate                                   £438p as evidence of an appropriate
+                   method, eg                                                            method.
+                   2.96 ×  3 = 8.88                                                      Answer need not be obtained for
+                   8.88 – 4.50                                                           the award of the mark.
+
+
+      7            Arrow drawn between the marks for                      1m
+                   425ml and 450ml exclusive.
+
+     8a            9                                                      1m
+
+
+     8b            7                                                      1m             Accept –7
+
+     9a            4                                                      1m
+
+
+     9b            12                                                     1m
+
+     10                                                                                       1m32.45                             253.117. 8
+
+    11a            £249.75                                                1m             Accept £249.75p OR       £249 75
+                                                                                         Do not   accept £24975p OR        £24975
+    11b            Award TWO       marks for the correct                 Up to
+                   answer of 82                                           2m
+
+                   If the answer is incorrect, award ONE                                 Accept for ONE     mark £82 OR      82p as
+                   mark for evidence of an appropriate                                   evidence of an appropriate method.
+                   method, eg                                                            Do not   accept 12.30 ÷ 15 as
+                   1230 ÷ 15                                                             evidence of an appropriate method.
+                   OR                                                                    Answer need not be obtained for
+                   12.30 ÷ 0.15                                                          the award of the mark.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                    15
+===== PAGE 18 =====
+                                      Test B questions 12–13
+
+ Question         Requirement                                        Mark               Additional guidance
+
+       12            Award TWO       marks for three letters                Up to           Do not    accept letters that are written
+                     in the correct regions of the sorting                    2m            in more than one region.
+                     diagram, as shown:
+                                                                                            Accept alternative indications such as
+                                                                                            lines drawn from the shapes to the
+                                                                                            appropriate regions of the sorting
+                                                                                            diagram.
+
+
+                     Award ONE      mark for two letters in
+                     the correct regions of the sorting
+                     diagram.
+
+      13a            Award TWO       marks for the correct                  Up to
+                     answer of 2                                              2m
+
+                     If the answer is incorrect, award ONE                                  Answer need not be obtained
+                     mark for evidence of an appropriate                                    for the award of the mark.
+                     method, eg
+                     3  of 24 = 18
+                     4
+                     green = 24 – 18 – 4
+
+      13b            1                                                        1m            Accept equivalent fractions.
+                     5
+                                                                                            Do not    accept ‘1 in 5’ OR     ‘1 : 5’.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+16
+===== PAGE 19 =====
+                                     Test B questions 14–19
+
+Question         Requirement                                        Mark               Additional guidance
+
+    14a            £64.30                                                    1m            Accept £64.30p OR        £64 30
+
+                                                                                           Do not    accept £6430 OR       £6430p
+                                                                                           OR   £64.3
+
+
+
+    14b            £4.50                                                     1m            Accept £4.50p OR        £4 50
+
+                                                                                           Do not    accept £450 OR       £450p
+                                                                                           OR   £4.5
+
+
+                                                                                           If the final ‘0’ is missing from both
+                                                                                           answers, ie answers given are £64.3
+                                                                                           and £4.5 respectively, award ONE
+                                                                                           mark only in 14b.
+
+     15            12:02                                                     1m            Accept 1202 OR       12.02 OR     00:02 OR
+                                                                                           0002 OR     00.02
+                                                                                           Accept ‘two minutes past twelve’ or
+                                                                                           equivalent.
+                                                                                           Ignore am or pm.
+
+     16            520.608                                                   1m
+
+    17a            Any value in the range 8.6 to 8.8                         1m
+                   inclusive.
+
+    17b            Any value in the range 3.2 to 3.4                         1m
+                   inclusive.
+
+     18                                                                                       1mAccept unambiguous alternatives, eg
+                                                                                           the number crossed or underlined.
+
+
+     19            Diagram marked as shown:                                  1m            Both triangles must be correctly
+                                                                                           marked.
+
+                                                                                           Accept slight inaccuracies in drawing,
+                                                                                           provided the intention is clear.
+
+                                                                                           Triangles need not be shaded.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                        17
+===== PAGE 20 =====
+                                      Test B questions 20–22
+
+ Question         Requirement                                        Mark               Additional guidance
+
+       20            Any pair of numbers which total 50,                    1m             Accept fractions and decimals.
+                     eg
+                     30 and 20                                                             Accept zero in either box.
+
+                                                                                           Do not    accept boxes left blank.
+
+       21            Award TWO      marks for the correct                  Up to
+                     answer of 45cm.                                        2m
+
+                     If the answer is incorrect, award ONE                                 Answer need not be obtained for
+                     mark for evidence of an appropriate                                   the award of the mark.
+                     method, eg
+                     60 ÷ 4 ×   3
+
+       22            Award TWO      marks for the correct                  Up to
+                     answer of 82                                           2m
+
+                     If the answer is incorrect, award ONE                                 Answer need not be obtained for
+                     mark for evidence of an appropriate                                   the award of the mark.
+                     method, eg
+                     (4 × 10) + (7 ×   6)
+                     OR
+                     (10 ×  10) – (3 ×  6)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+18
+===== PAGE 21 =====
+Mark scheme for the mental
+arithmetic test
+
+
+
+
+
+Applying the mark scheme
+
+Please note that children will not be penalised if they record any information given in
+the question or show their working. Markers will ignore any annotation, even if in the
+answer space, and mark only the answer. Markers will accept an unambiguous answer
+written in the stimulus box, or elsewhere on the page.
+
+Full mark scheme information is given on pages 21 and 22. In addition a ‘quick
+reference’ mark scheme is provided on page 20. This is presented in a similar format to
+the children’s answer sheet.
+
+General guidance
+
+The general guidance for the marking of the written tests also applies to the marking of
+the mental test. In addition, please apply the principles below.
+
+1.  Unless stated otherwise in the mark scheme, accept answers written in words, or a
+    combination of words and figures.
+
+2.  Where units are specified, they are given on the answer sheet. Do not penalise
+    children for writing in the units again.
+
+3.  Where answers are required to be ringed, do not accept if more than one answer is
+    ringed, unless it is clear which is the child’s intended answer. Accept also any other
+    way of indicating the correct answer, eg underlining.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                    19
+===== PAGE 22 =====
+                          Mental arithmetic 2002
+                   quick reference mark scheme
+
+
+
+
+Practice question
+                                                           10
+              33
+
+
+Time: 5 seconds
+
+
+  1            106                                                1     1      1       4      4
+                                                           11     4    40     400     10     100
+
+                              Words not
+  2           6058            acceptable
+                                                           12           8      cm
+
+  3             56
+                                                           13           8.6
+
+  4              8
+                                                           14           63
+
+  5           5000
+                                                           15          198
+
+
+Time: 10 seconds
+
+  6    £     1.70           £1-70 or £1.70pAccept        Time: 15 seconds
+
+
+  7         10:15           Accept 22:15 or                16          165
+                            quarter past ten
+
+  8           95                                           17           42
+
+
+  9          17.1                                          18   60    75    90    100    150
+
+
+                                                           19          150
+
+
+                                                           20    £     3.00           Accept £3 or
+                                                                                     £3-00 or £3.00p
+ 20
+===== PAGE 23 =====
+                                      Mental arithmetic questions 1–15
+
+Question         Requirement                                        Mark               Additional guidance
+
+      1             106                                                        1m
+
+      2             6058                                                       1m              Words not     acceptable
+
+      3             56                                                         1m
+
+      4             8                                                          1m
+
+      5             5000                                                       1m
+
+      6             £1.70                                                      1m              Accept any clear indication of the
+                                                                                               distinction between pounds and
+                                                                                               pence. Allow variants of £1.70 such
+                                                                                               as £1-70 OR     £1 70 OR      £1.70p
+
+                                                                                               Do not    accept £170 OR       £170p
+
+      7             10:15                                                      1m              Accept 22:15 OR       quarter past ten.
+
+      8             95                                                         1m
+
+      9             17.1                                                       1m
+
+     10                                                                                       1m Accept any other way of indicating
+                                                                                               the answer, eg crosses or ringed.
+
+                                                                                               Do not    accept if more than one
+                                                                                               answer is indicated unless the child’s
+                                                                                               intention is clear.
+
+     11                                                                                       1m11144Accept any other way of indicating
+                    4       40        400        10        100                                 the answer, eg underlining.
+
+                                                                                               Do not    accept if more than one
+                                                                                               answer is indicated unless the child’s
+                                                                                               intention is clear.
+
+     12             8                                                          1m
+
+     13             8.6                                                        1m
+
+     14             63                                                         1m
+
+     15             198                                                        1m
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                             21
+===== PAGE 24 =====
+                                        Mental arithmetic questions 16–20
+
+ Question         Requirement                                        Mark               Additional guidance
+
+       16             165                                                        1m
+
+       17             42                                                         1m
+
+       18                                                                                       1m60        75        90        100        150Accept any other way of indicating
+                                                                                                 the answer, eg underlining.
+
+                                                                                                 Do not    accept if more than one
+                                                                                                 answer is indicated unless the child’s
+                                                                                                 intention is clear.
+
+       19             150                                                        1m
+
+       20             £3.00                                                      1m              Accept any clear indication of the
+                                                                                                 distinction between pounds and
+                                                                                                 pence. Allow any variants of £3.00
+                                                                                                 such as £3 OR      £3-00 OR     £3 00
+                                                                                                 OR   £3.00p
+
+                                                                                                 Do not    accept £300 OR       £300p
+                                                                                                 OR   £3p
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+22
+===== PAGE 25 =====
+                                    Test C questions 1–3
+
+Question         Requirement                                        Mark               Additional guidance
+
+      1            Award TWO       marks for the correct                 Up to
+                   answer of     4                                         2m
+                                15
+                   If the answer is incorrect, award ONE                                 Answer need not be obtained for
+                   mark for evidence of an appropriate                                   the award of the mark.
+                   method, eg
+                   1  =   5
+                   3     15
+                   2  =   6
+                   5     15
+                   C =   15 – 5 – 6
+                             15
+
+      2            Award TWO       marks for the correct                 Up to
+                   answer of 67                                            2m
+
+                   If the answer is incorrect, award ONE                                 Answer need not be obtained for
+                   mark for evidence of an appropriate                                   the award of the mark.
+                   method, eg
+                   7 gaps = 77
+                   1 gap = 11
+
+      3            Award TWO       marks for the correct                 Up to
+                   answers of 0.4 and 0.9 in either order.                 2m
+
+                   If only one answer is correct, in either
+                   box, award ONE       mark.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                     23
+===== PAGE 26 =====
+                                       Test C question 4
+
+ Question         Requirement                                        Mark               Additional guidance
+
+        4            Award TWO        marks for diagram                       Up to            Accept slight inaccuracies in drawing
+                     completed as shown:                                       2m              provided the intention is clear.
+
+                                                                                               Do not    penalise lines drawn without
+                                                                                               a ruler provided the intention is clear.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                     If the diagram is incorrect, award
+                     ONE    mark for:
+                     shape correctly rotated, and either
+                     not enlarged, or enlarged by the
+                     wrong scale factor;
+                     OR
+                     shape correctly enlarged from point B
+                     but not rotated;
+                     OR
+                     shape correctly enlarged and rotated
+                     but translated to another part of the
+                     grid.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+24
+===== PAGE 27 =====
+                                    Test C questions 5–7
+
+Question         Requirement                                        Mark               Additional guidance
+
+     5a            Award TWO      marks for the correct                 Up to
+                   answer of 35                                           2m
+
+                   If the answer is incorrect, award ONE                                Answer need not be obtained for
+                   mark for evidence of an appropriate                                  the award of the mark.
+                   method, eg
+
+                   104 = 3n    – 1
+                   105 = 3n
+                      n = 105 ÷ 3
+
+
+     5b            2n  + 1                                                1m            Accept equivalent expressions, eg
+                                                                                        n + n + 1
+
+                                                                                        Accept the answer written in words,
+                                                                                        eg
+                                                                                        ‘twice the shape number add one’.
+
+     6a            Answer in the range 12:30pm to                         1m            Accept answers with or without ‘pm’.
+                   1:00pm exclusive.
+
+
+     6b            Award TWO      marks for the correct .               Up to           Accept 26.6% OR       26.7% OR     26.6...%
+                   answer of 26   % 2   OR  26.6%                         2m            OR   27%
+                                   3
+                                                                                        Accept for ONE      mark 26%
+                   If the answer is incorrect, award ONE
+                   mark for evidence of an appropriate                                  Answer need not be obtained for
+                   method, eg                                                           the award of the mark.
+                   40 ÷ 150 ×    100
+
+      7            Award TWO      marks for table ticked as             Up to           Accept alternative unambiguous
+                   shown:                                                 2m            indications eg, Y    or N, or crosses in
+                                                                                        the table.
+
+                                                                                        Do not    accept any row that has ticks
+                                                                                        in more than one box.
+
+
+
+
+
+
+                   If the answer is incorrect, award ONE
+                   mark for two out of three added ticks
+                   correctly placed.
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                   25
+===== PAGE 28 =====
+                                       Test C question 8
+
+ Question         Requirement                                        Mark               Additional guidance
+
+        8             Two more lines drawn which intersect                      1m             Accept slight inaccuracies in drawing
+                      at a fourth vertex located anywhere                                      provided the intention is clear.
+                      on the dotted line shown on the
+                      diagrams below, eg
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+26
+===== PAGE 29 =====
+                                     Test C questions 9–13
+
+Question         Requirement                                        Mark               Additional guidance
+
+      9            Award TWO        marks for the correct                  Up to
+                   answer of 2.25                                           2m
+
+                   If the answer is incorrect, award ONE                                   Answer need not be obtained for
+                   mark for evidence of an appropriate                                     the award of the mark.
+                   method, eg
+                   algebraic manipulation to reach
+                   18 = 8t
+
+     10                                                                                       1mAccept alternative ways of indicating
+                                                                                           the correct answer, eg ticking the
+                                                                                           correct numbers.
+
+     11            Award TWO        marks for the correct                  Up to
+                   answer of 60%                                            2m
+
+                   If the answer is incorrect, award ONE                                   Answer need not be obtained for
+                   mark for evidence of an appropriate                                     the award of the mark.
+                   method, eg
+                     75  ×  80
+                    100
+
+     12            Award TWO        marks for the correct                  Up to
+                   answer of 220                                            2m
+
+                   If the answer is incorrect, award ONE                                   Answer need not be obtained for
+                   mark for evidence of an appropriate                                     the award of the mark.
+                   method, eg
+                   275 ÷ 5 ×    4
+
+     13            Award TWO        marks for the correct                  Up to           All three numbers must be correct
+                   answer as shown:                                         2m             for the award of the mark.
+
+
+
+                   If the answer is incorrect, award ONE
+                   mark for evidence of an appropriate
+                   method, eg
+                   A + B = 80
+                   B + C = 70
+                   A + 2B + C = 150
+                   100 + B = 150
+
+                                                                                           Accept for ONE      mark the correct
+                                                                                           three numbers but written in the
+                                                                                           incorrect boxes.
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                        27
+===== PAGE 30 =====
+                                      Test C questions 14–15
+
+ Question         Requirement                                        Mark               Additional guidance
+
+      14a                                                                    1m
+
+
+      14b                                                                    1m
+
+                     OR     = (Answer to 14a – 35º)
+                                                                                           If answers to    and    are transposed
+                                                                                           but otherwise correct, award ONE
+                                                                                           mark only in the 14b box.
+
+
+
+
+
+      15a                                                                    1m            Top box on left joined to 2w – 2
+
+
+
+
+
+      15b                                                                    1m            Lower box on left joined to –2
+
+
+
+
+                                                                                           Do not    accept two or more lines
+                                                                                           emanating from the same left-hand
+                                                                                           box.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+28
+===== PAGE 31 =====
+
+===== PAGE 32 =====
+                                                      PANTONE 300 CVU Black Plate   ASSET REF 1
+R                                                                                                                                                                                                   R
+
+
+
+
+
+                                                                                                                                                             EARLY YEARS
+
+
+                                                                                                                                                             NATIONAL
+                                                                                                                                                             CURRICULUM
+                                                                                                                                                             5–16
+
+
+                                                                                                                                                             GCSE
+
+
+
+
+                                                                                                                                                             GNVQ
+
+
+
+
+                                                                                                                                                             GCE A LEVEL
+
+
+
+
+                                                                                                                                                             NVQ
+
+
+                                                                                                                                                             OTHER
+                                                                                                                                                             VOCATIONAL
+                                                                                                                                                             QUALIFICATIONS
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                           For more information, contact:
+                                           QCA key stage 2 team, 83 Piccadilly, London W1J 8QA
+
+                                           For more copies, contact:
+                                           QCA publications, PO Box 99, Sudbury, Suffolk CO10 2SN
+                                           (telephone 01787 884444; fax 01787 312950)
+
+
+                                           Order ref:  QCA/02/858 (mark schemes pack)                                                                                                     01-8613/5
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                 Asset Graphics: 127059/05   Client: COI   Job No. 01-8613/5   Job Title: Maths KS2 MS COVER 01-8613/5   First Proof: 8.2.02
+R                                                                                                                                                                                                   R

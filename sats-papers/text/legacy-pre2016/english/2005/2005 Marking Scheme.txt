@@ -1,0 +1,3870 @@
+
+===== PAGE 1 =====
+En
+
+KEY STAGE            English tests
+2                    Mark schemes
+
+LEVELS
+3–5                  Reading test, writing test and spelling test
+2005
+===== PAGE 2 =====
+
+===== PAGE 3 =====
+Contents
+
+
+
+
+Introduction                                                                                                  3
+
+The reading test                                                                                   4
+
+The writing test                                                                                 29
+
+The spelling test                                                                                 54
+===== PAGE 4 =====
+
+===== PAGE 5 =====
+Introduction
+
+
+
+
+
+As in previous years, the external marking agency, under contract to QCA, will mark the test
+papers. The markers will follow the mark schemes in this booklet, which are provided here to
+inform teachers.
+
+The booklet includes the mark schemes for the assessment of reading, writing and spelling. For
+ease of reference, the test questions have been reproduced in the mark schemes. Level threshold
+tables will be posted on the QCA website, www.qca.org.uk, on Monday 20 June.
+
+The marks in the tests are allocated as follows:
+
+    Reading                                                         50
+
+    Writing                                                          50
+
+         Longer task (including handwriting)         31
+         Shorter task                                            12
+         Spelling                                                      7
+
+    Total                                                           100
+
+
+
+The mark schemes were devised after trialling the tests with children and contain examples of
+some frequently recurring correct answers given in the trials. The mark schemes indicate the
+criteria on which judgements should be made. In areas of uncertainty, however, markers should
+exercise professional judgement based on the training they have received.
+
+The same sets of assessment focuses for reading and writing have been used for the English tasks
+and tests at all key stages. These provide information about the particular processes or skills the
+child needs in order to answer the questions. This information is provided in order to explain the
+structure of each mark scheme as well as the way in which it will be used by external markers. The
+assessment focuses are drawn from the national curriculum and are directly related to the Primary
+National Strategy. Diagnostic analysis of pupil performance based on the focuses can be generated
+by using the Pupil Achievement Tracker (PAT) software available to download from
+www.standards.dfes.gov.uk/performance/
+
+The 2005 key stage 2 English tests and mark schemes were produced by the key stage 2 English
+team at the National Foundation for Educational Research (NFER) on behalf of QCA.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                              3
+===== PAGE 6 =====
+                 The reading test
+
+
+
+
+
+                     The range of marks available for each question is given under the mark box in the
+                     margin of the Reading Answer Booklet.
+
+                     Incorrect or unacceptable answers are given a mark of 0. No half marks are awarded.
+
+                 There are several different answer formats:
+
+
+                 ■      short answers
+                      These may only be a word or phrase, and 1 mark may be awarded for each correct
+                      response.
+
+
+                 ■      several line answers
+                      These may be phrases or a sentence or two, and up to 2 marks may be awarded.
+
+
+                 ■      longer answers
+                      These require a more detailed explanation of the child’s opinion, and up to 3 marks may
+                      be awarded.
+
+
+                 ■      other answers
+                      Some responses do not involve writing and the requirements are explained in the question.
+
+                 The mark scheme was devised after trialling the tests with children and contains examples of
+                 some frequently occurring correct answers given in the trials. These are shown in italics. Many
+                 children will, however, have different ways of wording an acceptable answer. In assessing each
+                 answer, markers must focus on the content of what has been written and not on the quality of the
+                 writing, expression, grammatical construction, etc.
+
+
+                 Assessment focuses for reading
+
+                 The aspects of reading to be assessed are children’s ability to:
+
+                 1.    use a range of strategies, including accurate decoding of text, to read for meaning;
+
+                 2.    understand, describe, select or retrieve information, events or ideas from texts and use
+                      quotation and reference to text;
+
+                 3.    deduce, infer or interpret information, events or ideas from texts;
+
+                 4.    identify and comment on the structure and organisation of texts, including grammatical
+                      and presentational features at text level;
+
+                 5.    explain and comment on the writers’ use of language, including grammatical and literary
+                      features at word and sentence level;
+
+                 6.    identify and comment on writers’ purposes and viewpoints, and the overall effect of the
+                      text on the reader;
+
+                 7.    relate texts to their social, cultural and historical contexts and literary traditions.
+
+
+
+
+
+
+
+4
+===== PAGE 7 =====
+The following table identifies the questions (with marks available) that address each assessment focus (AF).
+
+ Focus             AF2                       AF3                       AF4                       AF5                       AF6                          AF7
+              Understand, describe,             Deduce, infer or          Identify and comment           Explain and comment            Identify and comment               Relate texts to
+                 select or retrieve         interpret information,          on the structure and          on the writers’ use of         on writers’ purposes           their social, cultural
+             information, events or              events or ideas           organisation of texts,          language, including              and viewpoints,                 and historical
+              ideas from texts and                 from texts.            including grammatical             grammatical and             and the overall effect              contexts and
+                use quotation and                                            and presentational          literary features at word           of the text on              literary traditions.
+                 reference to text.                                        features at text level.         and sentence level.                 the reader.
+ Section 1: On the Road
+  Q1                   1
+  Q2                   1
+  Q3                                                                               1
+  Q4                                                 2
+  Q5                   2
+  Q6                                                                                                             2
+  Q7                                                                               2
+  Q8                                                                                                                                           1
+  Q9                                                 2
+  Q10                                               3
+ Section 2: The Long DriveSection 2
+  Q11                 1
+  Q12                 1
+  Q13                                                                                                                                         1
+  Q14                                                                             2
+  Q15                                               1
+  Q16                                               2
+  Q17                                               3
+ Section 3: On the PlainsSection 3
+  Q18                 1
+  Q19                 1
+  Q20                                               1
+  Q21                                               1
+  Q22                 1
+  Q23                                               1
+  Q24                 1
+  Q25                                               1
+  Q26                                               1
+  Q27a                                                                           1
+  Q27b                                                                           1
+  Q28                                               2
+  Q29                                                                                                           2
+ Section 4: The whole bookletSection 4
+  Q30                                               1
+  Q31                                                                                                                                         2
+  Q32                                               1
+  Q33                                               3
+  Total 10  25  7  4  4  0
+
+Assessment focus 1 underlies the reading of and response to the text and questions in the test, and is not explicitly
+separately assessed at key stage 2. Not all focuses will be appropriate to, or appear in, any one test at any given level.
+
+
+                                                                                                                                                                                                 5
+===== PAGE 8 =====
+                                               Section 1: On the Road
+
+
+
+Page 4
+
+
+    1.      What was Sharon’s ambition?
+
+                                                                                                                                     1 mark
+
+            Assessment focus 2:  understand, describe, select or retrieve information, events or ideas from texts
+                                       and use quotation and reference to text.
+
+            Award 1 mark for answers which refer to driving the lorry and directly respond to the question,
+            showing an understanding of the term ambition,eg:
+
+
+
+                ●   (she wanted) to be a lorry driver;
+
+
+                ●   lorry driving;
+
+
+                ●   drive a lorry.
+
+            Do not accept vague responses which are not a direct response to the question: eg (a) lorry driver.
+
+
+
+
+
+    2.      Why did Sharon’s friends and family eventually stop trying
+            to discourage her?
+
+                                                                                                                                     1 mark
+            Assessment focus 2:  understand, describe, select or retrieve information, events or ideas from texts
+                                       and use quotation and reference to text.
+
+            Award 1 mark for reference to Sharon’s determined attitude, eg:
+
+
+
+                ●   they realised that she was determined (to be a lorry driver);
+
+
+                ●   her mind was set on being a lorry driver.
+
+            Do not accept references to the fact that Sharon had always dreamed of being a lorry driver
+            (or paraphrases).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+6
+===== PAGE 9 =====
+Page 4 (continued)
+
+
+    3.      In the second paragraph, why are the words
+            Large Goods Vehicle in brackets?
+
+                                                                                                                                       1 mark
+
+            Assessment focus 4:  identify and comment on the structure and organisation of  texts, including grammatical
+                                       and presentational features at text level.
+
+            Award 1 mark for responses which recognise that the words in brackets explain the abbreviation, eg:
+
+
+
+                ●   it’s what LGV means;
+
+
+                ●   in case people wonder what it stands for.
+
+
+
+
+    4.      Look at the diary entry for Monday at 20.30.
+            How does Sharon’s description make her cab seem like home?
+            Give two ways.
+
+                                                                                                                             up to 2 marks
+            Assessment focus 3: deduce, infer or interpret information, events or ideas from texts (simple inference).
+
+            Award 1 mark for each reference to the domestic activities Sharon carries out in the cab or to the comfort
+            of the cab, to a maximum of 2 marks:
+
+
+
+                ■    sleeping, eg: she sleeps in the cab;
+
+
+                ■    reading, eg: she read a book;
+
+
+                ■    radio, eg: she’s got a radio;
+
+
+                ■    television, eg: she watched the TV;
+
+
+                ■    eating, eg: she had soup in the cab;
+
+
+                ■    cooking, eg: she can cook food in her cab / she’s got a microwave;
+
+
+                ■   phoning home, eg: she phoned the kids;
+
+
+                ■    comfort, eg: she says it’s cosy / it’s dry, safe and comfy.
+
+                Also award 1 mark for reference to general domestic equipment in the cab, eg: she’s got what she
+                needs to live in the cab.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                 7
+===== PAGE 10 =====
+Page 5
+
+
+    5.      Fill the gaps in the table to show Sharon’s journey.
+                                                                                                                               up to 2 marks
+            Assessment focus 2:  understand, describe, select or retrieve information, events or ideas from texts
+                                       and use quotation and reference to text.
+
+            Award 2 marks for four cells correctly completed.
+
+
+            Award 1 mark for two or three cells correctly completed.
+
+
+
+                     Day                   Time                      Place                            Event
+
+                 Monday         05.00                  Nottingham              Picked up lorry
+
+                                      10.15                  On ferry                  Met Carl and Eddie
+
+                                      14.00                    Laon                        Stopped for lunch
+
+                                      19.00                  Limas                      Stopped for the night
+
+                 Tuesday        09.00                  E15 Motorway          Unexpected stop /
+                                                                                             indicator not working /
+                                                                                             checked bulb /
+                                                                                             drivers flashing lights
+                                    12.00 / 12 noon /   Le Boulou                Lunch
+                                    midday / 12
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+8
+===== PAGE 11 =====
+Page 5 (continued)
+
+
+    6.      Sharon compares learning to reverse a lorry to
+                 trying to thread a needle with gloves on.
+            Why is this a good way to describe what it is
+            like to reverse a lorry?
+
+                                                                                                                               up to 2 marks
+
+            Assessment focus 5:  explain and comment on the writers’ use of  language, including grammatical and
+                                        literary features at word and sentence level.
+
+            Award 2 marks for responses which recognise that the writer has compared reversing a lorry with
+            another difficult task to show how difficult it is, eg:
+
+
+
+                 ●   threading a needle with gloves on is hard so she’s saying it’s very difficult;
+
+
+                 ●   because they’re both hard things to do.
+
+
+            Award 1 mark for responses which recognise that the description shows how difficult one of the tasks is,
+            eg:
+
+
+
+                 ●   because reversing a lorry is very difficult;
+
+
+                 ●   because it’s very hard to thread a needle with gloves on;
+
+
+                 ●   because it’s very hard and almost impossible;
+
+
+                 ●   it’s a good way to describe what it is like to reverse a lorry because it is difficult to thread a
+                     needle with gloves on.
+
+
+            Also award 1 mark for references to the use of figurative language and the impact of this, eg:
+
+
+
+                 ●   Sharon is using a simile and is trying to get across the difficulty of  what she is doing.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                    9
+===== PAGE 12 =====
+Page 6
+
+
+    7.      Give two ways the text on pages 4 and 5 is written like a diary.
+
+                                                                                                                             up to 2 marks
+
+            Assessment focus 4:  identify and comment on the structure and organisation of  texts, including grammatical
+                                       and presentational features at text level.
+
+            Award 1 mark for each response in the following categories, to a maximum of 2 marks:
+
+
+
+                ■   has time/day and/or place of writing / is daily comments, eg: it shows the time / it splits it into
+                    the days;
+
+
+                ■   written in note form / uses short sentences, eg: it’s not in full sentences;
+
+
+                ■   chronological order, eg: it’s in date order;
+
+
+                ■   uses informal language, eg: it’s as if  she’s talking to another person;
+
+
+                ■   written in first person / uses ‘I’.
+
+            Do not accept references to diary-type content, eg: it’s a record of  what Sharon did/felt or undeveloped
+            references to brevity, eg: they are short, or layout, eg: it’s set out like a diary.
+
+
+
+
+    8.      What is the purpose of the text on page 3?
+
+                                                                                                                                      1 mark
+
+            Assessment focus 6:  identify and comment on writers’ purposes and viewpoints, and the overall effect
+                                       of  the text on the reader.
+
+            Award 1 mark for the correctly ticked box.
+
+
+                                                                              Tick one
+
+
+            to persuade you to become a lorry driver
+
+            to explain why travelling is so important
+
+            to give you background information                                    ✓
+
+            to give you instructions about driving a lorry
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+10
+===== PAGE 13 =====
+Page 6 (continued)
+
+
+    9.      What evidence is there in the diary that Sharon wants
+            to do her job carefully and safely?
+            Find two things.
+
+                                                                                                                              up to 2 marks
+
+            Assessment focus 3: deduce, infer or interpret information, events or ideas from texts (complex inference).
+
+            Award 1 mark for reference to any of the following, to a maximum of 2 marks:
+
+
+
+                ■   she doesn’t want to break any laws / checks her tachograph;
+
+
+                ■   stops and fixes indicator / checks bulbs and wires / responded when other drivers flashed lights;
+
+
+                ■   sits out the storm rather than driving on / slows right down in storm / parked safely;
+
+
+                ■   checks her load (before she starts);
+
+
+                ■   has a good night’s sleep / takes breaks / doesn’t continue driving for too long;
+
+
+                ■   plans her journey / leaves time for delays / takes her time on the road / wants to arrive before dark.
+
+            Do not accept reference to Sharon staying behind a lorry carrying chemicals.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                 11
+===== PAGE 14 =====
+Page 7
+
+
+    10.    What do you think Sharon enjoys about her life as a lorry driver?
+            Use the text to help you explain.
+
+                                                                                                                               up to 3 marks
+
+            Assessment focus 3: deduce, infer or interpret information, events or ideas from texts (complex inference).
+
+            Award marks based on the identification of evidence from the text. Award 1 mark for reference to any
+            of the following, to a maximum of 3 marks:
+
+
+
+                 ■   feelings of power and being in control (from ‘king of the road’ entry);
+
+
+                 ■   feelings of freedom, lack of traffic, etc (‘free as a bird’);
+
+
+                 ■   feelings of safety, cosiness, homeliness of the lorry’s cab;
+
+
+                 ■   seeing new places / having new experiences / travelling all over Europe;
+
+
+                 ■   fulfilling ambition;
+
+
+                 ■   good food.
+
+            Also accept references to Sharon’s meeting with Carl and Eddie, eg: meeting up with old friends or to her
+            comment that she likes driving a lorry with the latest equipment.
+
+            Examples:
+
+
+                 ●   she likes to sleep in her cab and it’s easy for her to reverse. She says a few things like “Days
+                     like this remind me why I always wanted to be a lorry driver.” She loves seeing new places;
+                     (3 marks)
+
+
+                 ●   feeling like the king of  the road and the beautiful sights that she sees; (2 marks)
+
+
+                 ●   I think Sharon enjoys lorry driving because she likes days when she is as free as a bird and she
+                     says she likes being the biggest on the road. She feels free when she is the only one in her lane;
+                     (2 marks)
+
+
+                 ●   she likes empty roads so she can drive freely for hours and hours like a bird; (1 mark)
+
+
+                 ●   she loves to see new places and explore them. (1 mark)
+
+            Do not accept very general responses, eg: she likes travelling / driving / meeting new people.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+12
+===== PAGE 15 =====
+                                         Section 2: The Long Drive
+
+
+Page 8
+
+
+    11.    What job in the team would the youngest cowboy have?
+
+                                                                                                                          1 mark
+
+           Assessment focus 2:  understand, describe, select or retrieve information, events or ideas from texts
+                                    and use quotation and reference to text.
+
+           Award 1 mark for:
+
+
+
+               ●    wrangler.
+
+           Also accept responses which describe role of wrangler without naming the job, eg: carry messages / looking
+           after the spare horses/remuda.
+
+
+
+
+
+    12.    Match each statement to a letter on the diagram.
+           One has been done for you.
+
+                                                                                                                          1 mark
+
+           Assessment focus 2:  understand, describe, select or retrieve information, events or ideas from texts
+                                    and use quotation and reference to text.
+
+           Award 1 mark for all four letters correctly placed.
+
+
+                     B              D                                        A
+
+
+
+
+
+                     E
+                                                                                 C
+
+
+
+
+                      the youngest cowboy                                    B
+
+                      the cowboys who had the worst job                      E
+
+                      the cowboy who made the meals                          A
+
+                      the spare horses                                       D
+
+                      the cowboy in charge                                   C
+
+
+
+                                                                                                                                   13
+===== PAGE 16 =====
+Page 9
+
+
+    13.    Look at the text on page 6 beside the diagram.
+            What is the purpose of this section?
+
+                                                                                                                                 1 mark
+
+            Assessment focus 6:  identify and comment on writers’ purposes and viewpoints, and the overall effect
+                                      of  the text on the reader.
+
+            Award 1 mark for the correctly ticked box.
+
+
+                                                                                                        Tick one
+
+
+                        to explain how difficult the work of the cowboys is
+
+                        to explain the roles of the riders                                                  ✓
+
+                        to show how many animals had to be moved
+
+                        to tell you the order of what happens on the long drive
+
+
+
+
+
+    14.    Some of the words on page 6 stand out because
+            they are in bold print.
+            Why have these words been put in bold?
+            Give two reasons.
+
+                                                                                                                        up to 2 marks
+
+            Assessment focus 4:  identify and comment on the structure and organisation of  texts, including grammatical
+                                      and presentational features at text level.
+
+            Award 1 mark for reference to any of the following, to a maximum of 2 marks:
+
+
+
+                ■   names / roles / functions / jobs of the cowboys, eg: because that’s who they are / because it’s
+                    the name of  the person’s job;
+
+
+                ■   the words are included on the diagram, eg: so you see them and look on the diagram / so you
+                    can find them on the picture;
+
+
+                ■   the words show the topic of the paragraph, eg: they are what the section is about / the thing
+                    that it’s telling us about;
+
+
+                ■   the words need to be explained, eg: because they’re words you probably don’t know / those are
+                    the words they are explaining.
+
+            Do not accept references to important words / key words or subheadings.
+
+
+
+
+
+
+14
+===== PAGE 17 =====
+Page 9 (continued)
+
+
+    15.    Look at page 7.
+            Why did the cowboys have to guard the cattle at night?
+
+                                                                                                                                     1 mark
+
+            Assessment focus 3:  deduce, infer or interpret information, events or ideas from texts (simple inference).
+
+            Award 1 mark for answers which refer to the need to keep the cattle safe from rustlers / prevent the cattle
+            from being stolen or to prevent them stampeding, eg:
+
+
+
+                ●   so the cattle would not run away;
+
+
+                ●   in case rustlers came.
+
+            Do not accept general references to keeping the cattle safe.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                               15
+===== PAGE 18 =====
+Page 10
+
+
+    16.    This text tells us some of the difficulties cowboys face in their work.
+            Using what you have read, explain what you think cowboys
+            might like about their job.
+
+                                                                                                                              up to 2 marks
+
+            Assessment focus 3:  deduce, infer or interpret information, events or ideas from texts (complex inference).
+
+            Award 1 mark for each reference to any of the following features of the cowboys’ job, to a maximum of
+            2 marks:
+
+
+
+                ■   outdoor life, eg: they might like to be out in the fresh air;
+
+
+                ■   working with horses / animals, eg: they would like riding horses / being responsible for animals;
+
+
+                ■   active life / travelling, eg: being able to travel around the countryside;
+
+
+                ■   working in a team, eg: they might like to be part of  something / being responsible for one job;
+
+
+                ■   element of danger / adventure, eg: it sounds exciting and frightening / it was a challenge.
+
+            Also accept references to the trail boss liking being in charge.
+
+            Do not accept references to cowboys seeing new places or feeling free or general references to the
+            cowboys’ job, eg: rounding up cattle.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+16
+===== PAGE 19 =====
+Page 10 (continued)
+
+
+    17.    It says in the text that
+                the cowboys worked as a team.
+
+            What evidence of team work can you find in the text?
+
+                                                                                                                             up to 3 marks
+
+            Assessment focus 3:  deduce, infer or interpret information, events or ideas from texts (complex inference).
+
+            Award 1 mark for each reference to any of the following, to a maximum of 3 marks:
+
+
+
+                ■   they had to work together to move the cattle;
+
+
+                ■   they had to work together to stop the stampede;
+
+
+                ■   they had to take it in turns to keep the cattle safe at night;
+
+
+                ■   the swing, flank and pointers worked together;
+
+
+                ■   the trail boss took care of the men;
+
+
+                ■   specific examples of cooperation, eg the pointers led the herd when the trail boss went ahead;
+
+
+                ■   inexperienced and experienced cowboys worked together;
+
+
+                ■   they communicated by message with one another;
+
+
+                ■   someone’s particular job was to cook for them all.
+
+            Do not accept general responses without some text-based explanation, eg: each had his own job to do;
+            they helped one another.
+
+            Also accept reference to the roles shown on the diagram.
+
+            Examples:
+
+
+                ●   the chuck wagon supplied food for the cowboys. The flank and the swing kept the cattle
+                    together so the trail boss could lead the cattle. The pointers took over when the trail boss went
+                    to find water or camp; (3 marks)
+
+
+                ●   some of  the swing and flank men had to keep the herd together. The trail boss led the whole
+                    group and the wrangler gave them spare horses. So if  even one of  them was not there like the
+                    cook, the cowboys would not really be able to keep up; (3 marks)
+
+
+                ●   none of  them were left out of  important jobs. The more experienced riders would lead the herd.
+                    But they couldn’t do the job without any of  them; (2 marks)
+
+
+                ●   all the cowboys had different jobs which were useful. For example, the sides were kept by the
+                    flanks and the swing who would work together; (2 marks)
+
+
+                ●   the flank and swing have to work together as they keep the cattle together. If  they don’t work
+                    together the cattle would get loose and that would be terrible. The two pointers also have to
+                    work together because if  they go different ways the cattle would get loose; (1 mark)
+
+
+                ●   every cowboy has a different role and in case of  a stampede, the cowboys would work as a
+                    team to get the cattle calm by rounding them up into a circle; (1 mark)
+
+
+                ●   they all worked together and sometimes took each others’ places. (1 mark)
+
+
+
+
+                                                                                                                                                 17
+===== PAGE 20 =====
+                                            Section 3: On the Plains
+
+
+Page 11
+
+
+   Questions 18–22
+
+           Award 1 mark for each correct choice.
+
+
+   18.    Bob left the ranch on a
+
+              wet            cool          windy            hot           day.
+
+           He was busy thinking about what he had to do.
+
+           Assessment focus 2:  understand, describe, select or retrieve information, events or ideas from texts
+                                    and use quotation and reference to text.
+
+
+    19.    Bob rode north, hoping to see a herd of horses.
+           He found some tracks which were
+
+               a few days               very new.              a few weeks               very faint.
+                   old.                                              old.
+
+
+           Assessment focus 2:  understand, describe, select or retrieve information, events or ideas from texts
+                                    and use quotation and reference to text.
+
+
+
+   20.    He camped out overnight and felt
+
+              happy.             cold.            worried.           angry.
+
+           Assessment focus 3:  deduce, infer or interpret information, events or ideas from texts (simple inference).
+
+
+   21.    He remembered the first time he brought a herd of mustangs back
+           to the ranch. The other cowboys had not expected him to
+
+              return.            leave.           survive.         succeed.
+
+           Assessment focus 3:  deduce, infer or interpret information, events or ideas from texts (simple inference).
+
+
+   22.    When Bob woke up, he followed the tracks he had found
+           which led towards the
+
+              ranch.              sea.              river.            trees.
+
+           Assessment focus 2:  understand, describe, select or retrieve information, events or ideas from texts
+                                    and use quotation and reference to text.
+
+
+
+18
+===== PAGE 21 =====
+Page 11 (continued)
+
+
+    23.    What did Bob find out about the horses from their tracks?
+
+                                                                                                                                      1 mark
+
+            Assessment focus 3:  deduce, infer or interpret information, events or ideas from texts (simple inference).
+
+            Award 1 mark for reference to any of the following:
+
+
+
+                ■   it was a small herd;
+
+
+                ■   they had been there within the last three days, eg:
+
+
+                    ●   how long it was since they had been there;
+
+
+                    ●   they were not more than a day or two away;
+
+
+                ■   they were heading towards the river, eg:
+
+
+                    ●   he found out which way they were heading.
+
+            Do not accept responses based on the sentence ‘He knew the horses would come to that river to
+            drink every day’.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                19
+===== PAGE 22 =====
+Page 12
+
+
+    24.    Underline a phrase which shows how the cowboys
+            felt when they returned without any mustangs.
+
+                One day several of the cowboys had gone out to capture a herd. The
+                ranch had been short of horses and no one ever thought of buying horses
+                when there were so many wild ones. He had wanted to tell them that he
+                would bring in the horses, but they would have laughed at him. Who’d
+                ever heard of one man bringing in a herd? So he had watched them ride
+                out, saying nothing. A few days later they were back, tired and disgusted.
+                They hadn’t even been able to get close to a herd.
+                                                                                                                                 1 mark
+
+            Assessment focus 2:  understand, describe, select or retrieve information, events or ideas from texts
+                                      and use quotation and reference to text.
+
+            Award 1 mark for the phrase tired and disgusted.
+
+
+            Responses must include both ‘tired’ and ‘disgusted’ to get a mark.
+
+            Also accept they were back, tired and disgusted            but no additional words.
+
+
+
+
+
+    25.    In the final paragraph on page 10, it says
+                He smiled.
+            Why do you think Bob smiled at this point?
+
+                                                                                                                                 1 mark
+
+            Assessment focus 3:  deduce, infer or interpret information, events or ideas from texts (simple inference).
+
+            Award 1 mark for references to Bob’s knowledge that he would find a herd, eg:
+
+
+
+                ●   he knew that he had found a herd of  horses. He had succeeded;
+
+
+                ●   he knew where the mustangs were going;
+
+
+                ●   he knew they would be at the Pecos River;
+
+
+                ●   he had found out where the mustangs drink;
+
+
+                ●   he was proud of  the work he had done of  finding the herd.
+
+            Do not accept undeveloped references to the fact that Bob knew the mustangs would come to the river
+            every day (following sentence) or responses which are too general or from a different part of the story, eg:
+
+
+                ●   he knew there was water nearby;
+
+
+                ●   because he was pleased;
+
+
+                ●   he had proved the other cowboys wrong.
+
+
+
+
+
+
+20
+===== PAGE 23 =====
+Page 12 (continued)
+
+
+    26.    Choose a word which you think best describes Bob’s character.
+            Explain why you have chosen it, using evidence from the text.
+                    determined           patient           thoughtful
+            I think Bob is                                because
+
+                                                                                                                                    1 mark
+
+            Assessment focus 3:  deduce, infer or interpret information, events or ideas from texts (complex inference).
+
+            Award 1 mark for answers which are clearly text-based.
+
+
+            Determined,eg:
+
+
+                ●   he knows that the job is difficult but he wants to have a go;
+
+
+                ●   he doesn’t give up but persists until the job is done;
+
+
+                ●   he wants to do the job by himself  to prove he can;
+
+
+                ●   he wants to find the mustangs.
+
+            Patient,eg:
+
+
+                ●   he doesn’t rush but thinks things through;
+
+
+                ●   he waits for the horses;
+
+
+                ●   he walks slowly with his horse, not rushing.
+
+            Thoughtful,eg:
+
+
+                ●   he plans what he’s going to do before he starts;
+
+
+                ●   he considers the needs of  the other cowboys;
+
+
+                ●   he tries to get some horses for the ranch.
+
+            These are examples only and pupils will find other ways of responding appropriately.
+            Responses must be based on specific parts of the text.
+
+
+            Do not accept general responses which are not text-based, eg: determined / he is not going to give up.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                              21
+===== PAGE 24 =====
+Page 13
+
+
+    27.    The writer uses dots … (ellipsis) twice on page 10,
+            each time for a different purpose.
+
+            Explain the two different purposes.
+            a)     he brought in his first herd of  mustangs …
+                                                                                                                                    1 mark
+            b)     Early the next morning he had ridden out alone …
+                                                                                                                                    1 mark
+
+            Assessment focus 4:  identify and comment on the structure and organisation of  texts, including grammatical
+                                       and presentational features at text level.
+
+            a)   Award 1 mark for recognition that the ellipsis introduces a flashback, eg:
+
+
+
+                ●   he’s going back and thinking about it;
+
+                ●   he is going to tell the story;
+
+
+                ●   ‘read on and I’ll tell you about it.’
+
+
+            b)   Award 1 mark for recognition that the ellipsis indicates the passage of time, eg:
+
+
+
+                ●   the writer’s showing that he has skipped the bit about how he captured the horses;
+
+                ●   three weeks had passed and he was in a different place.
+
+
+
+    28.    When Bob came back with horses for the first time,
+            what do you think the other cowboys might have said to him
+            about what he had done?
+
+
+
+                                                                                                                           up to 2 marks
+
+            Assessment focus 3:  deduce, infer or interpret information, events or ideas from texts (complex inference).
+
+            Award 2 marks for expression of surprise / congratulations / apology and an explanation, which may be
+            implicit.
+
+
+            Award 1 mark for expression of surprise / congratulations / apology.
+
+            Examples:
+
+
+                ●   How did you do that all by yourself? (2 marks)
+
+                ●   How on earth were you able to get mustangs when we couldn’t get near a herd? (2 marks)
+
+                ●   Sorry we didn’t think you could do it; (2 marks)
+
+                ●   I can’t believe it, how you got them; (1 mark)
+
+                ●   You were great out there, yeah, you were great. (1 mark)
+            Also accept responses in the third person, eg: they would have been angry to be proved wrong and
+            amazed. (2 marks)
+
+            Do not accept responses which are not text-based, eg: expressions of disbelief – I bet you bought them,
+            you cheat.
+
+
+22
+===== PAGE 25 =====
+Page 13 (continued)
+
+
+    29.    How does the writer show the difference between
+             the heat of the day and the cold of the night on the plains?
+
+                                                                                                                                   up to 2 marks
+
+             Assessment focus 5:  explain and comment on the writers’ use of  language, including grammatical and
+                                         literary features at word and sentence level.
+
+             These are the references to heat/cold in the text:
+
+             heat                                                                              cold
+
+                 ■   hotter than an oven                                                         ■   the chilly night air
+
+
+                 ■   too hot for a man to walk on                                      ■   threw the blanket round his shoulders
+
+
+                 ■   pulled his wide-brimmed hat tighter                               ■   wishing he could make a fire
+                     to his head
+                                                                                       ■   the chilliness of the night made the stars
+                                                                                           look to him like shining slivers of ice
+
+
+                                                                                       ■   the stars were balls of fire, like the sun,
+                                                                                           but Bob didn’t feel them that way
+
+
+
+             Award 2 marks for responses which identify the contrast and include recognition of authorial intent
+             through comment on the writer’s description of either the heat being like an oven or the stars as
+             slivers of ice, eg:
+
+
+
+                 ●   he described the heat using a simile and he said the cold made the stars look like slivers of  ice;
+
+
+                 ●   he said it had been too hot to stand on the ground. He also said that Bob thought of  the stars
+                     as slivers of  ice;
+
+
+                 ●   he uses words like hotter than an oven and the chilliness of  the night made the stars appear
+                     like shining slivers of  ice.
+
+
+             Award 1 mark for responses which make a simple text-based contrast between the heat and the cold, eg:
+
+
+
+                 ●   when the sun died down it got really cold. When the sun is up it is scorching hot;
+
+
+                 ●   in the day it was hotter than an oven but in the night the chilliness made the stars look like
+                     shining slivers of  ice;
+
+
+                 ●   in the heat he was so hot he has to tighten his hat and in the cold he wants to light a fire but he
+                     can’t and he’s got a blanket round him.
+
+              Responses need to refer to both the heat and the cold to be awarded a mark.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                        23
+===== PAGE 26 =====
+                                        Section 4: The whole booklet
+
+
+Page 14
+
+
+    30.    What is similar about Sharon Brown’s work and
+            the work of cowboys?
+
+                                                                                                                                1 mark
+
+            Assessment focus 3:  deduce, infer or interpret information, events or ideas from texts (simple inference).
+
+            Award 1 mark for responses which identify one of the following similarities:
+
+
+
+                ■    solitary;
+
+
+                ■   responsible for lorry and load and cattle / horses;
+
+
+                ■   plan their own day;
+
+
+                ■   move from place to place / travel long distances;
+
+
+                ■   deliver goods;
+
+
+                ■   work for days at a time.
+
+            Do not accept very general responses, eg: they both travel.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+24
+===== PAGE 27 =====
+Page 14 (continued)
+
+
+    31.    Cowboys are often portrayed in films as leading an exciting life.
+            What impression of cowboys do you think the writers of
+            The Long Drive and On the Plains texts want to give?
+            Explain your answer using details from the texts.
+
+                                                                                                                            up to 2 marks
+
+            Assessment focus 6:  identify and comment on writers’ purposes and viewpoints, and the overall effect
+                                       of  the text on the reader.
+
+            Award 2 marks for responses which include reference to cowboys being brave / doing a
+            difficult/useful job / being hardworking and which include evidence from the text, eg:
+
+
+
+                ●   they had a hard life and there were risks and dangers everywhere;
+
+
+                ●   that cowboys have jobs to do, and how dangerous – with rustlers, rivers, and bad weather.
+                    It’s difficult keeping the herds together, going to catch wild horses alone, and how different
+                    it is to films;
+
+
+                ●   I think it tells you that it’s hard work being a cowboy. Bob Lemmons goes out on his own to
+                    capture an entire herd.
+
+            Award 1 mark for responses which include reference to cowboys being brave / doing a
+            difficult/useful job / being hardworking, eg:
+
+
+
+                ●   that a cowboy’s life is not an exciting life, but they do have to work very hard.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                               25
+===== PAGE 28 =====
+Page 15
+
+
+   32.    Sentences have been left out of the texts you have read.
+           Match each sentence to the text you think it came from.
+           Draw lines to join the boxes that match.
+
+                                                                                                                         1 mark
+
+           Assessment focus 3:  deduce, infer or interpret information, events or ideas from texts (complex inference).
+
+           Award 1 mark for all statements correctly matched.
+
+
+
+                  Introducing Sharon Brown                                               They had to be fit to
+                                                                                         keep up with the team.
+
+
+
+                          Sharon’s diary                                                 It was hard work
+                                                                                         in the early days.
+
+
+
+                         The Long Drive                                                  He rode on, looking for
+                                                                                         any sign of them.
+
+
+
+                                                                                         Feel great when I see
+                          On the Plains                                                  signs for home.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+26
+===== PAGE 29 =====
+Page 15 (continued)
+
+
+    33.    Who do you think needs to be the most skilful to do their job?
+            Tick one.
+            Sharon Brown               A trail boss               Bob Lemmons
+
+
+            Explain your answer using evidence from the text.
+
+                                                                                                                             up to 3 marks
+
+            Assessment focus 3:  deduce, infer or interpret information, events or ideas from texts (complex inference).
+
+            Award 1 mark for each appropriate comment that is text-based to a maximum of 3 marks.
+
+
+            Answers should relate to the skills and qualities needed for the job, not just the tasks performed.
+
+
+                ■   Sharon: has to learn how to reverse/drive a big lorry/pass tests; find her way on her own;
+                    cope with an unfamiliar language; repair the lorry; cope with bad weather.
+
+
+                ■   A trail boss: has to be able to ride well; lead the team; guide the way; cope with dangers and
+                    threats; know where to stay/find water; be responsible for/take care of the men.
+
+
+                ■   Bob Lemmons: has to work on his own; has to know how to ride; understand the ways of wild
+                    horses; capture wild horses; track wild horses; live in an inhospitable environment.
+
+            Examples:
+
+
+                ●   [Bob Lemmons] because you have to know the different clues to find a herd and then you have
+                    the role of  catching them and you have to be ready for all kinds of  weather conditions; (3 marks)
+
+
+                ●   [Sharon Brown] I think because it takes a lot of  skill to reverse and get on a ferry and travel
+                    from England to Spain and get through a storm and very tight traffic; (2 marks)
+
+
+                ●   [Bob Lemmons] I think this because he had to get a herd of  horses by himself  and the others
+                    just had to drive a lorry or go and find where to camp; (2 marks)
+
+
+                ●   [Sharon Brown] because she needs to know the roads and learn to drive. She also needs to
+                    travel all around the world nearly every week; (1 mark)
+
+
+                ●   [trail boss] because he meets lots of  dangers. Sharon Brown doesn’t have as large dangers and
+                    Bob Lemmons doesn’t have any dangers. (1 mark)
+
+
+            Also award 2 marks for responses which quote or closely paraphrase the section of text beginning
+            The trail boss was in charge … (page 6) with no interpretation, eg:
+
+
+
+                ●   the trail boss had to give orders carefully in case they got something wrong, check the herd,
+                    and ride ahead to find water. He would also have to decide on a safe place to camp and look
+                    after the men.
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                27
+===== PAGE 30 =====
+                           This page may be used for your own notes
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+28
+===== PAGE 31 =====
+The writing test
+
+
+
+
+
+There are two mark schemes, one for the longer task Can I Stay Up? (pages 32–35) and the other
+for the shorter task It’s my favourite meal (pages 46–47).
+
+Assessment focuses for writing
+
+The aspects of writing to be assessed are children’s ability to:
+
+1.    write imaginative, interesting and thoughtful texts;
+
+2.    produce texts which are appropriate to task, reader and purpose;
+
+3.    organise and present whole texts effectively, sequencing and structuring information, ideas
+      and events;
+
+4.    construct paragraphs and use cohesion within and between paragraphs;
+
+5.    vary sentences for clarity, purpose and effect;
+
+6.    write with technical accuracy of syntax and punctuation in phrases, clauses and sentences;
+
+7.    select appropriate and effective vocabulary (this is not assessed separately, but contributes to
+      text structure and organisation and composition and effect);
+
+8.    use correct spelling (assessed through the spelling test).
+
+The mark scheme strands
+
+For the purpose of marking the writing, related assessment focuses have been drawn together into
+three strands:
+
+
+■     sentence structure and punctuation;
+
+■     text structure and organisation;
+
+
+■     composition and effect.
+
+For the longer task, the strands are organised as follows.
+
+                                           Assessment focuses
+
+
+ ■   sentence structure and            –    vary sentences for clarity, purpose and effect;
+      punctuation                           –    write with technical accuracy of syntax and punctuation
+                                                in phrases, clauses and sentences.
+
+
+ ■   text structure and                   –    organise and present whole texts effectively, sequencing
+      organisation                                and structuring information, ideas and events;
+                                            –    construct paragraphs and use cohesion within and
+                                                between paragraphs.
+
+
+ ■   composition and effect           –    write imaginative, interesting and thoughtful texts;
+                                            –    produce texts which are appropriate to task, reader and
+                                                purpose.
+
+
+Handwriting is assessed in the longer task. The marking criteria are shown in section F on page 35.
+
+                                                                                                                                         29
+===== PAGE 32 =====
+                 For the shorter task, the strands are organised as follows.
+
+                                                             Assessment focuses
+
+
+                   ■   sentence structure,                 –    vary sentences for clarity, purpose and effect;
+                       punctuation and text              –    write with technical accuracy of syntax and punctuation
+                       organisation                                in phrases, clauses and sentences;
+                                                             –    construct paragraphs and use cohesion within and
+                                                                  between paragraphs.
+
+
+                   ■   composition and effect           –    write imaginative, interesting and thoughtful texts;
+                                                             –    produce texts which are appropriate to task, reader
+                                                                  and purpose.
+
+
+                 The criteria encourage positive recognition of achievement in writing. Children do not necessarily
+                 develop uniformly across these categories, and the strands allow separate judgements to be made
+                 about the relative strengths and weaknesses of a child’s work.
+
+
+                 Marking procedures
+
+                 The criteria for each strand identify typical characteristics of children’s work in different bands.
+                 When marking, it is helpful first to identify which bands are most relevant to the writing and then
+                 refine the judgement to a mark within a band. The annotations on the example scripts show how
+                 to look for features in the writing, and the summary boxes show how to weigh these features to
+                 reach a mark.
+
+                 Where the writing clearly does not meet the criteria for Band 1, a mark of 0 should be awarded.
+
+                 Children will be expected to follow the prompt very carefully, especially in content and form.
+                 Children whose writing is unrelated to the prompt will not be credited with any marks for
+                 composition and effect. Those children who do not maintain the form throughout the piece, for
+                 example a non-fiction piece becoming narrative, will not have access to the full range of marks for
+                 composition and effect.
+
+
+                 Marking the writing
+
+                 A set of annotated scripts, written by year 6 children during the English pre-tests, is presented
+                 here to help your judgements of the writing. Scripts are reproduced without corrections
+                 to spelling.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+30
+===== PAGE 33 =====
+                      The longer task: Can I Stay Up?
+
+
+
+A scenario of a boy who tries persuading his parents to let him stay up to watch television is
+described. Opening dialogue between Joe and his parents is given in playscript form, providing
+a model of layout conventions. The task is to continue the scene until the characters come to
+a decision; it is made clear that the scene involves Joe’s persuasion. The planning sheet offers
+further support for the development of content and organisation of an ending. Better
+performances are distinguished by clearly differentiated characters and convincing
+conversational style, organisational choices that give shape to the discussion together with
+adaptation of content designed to amuse or engage the reader.
+
+                                  Can I Stay Up?
+
+
+
+                 In this scene, Joe is desperately trying to persuade his parents
+                 that he should be allowed to stay up late to watch TV.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                 Your task is to continue the playscript set out below.
+
+
+
+                 Scene 1
+
+                 Joe: (pleading) Dad, can I stay up to watch something special on
+                        the TV tonight?
+                 Dad:  I don’t know, it depends on what it is …
+                 Mum:(coming into the room) … And what time it finishes.
+
+
+
+
+
+
+               Your task is to continue this scene until a decision is reached.
+                     Remember that Joe is trying to persuade his parents.
+
+
+
+
+
+
+
+
+                                                                                                                           31
+===== PAGE 34 =====
+Mark scheme for the longer task: Can I Stay Up?
+
+
+
+  SECTION A          SENTENCE STRUCTURE AND PUNCTUATION
+                          Assessment focuses: vary sentences for clarity, purpose and effect
+                                                     write with technical accuracy of syntax and punctuation in phrases, clauses and sentences
+
+
+       Band A1          ●   Short phrases; exclamations or questions (Ok then, Do you? What is it?). Parts of sentences mostly
+                               joined with and, but, so. Some simple sentences, often brief.
+
+
+                          ●   Sentences sometimes demarcated by capital letters and full stops.
+                                                                                                                                                    1 mark
+
+
+       Band A2            ●   Dialogue may include questions (What about your homework?), replies, exclamations (Come on
+                               then!). Repetition of subjects / verbs (You can’t, Do you want). Noun phrases mostly simple (my
+                               friends) with occasional expansion (the whole month, a quiet night). Some simple adverbs / adjectives,
+                               eg in stage directions (quickly).
+
+
+                          ●    Full stops, capital letters, exclamation marks and question marks mostly accurate; commas used in lists.
+                               Brackets and colons may distinguish speakers and stage directions, although inverted commas may also
+                               signal speech.
+                                                                                                                                               2–3 marks
+
+
+       Band A3            ●   Short conversational phrases and clauses; subordinating connectives add explanation and suggest
+                               possibilities (because everyone in my class is, if you don’t). Some variation in structure, eg
+                               colloquialisms (Fine, Hang on, No buts). Tense choice appropriate.
+
+
+                          ●   Most sentences correctly demarcated; some commas mark phrases or clauses. Where they are used,
+                               colons and brackets appropriately signal speech and stage directions.
+                                                                                                                                               4–5 marks
+
+
+       Band A4            ●   Sentence types are sometimes varied, eg different question types (What condition? Shall we ban him
+                               from the TV?). Simple and complex sentences (Even though I’m not too happy) and use of short
+                               utterances / interrupted phrases give variety to spoken sentence structure (You can watch it, but …).
+                               Repetition of structures used for effect (Mum: Well I say not. Dad: And I say yes). Adaptation of verb
+                               forms, eg to refer to future time, possibility (we will definitely let you).
+
+
+                          ●   Range of punctuation used, almost always correctly, including brackets, dashes, colons. Distinctions
+                               between speech and stage directions are marked accurately; punctuation may be used to represent
+                               speech features, eg a dash to show pause or interruption.
+                                                                                                                                               6–7 marks
+
+
+       Band A5            ●   Length and focus of sentences varied to express subtleties in meaning and focus on key ideas (Mum:
+                               Get to bed while me and your father have a word with our so called angel of a daughter. Joe: Fine).
+                               Word order may be altered to represent spoken language; sentences may include embedded
+                               subordinate clauses (if he’d seen the part where this man goes into ...).
+
+
+                          ●   Range of punctuation used, with little omission, to give clarity. Use of colons and brackets to
+                               distinguish speech and stage directions is accurate and sustained.
+                                                                                                                                                  8 marks
+
+
+
+
+32
+===== PAGE 35 =====
+SECTION B          TEXT STRUCTURE AND ORGANISATION
+                        Assessment focuses: organise and present whole texts effectively, sequencing and structuring information,
+                                                   ideas and events
+                                                   construct paragraphs and use cohesion within and between paragraphs
+
+
+    Band B1             ●   Content grouped into simple sequences; some division between ideas or speakers possibly indicated
+                            by layout.
+
+
+                        ●   Simple connectives used (and, but). Some connection between sentences, eg use of pronouns referring
+                            to the characters (mum / you).
+                                                                                                                                                   1 mark
+
+
+    Band B2             ●   Text structure overall is simple: includes sequences of lines spoken by different characters. Some main
+                            divisions indicated, eg events come to a simple conclusion (Maybe next time / Ok then).
+
+
+                        ●   Relationships between ideas often linked simply. Connection between sentences built up by pronoun
+                            reference to main things / people in the text (the programme / it) and connections between words
+                            develop topic (school night / homework).
+                                                                                                                                              2–3 marks
+
+
+    Band B3             ●   The whole text is logically organised: discussion moves towards a conclusion. Organisation may be
+                            shown through, eg change of conversational topic / stage directions (goes downstairs) / introduction of
+                            new characters.
+
+
+                        ●   Conversation goes through different stages / topics. Within stages, content often introduced by a main
+                            sentence (Mum: You’ll be very tired in the morning). Sections or one character’s lines organised to
+                            expand and develop a particular topic, eg Joe gives reasons why he should stay up (because it will be
+                            on only once). Connections established and maintained, eg by reference to a previous comment (That’s
+                            a great idea).
+                                                                                                                                              4–5 marks
+
+
+    Band B4             ●   Overall organisation of the text is supported by sequenced stages of the discussion. Relationships
+                            between sections give structure to whole text, eg at the end, Joe agrees to the conditions
+                            discussed earlier.
+
+
+                        ●   Main ideas, eg the programme, are consistently supported by development of related ideas, eg time,
+                            content of programme, whether friends are allowed to watch. Reference to the same thing or person
+                            sometimes varied to avoid repetition (Joe, son, my young lad).
+                                                                                                                                              6–7 marks
+
+
+    Band B5             ●   Across the whole piece the structure of the text is controlled. Sequencing of sections contributes to
+                            overall effectiveness and shape of playscript, eg strategic placing of parents’ decision for
+                            maximum impact.
+
+
+                        ●   Individual stages / topics varied in length and structure, eg one character’s question triggers an
+                            extended response (Dad: What’s the action like then? Joe: Well, there’s this guy ...); short exchanges
+                            between characters form a complete section. Each section has a clear focus around which content
+                            is organised.
+                                                                                                                                                  8 marks
+
+
+
+
+
+
+                                                                                                                                                            33
+===== PAGE 36 =====
+  SECTION C          COMPOSITION AND EFFECT
+                           Assessment focuses: write imaginative, interesting and thoughtful texts
+                                                      produce texts which are appropriate to task, reader and purpose
+
+
+
+       Band C1             ●   A short series of utterances, usually between characters; the identity of some characters may
+                               be unclear.
+
+
+                           ●   Detail to expand content or persuasion sometimes included (good film).
+                                                                                                                                                 1–2 marks
+
+
+       Band C2             ●   Form is a playscript; coverage may be uneven. Some awareness of reader, eg attempt to develop
+                               character / persuasion (Mum (shouting): Wake up Joe!).
+
+
+                           ●   An attitude to the characters is evident, eg writing sometimes gives impression of parents being strict
+                               (Mum: Go straight to bed; Mum: (angry)).
+
+
+                           ●   Some stylistic choices support spoken presentation and persuasive purpose, eg conversational language
+                               (Ohhh, come on; Pretty please; Just for a treat).
+                                                                                                                                                 3–5 marks
+
+
+       Band C3             ●   Form of a playscript is maintained; coverage is balanced, eg scene maintains pace; problem between
+                               Joe and parents is developed with detail and/or humour to interest reader.
+
+
+                           ●   The writer’s attitude towards the characters is usually consistent, eg scene viewed from Joe’s
+                               perspective and focused on the issue most important to him.
+
+
+                           ●   Stylistic choices contribute to authenticity of dialogue and persuasive effect (My mates are going to
+                               watch it / It’s really educational).
+                                                                                                                                                 6–8 marks
+
+
+       Band C4             ●   Playscript form adapted: attitudes of characters develop, eg Mum, Dad and Joe show different
+                               reactions to the events.
+
+
+                           ●   Viewpoint established and controlled, eg Mum portrayed as morally right; Dad’s viewpoint alters as a
+                               result of Joe’s persuasion.
+
+
+                           ●   Stylistic choices maintain interest, eg use of dialect / colloquialism (Gee, I don’t know; Too true);
+                               rhetorical persuasion (Joe: Anything, I’ll give you anything). Humour may be created; word choice
+                               supports characterisation (Mum (going all red with frustration)).
+                                                                                                                                               9–11 marks
+
+
+       Band C5             ●   Placing of content adapted to suit form, eg events and character revealed subtly through a speaker’s
+                               reaction or stage direction (Dad (raising one eyebrow), Joe (begrudgingly)).
+
+
+                           ●   Viewpoint well controlled and convincing, eg Mum shows some understanding of Joe’s situation while
+                               maintaining position (Mum: (explaining gently) It’s inappropriate for a boy of your age).
+
+
+                           ●   Stylistic devices manipulated to fully support purpose and engage, eg alliteration, figurative language,
+                               rhetorical devices.
+                                                                                                                                                  12 marks
+
+
+
+
+
+
+
+34
+===== PAGE 37 =====
+SECTION F           HANDWRITING
+
+                        All children need to develop a serviceable handwriting style which is legible, clear and encourages the reader
+                        to engage with what has been written.
+                        This assessment of handwriting is based on children’s ability to write legibly and fluently in a sustained piece
+                        of writing.
+                        Judgements will be made on the basis of the legibility and clarity of the handwriting throughout the longer
+                        task, supported by a closer look at the size and position of words and letters.
+
+
+
+     Band F1            The handwriting is legible and shows some features of regularity in size and spacing.
+                        However, overall the script is disjointed and uneven.
+                                                                                                                                                  1 mark
+
+
+     Band F2            Overall, the handwriting is regular with some flow and movement. Letters and words are usually
+                        appropriate in size and position but there is some variation.
+                                                                                                                                                 2 marks
+
+
+     Band F3            The handwriting is consistent and fluent with letters and words appropriately placed.
+                        The handwriting maintains a personal style to engage the reader.
+                                                                                                                                                 3 marks
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                          35
+===== PAGE 38 =====
+SENTENCE STRUCTURE                                                                                                        TEXT STRUCTURE
+& PUNCTUATION                      Scene 1                                                                                & ORGANISATION
+                                   Joe:             (pleading) Dad, can I stay up to watch
+                                                    something special on the TV tonight?
+                                   Dad:            I dont know, it depends on what it is ...
+                                   Mum:           (coming into the room) ... And what time it
+dialogue includes                                   finishes.
+questions (A2),
+but question
+marks are not used
+(below A2)
+                                   Joe:      It finishes at ten o ’clock  Please can I watch it.
+                                   Dad:      Well it’s on a bit late.
+                                   Joe:      Please I’ll do the washing up after tea                                      lines spoken by
+                                   tonight. PLEASE!                                                                       different characters
+                                   mum:    Joe we’ll tell you later ok go put the oven                                    support sequence
+                                                                                                                          (B2)
+                                   on to warm up please.
+                                   Joe: Can’tyoudo it.
+                                   Dad:      Joe do, as your told.
+                                   Joe:       But dad.                                                                    pronoun connection
+simple noun phrases                Dad       No but go, and do what your mum tells                                        between sentences
+(A2)                                                                                                                      spoken by different
+                                   you too.                                                                               characters (B2)
+attempt to use                     mum.    It will only take a minute.
+commas to mark                     (Joe comes back into the room).
+clauses (above                     Joe:      Can I watch that program please.
+A2), but elsewhere                 mum:    you can watch it for half an hour.                                             simple division
+commas inserted                                                                                                           between events
+inaccurately                       Dad.      Then go to bed.                                                              using stage
+(below A2)                         Joe:      Oh thanks mum.  I'll do the washing                                          directions (B2),
+                                   up for one week, and I will clean my bedroom                                           although not
+playscript                                                                                                                consistent
+conventions                        for two weeks.
+(brackets and                      (Joe goes to his room excited for the program)
+colons) are mostly                 Joe:      THANKS MUM.
+used (A2)                          Dad:      What you doing.
+                                   Joe:      Going to tidy my room.                                                       events drawn to a
+                                   Mum:    Do it properly.                                                                simple conclusion
+simple adverb used                                                                                                        through stage
+in stage directions                (Joe finally watched the program, and went to bed a nine                               directions rather than
+(A2)                               fifteen.)                                                                              dialogue (B2)
+
+
+         SENTENCE                                          COMPOSITION & EFFECT                                                TEXT STRUCTURE
+       STRUCTURE &                                                                                                             & ORGANISATION
+       PUNCTUATION                        Dialogue between characters is relevant to the topic; Joe’s
+                                          persuasion is represented (Please I’ll do the washing up) (C2)                             Summary
+           Summary                        although reasons are not developed.
+                                          The writer suggests Joe’s insistence through his repeated requests                The marking of simple
+  Use of simple noun                      (Can I watch that program please) (C2).                                           divisions between events,
+  phrases, an adverb and                  Vocabulary choice is mainly simple (tidy, bedroom); some                          and some use of pronouns
+  inclusion of questions                  attempts to use conversational features of language (Well, Oh) (C2),              for reference lead to Band
+  indicate Band A2. Incorrect             but not for persuasive effect.                                                    B2; evidence of a brief
+  use of commas and some                                                                                                    conclusion indicates the
+  weaknesses in sentence                                              Summary                                               higher mark in band. More
+  demarcation suggest the                                                                                                   development of events
+  lower mark in this band.           Playscript form is maintained and relevant content is presented, with                  through dialogue necessary
+                                     some impression of conversational language. Some development of                        for award in higher band.
+                                     characters and the persuasive theme necessary for higher mark in band.
+
+      Band A2 – 2 marks                                           Band C2 – 3 marks                                              Band B2 – 3 marks
+
+
+
+36
+===== PAGE 39 =====
+SENTENCE STRUCTURE                  Scene 1                                                                                  TEXT STRUCTURE
+& PUNCTUATION                       Joe:             (pleading) Dad, can I stay up to watch                                  & ORGANISATION
+                                                     something special on the TV tonight?
+                                    Dad:            I don’t know, it depends on what it is ...
+                                    Mum:           (coming into the room) ... And what time it
+                                                     finishes.
+
+
+expanded noun                       Joe: Its a Horror film & it finishes at 11:45
+phrase (A2)
+                                    Mum: no way you’ll be to tiered for school.                                              topic of ‘age’
+                                    Dad: whats it called & what age.                                                         introduced –
+                                    Mum: I dont care what it called I want to know what age it is.
+repetition of subject               Joe: its a 12.
+and verb (A2)                       Dad: its not that bad.
+                                    Mum: its a 12 its too old for you your not watching it and thats                         and then developed
+                                    that.                                                                                    over a series of
+                                    Joe: (pegging) Mum I am 11 its a 12 I am about                                           connected comments
+                                    16 weeks to young. Please.                                                               as characters discuss
+simple adverb                                                                                                                it (B3)
+and adjective (A2)                  Dad: (gently) Love come on let him watch it its a Horror & a
+                                    12.
+                                    Mum: (angry) its a Horror he might get nightmares.
+                                    Dad: Yes but if he does it his own folt for pegging to watch it.
+subordinate clauses                 Joe: yes mum I don’t care if Iget nightmares
+suggest                             Mum: yes but if you have nightmares you’ll end up running to
+possibilities                       me.
+(above A2)                          Joe: no I whot  Oh please mum please Dadevery one at
+                                    school will be talking about it tomorrow & I whot beable to say
+                                    anything about it because...
+                                    Mum: (huffing & puffing) You whot of watched it
+                                    Joe: Yes please please PLEASE!!!!
+evidence of correct                 Mum & Dad: (Shouting) Ok if only you will shut up.
+sentence                            (1 & a half hours later)                                                                 change in time
+demarcation (A2)                    Mum; look                                                                                develops plot and
+but elsewhere                                                                                                                supports overall
+many boundaries                     Dad: ha he pegged to watch this & know he’s a......                                      organisation (B3)
+are ignored                         Mum: and know he’s asleep.
+(below A2)                          Dad: (get up turns the T.V. off & goes to bed.
+                                    Mum: (get a blankit puts it over Joe                                                     context of final events
+                                    & goes to bed. Morning!                                                                  not entirely clear (below
+                                    Joe: (Sleepily) I am up.                                                                 B3), weakening ending
+                                    Mum: come on                                                                             slightly
+                                    Joe: (goes back to sleep).
+
+         SENTENCE                                            COMPOSITION & EFFECT                                                 TEXT STRUCTURE
+       STRUCTURE &                                                                                                                & ORGANISATION
+      PUNCTUATION                          Attempts to develop persuasion and character within playscript form,
+                                           including Joe’s reasoning (every one at school) and use of stage                             Summary
+           Summary                         directions (Mum: (huffing & puffing)) (C2).
+                                           Some evidence of attitude towards characters: Dad portrayed as                      Introduction and expansion
+ Use of simple adjectives                  sympathetic to Joe (let him watch it) (C2).                                         of a relevant topic within a
+ and adverbs in stage                      Some language features suggest authentic dialogue (Joe:                             logically structured text
+ directions, together with                 because… Mum: You whot of watched it) (above C2).                                   give evidence for Band B3.
+ some expanded phrases                                                                                                         Greater clarity of events at
+ place the script in Band                                               Summary                                                the end would be necessary
+ A2; some subordination                                                                                                        for higher mark in band.
+ suggests the upper mark.             Presentation of characters, some development of the persuasive theme
+ Greater consistency and              and evidence of viewpoint suggest Band C2; the use of conversation
+ use of punctuation                   features justifies the highest mark. Maintenance of pace at the end
+ necessary for award in               necessary for award in higher band.
+ higher band.
+
+      Band A2 – 3 marks                                            Band C2 – 5 marks                                               Band B3 – 4 marks
+
+
+                                                                                                                                                             37
+===== PAGE 40 =====
+SENTENCE STRUCTURE                                                                                                        TEXT STRUCTURE
+& PUNCTUATION                                                                                                             & ORGANISATION
+
+                                   Scene 1
+                                   Joe:             (pleading) Dad, can I stay up to watch
+                                                    something special on the TV tonight?
+                                   Dad:            I don’t know, it depends on what it is ...
+                                   Mum:           (coming into the room) ... And what time it
+                                                    finishes.
+
+
+
+
+expanded noun
+phrase (A3)                        Joe:  (Putting puppy eyes on his face)
+                                           It finishes at 10:00pm Mum.
+                                   Dad:  (getting stressed)
+subordinate clause                         You stayed up late last night.
+suggests possibility               Mum:(putting hands on her hips)                                                        stage direction
+(A3)                                       I agree with your father.                                                      establishes new section,
+                                                                                                                          contributing to overall
+                                   Joe:  (Begging drops on his knees)                                                     text organisation (B3)
+                                           But mum, it’s the last show of the series.  If you let
+mostly secure                              me watch it I’ll go to bed half an hour early and do
+sentence                                   the washing for week.
+demarcation (A3)
+                                   Mum:(sighs) You said that last week and you                                            reference to previous
+variation in                               only did one plate.  Well not even that.                                       sentence maintains
+sentence structure                 Joe:  (face hangs) Please mum, I’ll will do                                            connection (B3)
+to give impression                         the washing and besides I am thirteen.
+of spoken language                 Dad:  Joe this is all your getting twenty
+(A3)
+                                           minutes.
+some use of                        Mum:Yes Joe, that’s all your getting, but you                                          topic development:
+commas to                                  don’t have to go to bed earlier or do                                          content links with
+separate parts of a                        the washing.  Don’t forget we are                                              Joe’s words from
+sentence (A3)                                                                                                             earlier (B3)
+                                           going out tommoro
+                                   Joe:  (face relaxes) Thanks mum, thanks                                                conclusion of scene
+                                           dad, your the best. (bounds up to his                                          relates to earlier
+                                           room like a dog).                                                              conversation (B3)
+
+
+
+
+         SENTENCE                                          COMPOSITION & EFFECT                                                TEXT STRUCTURE
+       STRUCTURE &                                                                                                             & ORGANISATION
+       PUNCTUATION                        Detail to interest and amuse reader also develops content: Joe’s
+                                          bargaining (do the washing…) and Mum’s response (C3).                                      Summary
+           Summary                        Scene is mostly presented from Joe’s point of view, supported by
+                                          stage directions ((face hangs), (face relaxes)) (C3).                             Use of stage directions to
+  Mostly secure demarcation               Choice of ‘dog’ image (puppy eyes) increases persuasive effect and                give overall structure to the
+  and some evidence of                    adds impact to ending (like a dog) (C3).                                          playscript and links
+  commas, together with                                                                                                     between the content of
+  conversational sentence                                             Summary                                               sentences suggest Band
+  variation and expansion                                                                                                   B3. More development of
+  lead to Band A3. Greater           Use of detail, word choice for persuasive effect and development of                    topics within the speech of
+  use of subordination               viewpoint lead to an award in Band C3. Further development of content                  individual characters
+  necessary for higher mark          (for example, detail about the programme) needed for highest mark in                   necessary for higher mark
+  in band.                           band.                                                                                  in band.
+
+      Band A3 – 4 marks                                           Band C3 – 7 marks                                              Band B3 – 4 marks
+
+
+
+
+38
+===== PAGE 41 =====
+SENTENCE STRUCTURE                   Scene 1                                                                                      TEXT STRUCTURE
+& PUNCTUATION                        Joe:    (pleading) Dad, can I stay up to watch                                               & ORGANISATION
+                                               something special on the TV tonight?
+                                     Dad:    I don’t know, it depends on what it is ...
+                                     Mum:  (coming into the room) ... And what time it
+                                               finishes.
+
+                                     Joe: (thinking)                                                                              topic expansion: Dad’s
+                                     Erm, I don’t know.  I think it’s 11 or somethink.                                            words introduce the
+some                                 Mum:  No, thats too late!                                                                    first topic, which is
+opportunities to                     Dad:   Well we don’t know what he wants to watch yet do we.                                  then further developed
+use punctuation                      Joe:    Yer, exacly, Dads right.                                                             by Mum’s question and
+ignored (below                       Mum: Well what is it then?                                                                   Joe’s response (B3)
+A4)                                  Joe:    It a film called Space age.  It’s really cool.  There’s this man
+                                     who comes along and steals all the space ships and......
+                                     Mum:  (butting in)
+short sentences                      I don’t know, what do you think Steve?
+and interrupted                      Dad: (excitedly)
+speech (A4)                          Oh yer, he’s gotta watch it, I watched it when I was his age and it’s                        whole text
+                                     the most fantastic film I have ever watched!                                                 organisation: change
+                                     Mum:  I know, but he’s got to have a shower at half 6 because he                             of conversational
+sentence variation:                  didn’t have one tonight.                                                                     topic from ‘content
+different question                   Dad:   Or the night before.                                                                  of film’ to ‘shower’
+types (A4)                           Joe: (pleading)                                                                              establishes a new
+                                     Oh, but Mum, It won’t be on again                                                            section (B3)
+
+                                     and all my friends Mum and Dad
+subordination                        let them watch things.
+creates sentence                     Dad:   Yes, but were not them are we.
+complexity (A4)                      Joe:    (looking sweet)                                                                      connections
+                                     But Mum, I’ll go to bed early tommorow night I promise.                                      maintained by
+                                     Mum: (angrily)                                                                               reference back to
+                                     NO! I think it’s to late and you have to get up                                              previous speaker
+adaptation of verb                   early in the morning                                                                         (B3)
+forms to refer to                    Joe: (begging)
+past and future                      Mum, can I please just watch half of it, Please, Please, Please?
+(A4)                                 Dad: Go on Maxine, let him watch half of it.
+                                     It’s not rude or scary or anythink.                                                          Mum’s decision
+range of                             Mum:  Ok, but only half and if you don’t get up at half 6, you will                          provides a resolution
+punctuation                          NEVER stay up late again.                                                                    and allows events to
+including commas                     You hear me.                                                                                 move towards
+and apostrophes of                       (Jumpping up and down)                                                                   conclusion (B3)
+omission (A4)                        Joe: Oh Yes! Thanks, Mum, Dad. Your the best!!!
+
+
+         SENTENCE                                              COMPOSITION & EFFECT                                                    TEXT STRUCTURE
+       STRUCTURE &                                                                                                                     & ORGANISATION
+       PUNCTUATION                           Pace is maintained by lively, engaging interactions which develop
+                                             debate around the issue (and… Mum: (butting in) I don’t know /                                   Summary
+           Summary                           Dad: (excitedly) Oh yer, he’s gotta watch it) (C3).
+                                             Viewpoint is controlled: Mum’s attitude gradually softens as a result                  Use of changes in topic to
+ Variety of sentence types                   of Dad’s persuasive support for Joe (Go on Maxine) (above C3).                         structure the text, together
+ including speech-like                       Choice of words and phrases contributes to the spoken quality of the                   with some development
+ question forms, along with                  dialogue (or somethink, do we, are we) (C3).                                           and expansion of
+ adapted verbs and the                                                                                                              individual topics, give
+ combination of complex                                                    Summary                                                  evidence for a mark in
+ and simple sentences                                                                                                               Band B3. The organisation
+ indicate Band A4. Use of a            Development of relevant exchanges between characters to interest the                         of ideas to lead to a
+ range of punctuation                  reader, presented through convincing dialogue, leads to Band C3.                             conclusion and reference
+ supports this judgement,              Sustained use of viewpoint merits the highest mark in band.                                  connections between
+ but further accuracy                                                                                                               speakers suggest the higher
+ necessary for higher mark                                                                                                          mark in band.
+ in band.
+
+      Band A4 – 6 marks                                               Band C3 – 8 marks                                                  Band B3 – 5 marks
+
+
+
+
+                                                                                                                                                                   39
+===== PAGE 42 =====
+SENTENCE STRUCTURE                    Scene 1                                                                                       TEXT STRUCTURE
+& PUNCTUATION                         Joe:             (pleading) Dad, can I stay up to watch                                       & ORGANISATION
+                                                        something special on the TV tonight?
+                                      Dad:            I don’t know, it depends on what it is ...
+                                      Mum:           (coming into the room) ... And what time it
+                                                        finishes.
+range of punctuation:                 Joe: It only goes on until 9:10, please, pretty please...with a cherry
+dashes and ellipsis                   on top!
+used to represent                     Mum: So, what program is it?
+spoken features                       Joe: (getting excited) It’s an extra long episode of                                          variation in reference to
+(pauses,                              – (start singing the theme tune) ...  ‘The Simpson’s’ Da-Da Da...                             the programme (B4)
+continuation) (A4)                    Mum: (shouting) NO!
+                                      Dad: You know how we feel about letting you watch that awful
+                                      program.
+                                      Mum: (sighing)  I know that you think that we are harsh, Joe, but it                          topic of ‘quality of
+                                      isn’t educational!                                                                            programme’ is
+                                      (Dad walks out of the room)                                                                   introduced and there
+                                      Dad: (shouting from the kitchen)  Anyway Joe it’s school tomorrow,                            is some development
+                                      and I doubt that any of your friends will be watching it.                                     (B4)
+                                      Joe: But I have to watch it, otherwise I won’t find out what happened
+                                      to lisa!
+                                      Mum: Maybe your friends will tell you at school.                                              sequenced section:
+adaptation of verb                    (Dad walks back in with a cup of tea)                                                         related topic of
+forms to refer to                     Joe: But Dad said that they probably won’t be                                                 ‘friends watching
+future and                            watching it either!                                                                           programme’ is
+past (A4)                             (Mum and Dad both sigh)                                                                       developed by
+                                      Dad: Joe, do you actually know how lucky you are?                                             interaction between
+                                      (Joe grunts)                                                                                  Dad, Joe and Mum
+                                      Dad: In my day we were lucky to get to stay                                                   (B4)
+                                      up until seven o’clock!
+                                      (Joe yawns with boredom)
+                                      Dad: (frowning) Joe, just listen to me, young man!
+                                      Do as I say and go to your room!
+                                      Joe: What’s the time?
+                                      Dad: Look for yourself. you know how to tell the
+phrases repeated                      time.                                                                                         end section provides a
+for effect (A4)                       Joe: (looking at the clock)  Oh no!  It’s 9:00 already                                        conclusion, and also
+                                      I have already missed most of ‘The Simpsons’.                                                 supports structure by
+                                      Mum: (sarcastically) Oh no! what a disaster!                                                  linking back to an
+                                      Dad: Well if you haven’t seen the first bit then                                              earlier theme in the
+                                      there is no point watching the last ten minutes!                                              discussion (B4)
+complex sentence                      Joe: (rolling his eyes) Whatever!
+followed by one-                      Mum: Don’t speak to your father like that!
+word utterance                        (Joe switches the television on)
+(A4)                                  TV: Yes, Bart, always do what your parents tell you!
+                                      Mum: (turning it off) See, even The simpsons children have to listen
+                                      to their parents!
+
+          SENTENCE                                              COMPOSITION & EFFECT                                                     TEXT STRUCTURE
+       STRUCTURE &                                                                                                                       & ORGANISATION
+       PUNCTUATION                           Stage directions support character differentiation ((sighing),
+                                             (sarcastically)); Joe’s reactions change from initial enthusiasm                                   Summary
+            Summary                          (It’s an extra long episode) to apathy (Whatever!) (C4).
+                                             Joe portrayed as willing to challenge his parents’ authority (But Dad                    Sequencing of content and
+  Accurate use of a range of                 said that); Mum gives impression of adhering to principles (C4).                         sustained development of
+  punctuation to give the                    Some word choice supports characterisation (young man) and sharp                         topics related to the main
+  impression of speech,                      commands indicate parents’ change in attitude (go to your room!                          issue indicate Band B4.
+  together with variety of                   Don’t speak to your father like that!) (C4).                                             Establishment of a link
+  sentence structure and                                                                                                              between the ending and
+  adaptation of verbs justify                                               Summary                                                   previous ideas in the text
+  the higher mark in Band                                                                                                             merits the higher mark.
+  A4. Further consistency of            Adaptation of playscript form to develop character and control of
+  punctuation needed for the            viewpoint indicate Band C4. Further selection of language choices to
+  top mark.                             show differences between characters needed for highest mark in band.
+
+      Band A4 – 7 marks                                               Band C4 – 10 marks                                                   Band B4 – 7 marks
+
+40
+===== PAGE 43 =====
+SENTENCE STRUCTURE                   Scene 1                                                                                      TEXT STRUCTURE
+& PUNCTUATION                        Joe:        (pleading) Dad, can I stay up to watch                                           & ORGANISATION
+                                                  something special on the TV tonight?
+                                     Dad:       I don’t know, it depends on what it is ...
+                                     Mum:      (coming into the room) ... And what time it
+                                                  finishes.
+
+
+                                     Joe: It’s the biggest football game of the season, Arsenal are against
+                                     Manchester United.
+                                     Mum: I don’t know, those games are on very late.                                             control of content focus
+                                     (Making a praying sign.)                                                                     within dialogue:
+variety of sentence                  Joe: Go on I’ll be the only one in the class who didn’t watch it.                            Mum introduces the
+types includes                       Dad (frowning): You did watch T.V. last night, you                                           subject of the spelling
+imperative                           watched that game show.                                                                      test; Joe deliberately
+and question (A4)                    Mum: Your father has got a point, and you have                                               avoids continuation of
+                                     your football match and spelling test tomorrow, you                                          the topic; Mum returns
+                                     want to do well in them don’t you?                                                           to the topic which is
+                                                                                                                                  then developed further
+                                     Joe (thinking): But watching the football tonight would um...er... help                      by Dad (B5)
+some evidence of                     me for my game tomorrow,
+a range of                           it’ll give me some tips.
+punctuation used                     Mum (getting up): What about your test Joe, you
+with accuracy                        want to do well in that don’t you.
+(A4)                                 Dad: Yes your education is more important
+                                     than football, Joe
+                                     Joe: But football keeps me healthy and just yesterday you said
+                                     health is more important than anything.
+some opportunities                   Mum (going out of the room): Joe you always watch something why
+to use punctuation                   don’t you forfit T.V. tonight for watching something tomorrow?
+have been missed                     Joe:  can’t it be the other way round?
+(below A4)                           Dad (exasperated): Joe you’ll just do this tomorrow like you did last
+                                     night.
+                                     Mum (coming into the room with a coffee):  Joe I have decided that if                        sequencing
+                                     you watch T.V. tonight you have to wash up for the rest of the the                           contributes to shape
+                                     week.                                                                                        of text: Dad’s
+complex sentence                     Dad: No need all this time we’ve bee bickering, the                                          comment begins a
+and short utterance                  match has finished.                                                                          new section and also
+(A4)                                 Joe (mortified): Oh no!                                                                      refers back to whole
+                                     Mum: Oh well sweetie you can watch the hilights                                              conversation (B5)
+                                     tomorrow but now you can go to bed.
+                                     Joe (accepting defeat): Ok, night mum, night dad.
+                                     (Joe goes upstairs)                                                                          strategic placing of
+                                     Dad: Ha! He fell for it again!                                                               events: quick changes
+adaptation of                        Mum: Worked like a charm!                                                                    of setting and action
+verb forms (A4)                      (Upstairs in Joe’s bedroom)                                                                  provide a double plot
+                                     Joe: Ha! they fell for that trick again!                                                     twist at the end for
+                                     (Joe turns on the T.V. happily and watches the match.)                                       maximum impact (B5)
+
+
+         SENTENCE                                              COMPOSITION & EFFECT                                                    TEXT STRUCTURE
+       STRUCTURE &                                                                                                                     & ORGANISATION
+       PUNCTUATION                          Adaptation includes quickening of pace for comic impact and
+                                            indication of character reactions ((exasperated), (mortified)) (C5).                              Summary
+           Summary                          The writer deliberately withholds Joe’s true perspective on events
+                                            until the final line (C5).                                                              Control and shaping of the
+ Some variety of sentence                   Stylistic features differentiate between characters (Oh well sweetie);                  whole text, apparent
+ types, a combination of                    a change to short sentences (Worked like a charm!) and word                             through management of
+ complex sentences and                      patterning (Ha!) contribute to ending (C5).                                             topic between speakers,
+ short utterances together                                                                                                          back reference and the
+ with adapted verb forms                                                   Summary                                                  effective manipulation of
+ indicate Band A4. There is                                                                                                         events at the end justify the
+ a range of punctuation, but           The writer has adapted playscript form to full effect, selecting viewpoint                   award of the top mark.
+ some weaknesses suggest               and style to produce a lively and humorous scene that merits the
+ the lower mark in band.               highest mark.
+
+      Band A4 – 6 marks                                              Band C5 – 12 marks                                                  Band B5 – 8 marks
+
+
+                                                                                                                                                                   41
+===== PAGE 44 =====
+               Handwriting examples
+
+
+               Example awarded 1 mark
+
+                   The handwriting is legible and shows some features of regularity in size and spacing.
+                   However, overall the script is disjointed and uneven.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+42
+===== PAGE 45 =====
+Example awarded 2 marks
+
+    Overall, the handwriting is regular with some flow and movement. Letters and words are
+    usually appropriate in size and position but there is some variation.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                43
+===== PAGE 46 =====
+                Example awarded 3 marks
+
+                    The handwriting is consistent and fluent with letters and words appropriately placed.
+                    The handwriting maintains a personal style to engage the reader.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+44
+===== PAGE 47 =====
+             The shorter task: It’s my favourite meal
+
+
+In this prompt, children are asked to consider the qualities of their favourite meal, focusing on
+how it appeals to the senses and what is special about it. The task is to describe the meal for
+someone who has never tasted it. The planning space provides support for the writer’s choice of
+meal and selection of vocabulary to describe its features. Better performances are distinguished
+by precise word choice together with developed, varied sentence structures used to create an
+appealing, well-shaped description of the meal.
+
+                          It’s my favourite meal
+
+
+
+
+              Think about your favourite meal.
+
+                                                                               ?
+
+
+
+
+              What do you like about it?
+              How would you describe it to someone who has never tasted it?
+              Think of its appearance, how it smells and what it tastes like.
+              Think about what makes the meal special.
+
+
+                Your task is to write a description of your favourite meal
+                            for someone who has never tasted it.
+
+
+
+               PLANNING
+               Favourite meal:
+
+
+                 Words and phrases to describe the food
+                 (think about different senses: appearance, taste and smell):
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                    2
+
+                                                                                                                         45
+===== PAGE 48 =====
+Mark scheme for the shorter task: It’s my favourite meal
+
+
+
+
+  SECTION D         SENTENCE STRUCTURE, PUNCTUATION AND TEXT ORGANISATION
+                         Assessment focuses: vary sentences for clarity, purpose and effect
+                                                    write with technical accuracy of syntax and punctuation in phrases, clauses and sentences
+                                                    construct paragraphs and use cohesion within and between paragraphs
+
+
+       Band D1            ●   Clauses usually grammatically accurate, mostly joined with and, but. Some simple sentences, often a
+                              brief sequence starting with pronoun + verb (I like, It is). Some connections between sentences,
+                              eg pronouns referring to ingredients.
+
+
+                          ●   Sentences are sometimes demarcated by capital letters and full stops.
+                                                                                                                                                 1 mark
+
+
+
+       Band D2            ●   Simple connectives and, but, when, or, so link clauses. Subjects and verbs frequently repeated (It is …).
+                              Phrases with simple expansion (very hot, golden brown). Some sentences expanded with simple
+                              adverbials (sometimes). Connections between sentences built up by pronoun references to different
+                              component parts of the meal (with sauce on it). Brief concluding statement may be included.
+
+
+                          ●   Full stops, capital letters, exclamation marks and question marks mostly accurate; commas used
+                              in lists.
+                                                                                                                                               2 marks
+
+
+
+       Band D3            ●   Sentences are mostly grammatically sound. Some subordination: because, if (if you don’t like
+                              vegetables). Adverbials (In the middle) and expanded noun phrases (long delicious strings) vary
+                              construction of sentences. Tense choice is generally consistent and appropriate. Some variation in
+                              subjects (You, Roast potatoes). Ideas developed within sections. Connections between ideas established
+                              and maintained, eg by reference to a previous part of the text (that’s what is so special about pizza).
+
+
+                          ●   Most sentences correctly demarcated; some commas mark phrases or clauses.
+                                                                                                                                               3 marks
+
+
+
+       Band D4            ●   Compound and complex sentences used, with varied connectives, eg although, which, who (who
+                              would try this meal). Expanded phrases and clauses express ideas economically. Additional words and
+                              phrases (utterly) may be included. Organisation supports thorough coverage and emphasis on main
+                              components of the meal (but on the inside …).
+
+                          ●   Range of punctuation used, almost always correctly, eg brackets, dashes, colons.
+                                                                                                                                               4 marks
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+46
+===== PAGE 49 =====
+SECTION E          COMPOSITION AND EFFECT
+                        Assessment focuses:  write imaginative, interesting and thoughtful texts
+                                                   produce texts which are appropriate to task, reader and purpose
+
+
+
+    Band E1             ●   A short series of points and comments; purpose possibly unclear.
+
+                        ●   Detail sometimes included to expand content, eg simple description (hot), or simple statement of
+                            attitude (It is very tasty).
+                                                                                                                                                  1 mark
+
+
+    Band E2             ●   Descriptive form used; may focus on one aspect of the meal, eg taste, texture (spicy, crunchy, crispy);
+                            may include listing of ingredients.
+
+                        ●   Writing shows evidence of viewpoint, eg positive statements about the meal (best food in the world).
+
+
+                        ●   Vocabulary choice is mostly relevant; some word choice supports appeal (gorgeous) although not
+                            consistently (really nice).
+                                                                                                                                             2–3 marks
+
+
+     Band E3            ●   Descriptive form is maintained, eg coverage includes detail about several elements of the meal (the
+                            pasta … the garlic bread) and considers the senses (warm and squishy inside).
+
+                        ●   A viewpoint is established, eg writing uses evaluative comment or emotive appeal to promote meal
+                            (makes your tongue tingle with joy …).
+
+
+                        ●   Stylistic choices contribute to descriptive effect, eg specific vocabulary (sprinkled on top), appealing
+                            phrases (a dollop of red sauce).
+                                                                                                                                             4–5 marks
+
+
+    Band E4             ●   Adaptation for reader, eg direct appeal (the feel of the crust tempts you …). Thorough coverage of
+                            points with reference to several senses.
+
+                        ●   The writer’s viewpoint is consistent and controlled, eg enthusiasm is supported by details about the
+                            meal (aromatic spices wafting around your nose).
+
+
+                        ●   Stylistic features maintain interest, eg vivid or sensuous description of food (dab the chips in the cold,
+                            rich, creamy ketchup).
+                                                                                                                                             6–7 marks
+
+
+    Band E5             ●   Reader informs choice and placing of content, eg the writer prioritises descriptive detail and
+                            information thought to be of most interest to the reader.
+
+                        ●   Viewpoint well controlled and convincing, eg writer appears authoritative and knowledgeable about
+                            the meal.
+
+
+                        ●   Range of stylistic features manipulated to fully support purpose and inform, eg word choice integrates
+                            appeal to the senses and enhances description of the meal (encrusted with tiny salt granules).
+                                                                                                                                                8 marks
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                          47
+===== PAGE 50 =====
+SENTENCE STRUCTURE                                                                                                                PUNCTUATION & TEXT
+                                                                                                                                ORGANISATION
+
+                                               My favote kind of food is Ravaoil.                                               sentence correctly
+                                               If you haven’t taste it before                                                   demarcated (D2) but
+some subordination                             you should   it is brilliant! If you like                                        elsewhere a boundary
+(above D2), but use is                         Tomoto suce you be ok, also you                                                  is ignored
+
+repetitive                                     should try it if you like meat.
+                                               It is cut out into a pack                                                        simple, repetitive
+                                               shape with curly edges. It doesn’t                                               pronoun reference
+simple connectives                             really smell of anything but what                                                back to ‘Ravaoil’
+used to link clauses                           you can smell is the steam                                                       links sentences
+(D2)                                                                                                                            (below D2)
+                                               coming of the Ravaoil so it
+                                               can get hot, but it is naice.                                                    short statement to
+                                                                                                                                end the piece (D2)
+
+
+
+
+
+
+
+
+
+
+
+
+         SENTENCE                                             COMPOSITION & EFFECT
+        STRUCTURE,
+     PUNCTUATION &                          Brief description of the meal’s appearance (pack shape) and attempts
+  TEXT ORGANISATION                         to help the reader understand what it tastes like (If you like Tomoto
+                                            suce, if you like meat) (E2).
+           Summary                          Some sentences convey the writer’s enthusiasm for the meal (it is
+                                            brilliant!) (E2).
+  Sentence demarcation with                 Occasional word choice supports description (curly edges, steam)
+  full stops and capital                    but vocabulary is predominantly general (hot, naice) (E2).
+  letters, simply connected
+  clauses and a brief                                                    Summary
+  conclusion lead to an
+  award of 2 marks.                    The inclusion of some relevant detail about the meal and some
+  Although there is some               impression of the writer’s enjoyment provide evidence for Band E2.
+  subordination, further               However, more descriptive vocabulary choices would be necessary for
+  evidence of expansion and            the higher mark in this band.
+  connection within the text
+  would be necessary for an
+  award in the next band.
+
+      Band D2 – 2 marks                                              Band E2 – 2 marks
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+48
+===== PAGE 51 =====
+SENTENCE STRUCTURE                                                                                                                PUNCTUATION & TEXT
+                                                                                                                             ORGANISATION
+
+                                         My favourite dish is Tuna Pasta. It is just                                         evidence of secure
+                                         plain heated up pasta with tuna emptied                                             sentence demarcation
+                                         over the top of it.                                                                 (D3)
+subordination (D3)
+                                         It has a nice smell because it isn’t too plain or
+                                         too fishy. The top of the dish looks like a bush,                                   comma used to
+adverbial (D3)                           because the tuna is shreaded into tiny little                                       separate clauses
+                                                                                                                             (D3)
+                                         pieces.
+
+
+expanded noun                            The pasta should fill up a full size plate. The
+phrases (D3)                             tinned tuna is best because the oil makes the
+                                         tuna more juicy. This makes the tuna more                                           connections in text:
+                                                                                                                             reference back to
+                                         softer which is easier to chew.                                                     the previous
+                                                                                                                             sentence
+                                                                                                                             establishes link
+                                                                                                                             (D3)
+
+
+
+
+
+
+
+         SENTENCE                                           COMPOSITION & EFFECT
+        STRUCTURE,
+     PUNCTUATION &                         The description covers several aspects of the meal, including some
+  TEXT ORGANISATION                        visual detail (tiny little pieces) and attempts to inform the reader
+                                           (looks like a bush) (above E2).
+           Summary                         Parts of the writing give a positive impression of the meal
+                                           (more juicy, easier to chew) (E2).
+ Although there is limited                 Some vocabulary choice supports the description (fishy, shreaded)
+ punctuation within the                    but this is not consistent (nice smell) (E2).
+ sentence, evidence of
+ secure demarcation                                                     Summary
+ together with expansion,
+ subordination and                    The description promotes the meal and some words and phrases add
+ reference between                    detail and interest. Attempts to develop coverage and explain the meal to
+ sentences justify the award          the reader suggest the higher mark in Band E2.
+ of 3 marks.
+
+      Band D3 – 3 marks                                            Band E2 – 3 marks
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                            49
+===== PAGE 52 =====
+SENTENCE STRUCTURE                                                                                                                PUNCTUATION & TEXT
+                                                                                                                          ORGANISATION
+
+                                              My favourite meal is a Jacket potato.                                       secure demarcation of
+                                                                                                                          the sentence is sustained
+variation in subjects                         It is thoroughly enjoyable to eat.                                          throughout the piece
+(D3)                                          The smell is breathtaking and amazing.                                      (D3)
+                                              You can taste it dissolve in your mouth
+                                              as quick as a mouse running across a
+subordination                                 room. It looks fluffy and has the most
+contributes to                                magnificant colour. It looks as yellow
+sentence complexity
+(D3)                                          and as tasty as a vanilla ice cream.
+                                                 The delicious, crispy skin is edible
+expanded noun                                 too. It looks fantasticly tasty and                                         connections in text:
+phrases (D3)                                  amazingly good. I could have it                                             a new topic (skin)
+                                              every day of the year. Everything                                           is linked with the
+                                              about Jacket potatoes are divine. There                                     previous section
+                                                                                                                          (D3)
+adverbial (D3)                                could not be anything bad about
+                                              it. The skin is a wonderful brown colour
+                                              like the branch of a tree.                                                  some weakness in
+                                                 Jacket potatoes are                                                      the grouping of
+                                              definately my favourite meal.                                               ideas (below D3)
+
+
+
+         SENTENCE                                          COMPOSITION & EFFECT
+       STRUCTURE,
+     PUNCTUATION &                        Different parts of the potato are described (The skin), some with
+  TEXT ORGANISATION                       visual images to help the reader (like the branch of a tree) and some
+                                          reference to other senses (The smell is …) (E3).
+          Summary                         A consistently enthusiastic attitude is maintained (enjoyable,
+                                          amazingly good) (E3), but some evaluative comments are general
+ Some grouping of ideas is                rather than specific (below E3).
+ not secure and comma use                 Some vocabulary choices are precise (dissolve) and add persuasive
+ is limited, but nevertheless,            appeal (fluffy, crispy) (E3).
+ evidence of expansion,
+ adverbials, sentence                                                 Summary
+ variation and consistency
+ of demarcation justify the          The use of images to describe the potato,  together with consideration of
+ award of 3 marks.                   other senses and some careful word choices,  show an awareness of
+                                     purpose and indicate a mark in Band E3. More specific use of evaluative
+                                     comment would be necessary for higher mark in band.
+
+      Band D3 – 3 marks                                           Band E3 – 4 marks
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+50
+===== PAGE 53 =====
+SENTENCE STRUCTURE                                                                                                                PUNCTUATION & TEXT
+                                                                                                                           ORGANISATION
+
+                                    My favourite meal is pizza with chips
+                                    because it smells lovely and heavenly.
+
+adverbial (D3)                      When you look at it you see a circular shape
+                                    with a brown crust sarounding the hole thing.                                          development of ideas
+                                    The top of the pizza look creamy                                                       within sections (D3):
+subordination (D3)                  with cheese. At the bottom of the pizza is a soft                                      spatial references used
+                                    dough witch all adds to the taste. In the middle                                       to organise this
+                                                                                                                           paragraph
+                                    is a thick coat of tamato sauce. The chips are yellow
+expanded noun                       and soft, also they are long and thin.                                                 comma used to
+phrases (D3)                                                                                                               separate clauses
+                                    It tastes like melted cheese on toast with                                             (D3)
+                                    tamato sauce but even nicer. It tastes creamy                                          secure sentence
+adverbial (D3)                      and it’s hot. When you eat it the taste lasts                                          demarcation (D3)
+                                    in your moutn. It melts in your mouth therefore
+                                    making it delisious and making it the best meal
+                                    ever.
+
+
+
+
+         SENTENCE                                           COMPOSITION & EFFECT
+        STRUCTURE,
+     PUNCTUATION &                        Thorough coverage includes visual description of different parts of
+  TEXT ORGANISATION                       the pizza (brown crust sarounding the hole thing) and developed
+                                          reference to taste (creamy, like melted cheese) (E3).
+          Summary                         Evaluative phrases create an attractive impression of the meal
+                                          (all adds to the taste, but even nicer) (E3).
+ Expanded noun phrases,                   Careful selection of phrases adds specific detail to description
+ adverbials and sentences                 (circular shape, soft dough, thick coat) (E3).
+ extended by subordination
+ give evidence for Band D3;                                            Summary
+ development of ideas and
+ secure demarcation                  Use of detail, well-chosen vocabulary and the sustained development of
+ confirm the mark. Further           content contribute to an appealing description and lead to the award of
+ use of punctuation within           the higher mark in Band E3. Further adaptation for the reader,
+ the sentence and greater            particularly at the beginning of the piece, would be necessary for an
+ variation of sentence               award in the next band.
+ structure would be
+ necessary for award in
+ highest band.
+
+      Band D3 – 3 marks                                           Band E3 – 5 marks
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                           51
+===== PAGE 54 =====
+SENTENCE STRUCTURE                                                                                                                PUNCTUATION & TEXT
+                                                                                                                        ORGANISATION
+
+sentence variation                 My favourite meal is ackee and saltfish. It’s an
+(D4): simple sentence              amazing dish full of colours so vibrant it catches                                   range of
+                                                                                                                        punctuation
+                                   your attension straight away. The fragrance makes                                    includes
+subordinate clause                 your mouth water. It gives you stress releaf when                                    accurately placed
+contributes to                                                                                                          apostrophes of
+sentence complexity                you smell it.                                                                        omission, brackets
+                                   It’s also like a festival of textures such as soft and                               (D4)
+
+short imperative for               chewy. In the end (when you finally placed it in your
+effect                             mouth) you’ll feel an explosion of flavours so
+                                   heavenly you’ll want more and more each time. The                                    phrase contributes
+expanded phrase                    best thing about it is that it satisfies your apetite                                to shape of text by
+expresses meaning                                                                                                       creating emphasis
+economically (D4)                  whatever you feel. Its also quite easy to make.                                      (D4)
+                                   Ackee and saltfish was originally made in Jamaica.
+                                   My auntie was the first person who made me ackee
+additional word to                 and saltfish when I was five and ever since then
+give shade of                      it’s been my favourite meal. You can eat it with
+meaning (D4)
+                                   bread, dumplings or nothing at all. Come now! Your
+varied connectives                 life time experience is yet to come.
+
+link clauses (D4)
+
+
+
+
+
+
+
+
+
+
+
+         SENTENCE                                         COMPOSITION & EFFECT
+        STRUCTURE,
+     PUNCTUATION &                       Appeal to the reader is integrated into the description (when you
+  TEXT ORGANISATION                      finally placed it in your mouth) and used for final impact (Come
+                                         now!) (E4).
+          Summary                        Viewpoint is authoritative: writer makes informative comments
+                                         (originally made in Jamaica) (above E4).
+  A range of connectives,                Words and phrases to interest and excite (vibrant, festival of
+  expanded phrases and                   textures, explosion of flavours) (E4).
+  varied sentence structures
+  give evidence for Band D4;                                         Summary
+  this is supported by
+  organisation which creates        The writing presents a persuasive and knowledgeable description,  which
+  emphasis together with            appeals to the senses and conveys the reasons for the writer’s enthusiasm,
+  accurate punctuation.             leading to an award of 7 marks. Slightly more description of the meal
+                                    itself would be necessary for 8 marks.
+
+      Band D4 – 4 marks                                         Band E4 – 7 marks
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+52
+===== PAGE 55 =====
+SENTENCE STRUCTURE                                                                                                                PUNCTUATION & TEXT
+                                                                                                                                 ORGANISATION
+
+                                      My favourite meal is a roast meal – Roast                                                  appropriately used dash
+                                      Beef. The taste of the roast beef is a treat                                               contributes to range of
+                                      worth waiting for. The gravy cooked with the                                               punctuation (D4)
+                                      meat will be a treat anyday.                                                               although elsewhere
+                                                                                                                                 there is incorrect
+                                      The braised carots and pastnips taste like                                                 punctuation use
+sentence complexity:                  stars melting in your mouth. The yorkshire                                                 (below D4)
+
+expanded phrases                      puddings drowning in gravy is the best treat
+(D4)                                  you could ask for. The gravy, the roast beef
+
+                                      and pea’s taste like sunbeams.
+
+                                      The smell wafts underneath doors and                                                       organisation (D4):
+                                      spread throughout the house, slipping through                                              first part of the
+                                                                                                                                 paragraph focuses
+sentence complexity:                  key holes, welcoming you towards the                                                       on smell –
+additional clauses                    spectacular meal awaiting you in the
+link ideas together                   kitchen. The sight of the churines of                                                      – the switch to
+within a long but well                gravy, the bowl of vegetables, and the                                                     appearance creates
+structured sentence                                                                                                              emphasis
+(D4)                                  platter of meat, and the tray of yorkshire
+                                      pudding is irresistable.
+varied sentence                                                                                                                  thorough coverage
+structure (D4):                       The thing that makes it so special,                                                        (D4): final
+simple joining with                   is that you look forward to having on a                                                    paragraph develops
+‘and’ used for effect                 Sunday. The very smell of it, you only                                                     theme of
+                                      smell once a week on Sundays. Having it in the evening,                                    ‘specialness’
+additional words for                  then going to bed, feeling warm full, is also
+emphasis (D4)                         a treat that a roast dinner provides.                                                      range of
+                                                                                                                                 punctuation (D4):
+                                                                                                                                 correct
+                                                                                                                                 capitalisation
+
+         SENTENCE                                             COMPOSITION & EFFECT
+        STRUCTURE,
+     PUNCTUATION &                          Content is well placed to arouse reader’s interest: the description of
+  TEXT ORGANISATION                         the entire meal (The sight of the churines …) delayed for impact
+                                            (E5).
+           Summary                          The writer convincingly emphasises the significance of the meal
+                                            (only smell once a week on Sundays) (E5).
+ Controlled management of                   Word choice consistently appeals to the senses (wafts, drowning in
+ complex sentence                           gravy); use of detail enhances description (braised, platter) (E5).
+ structures varied to support
+ meaning, together with                                                   Summary
+ developed organisation of
+ ideas and mostly correct              The description creates excitement by building up anticipation, as well as
+ punctuation, merit the                exploring the meal’s impact through the senses. This full account reveals
+ award of 4 marks.                     why the meal is special from the writer’s point of view and justifies an
+                                       award of the top mark.
+
+      Band D4 – 4 marks                                              Band E5 – 8 marks
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                                                  53
+===== PAGE 56 =====
+                    The spelling test
+
+
+
+
+
+                    The words omitted from the children’s spelling test are those printed in bold in the version below.
+
+
+
+
+
+                                           Bacteria
+
+
+
+
+
+            The importance of                                 their handswashing                        Some bacteria live in the digestive systems of humans and
+                    before              a meal is emphasised to small children                          animals. This benefits the bacteria as they have a regular
+            as a way of keeping                                . But do you everhealthy                         supply              of food, and benefits humans and
+            think about germs and                                ? It is true thatdisease               animals as the bacteria                                 nutrients fromrelease
+
+            some bacteria, and other micro-organisms, can cause                                         the food that would otherwise pass through them.
+                    serious             problems, but most bacteria are not
+                                                                                                        Humans have found many                                       ways tosurprising
+            especially harmful. In fact, without bacteria, there would be
+            no life on Earth as we know it.                                                             turn some extraordinary bacteria and other micro-organisms
+                                                                                                        to our                                      . We use theadvantage
+            Bacteria that live in soil break down, or decompose, the                                            properties               of bacteria to produce milk and to
+
+            remains of dead plants and animal                                        .material          make cheese, butter and yoghurt. Bacteria can also be used
+            In the                                , the bacteria makeprocess                            in                                       to stop the effects of other medicine
+                     essential               substances                                                 bacteria that cause                                       illness.    physical
+
+                     available               to be used by living plants as they
+            grow. These pass to the animals that eat the plants. Of                                     No one knows how many                                       of varieties
+
+            course the bacteria do not do this to be helpful; it is just the                            bacteria there might be, or what they could all be used for.
+            way they obtain the energy they need to                                                     But one thing to                                       is that if we, orremember
+
+                    survive            .                                                                any other organism, can benefit from this it may be more by
+                                                                                                        chance than                                . design
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+54
+===== PAGE 57 =====
+Quick reference mark scheme for the spelling test
+
+
+                     1.      washing                                 11.    supply
+
+                     2.      before                                    12.    release
+
+                     3.      healthy                                   13.    surprising
+
+                     4.      disease                                  14.    advantage
+
+                     5.      serious                                   15.    properties
+
+                     6.      material                                  16.    medicine
+
+                     7.      process                                  17.    physical
+
+                     8.      essential                                18.    varieties
+
+                     9.      available                                19.    remember
+
+                     10.    survive                                   20.    design
+
+
+
+Scoring spelling
+
+Markers will complete the total mark box, calculate the spelling mark, and enter this in the back
+of the shorter writing task and spelling test booklet.
+
+
+                                         Number of          Spelling
+                                        correct words      test mark
+
+                                                 00
+
+                                               1–3                        1
+
+                                               4–6                        2
+
+                                               7–9                        3
+
+                                             10–12                      4
+
+                                             13–15                      5
+
+                                             16–18                      6
+
+                                             19–20                      7
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                       55
+===== PAGE 58 =====
+
+===== PAGE 59 =====
+
+===== PAGE 60 =====
+                                                                                                       EARLY YEARS
+
+
+
+                                                                                                       NATIONAL
+                                                                                                       CURRICULUM
+                                                                                                       5–16
+
+
+
+                                                                                                       GCSE
+
+
+
+                                                                                                       GNVQ
+
+
+
+                                                                                                       GCE A LEVEL
+
+
+
+                                                                                                       NVQ
+
+
+
+                                                                                                       OTHER
+                                                                                                       VOCATIONAL
+                                                                                                       QUALIFICATIONS
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+For more information, contact:
+QCA key stage 2 team, 83 Piccadilly, London W1J 8QA
+
+
+For more copies, contact:
+QCA Publications, PO Box 29, Norwich NR3 1GN
+(telephone 08700 606015; fax 08700 606017)
+
+
+Order ref: QCA/05/1360 (mark schemes pack)
+
+
+
+
+
+
+
+                                                                                                            264765

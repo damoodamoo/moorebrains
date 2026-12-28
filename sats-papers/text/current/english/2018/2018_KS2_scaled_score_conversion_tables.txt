@@ -1,0 +1,189 @@
+
+===== PAGE 1 =====
+ How to convert key stage 2    raw scores to scaled scores
+
+ The tables show each of the     possible raw scores on the 2018        key stage 2  tests. To convert each
+ pupil’s raw score to a scaled score, look up the raw score and read across to the appropriate scaled
+ score. A scaled score of 100 or more shows the pupil has met the expected standard in the test.
+
+ Pupils need to have a raw score of 3 marks to be awarded the minimum scaled score.  If a pupil has
+ a raw score of 0 to 2 marks, the scaled score field for the pupil in the ‘Pupil results’ section of NCA
+ tools will be ‘N’. The outcome of the test for the pupil will be ‘NS’, expected standard not achieved.
+
+
+          English Reading                                    English Reading                                      English Reading
+    Raw score                Scaled                    Raw score                Scaled                      Raw score                Scaled
+                              score                                              score                                                score
+           0                                                  17                   92                             34                   105
+           1                                                  18                   93               No scaled     35                   106
+                           score (N)
+           2                                                  19                   93                             36                   107
+
+           3                    80                          20                   94                               37                   107
+           4                    80                          21                   95                               38                   108
+           5                    81                          22                   96                               39                   109
+           6                    82                          23                   96                               40                   110
+           7                    83                          24                   97                               41                   112
+
+           8                    84                          25                   98                               42                   113
+           9                    85                          26                   98                               43                   114
+          10                   86                          27                   99                                44                   115
+          11                   87                             28                   100                            45                   117
+          12                   88                             29                   101                            46                   118
+
+          13                   89                             30                   101                            47                   120
+          14                   90                             31                   102                            48                   120
+          15                   90                             32                   103                            49                   120
+          16                   91                             33                   104                            50                   120
+
+
+
+                                                                                1                                               Published July 2018
+===== PAGE 2 =====
+          Mathematics                                                 Mathematics                                                Mathematics
+Raw score                   Scaled                         Raw score                    Scaled                         Raw score                   Scaled
+                             score                                                       score                                                      score
+        0                                                         28                   91                            56                   99
+        1                                                    29                   91                            57                   99 No scaled
+                          score (N)
+        2                                                    30                   91                            58                   99
+        3                    80                            31                   92                            59                   99
+
+        4                    80                            32                   92                            60                   99
+        5                    80                            33                   92                                            61                      100
+        6                    80                            34                   93                                            62                      100
+        7                    81                            35                   93                                            63                      100
+        8                    81                            36                   93                                            64                      100
+
+        9                    82                            37                   94                                            65                      101
+       10                   83                            38                   94                                             66                      101
+       11                   83                            39                   94                                             67                      101
+       12                   84                            40                   94                                             68                      101
+       13                   84                            41                   95                                             69                      102
+
+       14                   85                            42                   95                                             70                      102
+       15                   86                            43                   95                                             71                      102
+       16                   86                            44                   96                                             72                      102
+       17                   86                            45                   96                                             73                      103
+       18                   87                            46                   96                                             74                      103
+
+       19                   87                            47                   96                                             75                      103
+       20                   88                            48                   97                                             76                      103
+       21                   88                            49                   97                                             77                      104
+       22                   89                            50                   97                                             78                      104
+       23                   89                            51                   97                                             79                      104
+
+       24                   89                            52                   98                                             80                      104
+       25                   90                            53                   98                                             81                      105
+       26                   90                            54                   98                                             82                      105
+       27                   90                            55                   98                                             83                      105
+
+
+
+
+                                                                            2                                              Published July 2018
+===== PAGE 3 =====
+       Mathematics                               Mathematics                               Mathematics
+Raw score           Scaled               Raw score            Scaled               Raw score            Scaled
+                    score                                     score                                     score
+     84               105                      93               108                     102               113
+     85               106                      94               109                     103               113
+     86               106                      95               109                     104               114
+     87               106                      96               110                     105               115
+
+     88               107                      97               110                     106               116
+     89               107                      98               110                     107               117
+     90               107                      99               111                     108               118
+     91               108                     100               111                     109               120
+     92               108                     101               112                     110               120
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                      3                                              Published July 2018
+===== PAGE 4 =====
+         English grammar,                                        English grammar,                                        English grammar,
+   punctuation and spelling                                punctuation and spelling                                punctuation and spelling
+    Raw score                  Scaled                       Raw score                  Scaled                       Raw score                 Scaled
+                                score                                                   score                                                  score
+            0                                                      24                   93                                 48                    105
+            1                                                    25                   93               No scaled           49                    106
+                             score (N)
+            2                                                    26                   94                                   50                    106
+            3                    80                            27                   94                                     51                    107
+
+            4                    80                            28                   95                                     52                    107
+            5                    80                            29                   95                                     53                    108
+            6                    81                            30                   96                                     54                    109
+            7                    82                            31                   96                                     55                    109
+            8                    83                            32                   97                                     56                    110
+
+            9                    84                            33                   97                                     57                    111
+           10                   84                            34                   98                                      58                    111
+           11                   85                            35                   98                                      59                    112
+           12                   86                            36                   99                                      60                    113
+           13                   87                            37                   99                                      61                    114
+
+           14                   87                                 38                    100                               62                    115
+           15                   88                                 39                    100                               63                    116
+           16                   88                                 40                    101                               64                    117
+           17                   89                                 41                    101                               65                    118
+           18                   90                                 42                    102                               66                    120
+
+           19                   90                                 43                    102                               67                    120
+           20                   91                                 44                    103                               68                    120
+           21                   91                                 45                    103                               69                    120
+           22                   92                                 46                    104                               70                    120
+           23                   92                                 47                    104
+
+
+
+
+© Crown copyright 2018
+
+
+
+
+
+
+                                                                            4                                              Published July 2018

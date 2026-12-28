@@ -1,0 +1,1790 @@
+
+===== PAGE 1 =====
+
+===== PAGE 2 =====
+Contents
+
+1. Introduction                                                                                    3
+
+2. Structure of the key stage 2 mathematics test                                                   3
+
+3. Content domain coverage                                                                         3
+
+4. Explanation of the mark schemes                                                                 5
+
+5. General marking guidance                                                                        5
+5.1 Applying the mark schemes                                                                      5
+5.2 General marking principles                                                                     6
+6.  Marking specific types of question: summary of additional guidance                           13
+6.1 Answers involving money                                                                      13
+6.2 Answers involving time                                                                       14
+6.3 Answers involving measures                                                                   15
+7. Mark schemes for Paper 1: arithmetic                                                          16
+
+8. Mark schemes for Paper 2: reasoning                                                           21
+
+9. Mark schemes for Paper 3: reasoning                                                           27
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ Page 2 of 36
+===== PAGE 3 =====
+1. Introduction
+
+The Standards and Testing Agency (STA) is responsible for the development and delivery of
+statutory tests and assessments. STA is an executive agency of the Department for Education.
+
+The 2017 test assesses the 2014 national curriculum. This test has been developed to meet
+the specification set out in the test framework for mathematics at key stage 2. The test
+frameworks are on the GOV.UK website at www.gov.uk/government/publications/key-stage-2-
+mathematics-test-framework.
+
+A new test and mark schemes will be produced each year.
+
+The key stage 2 tests will be marked by external markers.
+
+Scaled score conversion tables are not included in this document. Conversion tables will be
+produced as part of the standards maintenance process. Scaled score conversion tables for
+the 2017 tests will be published at www.gov.uk/guidance/scaled-scores-at-key-stage-2 in
+July 2017.
+
+The mark schemes are provided to show teachers and markers how the tests are marked. The
+pupil examples are based on answers gathered from the test trialling process.
+2. Structure of the key stage 2
+     mathematics test
+
+The key stage 2 mathematics test materials comprise:
+  •  Paper 1: arithmetic (40 marks)
+  •  Paper 2: reasoning (35 marks)
+  •  Paper 3: reasoning (35 marks).
+3. Content domain coverage
+
+The 2017 test meets the specification set out in the test framework. Table 1 sets out the areas
+of the content domain that are assessed in papers 1, 2 and 3.
+
+The references are taken from the test framework. A question assessing 4C7, for example, sets
+out to ‘multiply two-digit and three-digit numbers by a one-digit number using a formal written
+layout’ and is taken from the year 4 programme of study.
+
+
+
+
+
+
+
+
+
+
+
+                                                                                            Page 3 of 36
+===== PAGE 4 =====
+Table 1: content domain coverage of the 2017 key stage 2 mathematics test
+
+         Paper 1: arithmetic                    Paper 2: reasoning                   Paper 3: reasoning
+
+       Qu.          Content domain reference                 Qu.          Content domain reference                 Qu.         Content domain reference
+
+         1                      4N2b                        1a                      4S2                          1                     5C6b
+         2                       4C2                         1b                      4S2                          2                      3C8
+         3                       4F4                          2                      5C6b                         3                      4C8
+         4                      4C6b                         3                      4C6a                        4a                 6N5/6S1
+         5                       3C1                          4                   4C4/4S2                     4b                 6N5/6S1
+         6                       5F8                          5                      4N2b                         5               3M9a/4F10b
+         7                       4C2                          6                       5F8                          6                      5S1
+         8                       3C7                          7                     4M4c                         7                      6P2
+         9                      4C6a                         8                       5C4                          8                      6C5
+        10                      4C7                          9                       4F2                          9                   5S1/4S2
+        11                      4C2                         10                      5N4                         10                     4M5
+        12                      4F4                        11a                     6A2                         11                     6G5
+        13                     3N2b                       11b                     6A2                         12                     4C8
+        14                      6C9                         12                     6G2b                        13                6G2a/4G4
+        15                     6F5a                        13                    5M9a                        14                6R1/5M9a
+        16                     5C6a                        14                      6R4                         15                     3G2
+        17                     5C7b                        15                     5N3b                        16                    5C8b
+        18                     6F9a                        16                     5G4b                        17                 6F11/6F3
+        19                     5C6b                        17                      6P3                         18               5C5c/5C5d
+        20                     6C7b                        18                      6R2                         19                     4N6
+        21                      4F8                                 19                 6C8/5M9a                    20               5M7b/5C7a
+        22                     6C7a                        20                     6F11                       21a                 6F4/6A3
+        23                      5F4                         21                 5M9b/6R3                   21b                 6F4/6A3
+        24                     6C7a                        22                      6R3                         22                     6A1
+        25                      5F8                         23                      6F4                         23                     6A4
+        26                      6F4                                                                                  24                6M8b/6R1
+        27                     6F5b
+        28                     6F5b
+        29                      6R2
+        30                      6F4
+        31                      6R2
+        32                      6F4
+        33                     6F9b
+        34                      6R2
+        35                      5F5
+        36                     6C7b
+
+
+
+
+
+
+
+  Page 4 of 36
+===== PAGE 5 =====
+4. Explanation of the mark schemes
+
+The marking information for each question is set out in the form of tables (sections 7, 8 and 9).
+
+The purpose of the mark scheme is to define the acceptable answers for each question within
+the test. Answers other than those listed may be acceptable if they meet the marking criteria.
+
+The ‘Qu.’ column on the left-hand side of each table provides a quick reference to the question
+number and part.
+
+The ‘Requirement’ column may include two types of information:
+  •  a statement of the requirements for the award of each mark, with an indication of whether
+     credit can be given for an appropriate method
+  •  examples of some different types of correct answer.
+
+The ‘Mark’ column indicates the total number of marks available for each question part.
+
+The ‘Additional guidance’ column indicates alternative acceptable answers and guidance,
+such as the range of acceptable answers, where necessary. This column may also provide
+details of specific types of answer which are unacceptable. For most questions, however, there
+will be unacceptable answers that are not listed.
+5. General marking guidance
+
+5.1 Applying the mark schemes
+
+To ensure consistency of marking, the most frequent procedural queries are listed in
+section 5.2 along with the action the marker will take. This is followed by further guidance
+on pages 13 to 15 relating to marking questions involving money, time and other measures.
+Unless otherwise specified in the mark scheme, markers will apply these guidelines in all cases.
+
+Recording marks awarded
+
+Marking will take place on screen with markers viewing scanned images of pupils’ responses.
+Marks will be entered into the marking system in accordance with the guidance for the
+on-screen marking software.
+
+For each question, markers will record the award 3, 2, 1 or 0 as appropriate, according to the
+mark scheme criteria. There will be provision in the software to record questions not attempted.
+The software will aggregate marks automatically.
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                               Page 5 of 36
+===== PAGE 6 =====
+5.2 General marking principles
+
+Table 2: General marking principles for all papers
+
+  1.   The pupil’s answer               Markers will use their judgement to decide whether the
+       does not match closely           answer corresponds with details in the ‘Requirement’
+       any of the examples              column of the mark scheme. Reference will also be made to
+       given in the mark                the ‘Additional guidance’ column.
+       scheme.
+
+  2.   The pupil has                    Pupils may provide evidence in any form as long as its
+       answered                         meaning can be understood. Diagrams, symbols or words
+       in a non-standard way.           are acceptable for explanations or for presenting an answer.
+
+  3.   The correct answer               The mark(s) will not be awarded for crossed-out or erased
+       or working has been              answers or working.
+       crossed out or erased
+       and not replaced.
+
+  4.   More than one answer             If all answers given are correct (or a range of answers is
+       is given.                        given, all of which are correct), the mark(s) will be awarded
+                                        unless the mark scheme states otherwise. If both correct
+                                        and incorrect answers are given, the mark(s) will not be
+                                        awarded unless the mark scheme states otherwise.
+
+  5.   No answer is given in            Where a pupil has unambiguously indicated the correct
+       the expected place,              answer, the mark(s) will be awarded. In particular, where
+       but the correct answer           a word or number is expected, a pupil may meet the
+       is given elsewhere.              requirement by annotating a graph or labelling a diagram
+                                        elsewhere in the question.
+
+  6.   The pupil’s answer is            A correct final answer will be awarded the mark(s).
+       correct, but the wrong
+       working is shown.
+
+  7.   The pupil has used               No alternative notation is accepted as representing a
+       alternative notation             decimal point in a number, e.g. a comma.
+       for a decimal point in           Refer to section 6 for guidance on marking specific types
+       a number.                        of question.
+
+
+  8.   The pupil has used               If the pupil has used a comma as a thousands separator
+       a symbol as a                    (positioned either correctly or incorrectly) and the digits are
+       thousands separator.             in the correct order, then the mark(s) will be awarded.
+
+                                        If any other symbol, e.g. decimal point or apostrophe, is
+                                        used, the mark(s) will not be awarded.
+
+
+
+
+
+ Page 6 of 36
+===== PAGE 7 =====
+9.   The answer in the                  A transcription error occurs when a pupil miscopies their
+     answer box is wrong                answer from the end of their working into the answer box.
+     due to a transcription             Where appropriate, detailed guidance will be given in the
+     error.                             mark scheme. For questions with no guidance, marks
+
+                                        will only be awarded for a transcription error if the wrong
+                                        answer is due to:
+                                          •   transposed digits in a number (e.g. 243 is written
+                                              as 324)
+                                           OR
+                                          •   one digit changed in a number of 4 or more digits
+                                              (e.g. 2,345 is written as 2,845).
+                                        The mark(s) will not be awarded for any other transcription
+                                        error including:
+                                          •   a decimal point positioned incorrectly (e.g. 12.34 is
+                                              written as 1.234 or 1234)
+                                          •   a change by a power of 10 (e.g. 200 is written as 20
+                                              or 2,000)
+                                          •   a digit added or removed (e.g. 123,456 written as
+                                              1233,456 or 12,456)
+                                          •   a negative sign added or removed.
+
+10. The pupil’s answer                  Answers should be given as single values in their simplest
+     is numerically                     form unless the mark scheme states otherwise, e.g. for
+     or algebraically                          = 536 − 30, the answer 500 + 6 will not be awarded
+     equivalent to the                  the mark.
+     answer in the                      For integer answers, e.g. 20, the answer 20 will be awarded
+     mark scheme.                       the mark; 80 will not be awarded the mark.1
+                                                     4
+                                        For decimal answers that include recurring digit(s), there
+                                        must be an unambiguous indication of the recurring digit(s).  .
+                                        For example, for 1, 0.16 or 0.1         6 will be awarded the mark and
+                                                  .       .  6
+                                        for 1, 0.142857 or 0.               142857 will be awarded the mark.
+                                            7
+
+                                        Where alternative responses are acceptable, this will be
+                                        indicated in the ‘Additional guidance’ column.
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                   Page 7 of 36
+===== PAGE 8 =====
+Table 3: General marking principles for paper 1 only (arithmetic)
+
+  11. The answer in the                   Misreads are not allowed in paper 1; the mark(s) will not
+       answer box is wrong                be awarded.
+       due to a misread of
+       numbers given in
+       the question.
+
+  12. The pupil has not                   If a pupil carries out their working somewhere on the page
+       recorded their working             other than beneath the given question as expected, then
+       beneath the given long             the pupil must start by rewriting the original question in
+       multiplication or                  order for it to be considered as a formal method.
+       long division.                     Please note that the operation sign does not need to be
+
+                                          given for long multiplication, provided the pupil’s working
+                                          shows the intention to multiply.
+
+  13. The pupil’s answer                  If a pupil reaches an integer answer using a formal method
+       to the long division               with no more than one arithmetic error, for example 25,
+       question includes a                then the mark(s) will be awarded for 25 r0 or 25.0, but the
+       remainder.                         mark(s) will not be awarded for 250
+
+                                          For answers with remainders, the remainder must be
+                                          expressed correctly.
+
+                                          If a pupil shows a remainder that is the same size as the
+                                          divisor or larger, for example, a remainder of 28 or 29 when
+                                          dividing by 28, the mark(s) will not be awarded because the
+                                          method is incomplete.
+
+                                          If a pupil reaches a non-integer answer using a formal
+                                          method with no more than one arithmetic error, for example
+                                          when dividing by 28, the pupil reaches the answer 6 r14,
+                                          then the mark(s) will be awarded for 614 or 6.5, but the
+                                                                                    14   28
+                                          mark(s) will not be awarded for 6 r28 or 6.14 or 614
+
+  14. The pupil’s long                    If a pupil’s formal method involves subtracting chunks, it is
+       division method                    not necessary to show a separate addition of the chunks.
+       involves subtracting               If the answer is not the correct total for their chunks, then
+       chunks of different                that is treated as one arithmetic error.
+       sizes.                             It should be noted that this method will only be accepted if
+
+                                          all chunks are of different sizes.
+
+
+
+
+
+
+
+
+
+
+ Page 8 of 36
+===== PAGE 9 =====
+Table 4: General marking principles for papers 2 and 3 only (reasoning)
+
+  15. More than one method               If a pupil gives more than one method, then the intended
+       is given.                         method is taken as the one which leads to the answer in the
+                                         answer box or an identified answer elsewhere. If no answer
+                                         is given, then all methods must be appropriate for the
+                                         method mark(s) to be awarded.
+
+  16. There appears to be                This occurs when a pupil misreads a number given in the
+       a misread of numbers              question and consistently uses a different number that does
+       or information given              not alter the original intention or difficulty of the question.
+       in the question that              For example, if 243 is misread as 248, both numbers may
+       affects the pupil’s               be regarded as comparable in difficulty. However, if 243
+       working and/or                    is misread as 245 or 240, the misread number may be
+       explanation.                      regarded as making the question easier. The misread of a
+                                         number may affect the award of marks.
+
+                                         Where appropriate, detailed guidance will be given in the
+                                         mark scheme. If no guidance is given, markers will examine
+                                         each case to decide whether the mark(s) will be awarded.
+
+                                         The mark(s) will not be awarded if:
+                                           •  it is a ONE-mark question
+                                           •  there is more than one misread number in a question
+                                           •  the mathematics is simplified
+                                           •  it is an explanation question
+                                           •  it is a misread of other information (not numbers)
+                                           •  the misread number is the same as any other number
+                                              in the question.
+
+                                         For TWO-mark questions that have a method mark,
+                                         one mark will be awarded if an appropriate method is
+                                         correctly followed through with the misread number to
+                                         give the correct follow-through answer, provided the
+                                         mathematics has not been simplified.
+
+                                         For THREE-mark questions, refer to the additional
+                                         guidance.
+
+  17. A misread or an                    In some instances, a misread or an arithmetic error in a
+       arithmetic error                  method leads to an answer with multiple decimal places.
+       results in an answer              In such cases, the method mark(s) will be awarded for an
+       with multiple decimal             answer that is correctly truncated or rounded provided the
+       places.                           method is appropriate. For example, 1.2345 is truncated
+                                         to 1.234
+
+
+
+
+
+
+                                                                                                  Page 9 of 36
+===== PAGE 10 =====
+18. The pupil has reversed              When values within the calculation are reversed, the mark(s)
+     values within a                    will only be awarded when the answer corresponds to the
+     calculation involving              correct calculation. For example, if the correct calculation is
+     subtraction or                     12 ÷ 4, the method mark(s) may be awarded for 4 ÷ 12 = 3,
+     division.                          but not for an answer other than 3
+
+                                        Reversed values within a calculation are not acceptable in
+                                        ‘explain’ questions.
+
+19. The pupil omits an                  If the correct sign of +, − , ×, or ÷ for an arithmetic operation
+     operation sign within              is missing, then the mark(s) will only be awarded if the
+     their working.                     working shown by the pupil is clear enough to indicate that
+                                        the required operation has been performed. This applies
+                                        even if the results of the required operation are incorrect.
+                                        For example, where the following is seen in working:
+
+                                          456
+                                          123
+
+                                          •   if the answer is larger than the greater of the given
+                                              values, e.g. 679, then addition is implied
+                                          •   if the answer is less than the first given value, e.g. 323,
+                                              then subtraction is implied.
+
+20. The pupil has used ‘an              For some questions, the mark scheme allows the award
+     appropriate method’.               of the method mark(s) for ‘evidence of an appropriate
+                                        method’, even if the answer is missing or incorrect. Refer to
+                                        the ‘Additional guidance’ column where appropriate.
+
+                                        For the award of the method mark(s) for an appropriate
+                                        method, there must be evidence of all the steps of the
+                                        appropriate method (i.e. any method that would lead to the
+                                        correct answer if there were no arithmetic errors and no
+                                        additional steps).
+
+                                        This means that, for every step, either:
+                                          •   the appropriate calculation to be carried out must
+                                              be shown
+                                           OR
+                                          •   if the calculation has not been written down, the
+                                              correct answer or correct follow-through answer must
+                                              be shown.
+
+
+
+
+
+
+
+
+Page 10 of 36
+===== PAGE 11 =====
+21. The pupil has used a               ‘Trial and improvement’ is regarded as an acceptable
+     trial and improvement             method, unless the mark scheme states otherwise.
+     method.                           For a ‘trial and improvement’ method to be awarded the
+
+                                       method mark(s):
+                                         •   there must be at least 3 trials, carried out correctly,
+                                             which each reduce the range in which the answer is
+                                             known to lie
+                                         •   there can be additional trials, which are correctly or
+                                             incorrectly carried out, and which may not reduce the
+                                             range in which the answer is known to lie
+                                         •   a final answer is not needed, unless the mark scheme
+                                             states otherwise.
+
+22. The answer in the                  Extra working occurs when a pupil writes the correct
+     answer box is wrong               answer in their working, and then continues to process the
+     due to the pupil                  information further.
+     continuing to give                If the extra working does not contradict the pupil's
+     extra working.                    appropriate method, the method mark(s) will be awarded.
+
+                                       If the extra working contradicts the pupil's appropriate
+                                       method, the method mark(s) will not be awarded.
+
+23. The pupil miscopies a              There will be instances when a pupil reaches a value in their
+     value from one part of            working, then restarts from a different value.
+     their method into the             The mark(s) will not be awarded if:
+     next part.
+                                         •   it is a ONE-mark question
+                                         •   there is more than one miscopy in the working
+                                         •   the mathematics is simplified as a consequence of
+                                             the miscopy
+                                         •   the miscopy does not follow transcription error rules
+                                             (see point 9).
+
+                                       The method mark(s) will only be awarded if an appropriate
+                                       method is correctly shown using the miscopied number
+                                       (which must follow transcription error rules).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                Page 11 of 36
+===== PAGE 12 =====
+24. The correct answer                 An embedded answer occurs when a pupil shows the
+     is embedded in the                correct answer within their working but then selects the
+     working.                          wrong answer from their working as their final answer or
+                                       leaves the answer box blank. For example, if a pupil shows
+                                       2.5 { 6 = 3 { 5 in the last line of their working and writes 5
+                                       in the answer box, whereas the correct answer is 3, then
+                                       this will affect the award of marks.
+
+                                       Where appropriate, detailed guidance will be given in the
+                                       mark scheme. If no guidance is given, markers will examine
+                                       each case to decide whether the mark(s) will be awarded.
+
+                                       For ONE-mark questions, the mark will not be awarded.
+
+                                       For TWO-mark questions that have a method mark,
+                                       one mark will be awarded, provided the pupil does not give
+                                       redundant extra working that contradicts work already done
+                                       or which adds to their appropriate method.
+
+                                       For THREE-mark questions, refer to the additional
+                                       guidance.
+
+25. The phrase ‘sight of’              For some questions, the mark scheme allows the mark(s)
+     is used in the mark               to be awarded for sight of a particular number or numbers
+     scheme.                           within a method. Such numbers are the correct answers to
+                                       partial steps within a method. The mark(s) will be awarded
+                                       if the given value is written anywhere associated with that
+                                       question.
+
+26. The pupil’s answer                 ‘Follow-through’ marks for an answer will only be awarded
+     correctly follows                 when specifically stated in the mark scheme.
+     through from earlier
+     incorrect work.
+
+27. The pupil has drawn                Markers will interpret the phrase ‘slight inaccuracies in
+     lines which do not                drawing’ to mean ‘within or on a circle of radius 2 mm with
+     meet at the correct               its centre at the correct point’.
+     point.
+
+
+
+
+
+
+
+                                        within the circle            on the circle            outside the circ                      le
+                                          - accepted                  - accepted                - not accepted
+
+
+
+
+
+
+
+Page 12 of 36
+===== PAGE 13 =====
+6.  Marking specific types of question:
+    summary of additional guidance
+
+6.1 Answers involving money
+
+                                       Accept                                     Do not accept
+
+ Where the £ sign          £3.20     £7
+ is given, e.g.
+ £3.20, £7                    £7.00
+
+  £                        Any unambiguous indication of      Incorrect placement of pounds
+                           the correct amount, e.g.           or pence, e.g.
+
+                           £3.20p                             £320
+
+                           £3 20 pence                        £320p
+
+                           £3 20                              Incorrect placement of decimal
+                           £3-20                              point or incorrect use or
+                                                              omission of 0 or use of comma
+                           £3:20                              as a decimal point, e.g.
+
+                           £3;20                              £3.2
+
+                                                              £3 200
+
+                                                              £32 0
+
+                                                              £3-2-0
+
+                                                              £3,20
+
+ Where the p sign          40p
+ is given, e.g.            Any unambiguous indication of      Incorrect or ambiguous use
+
+ 40p                       the correct amount, e.g.           of pounds or pence or use of
+           p                                                  comma as a decimal point, e.g.
+                           £0.40p
+                           0 40p                              0.40p
+
+                           £0-40p                             £40p
+
+                           0:40p                              £0,40p
+
+                           £0;40p
+
+
+
+
+
+
+
+                                                                               Page 13 of 36
+===== PAGE 14 =====
+                                        Accept                                     Do not accept
+
+ Where a unit is not        £3.20     40p
+ given, e.g.                320p      £0.40
+
+ £3.20, 40p
+                            Any unambiguous indication of       Incorrect or ambiguous use
+                            the correct amount, e.g.            of pounds or pence or use of
+                            £3.20p             £0.40 pence      comma as a decimal point,
+                                                                e.g.
+                            £3 20 pence       £0 40p            £320     £40
+
+                            £3 20 £0-40                         £320p    £40p
+
+                            £3-20 £0:40                         £3.2     0.4
+
+                            £3:20 £0;40                         3.20p    0.40p
+
+                            £3;20 £.40                          £3,20    0,40
+
+                            3.20 0.40                              £0,40p
+
+                            320 40
+
+                            3 pounds 20
+
+6.2 Answers involving time
+
+                                        Accept                                     Do not accept
+
+ A time interval, e.g.      2 hours 30 minutes
+ 2 hours 30 minutes         Any unambiguous, correct            Incorrect or ambiguous time
+                            indication, e.g.                    interval or use of comma as a
+                                                                decimal point, e.g.
+                            (0)2 h  30        150 minutes       2.30              230
+
+                            (0)2 h  30 min    150               2.3               2.30 min
+
+                            (0)2 30           2.5 hours         2.3 hours         2,5 hours
+                            (0)2-30           21 hours          2.3 h             2,30
+                                               2
+                            Digital electronic time, e.g.       2 h 3
+                            (0)2:30                (0)2;30
+
+
+
+
+
+
+
+
+
+ Page 14 of 36
+===== PAGE 15 =====
+                                                  Accept                                     Do not accept
+
+  A specific time, e.g.            (0)8:40 am
+
+  8:40 am,  17:20                  (0)8:40
+
+                                   twenty to nine
+
+                                   Any unambiguous, correct                    Incorrect time, e.g.
+                                   indication, e.g.                            8.4 am
+
+                                   (0)8.40                                     8.40 pm
+
+                                   (0)8;40                                     Incorrect placement of
+
+                                   0840                                        separators, spaces, etc. or
+                                   (0)8 40                                     incorrect use or omission of 0
+                                                                               or use of a comma as a
+                                   (0)8-40                                     decimal point, e.g.
+
+                                   Unambiguous change to                       840
+                                   12 or 24-hour clock, e.g.                   8:4:0
+
+                                   17:20 as 5:20 pm or 17:20 pm                8.4
+
+                                                                               084
+
+                                                                               8,40
+
+6.3 Answers involving measures
+
+                                                  Accept                                     Do not accept
+
+  Where units are                  8.6 kg
+  given, e.g.
+                                   Any unambiguous indication of               Incorrect or ambiguous use
+  8.6 kg                           the correct measurement, e.g.               of units or use of comma as a
+            kg                     8.60 kg                                     decimal point, e.g.
+
+                                   8.6000 kg                                   8600 kg
+             m                                                                 8 kg  600
+                                   8 kg  600 g
+               l                                                               8,60 kg
+
+                                                                               8,6000 kg
+
+
+If a pupil gives an answer with a unit different to the unit in the answer box, then their answer must be
+equivalent to the correct answer provided, unless otherwise indicated in the mark scheme.
+If a pupil leaves the answer box empty but writes the answer elsewhere on the page without any units,
+then that answer is assumed to have the units given in the answer box and the conditions listed above.
+
+
+                                                                                                    Page 15 of 36
+===== PAGE 16 =====
+7. Mark schemes for Paper 1: arithmetic
+
+
+ Qu.    Requirement                                                         Mark     Additional guidance
+
+   1      1,040                                                                       1m
+
+   2      2,525                                                                       1m
+
+   3       1 1OR        7                                                                 1m          Accept equivalent mixed numbers,
+              6         6                                                                             fractions or an exact decimal equivalent,
+                                                                                                      e.g. 1.16 (accept any unambiguous
+                                                                                                      indication of the recurring digit).
+
+                                                                                                      Do not accept rounded or truncated
+                                                                                                      decimals.
+
+   4      505                                                                          1m
+
+   5      285                                                                          1m
+
+   6      5.714                                                                       1m
+
+   7      5,100                                                                       1m
+
+   8      264                                                                          1m
+
+   9      8                                                                              1m
+
+  10     668                                                                          1m
+
+  11     4,088                                                                       1m
+
+  12         6                                                                            1m       Accept equivalent fractions or an exact   24
+            25                                                                                        decimal equivalent, e.g. 100 or 0.24
+
+  13     1,159                                                                       1m
+
+  14     56                                                                            1m
+
+  15        2                                                                             1m       Accept equivalent fractions or an exact   12
+            5                                                                                         decimal equivalent, e.g.                    or 0.4
+                                                                                                                                             30
+  16     1,200                                                                       1m
+
+  17     83                                                                            1m
+
+  18     0.004                                                                       1m
+
+  19     2,345,000                                                                1m
+
+
+
+
+
+
+           Page 16 of 36
+===== PAGE 17 =====
+Qu.    Requirement                                                         Mark     Additional guidance
+
+20     Award TWO marks for the correct answer                              Up to
+        of 42                                                                2m
+
+        If the answer is incorrect, award ONE mark                                      Working must be carried through to reach
+        for a formal method of division with no more                                    a final answer for the award of ONE mark.
+        than ONE arithmetic error, i.e.
+           •   long division algorithm, e.g.
+
+                             42 r2
+                   17     714
+                     −     680                 (40 × 17)
+                             36     (error)
+                     −       34                 (2 × 17)
+                              2
+
+        OR
+
+                             43     (error)
+                   17     714
+                     −     680                 (40 × 17)
+                             34
+                     −       34                  (2 × 17)
+                              0
+
+           •   short division algorithm, e.g.                                           Short division methods must be supported
+                                                                                        by evidence of appropriate carrying figures
+                            4  1 r7                                                     to indicate the use of a division algorithm,
+                   17    7124      (error in carrying digit)                            and be a complete method. The carrying
+                                                                                        figure must be less than the divisor.
+
+21     5.55                                                                         1m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                       Page 17 of 36
+===== PAGE 18 =====
+Qu.    Requirement                                                         Mark     Additional guidance
+
+22     Award TWO marks for the correct answer                          Up to
+        of 109,963                                                       2m
+
+        If the answer is incorrect, award ONE mark                                 Working must be carried through to reach
+        for a formal method of long multiplication                                 a final answer for the award of ONE mark.
+        with no more than ONE arithmetic error, e.g.                               Do not award any marks if the error is in
+          •            4781                                                        the place value, e.g. the omission of the
+               ×         23                                                        zero when multiplying by tens:
+                   14343                                                                      4781
+                   95620                                                                  ×       23
+                  209963  (error)                                                           14343
+
+        OR                                                                                    9562  (place value error)
+          •            4781                                                                 23905
+               ×         23
+                   14343
+                   95630  (error)
+                  109973
+
+23      3                                                                1m       Accept equivalent fractions or an exact
+        8                                                                          decimal equivalent, e.g. 0.375
+
+24     Award TWO marks for the correct answer                          Up to
+        of 19,228                                                        2m
+
+        If the answer is incorrect, award ONE mark                                 Working must be carried through to reach
+        for a formal method of long multiplication                                 a final answer for the award of ONE mark.
+        with no more than ONE arithmetic error, e.g.                               Do not award any marks if the error is in
+          •            418                                                         the place value, e.g. the omission of the
+               ×       46                                                          zero when multiplying by tens:
+                   2508                                                              •          418
+                  16720                                                                   ×     46
+                  18228  (error)                                                             2508
+
+        OR                                                                                   1672  (place value error)
+          •            418                                                                   4180
+               ×       46
+                   2508
+                  16620  (error)
+                  19128
+
+25     23.129                                                                     1m
+
+26      11                                                               1m       Accept equivalent fractions or an exact
+        20                                                                         decimal equivalent, e.g. 0.55
+
+
+
+
+
+
+       Page 18 of 36
+===== PAGE 19 =====
+Qu.    Requirement                                                         Mark     Additional guidance
+
+27       1                                                                   1m       Accept equivalent fractions or an exact4
+         5                                                                              decimal equivalent, e.g. 20 or 0.2
+
+
+28       5                                                                   1m       Accept equivalent fractions or an exact
+        16                                                                              decimal equivalent, e.g. 0.3125
+
+29     207                                                                          1m       Do not accept 207%
+
+30      3 1OR      19                                                        1m         Accept equivalent mixed numbers,
+           6        6                                                                   fractions or an exact decimal equivalent,
+                                                                                        e.g. 3.16 (accept any unambiguous
+                                                                                        indication of the recurring digit).
+
+                                                                                        Do not accept rounded or truncated
+                                                                                        decimals.
+                                                                                        Do not accept 2 7
+                                                                                                               6
+
+31     35                                                                            1m       Do not accept 35%
+
+32       5                                                                   1m         Accept equivalent fractions or an exact10
+        24                                                                              decimal equivalent, e.g. 48 or 0.2083
+                                                                                        (accept any unambiguous indication of the
+                                                                                        recurring digit).
+                                                                                        Do not accept rounded or truncated
+                                                                                        decimals.
+
+33     180                                                                          1m
+
+34     150                                                                          1m       Do not accept 150%
+
+35      85 1                                                                 1m       Accept equivalent fractions or an exact
+            2                                                                           decimal equivalent e.g. 171 or 85.5
+                                                                                                                          2
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                      Page 19 of 36
+===== PAGE 20 =====
+Qu.    Requirement                                                         Mark     Additional guidance
+
+36     Award TWO marks for the correct answer                            Up to
+        of 38                                                             2m
+
+        If the answer is incorrect, award ONE mark                                  Working must be carried through to reach
+        for a formal method of division with no more                                a final answer for the award of ONE mark.
+        than ONE arithmetic error, i.e.
+          •   long division algorithm, e.g.
+
+                           38 r2
+                  59   2242
+                    −   1770                 (30 × 59)
+                          474     (error)
+                    −     472                 (8 × 59)
+                             2
+        OR
+                            35     (error)
+                  59   2242
+                    −   1770                 (30 × 59)
+                          472
+                    −     472                  (8 × 59)
+                             0
+
+          •   short division algorithm, e.g.                                        Short division methods must be supported
+                                                                                    by evidence of appropriate carrying figures
+                             3  7 r48    (error)                                    to indicate the use of a division algorithm,
+                              472                                                   and be a complete method. The carrying
+                  59   224
+                                                                                    figure must be less than the divisor.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        Page 20 of 36
+===== PAGE 21 =====
+8. Mark schemes for Paper 2: reasoning
+
+
+ Qu.    Requirement                                                      Mark     Additional guidance
+
+  1a     200                                                                        1m
+
+  1b     50                                                                          1m
+
+   2      The correct number circled as shown:                         1m       Accept alternative unambiguous positive
+                                                                                 indications, e.g. number ticked.
+              9,700     907     9,007     970     9,070
+
+
+   3      Three boxes completed correctly as shown:                    1m
+             ×         7       6
+
+             9        63      54
+
+             8        56      48
+
+
+   4      Award TWO marks for the correct answer                      Up to
+         of 1,609                                                      2m
+
+         If the answer is incorrect, award ONE mark                              Answer need not be obtained for the
+         for evidence of an appropriate method, e.g.                             award of ONE mark.
+           •   5,895 + 1,344 = 7,239
+               8,848 – 7,239
+
+   5      Award TWO marks for three boxes                             Up to
+         completed correctly as shown:                                 2m
+
+                Number             1,000 more
+
+                  3,500                     4,500
+
+                      85                     1,085
+
+                  8,099                     9,099
+
+                14,250                   15,250
+
+         If the answer is incorrect, award ONE mark
+         for two boxes completed correctly.
+
+   6      Numbers in order as shown:                                   1m
+
+            0.328           0.96           1.253            1.9
+
+
+
+
+                                                                                                                Page 21 of 36
+===== PAGE 22 =====
+Qu.    Requirement                                                      Mark     Additional guidance
+
+ 7      Award TWO marks for three boxes                             Up to
+        completed correctly as shown:                                2m
+
+         60 months =          5          years
+
+
+
+           72 hours =          3          days
+
+
+
+            84 days =         12         weeks
+
+        If the answer is incorrect, award ONE mark
+        for two boxes completed correctly.
+
+ 8      Award TWO marks for the correct answer                      Up to
+        of 1,048                                                     2m
+
+        If the answer is incorrect, award ONE mark                             Answer need not be obtained for the
+        for evidence of an appropriate method, e.g.                            award of ONE mark.
+          •  1,793 + 8,728 = 10,521
+             10,521 – 9,473
+        OR
+          •  9,473 – 8,728 = 745
+             1,793 – 745
+
+ 9      Both shapes ticked as shown:                                 1m       Accept alternative unambiguous positive
+                                                                               indications, e.g. shapes circled.
+
+
+
+                     ✓
+
+
+
+
+
+                                                ✓
+
+
+
+
+
+
+
+
+
+
+
+
+
+       Page 22 of 36
+===== PAGE 23 =====
+Qu.    Requirement                                                      Mark     Additional guidance
+
+10     Award TWO marks for three boxes                                  Up to
+        completed correctly as shown:                                     2m
+
+              to the nearest 10              84,520
+
+
+             to the nearest 100              84,500
+
+
+          to the nearest 1,000              85,000
+
+        If the answer is incorrect, award ONE mark
+        for two boxes completed correctly.
+
+11a    140                                                                        1m       The answer is a time interval
+                                                                                     (see page 14 for guidance).
+
+11b    2                                                                            1m
+
+12     Award TWO marks for both pyramids ticked                         Up to        Accept alternative unambiguous positive
+        as shown:                                                         2m         indications, e.g. Y.
+
+
+
+                              Cube
+
+
+
+
+
+                              Square-based pyramid           ✓
+
+
+
+
+
+                              Triangular prism
+
+
+
+
+
+                              Triangular-based pyramid       ✓
+
+
+
+        If the answer is incorrect, award ONE mark
+        for:
+           •   the two pyramids and not more than
+               one incorrect shape ticked
+        OR
+           •   only one correct shape ticked and no
+               incorrect shape ticked.
+
+
+
+
+                                                                                                                    Page 23 of 36
+===== PAGE 24 =====
+Qu.    Requirement                                                      Mark     Additional guidance
+
+13     Award TWO marks for the correct answer                              Up to
+         of £1.39                                                            2m
+
+         If the answer is incorrect, award ONE mark                                     Accept for ONE mark an answer of £139
+         for evidence of an appropriate method, e.g.                                    OR £139p as evidence of an appropriate
+           •   12 × 99p = £11.88                                                        method.
+               £11.88 – £10.49                                                          Answer need not be obtained for the
+                                                                                        award of ONE mark.
+
+14     18                                                                          1m       Accept 18:12 OR 12:18
+
+15     2006                                                                      1m       Do not accept ‘two thousand and six’
+                                                                                        in words.
+
+16     540                                                                        1m
+
+17     Quadrilateral completed as shown:                                     1m         Accept slight inaccuracies in drawing
+                                                                                        (see page 12 for guidance).
+                                    y
+
+                                    6
+
+                                    5
+
+                                    4
+
+                                    3
+
+                                    2
+
+                                    1
+
+            –6                                                          1       2       3      4       5       6–5–4–3–2–10x
+                                   –1
+
+                                   –2
+
+                                   –3
+
+                                   –4
+
+                                   –5
+
+                                   –6
+
+
+18     75                                                                          1m
+
+19     Award TWO marks for the correct answer                              Up to
+         of £1.68                                                            2m
+
+         If the answer is incorrect, award ONE mark                                     Accept for ONE mark an answer of £168
+         for evidence of an appropriate method, e.g.                                    OR £168p as evidence of an appropriate
+           •   20 – 14.96 = 5.04                                                        method.
+               5.04 ÷ 3                                                                 Answer need not be obtained for the
+                                                                                        award of ONE mark.
+
+
+
+
+
+
+
+
+        Page 24 of 36
+===== PAGE 25 =====
+Qu.    Requirement                                                      Mark     Additional guidance
+
+20     An explanation showing that 0.25 is less                       1m       Do not accept vague, incomplete or
+        than 2 , e.g.                                                           incorrect explanations, e.g.
+               5                                                                   •  Because 1      is bigger than     2
+          •   2 is 0.4 > 0.25                                                                      4                    5
+              5                                                                    •  Because 1      comes first on a
+          •   0.25 is   5  <   8                                                      number line4
+                       20     20                                                                            1
+          •   0.25 is 25% and 2        is 40%                                      •  Because 0.25 is       4
+              and 25% is smaller than 40%5
+                                                                                Accept 2.5 as an equivalent to 1 in an
+          •   0.25 is a quarter.                                                           10                            4 4
+              You need 8 quarters to make 2,                                    explanation when comparing to 10
+              but only 5 lots of 2 to make 2
+                                    5
+          •   2 = 0.4
+              5
+          •   1 is  1 smaller than a half, but 2 is
+              4     4                                5
+              only   1  smaller, so    1 is smaller than 2
+                    10                 4                     5
+
+
+21     Award TWO marks for the correct answer                        Up to
+        of 12.5                                                       2m
+
+        If the answer is incorrect, award ONE mark                              Answer need not be obtained for the
+        for evidence of an appropriate method, e.g.                             award of ONE mark.
+          •   250 ÷ 20
+        OR
+          •   20 km is 1cm                                                      Do not accept incorrect proportions in any
+              100 km  is  5 cm                                                  step without evidence of the calculation
+              50 km  is  2.5 cm                                                 performed.
+              5 cm + 5 cm + 2.5 cm
+
+22     1:4                                                                         1m       Accept other equivalent ratios, e.g. 2:8 or
+                                                                                0.5:2
+
+                                                                                Do not accept reversed ratios, e.g. 4:1
+                                                                                or 8:2
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                              Page 25 of 36
+===== PAGE 26 =====
+Qu.    Requirement                                                      Mark     Additional guidance
+
+23     Award TWO marks for the correct answer                     Up to      Accept equivalent fractions or an exact
+       of  7                                                       2m        decimal equivalent, e.g. 0.583
+           12
+
+       If the answer is incorrect, award ONE mark                            Accept for ONE mark an answer between
+       for evidence of an appropriate method, e.g.                           0.58 and 0.59 inclusive.
+          •  1 + 1    =                                                      Answer need not be obtained for the
+             4     6                                                         award of ONE mark.
+              3  +  2   =  5
+             12     12    12
+             1 –  5
+                  12
+       OR
+          •  1 + 1    + 1
+             4     6    6
+       OR
+          •  1 – 1 – 1
+                  4    6
+       OR
+          •
+
+
+                   1
+                  12
+
+
+
+
+
+
+              3  +  4
+             12     12
+
+       OR
+          •
+
+
+                                     60o
+                           90o
+
+
+
+
+
+
+
+             90o + 60o = 150o
+             1 – 150
+                  360
+
+
+
+
+
+       Page 26 of 36
+===== PAGE 27 =====
+9. Mark schemes for Paper 3: reasoning
+
+
+ Qu.    Requirement                                                         Mark     Additional guidance
+
+   1      10                                                                            1m
+
+   2      5                                                                              1m
+
+   3      95 × 6 OR 96 × 5                                                                     1m
+
+  4a     7                                                                              1m       Do not accept –7 or 7–
+
+  4b     –2                                                                             1m       Do not accept 2–
+
+   5       £ 302.27                                                                 1m
+
+   6      The correct time circled as shown:                                        1m       Accept alternative unambiguous
+                                                                                               positive indications, e.g. 14:01 ticked
+              Leaves London        Arrives Paris                                               or underlined.
+
+                     12:01                       15:22                                         Accept 17:26 circled in addition to 14:01,
+                                                                                               provided no other time is circled.
+                     12:25                       15:56                                         Do not accept only the arrival time 17:26
+                     13:31                       16:53                                         circled.
+
+                     14:01                       17:26
+
+                     14:31                       17:53
+
+                     15:31                       18:53
+
+                     16:01                       19:20
+
+
+   7      Triangle with vertices at (2,1) AND (2,4) AND                             1m         Accept slight inaccuracies in drawing (see
+           (5,1) drawn on the grid as shown:                                                   page 12 for guidance).
+
+
+                                        y
+
+                                         6
+
+                                         5
+
+                                         4
+
+                                         3
+
+                                         2
+
+                                         1
+
+               _6            _4    _3    _2    _1              1      2      3      4      5      6_50
+                                         0                             x
+                                        _1
+
+                                        _2
+
+                                        _3
+
+                                        _4
+
+                                        _5
+
+                                        _6
+
+
+
+                                                                                                                               Page 27 of 36
+===== PAGE 28 =====
+Qu.    Requirement                                                         Mark     Additional guidance
+
+ 8      Award TWO marks for any three of the                            Up to
+        following numbers written in any order:                           2m
+          •   2
+          •   6
+          •   10
+          •   30
+        If the answer is incorrect, award ONE mark
+        for two numbers correct.
+
+ 9      5                                                                              1m       Do not accept 300 (minutes).
+
+10      68 (ml) OR  0.068 (l)                                             1m       Do not accept incorrect units, e.g. 68 l OR
+                                                                                    0.068 ml.
+
+11     32                                                                            1m
+
+12     An explanation that shows Adam has four                            1m       Do not accept vague or incomplete
+        times as many balloons as Chen, e.g.                                        explanations, e.g.
+          •   24 × 6 is 4 times as many as 12 × 3                                     •   Adam buys more bags and there are
+          •   144 is four times 36                                                        more balloons in each bag
+          •   144 ÷ 4 = 36                                                            •   Adam buys twice as many bags of
+          •   144 ÷ 36 = 4                                                                twice as many balloons
+          •   36 × 4 = 144                                                            •   24 is double 12 and 6 is double 3.
+          •   Adam buys twice as many bags of twice
+              as many balloons, so it’s doubled twice
+          •   24 is double 12 and 6 is double 3, so it's
+              doubled twice
+          •   Chen buys half the amount of bags
+              and each bag has half the number of
+              balloons, so he has 1        of the amount.
+                                         4
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+       Page 28 of 36
+===== PAGE 29 =====
+Qu.    Requirement                                                         Mark     Additional guidance
+
+13     The correct shape circled as shown:                           1m       Accept alternative unambiguous positive
+                                                                              indications, e.g. shape ticked.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+14     Award TWO marks for the correct answer                      Up to
+       of £0.90                                                      2m
+
+       If the answer is incorrect, award ONE mark                             Accept for ONE mark an answer of £90p
+       for evidence of an appropriate method, e.g.                            OR £0.9 as evidence of an appropriate
+          •  £1.35 × 2 = £ 2.70                                               method.
+             £ 2.70 ÷ 3                                                       Answer need not be obtained for the
+                                                                              award of ONE mark.
+
+15     The correct letter circled as shown:                          1m       Accept alternative unambiguous positive
+                                                                              indications, e.g. letter ticked.
+          A    C    E     L     Z
+
+
+
+16     Award TWO marks for the correct answer                      Up to
+       of 750                                                        2m
+
+       If the answer is incorrect, award ONE mark                             Answer need not be obtained for the
+       for evidence of an appropriate method, e.g.                            award of ONE mark.
+          •  450 × 2 = 900
+             2,400 – 900 = 1,500
+             1,500 ÷ 2
+
+
+
+
+
+
+
+                                                                                                         Page 29 of 36
+===== PAGE 30 =====
+Qu.    Requirement                                                         Mark     Additional guidance
+
+17     Award TWO marks for all four rows completed                        Up to       Accept alternative unambiguous positive
+        correctly as shown:                                                 2m        indications of the correct numbers, e.g
+                                                                                      numbers ticked.
+
+                          1                                  1.21
+                            2
+
+
+
+
+
+
+                          1                                  1.31
+                            4
+
+
+
+
+
+
+                         1                                    1.45
+                           100
+
+
+
+
+
+
+                          1                                  1.53
+                            5
+
+
+
+        If the answer is incorrect, award ONE mark
+        for three rows completed correctly.
+
+18     Both numbers correct as shown:                                       1m       Numbers must be in the correct order.
+
+               9         +        13        =  22                                     Do not accept:
+
+           square            prime                                                          32        +        13        =  22
+          number            number                                                                         prime
+                                                                                         square
+                                                                                        number            number
+
+19     Award TWO marks for 12 AND 13                                      Up to
+        If the answer is incorrect, award ONE mark for:                     2m
+
+           •  only one correct number and no
+              incorrect number
+        OR
+           •  12 AND 13 AND not more than one                                         Accept for ONE mark an answer of 48
+              incorrect number.                                                       AND 52 AND no more than one
+                                                                                      incorrect number.
+
+
+
+
+
+
+
+
+        Page 30 of 36
+===== PAGE 31 =====
+Qu.    Requirement                                                         Mark     Additional guidance
+
+20     Award THREE marks for the correct answer                     Up to
+       of 14                                                         3m
+
+       If the answer is incorrect, award TWO marks
+       for:
+          •  sight of 414 as evidence of 23 × 18
+             completed correctly
+       OR
+          •  evidence of an appropriate method with
+             no more than one arithmetic error, e.g.
+
+             20 × 20 = 400
+                  23
+             ×    18
+                230
+                184
+                314  (error)
+                400 – 314 = 86
+
+       Award ONE mark for evidence of an                                       Answer need not be obtained for the
+       appropriate method.                                                     award of ONE mark.
+
+                                                                               A misread of a number may affect the
+                                                                               award of marks. No marks are awarded
+                                                                               if there is more than one misread or if the
+                                                                               mathematics is simplified.
+
+                                                                               TWO marks will be awarded for an
+                                                                               appropriate method using the misread
+                                                                               number followed through correctly to a
+                                                                               final answer.
+
+                                                                               ONE mark will be awarded for evidence of
+                                                                               an appropriate method using the misread
+                                                                               number followed through correctly with no
+                                                                               more than one arithmetic error.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                          Page 31 of 36
+===== PAGE 32 =====
+Qu.    Requirement                                                         Mark     Additional guidance
+21a        3 written in the first box                                          1m       Accept equivalent fractions or an exact
+        8                                                                         decimal equivalent, e.g. 0.375
+
+21b     2 7 OR        written in the last box                                             1m       Accept equivalent fractions or an 23exact
+          8          8                                                            decimal equivalent, e.g. 2.875
+
+
+22     Award TWO marks for the correct answer                          Up to
+        of 7                                                            2m
+
+        If the answer is incorrect, award ONE mark                                Answer need not be obtained for the
+        for evidence of an appropriate method, e.g.                               award of ONE mark.
+          •   18 + 9 + 2 widths =  34 + 1 width                                   Award ONE mark for a method which uses
+              27 + 2 widths = 34 + 1 width                                        algebraic representation correctly, e.g.
+              27 + 1 width = 34                                                     •   34 + w = 18 + w + 9 + w
+              34 – 27                                                                   34 + w = 27 + w + w
+        OR
+          •   34 – (18 + 9)
+
+23     Both numbers correct as shown:                                   1m
+
+         b  =       10       ×  a  –        1
+
+
+24     Award TWO marks for the correct answer                          Up to
+        of 9                                                            2m
+
+        If the answer is incorrect, award ONE mark                                Answer need not be obtained for the
+        for evidence of an appropriate method, e.g.                               award of ONE mark.
+          •   6 × 6 × 6 = 216
+              216 ÷ 6 = 36
+              36 ÷ 4
+        OR
+          •   216 ÷ 24
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+       Page 32 of 36
+===== PAGE 33 =====
+Page 33 of 36
+===== PAGE 34 =====
+Page 34 of 36
+===== PAGE 35 =====
+Page 35 of 36
+===== PAGE 36 =====
+2017 key stage 2 mathematics test mark schemes
+Paper 1: arithmetic, Paper 2: reasoning and Paper 3: reasoning
+Print PDF version product code: STA/17/7739/p   ISBN: 978-1-78644-278-9
+Electronic PDF version product code: STA/17/7739/e   ISBN: 978-1-78644-298-7
+For more copies
+Additional printed copies of this booklet are not available. It can be downloaded from
+www.gov.uk/government/publications.
+
+© Crown copyright and Crown information 2017
+
+Re-use of Crown copyright and Crown information in test materials
+Subject to the exceptions listed below, the test materials on this website are Crown copyright or Crown
+information and you may re-use them (not including logos) free of charge in any format or medium in
+accordance with the terms of the Open Government Licence v3.0 which can be found on the National Archives
+website and accessed via the following link: www.nationalarchives.gov.uk/doc/open-government-licence.
+When you use this information under the Open Government Licence v3.0, you should include the following
+attribution: ‘Contains public sector information licensed under the Open Government Licence v3.0’ and
+where possible provide a link to the licence.
+
+Exceptions – third-party copyright content in test materials
+You must obtain permission from the relevant copyright owners, as listed in the ‘2017 key stage 2 tests
+copyright report’, for re-use of any third-party copyright content which we have identified in the test materials,
+as listed below. Alternatively you should remove the unlicensed third-party copyright content and/or replace it
+with appropriately licensed material.
+
+Third-party content
+These materials contain no third-party copyright content.
+
+If you have any queries regarding these test materials contact the national curriculum assessments helpline on
+0300 303 3013 or email assessments@education.gov.uk.

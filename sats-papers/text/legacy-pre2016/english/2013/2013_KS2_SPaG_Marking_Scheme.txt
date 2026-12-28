@@ -1,0 +1,389 @@
+
+===== PAGE 1 =====
+
+===== PAGE 2 =====
+2    2013 Key Stage 2 levels 3–5 English grammar, punctuation and spelling mark schemes
+
+
+
+       Introduction
+
+       The Standards and Testing Agency (STA) is responsible for the development and delivery
+       of Key Stage 2 statutory tests and assessments in 2013. STA is an executive agency of the
+       Department for Education.
+
+       This booklet contains the mark schemes for the levels 3                                                                                         –  5 test, which consists of Paper 1:
+       short answer questions and Paper 2: spelling task. These mark schemes are used by expert
+       markers and are available to teachers for information. Level threshold tables will be available
+       at www.education.gov.uk/KS2 from Tuesday 9 July 2013.
+
+       This test contains a total of 70 marks.
+       The short answer paper contains a total of 50 marks.
+       The spelling task contains a total of 20 marks.
+
+       The original mark schemes were written alongside the questions, but many examples used
+       in the mark schemes were taken subsequently from trialling scripts. The mark schemes
+       indicate the criteria on which judgements should be made. In applying these principles,
+       markers use professional judgement based on the training they have received.
+
+       The English grammar, punctuation and spelling test assesses elements of the Key Stage 2
+       National Curriculum for English. Details about what is assessed in this test are presented
+       in these mark schemes. Further information about which elements are assessed can be
+       found in the English grammar, punctuation and spelling test framework at
+       www.education.gov.uk/KS2.
+===== PAGE 3 =====
+2013 Key Stage 2 levels 3–5 English grammar, punctuation and spelling mark schemes    3
+
+
+
+    Contents
+
+
+    Introduction 2
+
+    The English grammar, punctuation and spelling test mark schemes                                                                                           4
+
+    English grammar, punctuation and spelling question classification                                                                                                  5
+
+    Marking specific types of short answer question                                                                                                                              7
+
+    Short answer questions mark schemes                                                                                                                            10
+
+    Spelling task mark schemes                                                                                                                            16
+
+    Children’s version of the spelling task                                                                                                             17
+===== PAGE 4 =====
+4    2013 Key Stage 2 levels 3–5 English grammar, punctuation and spelling mark schemes
+
+
+
+        The English grammar, punctuation and spelling test
+        mark schemes
+
+        Structure of the short answer mark schemes
+
+        The marking information for each question is set out in the form of tables, which start on page 10 of this booklet.
+
+        The ‘Question’ column on the left-hand side of each table provides a reference to the question number and
+        question part. This column also gives a reference linking it to the Key Stage 2 programme of study for English.
+        The ‘Requirements’ column may include two types of information:
+
+               ■     A statement of the requirements for the award of each mark, shown by a square.
+
+               •	    Examples of some different types of correct response, shown by a bullet and italic formatting.
+        The ‘Mark’ column indicates the total number of marks available for each question part.
+
+        The ‘Additional guidance’ column provides information about any alternative acceptable responses, as well as
+        an explanation of responses that are not acceptable.
+
+        General guidance on marking the spelling task is given on page 16.
+        Application of the short answer mark schemes
+
+        In order to ensure consistency of marking, the most frequent procedural queries are listed on pages  7 – 8 along
+        with guidance about what the markers should do. Unless otherwise specified in the mark schemes, markers will
+        apply the guidance in all cases.
+        Mark allocation in the English grammar, punctuation and spelling test
+        The following table summarises the number of marks in the 2013 levels 3                                                                                                                     –  5 test assessing each area:
+
+           Assessment area        Number of marks
+
+           Grammar                                    29
+
+           Punctuation                               15
+
+           Vocabulary                                  6
+
+           Spelling                                      20
+
+           Total marks                               70
+===== PAGE 5 =====
+2013 Key Stage 2 levels 3–5 English grammar, punctuation and spelling mark schemes    5
+
+
+
+English grammar, punctuation and spelling question
+classification
+
+The table below summarises which areas of the Key Stage 2 English programme of study are assessed in the
+English grammar, punctuation and spelling test. The reference codes in the right-hand column below are given in
+the ‘Question’ column of the short answer mark schemes.
+Paper 1: short answer questions
+
+
+   KS2 programme of study references                            Grammar, punctuation and spelling
+                                                                        reference codes
+
+   En3.7a–c Language structure
+
+   Pupils should be taught:
+   a: word classes and the grammatical functions of                     sg/ga1                         Grammatical terms / word classes
+   words, including nouns, verbs, adjectives, adverbs,                  sg/ga1.1Nouns
+   pronouns, prepositions, conjunctions, articles                       sg/ga1.2Verbs
+                                                                        sg/ga1.3Adjectives
+                                                                        sg/ga1.4Connectives
+                                                                        sg/ga1.5Pronouns
+                                                                        sg/ga1.6Adverbs
+                                                                        sg/ga1.7Prepositions
+                                                                        sg/ga1.8Articles
+
+   b: the features of different types of sentence,                      sg/ga2                                  Features of sentences
+   including statements, questions and commands,                        sg/ga2.1                              Statements
+   and how to use them [for example, imperatives in                     sg/ga2.2                              Questions
+   commands]                                                            sg/ga2.3                              Commands
+   c: the grammar of complex sentences, including                       sg/ga3                                 Complex sentences
+   clauses, phrases and connectives.                                    sg/ga3.1                             Clauses
+                                                                        sg/ga3.2                             Phrases
+                                                                        sg/ga3.3                             Subordinating connectives
+
+   En3.6a–b Standard English
+
+   Pupils should be taught:
+   a: how written standard English varies in degrees                    sg/ga4                          Standard English
+   of formality                                                         sg/ga4.1                          Tense agreement
+                                                                        sg/ga4.2                          Subject-verb agreement
+                                                                        sg/ga4.3                          Double negatives
+                                                                        sg/ga4.4                          Use of ‘I’ and ‘me’
+   b: some of the differences between standard and                      sg/ga5                           Formal / informal
+   non-standard English usage, including subject-verb                   sg/ga5.4                          Contractions
+   agreements and use of prepositions.
+===== PAGE 6 =====
+6    2013 Key Stage 2 levels 3–5 English grammar, punctuation and spelling mark schemes
+
+
+
+
+
+
+
+
+           KS2 programme of study references                            Grammar, punctuation and spelling
+                                                                                  reference codes
+
+           En3.1 & En3.2 Vocabulary / language strategies
+
+           Pupils should be taught:
+           En3.1b: to broaden their vocabulary and use it in                      ga7                          Vocabulary
+           inventive ways                                                         sg/ga7.1                          Word meaning
+           En3.2d to proofread – check the draft for spelling                     sg/ga7.2                          Vocabulary in context
+           and punctuation errors, omissions and repetitions.                     sg/ga7.3                          Concision / precision in vocabulary
+                                                                                  sg/ga7.4                          Synonyms
+                                                                                  sg/ga7.5                          Antonyms
+                                                                                  sg/ga7.6                          Word groups / families
+                                                                                  sg/ga7.7                          Prefixes
+                                                                                  sg/ga7.8                          Suffixes
+                                                                                  sg/ga7.9                          Singular and plural
+
+           En3.3 Punctuation
+
+           Pupils should be taught:
+           En3.3: to use punctuation marks correctly in                           p1/ga6Punctuation
+           their writing, including full stops, question and                      p1.1/ga6.1                         Capital letters
+           exclamation marks, commas, inverted commas,                            p1.2/ga6.2                         Full stops
+           and apostrophes to mark possession and omission.                       p1.3/ga6.3                         Question marks
+                                                                                  p1.4/ga6.4                         Exclamation marks
+                                                                                  p1.5/ga6.5                         Commas in lists
+                                                                                  p1.6/ga6.6                          Commas to mark phrases or clauses
+                                                                                  p1.7/ga6.7                         Inverted commas
+                                                                                  p1.8/ga6.8Apostrophes
+                                                                                  p1.9/ga6.9Brackets
+                                                                                  p1.10/ga6.10Ellipses
+                                                                                  p1.11/ga6.11Colons
+        Paper 2: spelling task
+
+
+           KS2 programme of study references
+
+           En3.2 Language strategies
+
+           Pupils should be taught to:
+           En3.2d: proofread – check the draft for spelling and punctuation errors, omissions and repetitions.
+
+           En3.4a–j Spelling
+
+           Pupils should be taught:
+           En3.4 Spelling strategies
+           a: to sound out phonemes
+           b: to analyse words into syllables and other known words
+           c: to apply knowledge of spelling conventions
+           d: to use knowledge of common letter strings, visual patterns and analogies
+           e: to check their spelling
+           f: to revise and build on their knowledge of words and spelling patterns.
+
+           En3.4 Morphology
+           g: the meaning, use and spelling of common prefixes and suffixes
+           h: the spelling of words with inflectional endings
+           i: the relevance of word families, roots and origins of words
+           j: the use of appropriate terminology, including vowel, consonant, homophone and syllable.
+
+        KEY: sg: sentence grammar  p: punctuation   ga: grammatical accuracy
+===== PAGE 7 =====
+2013 Key Stage 2 levels 3–5 English grammar, punctuation and spelling mark schemes    7
+
+
+
+Marking specific types of short answer question
+
+Summary of additional guidance
+
+The following guidance applies to all questions in the short answer component. Please read this carefully before
+applying the individual mark schemes.
+
+   Question type                        Accept                                                       Do not accept
+
+   Tick boxes                             Any unambiguous indication of the              Responses in which more than
+                                       correct answer, eg:                               the required number of boxes
+                                              ■     The box is crossed rather            has been ticked.
+
+                                                   than ticked.
+
+                                              ■     The correct answer is
+                                                   circled rather than ticked.
+
+   Underlining clauses /               Underlining of the full required                  Responses in which only part of the
+   phrases / other text                text, with or without surrounding                 required text, or less than half of a
+                                       punctuation.                                      required word, is underlined.
+
+                                       Responses in which more than half                 Responses in which any additional
+                                       of a required word is underlined.                 words are underlined.
+
+   Circling of the answer          Any unambiguous indication of the                     Responses in which more than the
+                                       correct answer, eg:                               required number of words has been
+                                              ■     The answer is underlined.            circled.
+
+                                              ■     The answer is enclosed               Responses in which the correct
+                                                   within a box.                         answer is encircled, together with
+                                                                                         more than half of any surrounding
+                                       Responses in which more than half                 words.
+                                       of a required word is encircled.
+
+   Drawing lines to                    Lines that do not touch the boxes,                Multiple lines drawn to / from the
+   ‘match’ boxes                       provided the intention is clear.                  same box (unless this is a question
+                                                                                         requirement).
+
+   Labelling of parts of               Clear labels, whether they use the full           Ambiguity in labelling, eg: the use of
+   speech                              vocabulary required by the question               ‘noun’ or ‘CN’ where a distinction is
+                                       or an unambiguous abbreviation, eg:               required between ‘collective noun’
+                                       ‘V’ for ‘verb’.                                   and ‘common noun’.
+
+
+===== PAGE 8 =====
+8    2013 Key Stage 2 levels 3–5 English grammar, punctuation and spelling mark schemes
+
+
+
+
+
+        Short answer questions: further marking guidance
+
+           What if...                                 Accept
+
+           ...the answer is                    Where no specific mark scheme guidance is given, incorrect spellings of the
+           correct but spelling is             correct response are creditworthy, provided the intention is clear to the marker.
+           inaccurate?                         The single exception to this is when marking contractions, which must have
+                                               correct spelling and placement of apostrophes.
+
+                                               In any other questions in which correct spelling is required in order to assess
+                                               children’s understanding of the curriculum focus, mark scheme guidance will
+                                               state the need for correct spelling, and will list any acceptable alternatives.
+
+                                               If specific grammatical terminology is required in the answer, a misspelling
+                                               must, in order to be creditworthy, be a phonetic approximation of the required
+                                               word, with the major syllables of the correct word represented in the answer.
+
+           …the child’s response               Illustrative examples of children’s responses to questions are sometimes given;
+           does not match closely              however, markers will use the marking principles to make a judgement about
+           any of the examples                 the award of marks. If uncertain, markers will escalate the issue to a more
+           given?                              senior colleague.
+
+           …no answer is given in              If a child leaves an answer box empty, but then writes their response
+           the expected place, but             elsewhere, it is still creditworthy, providing:
+           the correct answer is                      ■     it meets any relevant criteria in this guidance and in the question-
+           given elsewhere?                                specific mark schemes; and
+
+
+                                                      ■     it is not contradicted by any other attempt at the answer written
+                                                           elsewhere (see ‘…more than one answer is given’).
+                                               This includes where children ‘fill in the blank’ within a question when they are
+                                               expected to write or tick their answer below it.
+
+           …the correct answer                 Any legible crossed-out work that has not been replaced will be marked
+           has been crossed out                according to the mark schemes.
+           and not replaced?                   If the answer has been replaced by a further attempt, the crossed-out work will
+
+                                               not be considered.
+
+           …more than one                      If all answers given are correct according to the mark scheme, the mark will be
+           answer is given?                    awarded.
+
+                                               If both correct and incorrect responses are given, no mark will be awarded.
+===== PAGE 9 =====
+2013 Key Stage 2 levels 3–5 English grammar, punctuation and spelling mark schemes    9
+===== PAGE 10 =====
+10    2013 Key Stage 2 levels 3–5 English grammar, punctuation and spelling mark schemes
+===== PAGE 11 =====
+2013 Key Stage 2 levels 3–5 English grammar, punctuation and spelling mark schemes    11
+===== PAGE 12 =====
+12    2013 Key Stage 2 levels 3–5 English grammar, punctuation and spelling mark schemes
+===== PAGE 13 =====
+2013 Key Stage 2 levels 3–5 English grammar, punctuation and spelling mark schemes    13
+===== PAGE 14 =====
+14    2013 Key Stage 2 levels 3–5 English grammar, punctuation and spelling mark schemes
+===== PAGE 15 =====
+2013 Key Stage 2 levels 3–5 English grammar, punctuation and spelling mark schemes    15
+===== PAGE 16 =====
+16    2013 Key Stage 2 levels 3–5 English grammar, punctuation and spelling mark schemes
+
+       Spelling task mark schemes
+
+       Guidance for marking the spelling task
+       The following conventions should be followed when marking spelling:
+
+       ■   If more than one attempt is made, it must be clear which version the child wishes to be marked.
+
+       ■   If two attempts are made and it is not clear which one is to be considered, the mark is not
+           awarded.
+
+       ■   Spellings can be written in upper or lower case, or a mixture of the two.
+
+       ■   If a word has been written with the correct sequence of letters but these have been separated
+           into clearly divided components, with or without a dash, the mark is not awarded.
+
+       ■   If a word has been written with the correct sequence of letters but an apostrophe or hyphen has
+           been inserted, the mark is not awarded.
+
+
+       Quick reference mark schemes for the spelling task
+
+
+
+                 1.         transporting                    11.         shipped
+
+                 2.         station                         12.         strength
+
+                 3.         boiled                          13.         umbrellas
+
+                 4.         stapled                         14.         released
+
+                 5.         future                          15.         variety
+
+                 6.         enough                          16.         chief
+
+                 7.         feature                         17.         familiar
+
+                 8.         mattered                        18.         physically
+
+                 9.         produces                        19.         substantial
+
+                 10.         disruptive                     20.         surprised
+===== PAGE 17 =====
+2013 Key Stage 2 levels 3–5 English grammar, punctuation and spelling mark schemes    17
+
+
+  Children’s version of the spelling task
+
+  The words omitted from the children’s spelling task are those printed in bold in the version below.
+===== PAGE 18 =====
+18    2013 Key Stage 2 levels 3–5 English grammar, punctuation and spelling mark schemes
+===== PAGE 19 =====
+2013 Key Stage 2 levels 3–5 English grammar, punctuation and spelling mark schemes    19
+===== PAGE 20 =====
