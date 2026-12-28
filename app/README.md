@@ -1,4 +1,4 @@
-# Moorebrains
+# SATs Cats
 
 A collection of learning games for Pip (Year 6) and Elodie (Year 2). The hub at `/` is a hand-drawn comic-book front page where they pick a game. Every game pays points into one shared wallet, which they spend on their avatars in the Style Studio.
 
@@ -9,7 +9,7 @@ A collection of learning games for Pip (Year 6) and Elodie (Year 2). The hub at 
 
 ## Code layout
 
-- `src/routes/+page.svelte`: the Moorebrains hub. The games it lists come from `src/lib/games/registry.ts`.
+- `src/routes/+page.svelte`: the SATs Cats hub. The games it lists come from `src/lib/games/registry.ts`.
 - `src/routes/maze/**` and `src/routes/api/maze/**`: the Spelling Maze, including its Parents panel (`maze/+layout.svelte`).
 - `src/routes/avatar/**` and `src/routes/api/avatar`: the shared Style Studio.
 - `src/lib/server/db.ts`: the shared database connection, players, looks, purchases, and the **points ledger** (the `earnings` table).
@@ -103,7 +103,7 @@ The **👪 Parents** tab on the left edge opens behind a times-table question. P
 Each child designs their own character at `/avatar`, which is linked from the hub, the Maze menu and the map. They can drag to spin the character and play Ride!, Wave, Cheer or Dance. On the map, the "Who's going in?" picker shows each girl on her chosen ride.
 
 **Points**
-- Points are shared across every Moorebrains game. Each finished Maze room pays its score, and each finished Dome pays the team score to everyone who played in that game. These payouts are recorded in the `earnings` table by `syncEarnings()` in `spelling.ts`.
+- Points are shared across every SATs Cats game. Each finished Maze room pays its score, and each finished Dome pays the team score to everyone who played in that game. These payouts are recorded in the `earnings` table by `syncEarnings()` in `spelling.ts`.
 - Her **lifetime total** unlocks items; her **balance** (earned minus spent) pays for them.
 - Prices and unlock levels are in `src/lib/avatar/catalog.ts`.
 

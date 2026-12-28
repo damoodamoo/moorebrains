@@ -1,8 +1,9 @@
 <script lang="ts">
-	// SATs Dash home: pick a mode. Comic style around the edges, like the rest of Moorebrains.
+	// SATs Dash home: pick a mode. Comic style around the edges, like the rest of SATs Cats.
 	import { goto } from '$app/navigation';
 	import { onMount } from 'svelte';
 	import AvatarView from '#lib/components/AvatarView2D.svelte';
+	import SatsTabs from '#lib/components/sats/SatsTabs.svelte';
 	import { post } from '#lib/api.ts';
 	import { music } from '#lib/audio/music.ts';
 
@@ -24,15 +25,17 @@
 	const weeks = Math.max(0, Math.round((MAY.getTime() - Date.now()) / (7 * 864e5)));
 </script>
 
-<svelte:head><title>SATs Dash · Moorebrains</title></svelte:head>
+<svelte:head><title>SATs Dash · SATs Cats</title></svelte:head>
 
 <main class="comic">
 	<header>
-		<a class="c-btn small ghost" href="/">← Moorebrains</a>
+		<a class="c-btn small ghost" href="/">← SATs Cats</a>
 		<h1 class="c-title">SATs Dash!</h1>
 		{#if data.onTrack}<div class="track c-sticker" class:yes={data.onTrack.yes} title={data.onTrack.subjects.map((x) => `${x.name}: ${x.ok ? 'on track' : 'getting there'}`).join(' · ')}>{data.onTrack.yes ? 'On track for 100+ ✓' : 'Getting there…'}</div>{/if}
 		<div class="count c-panel"><b>{weeks}</b> weeks<br />to SATs</div>
 	</header>
+
+	{#if data.player.year === 6}<SatsTabs on="fun" />{/if}
 
 	{#if data.player.year !== 6}
 		<p class="c-bubble">SATs Dash is for Year 6. Try the Spelling Maze, {data.player.name}!</p>
@@ -59,7 +62,6 @@
 				<div class="pick">
 					<button class="c-btn small" style="--bg:var(--blue)" disabled={busy} onclick={() => start('sprint', { n: 10 })}>10</button>
 					<button class="c-btn small" style="--bg:var(--purple)" disabled={busy} onclick={() => start('sprint', { n: 20 })}>20</button>
-					<button class="c-btn small" style="--bg:var(--red)" disabled={busy} onclick={() => start('sprint', { n: 40 })}>Full paper</button>
 				</div>
 			</div>
 

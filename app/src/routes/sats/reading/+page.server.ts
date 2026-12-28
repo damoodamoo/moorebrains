@@ -1,4 +1,4 @@
-// Reading Room: pick a reading text. Past texts are Crown copyright: the Moore household only.
+// Reading Room: pick a reading text. Past texts are Crown copyright: private use behind the app password.
 import { readingTexts } from '#lib/sats/present-reading.ts';
 
 export function load({ locals }) {

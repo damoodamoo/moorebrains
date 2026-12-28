@@ -1,7 +1,9 @@
-// The front door: the app-password page, drawn in the Moorebrains hand-drawn comic style.
+// The front door: the app-password page, drawn in the SATs Cats hand-drawn comic style.
 // Plain HTML (it's served before the app loads), with real 2D avatar characters drawn server-side.
 import { drawAvatar } from '#lib/avatar2d/index.ts';
 import { normaliseLook, type Look } from '#lib/avatar/catalog.ts';
+import { randomTagline } from '#lib/taglines.ts';
+import { CAT_HERO } from '#lib/mascot.ts';
 
 // a gang of characters bursting out of the margins (made-up looks, not anyone's real avatar)
 const CAST: { look: Partial<Look>; at: string; anim: string; say?: string; sayAt?: string }[] = [
@@ -20,11 +22,11 @@ const cast = () => CAST.map(({ look, at, anim, say, sayAt }, i) => {
 		(say ? `<div class="say" style="${sayAt}">${say}</div>` : '');
 }).join('');
 
-const LETTERS = 'MOOREBRAINS'.split('');
+const LETTERS = 'SATs CATS'.split('');
 const INK = ['#ff3b3b', '#2b6fff', '#ffcc00', '#22c55e', '#ff7ac8', '#ff8a00', '#8b5cf6', '#00c2d1', '#ff3b3b', '#2b6fff', '#ffcc00'];
 
 export const gatePage = (error = false) => `<!doctype html><html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1"><title>Moorebrains</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>SATs Cats</title><link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Gochi+Hand&family=Permanent+Marker&display=swap">
 <style>
@@ -45,7 +47,7 @@ body{margin:0;min-height:100vh;overflow:hidden;font-family:'Gochi Hand',cursive;
 .burst b{position:relative;font-family:'Luckiest Guy';font-weight:400;font-size:26px;color:#fff;-webkit-text-stroke:1.5px #111;paint-order:stroke fill}
 .doodle{position:absolute;filter:url(#wob)}
 main{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center}
-.brain{width:130px;margin-bottom:-18px;animation:jig 1.6s ease-in-out infinite}
+.brain{width:150px;margin-bottom:-14px;animation:jig 1.6s ease-in-out infinite}
 h1{margin:0;font-family:'Luckiest Guy';font-weight:400;font-size:clamp(56px,9vw,118px);line-height:1;display:flex}
 h1 span{display:inline-block;-webkit-text-stroke:5px #111;paint-order:stroke fill;text-shadow:6px 7px 0 #111;animation:boing 2.2s ease-in-out infinite}
 .tag{font-size:28px;background:#fff;border:4px solid #111;border-radius:40px 34px 44px 30px;padding:2px 24px;box-shadow:5px 5px 0 #111;transform:rotate(-1.5deg)}
@@ -65,6 +67,7 @@ button:hover{transform:rotate(1deg) scale(1.05)}button:active{transform:translat
 @keyframes float{0%,100%{translate:0 0}50%{translate:0 -24px}}
 @keyframes pop{0%,100%{scale:1}10%{scale:1.15}20%{scale:1}}
 @keyframes boing{0%,100%{translate:0 0}50%{translate:0 -8px}}
+.brain svg{display:block;width:100%;overflow:visible}
 @keyframes jig{0%,100%{rotate:-6deg}50%{rotate:6deg}}
 @keyframes shake{25%{translate:-8px 0}75%{translate:8px 0}}
 @media (max-width:1100px){.kid{opacity:.4}.say{display:none}}
@@ -77,12 +80,12 @@ ${cast()}
 <svg class="doodle" style="right:30%;top:10%;width:50px" viewBox="0 0 100 100"><path d="M50 5 L61 38 L96 38 L68 59 L79 93 L50 72 L21 93 L32 59 L4 38 L39 38 Z" fill="#ff7ac8" stroke="#111" stroke-width="5" stroke-linejoin="round"/></svg>
 <div class="burst" style="left:2%;top:40%;--r:-12deg"><svg viewBox="0 0 100 100"><path d="M50 2 L60 30 L92 18 L72 44 L98 58 L66 64 L74 96 L50 74 L26 96 L34 64 L2 58 L28 44 L8 18 L40 30Z" fill="#ff3b3b" stroke="#111" stroke-width="4" stroke-linejoin="round"/></svg><b>POW!</b></div>
 <div class="burst" style="right:2%;top:38%;--r:10deg"><svg viewBox="0 0 100 100"><path d="M50 2 L60 30 L92 18 L72 44 L98 58 L66 64 L74 96 L50 74 L26 96 L34 64 L2 58 L28 44 L8 18 L40 30Z" fill="#2b6fff" stroke="#111" stroke-width="4" stroke-linejoin="round"/></svg><b>ZAP!</b></div>
-<span class="sfx" style="left:4%;top:28%;--r:-14deg;color:#22c55e">BRAINS!</span>
+<span class="sfx" style="left:4%;top:28%;--r:-14deg;color:#22c55e">MEOW!</span>
 <span class="sfx" style="right:4%;top:22%;--r:12deg;color:#ffcc00">KA-BOOM!</span>
 <main>
-<svg class="brain" viewBox="0 0 200 170" aria-hidden="true"><g stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"><path d="M40 120 C 5 115, 5 70, 30 60 C 20 25, 65 10, 85 30 C 100 5, 150 10, 150 40 C 190 40, 200 90, 170 105 C 180 140, 130 155, 115 135 C 95 160, 50 150, 40 120 Z" fill="#ff9fcf"/><path d="M60 60 C 70 70, 60 85, 75 92 M110 40 C 100 55, 120 62, 108 78 M140 70 C 128 80, 150 92, 138 105" fill="none" stroke-width="5"/></g><circle cx="78" cy="78" r="17" fill="#fff" stroke="#111" stroke-width="5"/><circle cx="124" cy="74" r="20" fill="#fff" stroke="#111" stroke-width="5"/><circle cx="82" cy="80" r="7"/><circle cx="129" cy="77" r="8"/><path d="M85 112 Q 105 132 128 108" fill="#c2185b" stroke="#111" stroke-width="5" stroke-linecap="round"/></svg>
-<h1 aria-label="Moorebrains">${LETTERS.map((l, i) => `<span style="color:${INK[i]};transform:rotate(${((i * 37) % 11) - 5}deg) translateY(${((i * 53) % 7) - 3}px);animation-delay:${i * 0.09}s">${l}</span>`).join('')}</h1>
-<div class="tag">Brain-busting games for super-smart kids!</div>
+<div class="brain">${CAT_HERO}</div>
+<h1 aria-label="SATs Cats">${LETTERS.map((l, i) => `<span style="${l === ' ' ? 'width:.3em;' : ''}color:${INK[i]};transform:rotate(${((i * 37) % 11) - 5}deg) translateY(${((i * 53) % 7) - 3}px);animation-delay:${i * 0.09}s">${l}</span>`).join('')}</h1>
+<div class="tag">${randomTagline()}</div>
 <form method="post" action="/__login">
 <span class="cap">Top secret!</span>
 <label for="pw">What's the secret password?</label>

@@ -1,4 +1,4 @@
-// Screenshot the Moorebrains hub and the Spelling Maze menu: node scripts/menu-shots.mjs [outDir]
+// Screenshot the SATs Cats hub and the Spelling Maze menu: node scripts/menu-shots.mjs [outDir]
 import { chromium } from 'playwright';
 const out = process.argv[2] ?? '/tmp', BASE = process.env.LAB_BASE ?? 'http://localhost:5173';
 const b = await chromium.launch({ channel: 'chrome', args: ['--mute-audio', '--use-angle=metal', '--enable-gpu', '--ignore-gpu-blocklist'] });

@@ -33,7 +33,7 @@
 			<span class="candy c{b.h} k{i % 3}" style="left:{b.x}%;top:{b.y}%;--s:{0.6 + b.s};--d:{b.d}s"></span>
 		{/each}
 	</div>
-	<a class="hub" href="/">← Moorebrains</a>
+	<a class="hub" href="/">← SATs Cats</a>
 
 	<h1 class="title">The Spelling Maze</h1>
 	<div class="sub">{T.sub}</div>

@@ -1,5 +1,5 @@
 <script lang="ts">
-	// Grown-ups' progress report, in the Moorebrains comic style: SATs Dash and the Spelling Maze, per child.
+	// Grown-ups' progress report, in the SATs Cats comic style: SATs Dash and the Spelling Maze, per child.
 	let { data } = $props();
 	// back to wherever you came from (the hub, the Maze…), or the hub if you arrived directly
 	function back(e: MouseEvent) {
@@ -44,7 +44,7 @@
 	const ago = (t: number) => { const d = Math.floor((Date.now() - t) / 864e5); return d === 0 ? 'today' : d === 1 ? 'yesterday' : `${d} days ago`; };
 </script>
 
-<svelte:head><title>Progress · Moorebrains</title></svelte:head>
+<svelte:head><title>Progress · SATs Cats</title></svelte:head>
 
 <main class="comic">
 	<header>

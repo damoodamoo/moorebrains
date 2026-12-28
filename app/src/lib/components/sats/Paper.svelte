@@ -5,8 +5,12 @@
 	import type { ShownQ } from '#lib/server/sats.ts';
 	import { punctuate } from '#lib/sats/marking.ts';
 
-	let { q, n, response = $bindable(), locked = false, onenter }: {
+	import { untrack } from 'svelte';
+
+	let { q, n, response = $bindable(), locked = false, onenter, initial = null }: {
 		q: ShownQ; n: number; response: Response | null; locked?: boolean; onenter?: () => void;
+		/** an answer given earlier (Real Practice: going back to a question) */
+		initial?: Response | null;
 	} = $props();
 
 	// **bold** in prompts (e.g. "Tick **one**.")
@@ -14,15 +18,20 @@
 
 	// ---- per-kind local state, mirrored into `response`
 	let value = $state(''), picked = $state<string[]>([]), circled = $state<number[]>([]), inserted = $state<Record<number, string>>({});
-	let gap = $state<number | null>(null);
+	let done = $state(false), gap = $state<number | null>(null);
 	$effect(() => {
-		// reset when the question changes
-		void q.id; value = ''; picked = []; circled = []; inserted = {}; gap = null;
+		// reset when the question changes (or bring back an earlier answer)
+		void q.id;
+		const r = untrack(() => initial);
+		value = r && (r.type === 'number' || r.type === 'text') ? r.value : '';
+		picked = r?.type === 'tick' ? [...r.picked] : []; circled = r?.type === 'circle' ? [...r.picked] : [];
+		inserted = r?.type === 'punct' ? { ...r.inserted } : {}; done = r?.type === 'paper' ? r.done : false; gap = null;
 	});
 	$effect(() => {
 		const i = q.input;
 		response = i.type === 'number' ? { type: 'number', value } : i.type === 'tick' ? { type: 'tick', picked: [...picked] }
-			: i.type === 'circle' ? { type: 'circle', picked: [...circled] } : i.type === 'punct' ? { type: 'punct', inserted: { ...inserted } } : { type: 'text', value };
+			: i.type === 'circle' ? { type: 'circle', picked: [...circled] } : i.type === 'punct' ? { type: 'punct', inserted: { ...inserted } }
+			: i.type === 'paper' ? { type: 'paper', done } : { type: 'text', value };
 	});
 
 	function tick(o: string, pick: number) {
@@ -52,9 +61,14 @@
 	<div class="qn">{n}</div>
 	<div class="body">
 		{#each q.prompt as line}<p class="prompt">{@html rich(line)}</p>{/each}
-		{#if q.image}<img class="fig" src={q.image} alt="" />{#if q.source === 'past'}<p class="boxnote">Write your answer in the box below.</p>{/if}{/if}
+		{#if q.image && q.input.type !== 'paper'}<img class="fig" src={q.image} alt="" />{#if q.source === 'past'}<p class="boxnote">Write your answer in the box below.</p>{/if}{/if}
 
-		{#if q.input.type === 'number'}
+		{#if q.input.type === 'paper'}
+			{#if q.pageImage}<img class="page" src={q.pageImage} alt="the question as printed on the paper" />{/if}
+			<button class="onpaper" class:on={done} onclick={() => (done = !done)} disabled={locked}>
+				<span class="tbox">{done ? '✓' : ''}</span> Answer this one on your spare paper, then tick here
+			</button>
+		{:else if q.input.type === 'number'}
 			<div class="sum">
 				{#each parts as part, i}
 					<span>{@html maths(part)}</span>
@@ -97,7 +111,7 @@
 				<p class="hint">Tap a gap between the words to add punctuation.</p>
 			{/if}
 			<p class="preview">{punctuate(tokens, inserted)}</p>
-		{:else}
+		{:else if q.input.type === 'text'}
 			{#if q.target}<p class="target">{q.target}</p>{/if}
 			{#if q.input.lines === 2}
 				<textarea class="lines" bind:value rows="2" disabled={locked} placeholder={q.input.placeholder ?? ''}></textarea>
@@ -117,6 +131,9 @@
 	.prompt { margin: 0 0 10px; }
 	.target { margin: 18px 0 14px 18px; font-size: 23px; }
 	.fig { display: block; max-width: 100%; max-height: 420px; width: auto; object-fit: contain; object-position: left top; margin: 6px 0 12px; }
+	.page { display: block; max-width: 100%; margin: 0 0 14px; border: 1px solid #ddd; }
+	.onpaper { display: flex; align-items: center; gap: 14px; font: inherit; font-size: 18px; background: #fffbe6; border: 2px dashed #b9a24a; padding: 10px 14px; cursor: pointer; color: #111; text-align: left; }
+	.onpaper.on { background: #eaf7ea; border-color: #3a8a3a; }
 	.boxnote { margin: 0 0 4px; font-size: 15px; color: #555; }
 	.sum { display: flex; align-items: center; gap: 12px; font-size: 30px; margin: 22px 0 10px 10px; flex-wrap: wrap; }
 	.sum :global(.frac) { display: inline-flex; flex-direction: column; align-items: center; vertical-align: middle; font-size: .8em; line-height: 1.1; margin: 0 3px; }

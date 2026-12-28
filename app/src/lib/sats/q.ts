@@ -13,7 +13,9 @@ export type QInput =
 	/** tap the gaps between words to insert punctuation from the palette. tokens = the sentence's words (no punctuation that's being tested) */
 	| { type: 'punct'; tokens: string[]; palette: string[] }
 	/** write a word, phrase or sentence */
-	| { type: 'text'; lines: 1 | 2; placeholder?: string };
+	| { type: 'text'; lines: 1 | 2; placeholder?: string }
+	/** answered on spare paper (drawings, working, multi-part): the real page is shown and a grown-up marks it */
+	| { type: 'paper' };
 
 export type QAnswer = {
 	/** number: exact accepted values as integers, decimals or "n/d" fractions (any equivalent form is accepted) */
@@ -54,6 +56,14 @@ export type Q = {
 	twin?: { subject: 'maths' | 'gps'; domain: string; difficulty: number };
 	/** where it came from, for grown-ups ("2019 Paper 1 Q14") */
 	ref?: string;
+	/** Real Practice: the question as printed on the real page (shown for 'paper' items and in review) */
+	pageImage?: string;
+	/** Real Practice: the official mark-scheme entry, for review and grown-up marking */
+	msImage?: string;
+	/** mark-scheme wording, for review and grown-up / Claude marking */
+	markScheme?: { award: string[]; accept: string[]; reject: string[] };
+	/** spelling test: what's read aloud ("The word is X." → sentence → "The word is X.") */
+	spoken?: { word: string; sentence: string };
 };
 
 export type Response =
@@ -61,6 +71,7 @@ export type Response =
 	| { type: 'tick'; picked: string[] }
 	| { type: 'circle'; picked: number[] } // indexes into words
 	| { type: 'punct'; inserted: Record<number, string> } // gap index (after token i) → mark
-	| { type: 'text'; value: string };
+	| { type: 'text'; value: string }
+	| { type: 'paper'; done: boolean };
 
 export type Marked = { marks: number; correct: boolean; /** couldn't be marked automatically */ review?: boolean; expected?: string };

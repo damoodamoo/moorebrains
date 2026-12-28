@@ -1,4 +1,4 @@
-// Shared storage for every Moorebrains game: the database, the players, their avatars,
+// Shared storage for every SATs Cats game: the database, the players, their avatars,
 // and the points economy (a ledger of what each game paid out, minus what was spent in the Style Studio).
 // Game-specific tables live in their own modules (spelling.ts for the Spelling Maze).
 import Database from 'better-sqlite3';

@@ -1,21 +1,28 @@
 <script lang="ts">
-	// Moorebrains: the hub. A hand-drawn comic-book front page where the girls pick a game.
+	// SATs Cats: the hub. A hand-drawn comic-book front page where the girls pick a game.
 	import { onMount } from 'svelte';
 	import { goto } from '$app/navigation';
 	import AvatarView from '#lib/components/AvatarView2D.svelte';
 	import { GAMES } from '#lib/games/registry.ts';
 	import { music } from '#lib/audio/music.ts';
+	import { CAT_HERO } from '#lib/mascot.ts';
 
 	let { data } = $props();
-	const LETTERS = 'MOOREBRAINS'.split('');
+	const LETTERS = 'SATs CATS'.split('');
 	const INK = ['#ff3b3b', '#2b6fff', '#ffcc00', '#22c55e', '#ff7ac8', '#ff8a00', '#8b5cf6', '#00c2d1', '#ff3b3b', '#2b6fff', '#ffcc00'];
 	let view = $state<AvatarView>();
 	const p = $derived(data.me);
+	// The Board fits without scrolling: the top 8, plus you if you're further down
+	const boardRows = $derived.by(() => {
+		const all = data.board.map((b, i) => ({ b, i }));
+		const top = all.slice(0, 8), mine = all.find((x) => x.b.id === p.id);
+		return mine && !top.includes(mine) ? [...all.slice(0, 7), mine] : top;
+	});
 
 	onMount(() => music.play('maze'));
 
 	function play(href: string) { music.whoosh(); view?.play('cheer'); setTimeout(() => goto(href), 450); }
-	const greet = (id: string) => ({ pip: 'Brain power: MAX!', elodie: 'Let’s goooo!' } as Record<string, string>)[id] ?? ['Ready!', 'Let’s do this!', 'Brains ON!'][id.length % 3];
+	const greet = (id: string) => ({ pip: 'Cat power: MAX!', elodie: 'Let’s goooo!' } as Record<string, string>)[id] ?? ['Ready!', 'Let’s do this!', 'Paws ON!'][id.length % 3];
 </script>
 
 
@@ -32,20 +39,12 @@
 	</div>
 
 	<header>
-		<!-- the mascot: a very excited brain -->
-		<svg class="brain" viewBox="0 0 200 170" aria-hidden="true">
-			<g stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
-				<path d="M40 120 C 5 115, 5 70, 30 60 C 20 25, 65 10, 85 30 C 100 5, 150 10, 150 40 C 190 40, 200 90, 170 105 C 180 140, 130 155, 115 135 C 95 160, 50 150, 40 120 Z" fill="#ff9fcf" />
-				<path d="M60 60 C 70 70, 60 85, 75 92 M110 40 C 100 55, 120 62, 108 78 M140 70 C 128 80, 150 92, 138 105 M70 115 C 85 108, 95 120, 105 112" fill="none" stroke-width="5" />
-			</g>
-			<g class="eyes"><circle cx="78" cy="78" r="17" fill="#fff" stroke="#111" stroke-width="5" /><circle cx="124" cy="74" r="20" fill="#fff" stroke="#111" stroke-width="5" /><circle class="p" cx="82" cy="80" r="7" /><circle class="p" cx="129" cy="77" r="8" /></g>
-			<path d="M85 112 Q 105 132 128 108" fill="#c2185b" stroke="#111" stroke-width="5" stroke-linecap="round" />
-			<path d="M12 40 L26 52 M8 70 L24 72 M182 30 L170 46 M192 64 L176 70" stroke="#111" stroke-width="5" stroke-linecap="round" />
-		</svg>
-		<h1 aria-label="Moorebrains">
-			{#each LETTERS as l, i}<span style="--c:{INK[i]};--r:{((i * 37) % 11) - 5}deg;--y:{((i * 53) % 7) - 3}px;--d:{i * 0.09}s">{l}</span>{/each}
+		<!-- the mascot: the SATs Cats hero -->
+		<div class="mascot">{@html CAT_HERO}</div>
+		<h1 aria-label="SATs Cats">
+			{#each LETTERS as l, i}<span class:gap={l === ' '} style="--c:{INK[i]};--r:{((i * 37) % 11) - 5}deg;--y:{((i * 53) % 7) - 3}px;--d:{i * 0.09}s">{l}</span>{/each}
 		</h1>
-		<div class="tag">Brain-busting games for <b>super-smart kids</b>!</div>
+		<div class="tag">{data.tagline}</div>
 	</header>
 
 	<section class="row">
@@ -67,7 +66,7 @@
 			<div class="cap">The Board</div>
 			<div class="when">this week</div>
 			<ol>
-				{#each data.board as b, i}
+				{#each boardRows as { b, i }}
 					<li class:me={b.id === p.id} class:fam={b.household === p.household && b.id !== p.id} style="--c:{b.colour}">
 						<span class="rank">{i === 0 && b.week ? '👑' : i + 1}</span>
 						{#if b.thumb}<img src={b.thumb} alt="" />{:else}<span class="dot">{b.name[0]}</span>{/if}
@@ -143,8 +142,10 @@
 	.s1 { left: 2.5%; top: 26%; --r: -14deg; color: #22c55e; } .s2 { right: 2%; top: 13%; --r: 10deg; color: #ff3b3b; } .s3 { right: 6%; bottom: 3%; --r: -6deg; color: #2b6fff; font-size: 28px; }
 
 	header { position: relative; display: flex; flex-direction: column; align-items: center; margin-top: 34px; z-index: 1; }
-	.brain { position: absolute; left: -190px; top: -4px; width: 170px; animation: jiggle 1.6s ease-in-out infinite; }
-	.brain .p { fill: #111; animation: look 5s ease-in-out infinite; }
+	.mascot { position: absolute; left: -200px; top: -18px; width: 180px; animation: jiggle 1.6s ease-in-out infinite; transform-origin: 50% 90%; }
+	.mascot :global(svg) { display: block; width: 100%; overflow: visible; }
+	.mascot :global(.pupils) { animation: look 5s ease-in-out infinite; }
+	.mascot :global(.cape), .mascot :global(.tails) { transform-origin: 50% 0; animation: flap 1.2s ease-in-out infinite; }
 	h1 { margin: 0; font-family: 'Luckiest Guy', cursive; font-weight: 400; font-size: 124px; line-height: 1.05; letter-spacing: 2px; display: flex; }
 	h1 span {
 		display: inline-block; color: var(--c); transform: rotate(var(--r)) translateY(var(--y));
@@ -153,7 +154,7 @@
 		animation: boing 2.2s ease-in-out infinite; animation-delay: var(--d);
 	}
 	.tag { margin-top: 2px; font-size: 30px; background: #fff; border: 4px solid #111; border-radius: 40px 34px 44px 30px; padding: 2px 26px; box-shadow: 5px 5px 0 #111; transform: rotate(-1.5deg); filter: url(#wobble2); }
-	.tag b { color: #ff3b3b; }
+	h1 .gap { width: .3em; }
 
 	.row { flex: 1; width: min(1360px, 96vw); display: flex; align-items: center; justify-content: center; gap: 26px; z-index: 1; padding-bottom: 10px; }
 	.panel { position: relative; background: #fff; }
@@ -196,6 +197,7 @@
 	@keyframes jiggle { 0%, 100% { rotate: -6deg; } 50% { rotate: 6deg; } }
 	@keyframes look { 0%, 40%, 100% { translate: 0 0; } 50%, 80% { translate: -6px 2px; } }
 	@keyframes bob { 0%, 100% { translate: 0 0; rotate: -4deg; } 50% { translate: 0 -10px; rotate: 4deg; } }
+	@keyframes flap { 50% { scale: 1.04 1; skew: -3deg 0; } }
 	@keyframes nudge { 50% { translate: 6px 0; } }
 	@keyframes throb { 50% { scale: 1.08; } }
 	.switch { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; margin-top: 10px; }
@@ -204,7 +206,7 @@
 	.board { width: 260px; padding: 22px 14px 14px; transform: rotate(1.6deg); background: #fffbe8; align-self: stretch; max-height: 520px; display: flex; flex-direction: column; }
 	.board .cap { position: absolute; top: -18px; left: 16px; font-family: 'Luckiest Guy'; font-size: 24px; background: #ff3b3b; color: #fff; border: 3px solid #111; padding: 2px 14px 0; transform: rotate(-4deg); z-index: 3; }
 	.board .when { position: absolute; top: 8px; right: 14px; font-size: 16px; opacity: .6; }
-	.board ol { list-style: none; margin: 8px 0 0; padding: 0; overflow: auto; display: flex; flex-direction: column; gap: 6px; }
+	.board ol { list-style: none; margin: 8px 0 0; padding: 0 2px; overflow: hidden; display: flex; flex-direction: column; gap: 6px; }
 	.board li { display: grid; grid-template-columns: 28px 40px 1fr auto; align-items: center; gap: 6px; font-size: 21px; padding: 3px 6px; border-radius: 10px; border: 2px solid transparent; }
 	.board li.me { background: color-mix(in srgb, var(--c) 30%, #fff); border-color: #111; transform: rotate(-1deg); }
 	.board li.fam { background: color-mix(in srgb, var(--c) 12%, #fff); }

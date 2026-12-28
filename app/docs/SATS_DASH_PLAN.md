@@ -1,6 +1,6 @@
 # SATs Dash: plan (v2)
 
-**Goal:** get Pip confidently to the expected standard (scaled score 100+), aiming for greater depth (110+), in the KS2 tests in May 2027. That is about 19 weeks from now. Scope: maths, reading and grammar/punctuation/spelling (GPS). Next, open Moorebrains to her school friends: they sign up, build an avatar, play, and appear on the leaderboard next to Pip.
+**Goal:** get Pip confidently to the expected standard (scaled score 100+), aiming for greater depth (110+), in the KS2 tests in May 2027. That is about 19 weeks from now. Scope: maths, reading and grammar/punctuation/spelling (GPS). Next, open SATs Cats to her school friends: they sign up, build an avatar, play, and appear on the leaderboard next to Pip.
 
 **Source:** `sats-papers/`, which holds the 2016–2026 current-format papers, their mark schemes and text extracts (see its README). These are Crown copyright and for private home use; the reading texts are mostly third-party copyright too. See §7 on friends.
 

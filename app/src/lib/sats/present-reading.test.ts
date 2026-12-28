@@ -33,8 +33,8 @@ describe('reading questions', () => {
 });
 
 describe('reading sessions', () => {
-	it('only the Moore household gets past texts', () => {
-		expect(readingTexts('someone-else')).toEqual([]);
+	it('every household gets the past texts', () => {
+		expect(readingTexts('someone-else').length).toBe(30);
 		const texts = readingTexts('moore');
 		expect(texts.length).toBe(30);
 		const s = readingSession(texts[0].id, 'moore');

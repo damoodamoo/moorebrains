@@ -97,11 +97,11 @@
 	function switchTo(id: string) { who = id; ride = false; }
 </script>
 
-<svelte:head><title>Style Studio · Moorebrains</title></svelte:head>
+<svelte:head><title>Style Studio · SATs Cats</title></svelte:head>
 
 <div class="shop comic">
 	<header>
-		<a class="c-btn small ghost home" href="/">← Moorebrains</a>
+		<a class="c-btn small ghost home" href="/">← SATs Cats</a>
 		<h1 class="c-title">Style Studio!</h1>
 		<nav>
 			{#each players as p}

@@ -174,38 +174,44 @@ else fail(`skate shop: before=${before} crown=${JSON.stringify(crown)} beanie=${
 const saved = await api({ action: 'save', playerId: 'pip', look: { hat: 'hat-crown' } });
 const saved2 = await api({ action: 'save', playerId: 'pip', look: { hat: 'hat-beanie' } });
 if (saved.look.hat !== 'hat-crown' && saved2.look.hat === 'hat-beanie') ok('can only save a look with owned items'); else fail(`save: ${JSON.stringify([saved.look.hat, saved2.look.hat])}`);
+// answer one question correctly through the paper UI (answers come from the database, never the browser)
+const clean = (w) => w.toLowerCase().replace(/[^a-z0-9'-]/g, '');
+async function fillQ(q) {
+	const a = q.answer, inp = q.input;
+	if (inp.type === 'number') await page.locator('.paper .box').fill(a.number[0]);
+	else if (inp.type === 'tick') for (const o of a.options) await page.locator('.paper .tickrow').filter({ has: page.locator('.opt').getByText(o, { exact: true }) }).first().click();
+	else if (inp.type === 'circle') { const used = new Set(); for (const w of a.words) { const k = inp.words.findIndex((x, j) => !used.has(j) && clean(x) === clean(w)); used.add(k); await page.locator('.paper .word').nth(k).click(); } }
+	else if (inp.type === 'punct') {
+		// work out which mark goes in which gap by walking the answer sentence token by token
+		const s = a.punct[0]; let pos = 0; const put = {};
+		for (let i = -1; i < inp.tokens.length; i++) {
+		if (i >= 0) pos = s.indexOf(inp.tokens[i], pos) + inp.tokens[i].length;
+		const next = i + 1 < inp.tokens.length ? s.indexOf(inp.tokens[i + 1], pos) : s.length;
+		const between = s.slice(pos, next).trim();
+		if (between) put[i] = between;
+		pos = next;
+		}
+		for (const [g, m] of Object.entries(put)) {
+		await page.locator('.paper .gap').nth(Number(g) + 1).click();
+		await page.locator('.palette button', { hasText: m }).first().click();
+		}
+	} else if (inp.type === 'text') await page.locator('.paper .line, .paper .lines').first().fill(a.text[0]);
+	if (inp.type === 'paper') await page.locator('.paper .onpaper').click();
+}
 // SATs Dash: play whole runs through the real paper UI, answering every question correctly
 // (answers come from the session stored in the database — the browser never gets them)
 async function solveSats(label) {
 	await page.waitForURL(/\/sats\/play\/\d+/, { timeout: 10000 });
 	const id = Number(page.url().match(/play\/(\d+)/)[1]);
 	const qs = JSON.parse(db.prepare('SELECT qs FROM sats_sessions WHERE id=?').get(id).qs);
-	const clean = (w) => w.toLowerCase().replace(/[^a-z0-9'-]/g, '');
 	let right = 0;
 	for (let n = 0; ; n++) {
 		// re-read each time: the dash adapts (later questions change after a streak) and retries get inserted
 		const now = JSON.parse(db.prepare('SELECT qs FROM sats_sessions WHERE id=?').get(id).qs);
 		if (n >= now.length) break;
 		const q = now[n]; qs.length = 0; qs.push(...now);
-		const a = q.answer, inp = q.input;
-		if (inp.type === 'number') await page.locator('.paper .box').fill(a.number[0]);
-		else if (inp.type === 'tick') for (const o of a.options) await page.locator('.paper .tickrow').filter({ has: page.locator('.opt', { hasText: o }) }).first().click();
-		else if (inp.type === 'circle') for (const w of a.words) await page.locator('.paper .word').nth(inp.words.findIndex((x) => clean(x) === clean(w))).click();
-		else if (inp.type === 'punct') {
-			// work out which mark goes in which gap by walking the answer sentence token by token
-			const s = a.punct[0]; let pos = 0; const put = {};
-			for (let i = -1; i < inp.tokens.length; i++) {
-				if (i >= 0) pos = s.indexOf(inp.tokens[i], pos) + inp.tokens[i].length;
-				const next = i + 1 < inp.tokens.length ? s.indexOf(inp.tokens[i + 1], pos) : s.length;
-				const between = s.slice(pos, next).trim();
-				if (between) put[i] = between;
-				pos = next;
-			}
-			for (const [g, m] of Object.entries(put)) {
-				await page.locator('.paper .gap').nth(Number(g) + 1).click();
-				await page.locator('.palette button', { hasText: m }).first().click();
-			}
-		} else await page.locator('.paper .line, .paper .lines').first().fill(a.text[0]);
+		const inp = q.input;
+		await fillQ(q);
 		await page.getByRole('button', { name: /Check/ }).click();
 		const fb = page.locator('.fb');
 		await fb.waitFor({ timeout: 8000 });
@@ -264,6 +270,58 @@ await page.waitForURL(/\/sats\/reading\/\d+/, { timeout: 10000 }).then(async () 
 	await page.locator('.paper').first().waitFor({ timeout: 8000 });
 	ok('Reading Room opens a text with its questions'); await shot('sats-reading');
 }, () => fail('Reading Room did not open a text'));
+
+// Real Practice: whole timed papers, marked at the end, then reviewed (and grown-up marking for work done on paper)
+async function sitTest(label) {
+	await page.waitForURL(/\/sats\/practice\/\d+/, { timeout: 15000 });
+	const id = Number(page.url().match(/practice\/(\d+)/)[1]);
+	const t = db.prepare('SELECT qs, max FROM sats_tests WHERE id=?').get(id), qs = JSON.parse(t.qs);
+	await page.locator('.cover-page .start').click();
+	await page.locator('.strip').waitFor({ timeout: 8000 });
+	for (let n = 0; n < qs.length; n++) {
+		await fillQ(qs[n]);
+		if (n === 1) await shot(`practice-${label}`);
+		if (n < qs.length - 1) await page.getByRole('button', { name: 'Next →', exact: true }).click();
+	}
+	await page.getByRole('button', { name: 'Hand in 🏁' }).first().click();
+	await page.locator('.modal').getByRole('button', { name: /Hand in/ }).click();
+	await page.locator('.summary .big').waitFor({ timeout: 30000 });
+	const r = db.prepare('SELECT score, max, pending FROM sats_tests WHERE id=?').get(id);
+	return { ...r, id, onPaper: qs.filter((q) => q.input.type === 'paper').length, n: qs.length };
+}
+await page.goto(`${BASE}/sats/practice`, { waitUntil: 'networkidle' });
+await shot('practice');
+const row2024 = page.locator('tbody tr', { has: page.locator('th.yr', { hasText: /^2024$/ }) });
+await row2024.locator('td').nth(0).getByRole('button', { name: 'Start' }).click();
+const arithT = await sitTest('arithmetic');
+if (arithT.score === arithT.max && arithT.max === 40) ok(`Real Practice: 2024 arithmetic paper, ${arithT.n} questions, ${arithT.score}/${arithT.max}`); else fail(`arithmetic test: ${JSON.stringify(arithT)}`);
+await page.goto(`${BASE}/sats/practice`, { waitUntil: 'networkidle' });
+await row2024.locator('td').nth(1).getByRole('button', { name: 'Start' }).click();
+const r2 = await sitTest('reasoning2');
+if (r2.max === 35 && r2.pending === r2.onPaper && r2.score === 35 - (await (async () => { const qs = JSON.parse(db.prepare('SELECT qs FROM sats_tests WHERE id=?').get(r2.id).qs); return qs.filter((q) => q.input.type === 'paper').reduce((a, q) => a + q.marks, 0); })())) ok(`2024 Paper 2: ${r2.score}/35 marked on screen, ${r2.onPaper} done on paper waiting for a grown-up`); else fail(`reasoning test: ${JSON.stringify(r2)}`);
+await shot('practice-review');
+// a grown-up marks the paper answers (allowed locally without GROWNUP_PASSWORD)
+for (let k = 0; k < r2.onPaper; k++) {
+	const card = page.locator('.rv.mark').first();
+	await card.locator('.grade .c-btn').last().click();
+	await page.waitForTimeout(150);
+}
+const r2b = db.prepare('SELECT score, pending FROM sats_tests WHERE id=?').get(r2.id);
+if (r2b.score === 35 && r2b.pending === 0) ok('grown-up marked the paper answers: 35/35'); else fail(`after grading: ${JSON.stringify(r2b)}`);
+await page.goto(`${BASE}/sats/practice`, { waitUntil: 'networkidle' });
+await row2024.locator('td').nth(5).getByRole('button', { name: 'Start' }).click();
+const spT = await sitTest('spelling');
+if (spT.score === 20) ok('2024 spelling test, read aloud: 20/20'); else fail(`spelling test: ${JSON.stringify(spT)}`);
+await page.goto(`${BASE}/sats/practice`, { waitUntil: 'networkidle' });
+await row2024.locator('td').nth(3).getByRole('button', { name: 'Start' }).click();
+await page.locator('.cover-page .start').click();
+await page.locator('.booklet .btabs button').nth(2).waitFor({ timeout: 8000 }).then(async () => { ok(`2024 reading paper: booklet with ${await page.locator('.booklet .btabs button').count()} texts`); await shot('practice-reading'); }, () => fail('reading paper booklet missing'));
+for (const [k, name] of [[0, 'arithmetic'], [1, 'reasoning2'], [3, 'gps1'], [4, 'spelling']]) {
+	await page.goto(`${BASE}/sats/practice`, { waitUntil: 'networkidle' });
+	await page.locator('.newgrid .paperbtn').nth(k).click();
+	const m = await sitTest(`new-${name}`);
+	if (m.score === m.max && m.max === { arithmetic: 40, reasoning2: 35, gps1: 50, spelling: 20 }[name]) ok(`brand-new ${name} paper: ${m.score}/${m.max}`); else fail(`new ${name} paper: ${JSON.stringify(m)}`);
+}
 
 await page.goto(`${BASE}/who`, { waitUntil: 'networkidle' }); await page.waitForTimeout(1500); await shot('who');
 // Friends: sign up through the real form, then see yourself on The Board

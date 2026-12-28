@@ -44,14 +44,15 @@ const FINISH_BONUS = 20, GHOST_BONUS = 15;
 // ---------------------------------------------------------------- the question pool
 const DATA = resolve('data/sats');
 let PAST: Q[] | null = null;
-/** past-paper questions that can be shown and auto-marked (Crown copyright: the Moore household only) */
+/** past-paper questions that can be shown and auto-marked (Crown copyright, private use behind the app password) */
 function pastQs(): Q[] {
 	if (PAST) return PAST;
 	const read = (f: string) => (existsSync(`${DATA}/${f}.json`) ? (JSON.parse(readFileSync(`${DATA}/${f}.json`, 'utf8')) as Item[]) : []);
 	PAST = [...[...read('arithmetic'), ...read('gps')].map(presentPast), ...read('reasoning').map(presentReasoning)].filter((q): q is Q => !!q);
 	return PAST;
 }
-const canSeePast = (household: string) => household === 'moore';
+// everyone behind the app password gets the real past papers (private use)
+const canSeePast = (_household: string) => true;
 
 type Gen = { DOMAINS: { code: string; name: string }[]; generate: (domain: string, difficulty: number, seed: number) => Q };
 /** three kinds of question, each with its own generator: Paper 1 arithmetic, Papers 2/3 reasoning, GPS Paper 1 */
@@ -74,7 +75,7 @@ const itemRating = (q: Q) => 820 + q.difficulty * 560; // first questions on a p
 export function mastery(playerId: string) {
 	return db.prepare(`SELECT domain, rating, n, last_at FROM sats_mastery WHERE player_id=?`).all(playerId) as { domain: string; rating: number; n: number; last_at: number }[];
 }
-function updateMastery(playerId: string, q: Q, score: number) {
+export function updateMastery(playerId: string, q: Q, score: number) {
 	for (const d of q.domains) {
 		const row = db.prepare(`SELECT rating, n FROM sats_mastery WHERE player_id=? AND domain=?`).get(playerId, d) as { rating: number; n: number } | undefined;
 		const r = row?.rating ?? START, n = row?.n ?? 0;

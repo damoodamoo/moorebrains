@@ -3,7 +3,7 @@
 	let { children } = $props();
 </script>
 
-<svelte:head><title>The Spelling Maze · Moorebrains</title></svelte:head>
+<svelte:head><title>The Spelling Maze · SATs Cats</title></svelte:head>
 
 {@render children()}
 

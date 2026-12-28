@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { isEmpty } from '#lib/sats/marking.ts';
 	// A SATs Dash run: comic-book frame around the edges, a real-looking SATs paper in the middle.
 	import { onMount } from 'svelte';
 	import { goto } from '$app/navigation';
@@ -8,6 +9,7 @@
 	import { post } from '#lib/api.ts';
 	import { music } from '#lib/audio/music.ts';
 	import type { Marked, Response } from '#lib/sats/q.ts';
+	import { pickVillain, wrongLine, pick } from '#lib/sats/villains.ts';
 
 	let { data } = $props();
 	// svelte-ignore state_referenced_locally
@@ -42,7 +44,25 @@
 		return () => clearInterval(t);
 	});
 
-	const empty = (r: Response | null) => !r || (r.type === 'number' || r.type === 'text' ? !r.value.trim() : r.type === 'tick' || r.type === 'circle' ? !r.picked.length : !Object.keys(r.inserted).length);
+	// the boss round: the last few questions of the run, against a villain who matches their topic.
+	// Three hits beats them. (Short SATs Dash runs only: Real Practice papers have no villains.)
+	const BOSS_QS = 5, BOSS_HP = 3;
+	// svelte-ignore state_referenced_locally
+	let bossFrom = $state(Math.max(0, s.qs.length - BOSS_QS));
+	// svelte-ignore state_referenced_locally
+	const villain = pickVillain(s.qs.slice(bossFrom), s.id);
+	const inBoss = $derived(i >= bossFrom);
+	const bossDone = $derived(results.slice(bossFrom).filter(Boolean).length);
+	const bossHits = $derived(results.slice(bossFrom).filter((r) => r?.correct).length);
+	const hp = $derived(Math.max(0, BOSS_HP - bossHits));
+	let taunt = $state(''), vAnim = $state(''), oops = $state('');
+	let tauntT: ReturnType<typeof setTimeout>;
+	function villainSays(line: string, anim: string) {
+		taunt = line; vAnim = anim; clearTimeout(tauntT);
+		tauntT = setTimeout(() => { taunt = ''; vAnim = ''; }, 2600);
+	}
+
+	const empty = isEmpty;
 	const POW = ['POW!', 'ZAP!', 'BOOM!', 'KA-CHING!', 'WHAM!', 'YES!'];
 
 	async function check() {
@@ -53,6 +73,11 @@
 		results[i] = r;
 		// the dash adapts: a later question on this topic got harder (3 right in a row) or easier (2 wrong)
 		if (r.updated) qs[r.updated.idx] = r.updated.q;
+		if (i >= bossFrom && !r.review) {
+			if (r.correct) villainSays(hp === 0 ? villain.defeat : pick(['OOF!', 'OUCH!', 'Not my whiskers!', 'ARGH!']), hp === 0 ? 'ko' : 'hit');
+			else villainSays(pick(villain.taunts), 'laugh');
+		}
+		if (!r.correct && !r.review) oops = wrongLine();
 		if (r.correct) { streak++; music.correct(); pow = POW[Math.floor(Math.random() * POW.length)]; view?.play(streak % 3 === 0 ? 'dance' : 'cheer'); setTimeout(() => (pow = ''), 900); }
 		else { streak = 0; music.wrong(); }
 	}
@@ -69,6 +94,7 @@
 		busy = false;
 		if (!r) return next();
 		qs.splice(r.idx, 0, r.q); results.splice(r.idx, 0, null);
+		if (r.idx <= bossFrom) bossFrom++;
 		music.click(); next();
 	}
 	async function finish() {
@@ -97,7 +123,13 @@
 			{#each qs as _, k}<span class="tick" class:ok={results[k]?.correct} class:bad={results[k] && !results[k]?.correct} style="left:{(k + 0.5) * (100 / qs.length)}%"></span>{/each}
 			{#if ghostAt !== null}<div class="ghostrun" style="left:{(ghostAt / qs.length) * 100}%" title="Your best run"><span>👻</span></div>{/if}
 			<div class="runner" style="left:{(done / qs.length) * 100}%"><AvatarView bind:this={view} look={data.player.look} anim="ride" rim={data.player.colour} zoom={1.25} focus={0.62} /></div>
-			<div class="flag">🏁</div>
+			{#if inBoss || summary}
+				<div class="villain v-{vAnim}" class:ko={hp === 0} title={villain.name}>
+					<div class="hp" aria-label="{hp} hits left">{#each Array(BOSS_HP) as _, k}<i class:gone={k >= hp}>❤</i>{/each}</div>
+					{@html villain.svg}
+					{#if taunt}<div class="taunt c-bubble">{taunt}</div>{/if}
+				</div>
+			{:else}<div class="flag">🏁</div>{/if}
 		</div>
 	</div>
 
@@ -108,6 +140,16 @@
 			<p class="pts c-sticker">+⭐ {summary.points} points</p>
 			{#if summary.stars !== null}<p class="stars" aria-label="{summary.stars} of 3 stars">{#each [1, 2, 3] as k}<i class:on={k <= (summary.stars ?? 0)}>★</i>{/each}</p><p class="sub">Today's mission: ★ finish it · ★★ 60% · ★★★ 85%</p>{/if}
 			{#if summary.pace}<p class="sub">Pace: {summary.pace.avg}s a question (the real paper is about {summary.pace.target}s). {summary.pace.accurate ? (summary.pace.avg > summary.pace.target ? 'Nice and accurate: now try for a bit more speed!' : 'Accurate AND on pace: SATs-ready!') : 'Accuracy first: speed comes later.'}</p>{/if}
+			{#if bossDone}
+				<div class="boss-end c-panel" class:won={hp === 0}>
+					<div class="be-art" class:ko={hp === 0}>{@html villain.svg}{#if hp === 0}<span class="kos c-sticker">K.O.!</span>{/if}</div>
+					<div>
+						<b class="c-title">{hp === 0 ? `You beat ${villain.name}!` : `${villain.name} got away!`}</b>
+						<p class="says">“{hp === 0 ? villain.defeat : villain.escape}”</p>
+						<p class="sub">{bossHits} hit{bossHits === 1 ? '' : 's'} out of {BOSS_HP} needed{hp === 0 ? '. Captain Kitty-Cat saves the day!' : '. Try again tomorrow!'}</p>
+					</div>
+				</div>
+			{/if}
 			{#if summary.beatGhost}<p class="c-bubble">👻 You beat your ghost! New personal best!</p>{:else if ghost}<p>Your best: {ghost.score} / {ghost.max} in {mins(ghost.ms)}</p>{/if}
 			{#if summary.topics.length}
 				<h3>How each topic went</h3>
@@ -130,6 +172,17 @@
 					{#if s.mode === 'sprint' && !res}<span class="pace c-sticker" class:slow={qSecs > 45}>⏱ {qSecs}s · aim for 45s</span>{/if}
 				</div>
 			{/if}
+			{#if i === bossFrom && !res}
+				<div class="boss-intro c-panel">
+					<div class="bi-art">{@html villain.svg}</div>
+					<div>
+						<b class="c-title">BOSS ROUND! {villain.name} has appeared!</b>
+						<p class="crime">{villain.crime}</p>
+						<p class="says">“{villain.intro}”</p>
+						<p class="rules">Land <b>{BOSS_HP} hits</b> in the last {qs.length - bossFrom} questions to beat them!</p>
+					</div>
+				</div>
+			{/if}
 			<Paper {q} n={i + 1} bind:response locked={!!res} onenter={() => (res ? next() : check())} />
 			{#if pow}<div class="pow">{pow}</div>{/if}
 			<div class="actions">
@@ -140,7 +193,7 @@
 					<div class="fb c-bubble" class:good={res.correct}>
 						{#if res.correct}<b>{res.marks} mark{res.marks === 1 ? '' : 's'}! Brilliant.</b>
 						{:else if res.review}<b>Saved for marking.</b> A grown-up (or Claude, soon) will check this one.
-						{:else}<b>Not this time.</b>{#if res.expected} The answer: <span class="ans">{res.expected}</span>{/if}{/if}
+						{:else}<b>{oops || 'Not this time.'}</b>{#if res.expected} The answer: <span class="ans">{res.expected}</span>{/if}{/if}
 						{#if res.method?.length}<div class="how">{#each res.method as m}<div>{m}</div>{/each}</div>{/if}
 					</div>
 					{#if res.twin && !qs[i + 1]?.retryOf}<button class="c-btn" style="--bg:var(--purple)" disabled={busy} onclick={another}>🔁 Have another go</button>{/if}
@@ -192,4 +245,27 @@
 	.stars i { font-style: normal; color: #e2ddd2; -webkit-text-stroke: 2px #111; }
 	.stars i.on { color: var(--yellow); }
 	.sub { margin: 0; font-size: 19px; }
+	/* villains */
+	.villain { position: absolute; right: -78px; bottom: -6px; width: 92px; }
+	.villain :global(svg) { display: block; width: 100%; overflow: visible; }
+	.villain .hp { position: absolute; top: -30px; left: 50%; translate: -50% 0; display: flex; gap: 2px; font-size: 20px; white-space: nowrap; }
+	.hp i { font-style: normal; color: var(--red); -webkit-text-stroke: 1.5px #111; transition: opacity .3s, scale .3s; }
+	.hp i.gone { opacity: .2; scale: .7; filter: grayscale(1); }
+	.taunt { position: absolute; right: 104%; top: -16px; width: max-content; max-width: 340px; font-size: 19px; padding: 6px 14px; z-index: 5; animation: pop .3s; }
+	.v-hit { animation: v-hit .5s; } .v-laugh { animation: v-laugh .5s 3; }
+	.villain.ko :global(svg) { rotate: 80deg; translate: 0 18px; transition: .6s; filter: grayscale(.6); }
+	@keyframes v-hit { 20% { translate: 14px 0; rotate: 12deg; filter: brightness(2); } 60% { translate: -6px 0; rotate: -6deg; } }
+	@keyframes v-laugh { 50% { translate: 0 -12px; scale: 1.06; } }
+	.boss-intro, .boss-end { display: flex; gap: 20px; align-items: center; padding: 14px 22px; text-align: left; background: #ffe3e3; transform: rotate(-.6deg); }
+	.bi-art, .be-art { position: relative; width: 110px; flex-shrink: 0; }
+	.bi-art { animation: v-laugh 1.2s ease-in-out infinite; }
+	.bi-art :global(svg), .be-art :global(svg) { display: block; width: 100%; overflow: visible; }
+	.be-art.ko :global(svg) { rotate: -70deg; filter: grayscale(.5); }
+	.kos { position: absolute; top: 30%; left: 50%; translate: -50% 0; font-size: 22px; background: var(--yellow); }
+	.boss-intro b, .boss-end b { font-size: 30px; --c: var(--red); }
+	.boss-end.won { background: #eaffef; } .boss-end.won b { --c: var(--green); }
+	.crime, .says, .rules { margin: 4px 0 0; font-size: 19px; }
+	.rules b { font-size: inherit; }
+	.says { font-family: 'Luckiest Guy'; font-size: 22px; }
+	.end .boss-end { width: 100%; max-width: 760px; }
 </style>

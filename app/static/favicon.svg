@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- SATs Cats: the masked hero cat's head on a comic POW burst (see src/lib/mascot.ts) -->
+  <path d="M100 4 L118 40 L156 18 L150 60 L194 62 L162 92 L196 120 L154 128 L168 170 L128 152 L112 196 L94 158 L58 188 L60 146 L14 152 L40 118 L4 92 L46 78 L22 38 L66 46 Z" fill="#ffcc00" stroke="#111" stroke-width="7" stroke-linejoin="round"/>
+  <g transform="translate(100 108) scale(0.86) translate(-100 -86)" stroke="#111" stroke-width="8" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M48 76 L 38 14 L 92 46 Z M152 76 L 162 14 L 108 46 Z" fill="#ff9a3c"/>
+    <ellipse cx="100" cy="88" rx="66" ry="56" fill="#ff9a3c"/>
+    <path d="M36 74 Q 100 52 164 74 Q 168 102 142 106 Q 118 110 100 98 Q 82 110 58 106 Q 32 102 36 74 Z" fill="#2b6fff"/>
+    <ellipse cx="78" cy="84" rx="15" ry="13" fill="#fff"/>
+    <ellipse cx="122" cy="84" rx="15" ry="13" fill="#fff"/>
+    <circle cx="81" cy="86" r="6" fill="#111" stroke="none"/>
+    <circle cx="125" cy="86" r="6" fill="#111" stroke="none"/>
+    <path d="M78 120 Q 100 146 122 120 Q 100 130 78 120 Z" fill="#c2185b" stroke-width="6"/>
+  </g>
+</svg>

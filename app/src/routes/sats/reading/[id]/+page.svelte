@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { isEmpty } from '#lib/sats/marking.ts';
 	// Reading Room: the reading booklet on the left (like the real SATs booklet), the answer booklet on the right.
 	import { onMount } from 'svelte';
 	import Paper from '#lib/components/sats/Paper.svelte';
@@ -24,7 +25,7 @@
 
 	onMount(() => { music.play('maze'); qStart = performance.now(); if (i >= s.qs.length) finish(); });
 
-	const empty = (r: Response | null) => !r || (r.type === 'number' || r.type === 'text' ? !r.value.trim() : r.type === 'tick' || r.type === 'circle' ? !r.picked.length : !Object.keys(r.inserted).length);
+	const empty = isEmpty;
 	async function check() {
 		if (busy || res || empty(response)) return;
 		busy = true;

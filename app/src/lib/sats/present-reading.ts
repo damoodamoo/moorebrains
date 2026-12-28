@@ -91,9 +91,9 @@ function load() {
 	return cache;
 }
 
-/** the past reading texts (Crown copyright: the Moore household only), with how many questions are playable */
+/** the past reading texts (Crown copyright, private use behind the app password), with how many questions are playable */
 export function readingTexts(household: string) {
-	if (household !== 'moore') return [];
+	void household;
 	const { texts } = load();
 	return [...texts.values()].map((t) => ({ id: t.id, year: t.year, n: t.n, title: cleanTitle(t.title), playable: readingSession(t.id, household).length }))
 		.filter((t) => t.playable > 0).sort((a, b) => b.year.localeCompare(a.year) || a.n - b.n);
@@ -102,7 +102,7 @@ const cleanTitle = (t: string) => { const h = t.length / 2; return t.length % 2 
 
 /** the ordered questions for one text */
 export function readingSession(textId: string, household: string): Q[] {
-	if (household !== 'moore') return [];
+	void household;
 	const { items, texts } = load();
 	const t = texts.get(textId);
 	if (!t) return [];
@@ -114,7 +114,7 @@ const dedupe = (t: string) => { let prev; do { prev = t; t = t.replace(/(\S.{24,
 
 /** the reading text itself, cleaned for the booklet (doubled headings removed) */
 export function readingText(textId: string, household: string) {
-	if (household !== 'moore') return null;
+	void household;
 	const t = load().texts.get(textId);
 	if (!t) return null;
 	const paras = t.body.split(/\n\s*\n/).map((p) => p.replace(/\s*\n\s*/g, ' ').trim()).filter(Boolean)

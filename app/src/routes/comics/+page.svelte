@@ -10,7 +10,7 @@
 
 <main class="comic">
 	<header>
-		<a class="c-btn small ghost" href="/">← Moorebrains</a>
+		<a class="c-btn small ghost" href="/">← SATs Cats</a>
 		<h1 class="c-title" style="--c:{data.colour}">{data.name}’s Comics!</h1>
 		<span class="c-sticker">{data.strips.length} {data.strips.length === 1 ? 'strip' : 'strips'}</span>
 	</header>

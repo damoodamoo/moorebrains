@@ -28,7 +28,7 @@
 	}
 </script>
 
-<svelte:head><title>Who's playing? · Moorebrains</title></svelte:head>
+<svelte:head><title>Who's playing? · SATs Cats</title></svelte:head>
 
 <main class="comic">
 	<h1 class="c-title">Who's playing?</h1>

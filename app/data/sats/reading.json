@@ -41,7 +41,9 @@
 			"y0": 175.043,
 			"y1": 348.6712
 		},
-		"textId": "2016-sample-1"
+		"textId": "2016-sample-1",
+		"pageImage": "/sats/img/reading-2016-sample-reading-1-page.png",
+		"msImage": "/sats/img/reading-2016-sample-reading-1-ms.png"
 	},
 	{
 		"id": "reading-2016-sample-reading-2",
@@ -80,7 +82,9 @@
 			"y0": 344.6712,
 			"y1": 791.89
 		},
-		"textId": "2016-sample-1"
+		"textId": "2016-sample-1",
+		"pageImage": "/sats/img/reading-2016-sample-reading-2-page.png",
+		"msImage": "/sats/img/reading-2016-sample-reading-2-ms.png"
 	},
 	{
 		"id": "reading-2016-sample-reading-3",
@@ -140,7 +144,9 @@
 			"y0": 134.077,
 			"y1": 587.4946
 		},
-		"textId": "2016-sample-1"
+		"textId": "2016-sample-1",
+		"pageImage": "/sats/img/reading-2016-sample-reading-3-page.png",
+		"msImage": "/sats/img/reading-2016-sample-reading-3-ms.png"
 	},
 	{
 		"id": "reading-2016-sample-reading-4",
@@ -179,7 +185,9 @@
 			"y0": 583.4946,
 			"y1": 685.5486000000001
 		},
-		"textId": "2016-sample-1"
+		"textId": "2016-sample-1",
+		"pageImage": "/sats/img/reading-2016-sample-reading-4-page.png",
+		"msImage": "/sats/img/reading-2016-sample-reading-4-ms.png"
 	},
 	{
 		"id": "reading-2016-sample-reading-5",
@@ -221,7 +229,9 @@
 			"y0": 681.5486000000001,
 			"y1": 791.89
 		},
-		"textId": "2016-sample-1"
+		"textId": "2016-sample-1",
+		"pageImage": "/sats/img/reading-2016-sample-reading-5-page.png",
+		"msImage": "/sats/img/reading-2016-sample-reading-5-ms.png"
 	},
 	{
 		"id": "reading-2016-sample-reading-6",
@@ -267,7 +277,9 @@
 			"y0": 134.07659999999998,
 			"y1": 293.70089999999993
 		},
-		"textId": "2016-sample-1"
+		"textId": "2016-sample-1",
+		"pageImage": "/sats/img/reading-2016-sample-reading-6-page.png",
+		"msImage": "/sats/img/reading-2016-sample-reading-6-ms.png"
 	},
 	{
 		"id": "reading-2016-sample-reading-7",
@@ -315,7 +327,9 @@
 			"y1": 561.8478
 		},
 		"textId": "2016-sample-1",
-		"image": "/sats/img/reading-2016-sample-reading-7.png"
+		"image": "/sats/img/reading-2016-sample-reading-7.png",
+		"pageImage": "/sats/img/reading-2016-sample-reading-7-page.png",
+		"msImage": "/sats/img/reading-2016-sample-reading-7-ms.png"
 	},
 	{
 		"id": "reading-2016-sample-reading-8",
@@ -361,7 +375,9 @@
 			"y0": 557.8478,
 			"y1": 791.89
 		},
-		"textId": "2016-sample-1"
+		"textId": "2016-sample-1",
+		"pageImage": "/sats/img/reading-2016-sample-reading-8-page.png",
+		"msImage": "/sats/img/reading-2016-sample-reading-8-ms.png"
 	},
 	{
 		"id": "reading-2016-sample-reading-9",
@@ -416,7 +432,9 @@
 			"y0": 111.39940000000001,
 			"y1": 492.7198
 		},
-		"textId": "2016-sample-1"
+		"textId": "2016-sample-1",
+		"pageImage": "/sats/img/reading-2016-sample-reading-9-page.png",
+		"msImage": "/sats/img/reading-2016-sample-reading-9-ms.png"
 	},
 	{
 		"id": "reading-2016-sample-reading-10",
@@ -455,7 +473,9 @@
 			"y0": 488.7198,
 			"y1": 791.89
 		},
-		"textId": "2016-sample-1"
+		"textId": "2016-sample-1",
+		"pageImage": "/sats/img/reading-2016-sample-reading-10-page.png",
+		"msImage": "/sats/img/reading-2016-sample-reading-10-ms.png"
 	},
 	{
 		"id": "reading-2016-sample-reading-11",
@@ -499,7 +519,9 @@
 			"y0": 134.07659999999998,
 			"y1": 401.95500000000004
 		},
-		"textId": "2016-sample-1"
+		"textId": "2016-sample-1",
+		"pageImage": "/sats/img/reading-2016-sample-reading-11-page.png",
+		"msImage": "/sats/img/reading-2016-sample-reading-11-ms.png"
 	},
 	{
 		"id": "reading-2016-sample-reading-12",
@@ -550,7 +572,9 @@
 			"y0": 397.95500000000004,
 			"y1": 791.89
 		},
-		"textId": "2016-sample-1"
+		"textId": "2016-sample-1",
+		"pageImage": "/sats/img/reading-2016-sample-reading-12-page.png",
+		"msImage": "/sats/img/reading-2016-sample-reading-12-ms.png"
 	},
 	{
 		"id": "reading-2016-sample-reading-13",
@@ -597,7 +621,9 @@
 			"y0": 134.07659999999998,
 			"y1": 325.1494
 		},
-		"textId": "2016-sample-1"
+		"textId": "2016-sample-1",
+		"pageImage": "/sats/img/reading-2016-sample-reading-13-page.png",
+		"msImage": "/sats/img/reading-2016-sample-reading-13-ms.png"
 	},
 	{
 		"id": "reading-2016-sample-reading-14",
@@ -659,7 +685,9 @@
 			"y0": 321.1494,
 			"y1": 791.89
 		},
-		"textId": "2016-sample-1"
+		"textId": "2016-sample-1",
+		"pageImage": "/sats/img/reading-2016-sample-reading-14-page.png",
+		"msImage": "/sats/img/reading-2016-sample-reading-14-ms.png"
 	},
 	{
 		"id": "reading-2016-sample-reading-15",
@@ -712,7 +740,9 @@
 			"y1": 791.89
 		},
 		"textId": "2016-sample-1",
-		"image": "/sats/img/reading-2016-sample-reading-15.png"
+		"image": "/sats/img/reading-2016-sample-reading-15.png",
+		"pageImage": "/sats/img/reading-2016-sample-reading-15-page.png",
+		"msImage": "/sats/img/reading-2016-sample-reading-15-ms.png"
 	},
 	{
 		"id": "reading-2016-sample-reading-16a",
@@ -751,7 +781,9 @@
 			"y0": 134.07658447999995,
 			"y1": 230.46558359999995
 		},
-		"textId": "2016-sample-2"
+		"textId": "2016-sample-2",
+		"pageImage": "/sats/img/reading-2016-sample-reading-16a-page.png",
+		"msImage": "/sats/img/reading-2016-sample-reading-16a-ms.png"
 	},
 	{
 		"id": "reading-2016-sample-reading-16b",
@@ -790,7 +822,9 @@
 			"y0": 226.46558359999995,
 			"y1": 328.5195864599999
 		},
-		"textId": "2016-sample-2"
+		"textId": "2016-sample-2",
+		"pageImage": "/sats/img/reading-2016-sample-reading-16b-page.png",
+		"msImage": "/sats/img/reading-2016-sample-reading-16b-ms.png"
 	},
 	{
 		"id": "reading-2016-sample-reading-17",
@@ -835,7 +869,9 @@
 			"y1": 791.89
 		},
 		"textId": "2016-sample-2",
-		"image": "/sats/img/reading-2016-sample-reading-17.png"
+		"image": "/sats/img/reading-2016-sample-reading-17.png",
+		"pageImage": "/sats/img/reading-2016-sample-reading-17-page.png",
+		"msImage": "/sats/img/reading-2016-sample-reading-17-ms.png"
 	},
 	{
 		"id": "reading-2016-sample-reading-18",
@@ -891,7 +927,9 @@
 			"y0": 134.07659999999998,
 			"y1": 439.72549999999995
 		},
-		"textId": "2016-sample-2"
+		"textId": "2016-sample-2",
+		"pageImage": "/sats/img/reading-2016-sample-reading-18-page.png",
+		"msImage": "/sats/img/reading-2016-sample-reading-18-ms.png"
 	},
 	{
 		"id": "reading-2016-sample-reading-19",
@@ -941,7 +979,9 @@
 			"y0": 435.72549999999995,
 			"y1": 791.89
 		},
-		"textId": "2016-sample-2"
+		"textId": "2016-sample-2",
+		"pageImage": "/sats/img/reading-2016-sample-reading-19-page.png",
+		"msImage": "/sats/img/reading-2016-sample-reading-19-ms.png"
 	},
 	{
 		"id": "reading-2016-sample-reading-20",
@@ -988,7 +1028,9 @@
 			"y0": 101.09019999999998,
 			"y1": 292.163
 		},
-		"textId": "2016-sample-2"
+		"textId": "2016-sample-2",
+		"pageImage": "/sats/img/reading-2016-sample-reading-20-page.png",
+		"msImage": "/sats/img/reading-2016-sample-reading-20-ms.png"
 	},
 	{
 		"id": "reading-2016-sample-reading-21",
@@ -1052,7 +1094,9 @@
 			"y0": 288.163,
 			"y1": 791.89
 		},
-		"textId": "2016-sample-2"
+		"textId": "2016-sample-2",
+		"pageImage": "/sats/img/reading-2016-sample-reading-21-page.png",
+		"msImage": "/sats/img/reading-2016-sample-reading-21-ms.png"
 	},
 	{
 		"id": "reading-2016-sample-reading-22",
@@ -1093,7 +1137,9 @@
 			"y0": 134.07669999999996,
 			"y1": 258.6366999999999
 		},
-		"textId": "2016-sample-2"
+		"textId": "2016-sample-2",
+		"pageImage": "/sats/img/reading-2016-sample-reading-22-page.png",
+		"msImage": "/sats/img/reading-2016-sample-reading-22-ms.png"
 	},
 	{
 		"id": "reading-2016-sample-reading-23",
@@ -1139,7 +1185,9 @@
 			"y0": 254.6366999999999,
 			"y1": 441.0125999999999
 		},
-		"textId": "2016-sample-2"
+		"textId": "2016-sample-2",
+		"pageImage": "/sats/img/reading-2016-sample-reading-23-page.png",
+		"msImage": "/sats/img/reading-2016-sample-reading-23-ms.png"
 	},
 	{
 		"id": "reading-2016-sample-reading-24",
@@ -1186,7 +1234,9 @@
 			"y0": 437.0125999999999,
 			"y1": 791.89
 		},
-		"textId": "2016-sample-2"
+		"textId": "2016-sample-2",
+		"pageImage": "/sats/img/reading-2016-sample-reading-24-page.png",
+		"msImage": "/sats/img/reading-2016-sample-reading-24-ms.png"
 	},
 	{
 		"id": "reading-2016-sample-reading-25a",
@@ -1233,7 +1283,9 @@
 			"y0": 134.07669999999996,
 			"y1": 290.9614
 		},
-		"textId": "2016-sample-3"
+		"textId": "2016-sample-3",
+		"pageImage": "/sats/img/reading-2016-sample-reading-25a-page.png",
+		"msImage": "/sats/img/reading-2016-sample-reading-25a-ms.png"
 	},
 	{
 		"id": "reading-2016-sample-reading-25b",
@@ -1280,7 +1332,9 @@
 			"y0": 286.9614,
 			"y1": 407.3547
 		},
-		"textId": "2016-sample-3"
+		"textId": "2016-sample-3",
+		"pageImage": "/sats/img/reading-2016-sample-reading-25b-page.png",
+		"msImage": "/sats/img/reading-2016-sample-reading-25b-ms.png"
 	},
 	{
 		"id": "reading-2016-sample-reading-25c",
@@ -1327,7 +1381,9 @@
 			"y0": 403.3547,
 			"y1": 537.7439999999999
 		},
-		"textId": "2016-sample-3"
+		"textId": "2016-sample-3",
+		"pageImage": "/sats/img/reading-2016-sample-reading-25c-page.png",
+		"msImage": "/sats/img/reading-2016-sample-reading-25c-ms.png"
 	},
 	{
 		"id": "reading-2016-sample-reading-25d",
@@ -1374,7 +1430,9 @@
 			"y0": 533.7439999999999,
 			"y1": 791.89
 		},
-		"textId": "2016-sample-3"
+		"textId": "2016-sample-3",
+		"pageImage": "/sats/img/reading-2016-sample-reading-25d-page.png",
+		"msImage": "/sats/img/reading-2016-sample-reading-25d-ms.png"
 	},
 	{
 		"id": "reading-2016-sample-reading-26",
@@ -1413,7 +1471,9 @@
 			"y0": 134.07669999999996,
 			"y1": 236.13069999999993
 		},
-		"textId": "2016-sample-3"
+		"textId": "2016-sample-3",
+		"pageImage": "/sats/img/reading-2016-sample-reading-26-page.png",
+		"msImage": "/sats/img/reading-2016-sample-reading-26-ms.png"
 	},
 	{
 		"id": "reading-2016-sample-reading-27",
@@ -1459,7 +1519,9 @@
 			"y0": 232.13069999999993,
 			"y1": 398.8413999999999
 		},
-		"textId": "2016-sample-3"
+		"textId": "2016-sample-3",
+		"pageImage": "/sats/img/reading-2016-sample-reading-27-page.png",
+		"msImage": "/sats/img/reading-2016-sample-reading-27-ms.png"
 	},
 	{
 		"id": "reading-2016-sample-reading-28",
@@ -1505,7 +1567,9 @@
 			"y0": 394.8413999999999,
 			"y1": 791.89
 		},
-		"textId": "2016-sample-3"
+		"textId": "2016-sample-3",
+		"pageImage": "/sats/img/reading-2016-sample-reading-28-page.png",
+		"msImage": "/sats/img/reading-2016-sample-reading-28-ms.png"
 	},
 	{
 		"id": "reading-2016-sample-reading-29",
@@ -1571,7 +1635,9 @@
 			"y0": 111.39940000000001,
 			"y1": 791.89
 		},
-		"textId": "2016-sample-3"
+		"textId": "2016-sample-3",
+		"pageImage": "/sats/img/reading-2016-sample-reading-29-page.png",
+		"msImage": "/sats/img/reading-2016-sample-reading-29-ms.png"
 	},
 	{
 		"id": "reading-2016-sample-reading-30",
@@ -1618,7 +1684,9 @@
 			"y0": 134.07669999999996,
 			"y1": 325.1495
 		},
-		"textId": "2016-sample-3"
+		"textId": "2016-sample-3",
+		"pageImage": "/sats/img/reading-2016-sample-reading-30-page.png",
+		"msImage": "/sats/img/reading-2016-sample-reading-30-ms.png"
 	},
 	{
 		"id": "reading-2016-sample-reading-31",
@@ -1657,7 +1725,9 @@
 			"y0": 321.1495,
 			"y1": 423.2034999999999
 		},
-		"textId": "2016-sample-3"
+		"textId": "2016-sample-3",
+		"pageImage": "/sats/img/reading-2016-sample-reading-31-page.png",
+		"msImage": "/sats/img/reading-2016-sample-reading-31-ms.png"
 	},
 	{
 		"id": "reading-2016-sample-reading-32",
@@ -1705,7 +1775,9 @@
 			"y0": 419.2034999999999,
 			"y1": 791.89
 		},
-		"textId": "2016-sample-3"
+		"textId": "2016-sample-3",
+		"pageImage": "/sats/img/reading-2016-sample-reading-32-page.png",
+		"msImage": "/sats/img/reading-2016-sample-reading-32-ms.png"
 	},
 	{
 		"id": "reading-2016-sample-reading-33",
@@ -1754,7 +1826,9 @@
 			"y0": 134.07659999999998,
 			"y1": 407.47360000000003
 		},
-		"textId": "2016-sample-3"
+		"textId": "2016-sample-3",
+		"pageImage": "/sats/img/reading-2016-sample-reading-33-page.png",
+		"msImage": "/sats/img/reading-2016-sample-reading-33-ms.png"
 	},
 	{
 		"id": "reading-2016-sample-reading-34",
@@ -1798,7 +1872,9 @@
 			"y0": 403.47360000000003,
 			"y1": 791.89
 		},
-		"textId": "2016-sample-3"
+		"textId": "2016-sample-3",
+		"pageImage": "/sats/img/reading-2016-sample-reading-34-page.png",
+		"msImage": "/sats/img/reading-2016-sample-reading-34-ms.png"
 	},
 	{
 		"id": "reading-2016-sample-reading-35a",
@@ -1840,7 +1916,9 @@
 			"y0": 134.07669999999996,
 			"y1": 283.7926
 		},
-		"textId": "2016-sample-3"
+		"textId": "2016-sample-3",
+		"pageImage": "/sats/img/reading-2016-sample-reading-35a-page.png",
+		"msImage": "/sats/img/reading-2016-sample-reading-35a-ms.png"
 	},
 	{
 		"id": "reading-2016-sample-reading-35b",
@@ -1882,7 +1960,9 @@
 			"y0": 279.7926,
 			"y1": 791.89
 		},
-		"textId": "2016-sample-3"
+		"textId": "2016-sample-3",
+		"pageImage": "/sats/img/reading-2016-sample-reading-35b-page.png",
+		"msImage": "/sats/img/reading-2016-sample-reading-35b-ms.png"
 	},
 	{
 		"id": "reading-2016-sample-reading-36",
@@ -1946,7 +2026,9 @@
 			"y0": 266.5616600000001,
 			"y1": 791.89
 		},
-		"textId": "2016-sample-3"
+		"textId": "2016-sample-3",
+		"pageImage": "/sats/img/reading-2016-sample-reading-36-page.png",
+		"msImage": "/sats/img/reading-2016-sample-reading-36-ms.png"
 	},
 	{
 		"id": "reading-2016-reading-1",
@@ -1988,7 +2070,9 @@
 			"y0": 193.95960000000002,
 			"y1": 324.1705
 		},
-		"textId": "2016-1"
+		"textId": "2016-1",
+		"pageImage": "/sats/img/reading-2016-reading-1-page.png",
+		"msImage": "/sats/img/reading-2016-reading-1-ms.png"
 	},
 	{
 		"id": "reading-2016-reading-2",
@@ -2035,7 +2119,9 @@
 			"y0": 320.1705,
 			"y1": 533.7605
 		},
-		"textId": "2016-1"
+		"textId": "2016-1",
+		"pageImage": "/sats/img/reading-2016-reading-2-page.png",
+		"msImage": "/sats/img/reading-2016-reading-2-ms.png"
 	},
 	{
 		"id": "reading-2016-reading-3",
@@ -2085,7 +2171,9 @@
 			"y0": 529.7605,
 			"y1": 791.89
 		},
-		"textId": "2016-1"
+		"textId": "2016-1",
+		"pageImage": "/sats/img/reading-2016-reading-3-page.png",
+		"msImage": "/sats/img/reading-2016-reading-3-ms.png"
 	},
 	{
 		"id": "reading-2016-reading-4",
@@ -2127,7 +2215,9 @@
 			"y0": 132.2713,
 			"y1": 262.47619999999995
 		},
-		"textId": "2016-1"
+		"textId": "2016-1",
+		"pageImage": "/sats/img/reading-2016-reading-4-page.png",
+		"msImage": "/sats/img/reading-2016-reading-4-ms.png"
 	},
 	{
 		"id": "reading-2016-reading-5",
@@ -2177,7 +2267,9 @@
 			"y0": 258.47619999999995,
 			"y1": 791.89
 		},
-		"textId": "2016-1"
+		"textId": "2016-1",
+		"pageImage": "/sats/img/reading-2016-reading-5-page.png",
+		"msImage": "/sats/img/reading-2016-reading-5-ms.png"
 	},
 	{
 		"id": "reading-2016-reading-6",
@@ -2233,7 +2325,9 @@
 			"y0": 134.07659999999998,
 			"y1": 791.89
 		},
-		"textId": "2016-1"
+		"textId": "2016-1",
+		"pageImage": "/sats/img/reading-2016-reading-6-page.png",
+		"msImage": "/sats/img/reading-2016-reading-6-ms.png"
 	},
 	{
 		"id": "reading-2016-reading-7",
@@ -2286,7 +2380,9 @@
 			"y0": 134.07659999999998,
 			"y1": 429.9846
 		},
-		"textId": "2016-1"
+		"textId": "2016-1",
+		"pageImage": "/sats/img/reading-2016-reading-7-page.png",
+		"msImage": "/sats/img/reading-2016-reading-7-ms.png"
 	},
 	{
 		"id": "reading-2016-reading-8",
@@ -2332,7 +2428,8 @@
 		"issues": [
 			"tick position not matched"
 		],
-		"msImage": "/sats/img/reading-2016-reading-8-ms.png"
+		"msImage": "/sats/img/reading-2016-reading-8-ms.png",
+		"pageImage": "/sats/img/reading-2016-reading-8-page.png"
 	},
 	{
 		"id": "reading-2016-reading-9a",
@@ -2381,7 +2478,9 @@
 			"y1": 342.9717
 		},
 		"textId": "2016-1",
-		"image": "/sats/img/reading-2016-reading-9a.png"
+		"image": "/sats/img/reading-2016-reading-9a.png",
+		"pageImage": "/sats/img/reading-2016-reading-9a-page.png",
+		"msImage": "/sats/img/reading-2016-reading-9a-ms.png"
 	},
 	{
 		"id": "reading-2016-reading-9b",
@@ -2426,7 +2525,9 @@
 			"y1": 483.1857
 		},
 		"textId": "2016-1",
-		"image": "/sats/img/reading-2016-reading-9b.png"
+		"image": "/sats/img/reading-2016-reading-9b.png",
+		"pageImage": "/sats/img/reading-2016-reading-9b-page.png",
+		"msImage": "/sats/img/reading-2016-reading-9b-ms.png"
 	},
 	{
 		"id": "reading-2016-reading-10",
@@ -2473,7 +2574,9 @@
 			"y0": 479.1857,
 			"y1": 791.89
 		},
-		"textId": "2016-1"
+		"textId": "2016-1",
+		"pageImage": "/sats/img/reading-2016-reading-10-page.png",
+		"msImage": "/sats/img/reading-2016-reading-10-ms.png"
 	},
 	{
 		"id": "reading-2016-reading-11",
@@ -2517,7 +2620,9 @@
 			"y0": 134.07659999999998,
 			"y1": 791.89
 		},
-		"textId": "2016-1"
+		"textId": "2016-1",
+		"pageImage": "/sats/img/reading-2016-reading-11-page.png",
+		"msImage": "/sats/img/reading-2016-reading-11-ms.png"
 	},
 	{
 		"id": "reading-2016-reading-12a",
@@ -2560,7 +2665,9 @@
 			"y0": 134.07659999999998,
 			"y1": 347.6224
 		},
-		"textId": "2016-2"
+		"textId": "2016-2",
+		"pageImage": "/sats/img/reading-2016-reading-12a-page.png",
+		"msImage": "/sats/img/reading-2016-reading-12a-ms.png"
 	},
 	{
 		"id": "reading-2016-reading-12b",
@@ -2604,7 +2711,9 @@
 			"y0": 343.6224,
 			"y1": 543.1659
 		},
-		"textId": "2016-2"
+		"textId": "2016-2",
+		"pageImage": "/sats/img/reading-2016-reading-12b-page.png",
+		"msImage": "/sats/img/reading-2016-reading-12b-ms.png"
 	},
 	{
 		"id": "reading-2016-reading-12c",
@@ -2650,7 +2759,9 @@
 			"y0": 539.1659,
 			"y1": 791.89
 		},
-		"textId": "2016-2"
+		"textId": "2016-2",
+		"pageImage": "/sats/img/reading-2016-reading-12c-page.png",
+		"msImage": "/sats/img/reading-2016-reading-12c-ms.png"
 	},
 	{
 		"id": "reading-2016-reading-12d",
@@ -2695,7 +2806,9 @@
 			"y0": 133.5707,
 			"y1": 333.1192
 		},
-		"textId": "2016-2"
+		"textId": "2016-2",
+		"pageImage": "/sats/img/reading-2016-reading-12d-page.png",
+		"msImage": "/sats/img/reading-2016-reading-12d-ms.png"
 	},
 	{
 		"id": "reading-2016-reading-13",
@@ -2743,7 +2856,9 @@
 			"y0": 329.1192,
 			"y1": 594.1786999999999
 		},
-		"textId": "2016-2"
+		"textId": "2016-2",
+		"pageImage": "/sats/img/reading-2016-reading-13-page.png",
+		"msImage": "/sats/img/reading-2016-reading-13-ms.png"
 	},
 	{
 		"id": "reading-2016-reading-14",
@@ -2792,7 +2907,9 @@
 			"y0": 590.1786999999999,
 			"y1": 791.89
 		},
-		"textId": "2016-2"
+		"textId": "2016-2",
+		"pageImage": "/sats/img/reading-2016-reading-14-page.png",
+		"msImage": "/sats/img/reading-2016-reading-14-ms.png"
 	},
 	{
 		"id": "reading-2016-reading-15a",
@@ -2840,7 +2957,9 @@
 			"y0": 133.5706,
 			"y1": 381.80820000000006
 		},
-		"textId": "2016-2"
+		"textId": "2016-2",
+		"pageImage": "/sats/img/reading-2016-reading-15a-page.png",
+		"msImage": "/sats/img/reading-2016-reading-15a-ms.png"
 	},
 	{
 		"id": "reading-2016-reading-15b",
@@ -2890,7 +3009,9 @@
 			"y0": 377.80820000000006,
 			"y1": 791.89
 		},
-		"textId": "2016-2"
+		"textId": "2016-2",
+		"pageImage": "/sats/img/reading-2016-reading-15b-page.png",
+		"msImage": "/sats/img/reading-2016-reading-15b-ms.png"
 	},
 	{
 		"id": "reading-2016-reading-16",
@@ -2939,7 +3060,9 @@
 			"y0": 134.07659999999998,
 			"y1": 427.14290000000005
 		},
-		"textId": "2016-2"
+		"textId": "2016-2",
+		"pageImage": "/sats/img/reading-2016-reading-16-page.png",
+		"msImage": "/sats/img/reading-2016-reading-16-ms.png"
 	},
 	{
 		"id": "reading-2016-reading-17",
@@ -2994,7 +3117,9 @@
 			"y0": 423.14290000000005,
 			"y1": 791.89
 		},
-		"textId": "2016-2"
+		"textId": "2016-2",
+		"pageImage": "/sats/img/reading-2016-reading-17-page.png",
+		"msImage": "/sats/img/reading-2016-reading-17-ms.png"
 	},
 	{
 		"id": "reading-2016-reading-18",
@@ -3040,7 +3165,9 @@
 			"y0": 134.07669999999996,
 			"y1": 300.79859999999996
 		},
-		"textId": "2016-2"
+		"textId": "2016-2",
+		"pageImage": "/sats/img/reading-2016-reading-18-page.png",
+		"msImage": "/sats/img/reading-2016-reading-18-ms.png"
 	},
 	{
 		"id": "reading-2016-reading-19",
@@ -3096,7 +3223,9 @@
 			"y0": 296.79859999999996,
 			"y1": 791.89
 		},
-		"textId": "2016-2"
+		"textId": "2016-2",
+		"pageImage": "/sats/img/reading-2016-reading-19-page.png",
+		"msImage": "/sats/img/reading-2016-reading-19-ms.png"
 	},
 	{
 		"id": "reading-2016-reading-20",
@@ -3182,7 +3311,9 @@
 			"y0": 134.07669999999996,
 			"y1": 791.89
 		},
-		"textId": "2016-2"
+		"textId": "2016-2",
+		"pageImage": "/sats/img/reading-2016-reading-20-page.png",
+		"msImage": "/sats/img/reading-2016-reading-20-ms.png"
 	},
 	{
 		"id": "reading-2016-reading-21",
@@ -3243,7 +3374,9 @@
 			"y0": 352.7647912,
 			"y1": 791.89
 		},
-		"textId": "2016-2"
+		"textId": "2016-2",
+		"pageImage": "/sats/img/reading-2016-reading-21-page.png",
+		"msImage": "/sats/img/reading-2016-reading-21-ms.png"
 	},
 	{
 		"id": "reading-2016-reading-22",
@@ -3284,7 +3417,8 @@
 		},
 		"textId": "2016-2",
 		"image": "/sats/img/reading-2016-reading-22.png",
-		"msImage": "/sats/img/reading-2016-reading-22-ms.png"
+		"msImage": "/sats/img/reading-2016-reading-22-ms.png",
+		"pageImage": "/sats/img/reading-2016-reading-22-page.png"
 	},
 	{
 		"id": "reading-2016-reading-23",
@@ -3342,7 +3476,9 @@
 			"y0": 134.07669999999996,
 			"y1": 534.3482999999999
 		},
-		"textId": "2016-3"
+		"textId": "2016-3",
+		"pageImage": "/sats/img/reading-2016-reading-23-page.png",
+		"msImage": "/sats/img/reading-2016-reading-23-ms.png"
 	},
 	{
 		"id": "reading-2016-reading-24",
@@ -3392,7 +3528,9 @@
 			"y0": 530.3482999999999,
 			"y1": 791.89
 		},
-		"textId": "2016-3"
+		"textId": "2016-3",
+		"pageImage": "/sats/img/reading-2016-reading-24-page.png",
+		"msImage": "/sats/img/reading-2016-reading-24-ms.png"
 	},
 	{
 		"id": "reading-2016-reading-25",
@@ -3434,7 +3572,9 @@
 			"y0": 133.5707,
 			"y1": 255.28869999999995
 		},
-		"textId": "2016-3"
+		"textId": "2016-3",
+		"pageImage": "/sats/img/reading-2016-reading-25-page.png",
+		"msImage": "/sats/img/reading-2016-reading-25-ms.png"
 	},
 	{
 		"id": "reading-2016-reading-26a",
@@ -3482,7 +3622,9 @@
 			"y0": 251.28869999999995,
 			"y1": 437.6800999999999
 		},
-		"textId": "2016-3"
+		"textId": "2016-3",
+		"pageImage": "/sats/img/reading-2016-reading-26a-page.png",
+		"msImage": "/sats/img/reading-2016-reading-26a-ms.png"
 	},
 	{
 		"id": "reading-2016-reading-26b",
@@ -3528,7 +3670,9 @@
 			"y0": 433.6800999999999,
 			"y1": 791.89
 		},
-		"textId": "2016-3"
+		"textId": "2016-3",
+		"pageImage": "/sats/img/reading-2016-reading-26b-page.png",
+		"msImage": "/sats/img/reading-2016-reading-26b-ms.png"
 	},
 	{
 		"id": "reading-2016-reading-27",
@@ -3586,7 +3730,9 @@
 			"y0": 134.07659999999998,
 			"y1": 791.89
 		},
-		"textId": "2016-3"
+		"textId": "2016-3",
+		"pageImage": "/sats/img/reading-2016-reading-27-page.png",
+		"msImage": "/sats/img/reading-2016-reading-27-ms.png"
 	},
 	{
 		"id": "reading-2016-reading-28",
@@ -3646,7 +3792,9 @@
 			"y0": 134.07669999999996,
 			"y1": 548.3398
 		},
-		"textId": "2016-3"
+		"textId": "2016-3",
+		"pageImage": "/sats/img/reading-2016-reading-28-page.png",
+		"msImage": "/sats/img/reading-2016-reading-28-ms.png"
 	},
 	{
 		"id": "reading-2016-reading-29",
@@ -3696,7 +3844,9 @@
 			"y0": 544.3398,
 			"y1": 791.89
 		},
-		"textId": "2016-3"
+		"textId": "2016-3",
+		"pageImage": "/sats/img/reading-2016-reading-29-page.png",
+		"msImage": "/sats/img/reading-2016-reading-29-ms.png"
 	},
 	{
 		"id": "reading-2016-reading-30",
@@ -3738,7 +3888,9 @@
 			"y0": 133.5706,
 			"y1": 277.7925
 		},
-		"textId": "2016-3"
+		"textId": "2016-3",
+		"pageImage": "/sats/img/reading-2016-reading-30-page.png",
+		"msImage": "/sats/img/reading-2016-reading-30-ms.png"
 	},
 	{
 		"id": "reading-2016-reading-31",
@@ -3785,7 +3937,9 @@
 			"y0": 273.7925,
 			"y1": 464.8654
 		},
-		"textId": "2016-3"
+		"textId": "2016-3",
+		"pageImage": "/sats/img/reading-2016-reading-31-page.png",
+		"msImage": "/sats/img/reading-2016-reading-31-ms.png"
 	},
 	{
 		"id": "reading-2016-reading-32",
@@ -3838,7 +3992,9 @@
 			"y0": 460.8654,
 			"y1": 791.89
 		},
-		"textId": "2016-3"
+		"textId": "2016-3",
+		"pageImage": "/sats/img/reading-2016-reading-32-page.png",
+		"msImage": "/sats/img/reading-2016-reading-32-ms.png"
 	},
 	{
 		"id": "reading-2016-reading-33",
@@ -3878,7 +4034,9 @@
 			"y1": 791.89
 		},
 		"textId": "2016-3",
-		"image": "/sats/img/reading-2016-reading-33.png"
+		"image": "/sats/img/reading-2016-reading-33.png",
+		"pageImage": "/sats/img/reading-2016-reading-33-page.png",
+		"msImage": "/sats/img/reading-2016-reading-33-ms.png"
 	},
 	{
 		"id": "reading-2017-reading-1",
@@ -3925,7 +4083,9 @@
 			"y0": 194.88549999999998,
 			"y1": 408.47029999999995
 		},
-		"textId": "2017-1"
+		"textId": "2017-1",
+		"pageImage": "/sats/img/reading-2017-reading-1-page.png",
+		"msImage": "/sats/img/reading-2017-reading-1-ms.png"
 	},
 	{
 		"id": "reading-2017-reading-2",
@@ -3972,7 +4132,9 @@
 			"y0": 404.47029999999995,
 			"y1": 791.89
 		},
-		"textId": "2017-1"
+		"textId": "2017-1",
+		"pageImage": "/sats/img/reading-2017-reading-2-page.png",
+		"msImage": "/sats/img/reading-2017-reading-2-ms.png"
 	},
 	{
 		"id": "reading-2017-reading-3",
@@ -4032,7 +4194,9 @@
 			"y0": 143.60989999999993,
 			"y1": 541.0252
 		},
-		"textId": "2017-1"
+		"textId": "2017-1",
+		"pageImage": "/sats/img/reading-2017-reading-3-page.png",
+		"msImage": "/sats/img/reading-2017-reading-3-ms.png"
 	},
 	{
 		"id": "reading-2017-reading-4",
@@ -4080,7 +4244,9 @@
 			"y0": 537.0252,
 			"y1": 791.89
 		},
-		"textId": "2017-1"
+		"textId": "2017-1",
+		"pageImage": "/sats/img/reading-2017-reading-4-page.png",
+		"msImage": "/sats/img/reading-2017-reading-4-ms.png"
 	},
 	{
 		"id": "reading-2017-reading-5",
@@ -4134,7 +4300,9 @@
 			"y0": 143.60989999999993,
 			"y1": 422.84720000000004
 		},
-		"textId": "2017-1"
+		"textId": "2017-1",
+		"pageImage": "/sats/img/reading-2017-reading-5-page.png",
+		"msImage": "/sats/img/reading-2017-reading-5-ms.png"
 	},
 	{
 		"id": "reading-2017-reading-6",
@@ -4183,7 +4351,9 @@
 			"y0": 418.84720000000004,
 			"y1": 684.2431
 		},
-		"textId": "2017-1"
+		"textId": "2017-1",
+		"pageImage": "/sats/img/reading-2017-reading-6-page.png",
+		"msImage": "/sats/img/reading-2017-reading-6-ms.png"
 	},
 	{
 		"id": "reading-2017-reading-7",
@@ -4222,7 +4392,9 @@
 			"y0": 680.2431,
 			"y1": 791.89
 		},
-		"textId": "2017-1"
+		"textId": "2017-1",
+		"pageImage": "/sats/img/reading-2017-reading-7-page.png",
+		"msImage": "/sats/img/reading-2017-reading-7-ms.png"
 	},
 	{
 		"id": "reading-2017-reading-8",
@@ -4279,7 +4451,9 @@
 			"y0": 143.60989999999993,
 			"y1": 507.3580999999999
 		},
-		"textId": "2017-1"
+		"textId": "2017-1",
+		"pageImage": "/sats/img/reading-2017-reading-8-page.png",
+		"msImage": "/sats/img/reading-2017-reading-8-ms.png"
 	},
 	{
 		"id": "reading-2017-reading-9",
@@ -4328,7 +4502,9 @@
 			"y0": 503.3580999999999,
 			"y1": 791.89
 		},
-		"textId": "2017-1"
+		"textId": "2017-1",
+		"pageImage": "/sats/img/reading-2017-reading-9-page.png",
+		"msImage": "/sats/img/reading-2017-reading-9-ms.png"
 	},
 	{
 		"id": "reading-2017-reading-10",
@@ -4383,7 +4559,9 @@
 			"y0": 143.60989999999993,
 			"y1": 495.8573
 		},
-		"textId": "2017-1"
+		"textId": "2017-1",
+		"pageImage": "/sats/img/reading-2017-reading-10-page.png",
+		"msImage": "/sats/img/reading-2017-reading-10-ms.png"
 	},
 	{
 		"id": "reading-2017-reading-11",
@@ -4430,7 +4608,9 @@
 			"y0": 491.8573,
 			"y1": 791.89
 		},
-		"textId": "2017-1"
+		"textId": "2017-1",
+		"pageImage": "/sats/img/reading-2017-reading-11-page.png",
+		"msImage": "/sats/img/reading-2017-reading-11-ms.png"
 	},
 	{
 		"id": "reading-2017-reading-12",
@@ -4481,7 +4661,9 @@
 			"y0": 143.60989999999993,
 			"y1": 428.50769999999994
 		},
-		"textId": "2017-1"
+		"textId": "2017-1",
+		"pageImage": "/sats/img/reading-2017-reading-12-page.png",
+		"msImage": "/sats/img/reading-2017-reading-12-ms.png"
 	},
 	{
 		"id": "reading-2017-reading-13",
@@ -4523,7 +4705,9 @@
 			"y0": 424.50769999999994,
 			"y1": 571.5694000000001
 		},
-		"textId": "2017-1"
+		"textId": "2017-1",
+		"pageImage": "/sats/img/reading-2017-reading-13-page.png",
+		"msImage": "/sats/img/reading-2017-reading-13-ms.png"
 	},
 	{
 		"id": "reading-2017-reading-14",
@@ -4563,7 +4747,9 @@
 			"y1": 791.89
 		},
 		"textId": "2017-1",
-		"image": "/sats/img/reading-2017-reading-14.png"
+		"image": "/sats/img/reading-2017-reading-14.png",
+		"pageImage": "/sats/img/reading-2017-reading-14-page.png",
+		"msImage": "/sats/img/reading-2017-reading-14-ms.png"
 	},
 	{
 		"id": "reading-2017-reading-15",
@@ -4607,7 +4793,9 @@
 			"y0": 143.60989999999993,
 			"y1": 324.3188
 		},
-		"textId": "2017-2"
+		"textId": "2017-2",
+		"pageImage": "/sats/img/reading-2017-reading-15-page.png",
+		"msImage": "/sats/img/reading-2017-reading-15-ms.png"
 	},
 	{
 		"id": "reading-2017-reading-16",
@@ -4656,7 +4844,9 @@
 			"y0": 320.3188,
 			"y1": 534.8922
 		},
-		"textId": "2017-2"
+		"textId": "2017-2",
+		"pageImage": "/sats/img/reading-2017-reading-16-page.png",
+		"msImage": "/sats/img/reading-2017-reading-16-ms.png"
 	},
 	{
 		"id": "reading-2017-reading-17",
@@ -4698,7 +4888,9 @@
 			"y0": 530.8922,
 			"y1": 791.89
 		},
-		"textId": "2017-2"
+		"textId": "2017-2",
+		"pageImage": "/sats/img/reading-2017-reading-17-page.png",
+		"msImage": "/sats/img/reading-2017-reading-17-ms.png"
 	},
 	{
 		"id": "reading-2017-reading-18",
@@ -4742,7 +4934,9 @@
 			"y0": 143.10389999999995,
 			"y1": 452.9643
 		},
-		"textId": "2017-2"
+		"textId": "2017-2",
+		"pageImage": "/sats/img/reading-2017-reading-18-page.png",
+		"msImage": "/sats/img/reading-2017-reading-18-ms.png"
 	},
 	{
 		"id": "reading-2017-reading-19",
@@ -4794,7 +4988,9 @@
 			"y0": 448.9643,
 			"y1": 791.89
 		},
-		"textId": "2017-2"
+		"textId": "2017-2",
+		"pageImage": "/sats/img/reading-2017-reading-19-page.png",
+		"msImage": "/sats/img/reading-2017-reading-19-ms.png"
 	},
 	{
 		"id": "reading-2017-reading-20",
@@ -4836,7 +5032,9 @@
 			"y0": 143.60989999999993,
 			"y1": 265.3219
 		},
-		"textId": "2017-2"
+		"textId": "2017-2",
+		"pageImage": "/sats/img/reading-2017-reading-20-page.png",
+		"msImage": "/sats/img/reading-2017-reading-20-ms.png"
 	},
 	{
 		"id": "reading-2017-reading-21",
@@ -4885,7 +5083,9 @@
 			"y0": 261.3219,
 			"y1": 504.0466999999999
 		},
-		"textId": "2017-2"
+		"textId": "2017-2",
+		"pageImage": "/sats/img/reading-2017-reading-21-page.png",
+		"msImage": "/sats/img/reading-2017-reading-21-ms.png"
 	},
 	{
 		"id": "reading-2017-reading-22",
@@ -4929,7 +5129,9 @@
 			"y0": 500.0466999999999,
 			"y1": 791.89
 		},
-		"textId": "2017-2"
+		"textId": "2017-2",
+		"pageImage": "/sats/img/reading-2017-reading-22-page.png",
+		"msImage": "/sats/img/reading-2017-reading-22-ms.png"
 	},
 	{
 		"id": "reading-2017-reading-23",
@@ -4973,7 +5175,9 @@
 			"y0": 143.60989999999993,
 			"y1": 475.9682000000001
 		},
-		"textId": "2017-2"
+		"textId": "2017-2",
+		"pageImage": "/sats/img/reading-2017-reading-23-page.png",
+		"msImage": "/sats/img/reading-2017-reading-23-ms.png"
 	},
 	{
 		"id": "reading-2017-reading-24",
@@ -5015,7 +5219,9 @@
 			"y0": 471.9682000000001,
 			"y1": 607.6813
 		},
-		"textId": "2017-2"
+		"textId": "2017-2",
+		"pageImage": "/sats/img/reading-2017-reading-24-page.png",
+		"msImage": "/sats/img/reading-2017-reading-24-ms.png"
 	},
 	{
 		"id": "reading-2017-reading-25",
@@ -5059,7 +5265,9 @@
 			"y0": 603.6813,
 			"y1": 791.89
 		},
-		"textId": "2017-2"
+		"textId": "2017-2",
+		"pageImage": "/sats/img/reading-2017-reading-25-page.png",
+		"msImage": "/sats/img/reading-2017-reading-25-ms.png"
 	},
 	{
 		"id": "reading-2017-reading-26",
@@ -5103,7 +5311,9 @@
 			"y0": 143.60989999999993,
 			"y1": 352.5029999999999
 		},
-		"textId": "2017-2"
+		"textId": "2017-2",
+		"pageImage": "/sats/img/reading-2017-reading-26-page.png",
+		"msImage": "/sats/img/reading-2017-reading-26-ms.png"
 	},
 	{
 		"id": "reading-2017-reading-27",
@@ -5150,7 +5360,9 @@
 			"y0": 348.5029999999999,
 			"y1": 791.89
 		},
-		"textId": "2017-2"
+		"textId": "2017-2",
+		"pageImage": "/sats/img/reading-2017-reading-27-page.png",
+		"msImage": "/sats/img/reading-2017-reading-27-ms.png"
 	},
 	{
 		"id": "reading-2017-reading-28",
@@ -5191,7 +5403,8 @@
 		},
 		"textId": "2017-2",
 		"image": "/sats/img/reading-2017-reading-28.png",
-		"msImage": "/sats/img/reading-2017-reading-28-ms.png"
+		"msImage": "/sats/img/reading-2017-reading-28-ms.png",
+		"pageImage": "/sats/img/reading-2017-reading-28-page.png"
 	},
 	{
 		"id": "reading-2017-reading-29",
@@ -5238,7 +5451,9 @@
 			"y1": 361.0069
 		},
 		"textId": "2017-3",
-		"image": "/sats/img/reading-2017-reading-29.png"
+		"image": "/sats/img/reading-2017-reading-29.png",
+		"pageImage": "/sats/img/reading-2017-reading-29-page.png",
+		"msImage": "/sats/img/reading-2017-reading-29-ms.png"
 	},
 	{
 		"id": "reading-2017-reading-30",
@@ -5279,7 +5494,9 @@
 			"y0": 357.0069,
 			"y1": 791.89
 		},
-		"textId": "2017-3"
+		"textId": "2017-3",
+		"pageImage": "/sats/img/reading-2017-reading-30-page.png",
+		"msImage": "/sats/img/reading-2017-reading-30-ms.png"
 	},
 	{
 		"id": "reading-2017-reading-31",
@@ -5328,7 +5545,9 @@
 			"y0": 143.60989999999993,
 			"y1": 435.7639999999999
 		},
-		"textId": "2017-3"
+		"textId": "2017-3",
+		"pageImage": "/sats/img/reading-2017-reading-31-page.png",
+		"msImage": "/sats/img/reading-2017-reading-31-ms.png"
 	},
 	{
 		"id": "reading-2017-reading-32",
@@ -5372,7 +5591,9 @@
 			"y0": 431.7639999999999,
 			"y1": 791.89
 		},
-		"textId": "2017-3"
+		"textId": "2017-3",
+		"pageImage": "/sats/img/reading-2017-reading-32-page.png",
+		"msImage": "/sats/img/reading-2017-reading-32-ms.png"
 	},
 	{
 		"id": "reading-2017-reading-33",
@@ -5434,7 +5655,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2017-3"
+		"textId": "2017-3",
+		"pageImage": "/sats/img/reading-2017-reading-33-page.png",
+		"msImage": "/sats/img/reading-2017-reading-33-ms.png"
 	},
 	{
 		"id": "reading-2017-reading-34a",
@@ -5475,7 +5698,9 @@
 			"y0": 143.60989999999993,
 			"y1": 290.67589999999984
 		},
-		"textId": "2017-3"
+		"textId": "2017-3",
+		"pageImage": "/sats/img/reading-2017-reading-34a-page.png",
+		"msImage": "/sats/img/reading-2017-reading-34a-ms.png"
 	},
 	{
 		"id": "reading-2017-reading-34b",
@@ -5526,7 +5751,9 @@
 			"y0": 286.67589999999984,
 			"y1": 546.2370999999998
 		},
-		"textId": "2017-3"
+		"textId": "2017-3",
+		"pageImage": "/sats/img/reading-2017-reading-34b-page.png",
+		"msImage": "/sats/img/reading-2017-reading-34b-ms.png"
 	},
 	{
 		"id": "reading-2017-reading-35",
@@ -5573,7 +5800,9 @@
 			"y0": 542.2370999999998,
 			"y1": 791.89
 		},
-		"textId": "2017-3"
+		"textId": "2017-3",
+		"pageImage": "/sats/img/reading-2017-reading-35-page.png",
+		"msImage": "/sats/img/reading-2017-reading-35-ms.png"
 	},
 	{
 		"id": "reading-2017-reading-36",
@@ -5635,7 +5864,9 @@
 			"y0": 393.19579999999996,
 			"y1": 791.89
 		},
-		"textId": "2017-3"
+		"textId": "2017-3",
+		"pageImage": "/sats/img/reading-2017-reading-36-page.png",
+		"msImage": "/sats/img/reading-2017-reading-36-ms.png"
 	},
 	{
 		"id": "reading-2017-reading-37",
@@ -5693,7 +5924,9 @@
 			"y0": 143.60989999999993,
 			"y1": 574.7055
 		},
-		"textId": "2017-3"
+		"textId": "2017-3",
+		"pageImage": "/sats/img/reading-2017-reading-37-page.png",
+		"msImage": "/sats/img/reading-2017-reading-37-ms.png"
 	},
 	{
 		"id": "reading-2017-reading-38",
@@ -5740,7 +5973,9 @@
 			"y0": 570.7055,
 			"y1": 791.89
 		},
-		"textId": "2017-3"
+		"textId": "2017-3",
+		"pageImage": "/sats/img/reading-2017-reading-38-page.png",
+		"msImage": "/sats/img/reading-2017-reading-38-ms.png"
 	},
 	{
 		"id": "reading-2017-reading-39",
@@ -5791,7 +6026,9 @@
 			"y0": 143.10389999999995,
 			"y1": 791.89
 		},
-		"textId": "2017-3"
+		"textId": "2017-3",
+		"pageImage": "/sats/img/reading-2017-reading-39-page.png",
+		"msImage": "/sats/img/reading-2017-reading-39-ms.png"
 	},
 	{
 		"id": "reading-2018-reading-1",
@@ -5833,7 +6070,9 @@
 			"y0": 194.88549999999998,
 			"y1": 316.60349999999994
 		},
-		"textId": "2018-1"
+		"textId": "2018-1",
+		"pageImage": "/sats/img/reading-2018-reading-1-page.png",
+		"msImage": "/sats/img/reading-2018-reading-1-ms.png"
 	},
 	{
 		"id": "reading-2018-reading-2",
@@ -5880,7 +6119,9 @@
 			"y0": 312.60349999999994,
 			"y1": 791.89
 		},
-		"textId": "2018-1"
+		"textId": "2018-1",
+		"pageImage": "/sats/img/reading-2018-reading-2-page.png",
+		"msImage": "/sats/img/reading-2018-reading-2-ms.png"
 	},
 	{
 		"id": "reading-2018-reading-3",
@@ -5932,7 +6173,9 @@
 			"y0": 143.60989999999993,
 			"y1": 515.6997999999999
 		},
-		"textId": "2018-1"
+		"textId": "2018-1",
+		"pageImage": "/sats/img/reading-2018-reading-3-page.png",
+		"msImage": "/sats/img/reading-2018-reading-3-ms.png"
 	},
 	{
 		"id": "reading-2018-reading-4",
@@ -5981,7 +6224,9 @@
 			"y0": 511.69979999999987,
 			"y1": 791.89
 		},
-		"textId": "2018-1"
+		"textId": "2018-1",
+		"pageImage": "/sats/img/reading-2018-reading-4-page.png",
+		"msImage": "/sats/img/reading-2018-reading-4-ms.png"
 	},
 	{
 		"id": "reading-2018-reading-5",
@@ -6021,7 +6266,9 @@
 			"y1": 408.04169999999993
 		},
 		"textId": "2018-1",
-		"image": "/sats/img/reading-2018-reading-5.png"
+		"image": "/sats/img/reading-2018-reading-5.png",
+		"pageImage": "/sats/img/reading-2018-reading-5-page.png",
+		"msImage": "/sats/img/reading-2018-reading-5-ms.png"
 	},
 	{
 		"id": "reading-2018-reading-6a",
@@ -6069,7 +6316,9 @@
 			"y0": 404.04169999999993,
 			"y1": 791.89
 		},
-		"textId": "2018-1"
+		"textId": "2018-1",
+		"pageImage": "/sats/img/reading-2018-reading-6a-page.png",
+		"msImage": "/sats/img/reading-2018-reading-6a-ms.png"
 	},
 	{
 		"id": "reading-2018-reading-6b",
@@ -6120,7 +6369,9 @@
 			"y0": 143.60989999999993,
 			"y1": 424.26669999999996
 		},
-		"textId": "2018-1"
+		"textId": "2018-1",
+		"pageImage": "/sats/img/reading-2018-reading-6b-page.png",
+		"msImage": "/sats/img/reading-2018-reading-6b-ms.png"
 	},
 	{
 		"id": "reading-2018-reading-7",
@@ -6167,7 +6418,9 @@
 			"y0": 420.26669999999996,
 			"y1": 670.3547
 		},
-		"textId": "2018-1"
+		"textId": "2018-1",
+		"pageImage": "/sats/img/reading-2018-reading-7-page.png",
+		"msImage": "/sats/img/reading-2018-reading-7-ms.png"
 	},
 	{
 		"id": "reading-2018-reading-8",
@@ -6209,7 +6462,9 @@
 			"y0": 666.3547,
 			"y1": 791.89
 		},
-		"textId": "2018-1"
+		"textId": "2018-1",
+		"pageImage": "/sats/img/reading-2018-reading-8-page.png",
+		"msImage": "/sats/img/reading-2018-reading-8-ms.png"
 	},
 	{
 		"id": "reading-2018-reading-9",
@@ -6256,7 +6511,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2018-1"
+		"textId": "2018-1",
+		"pageImage": "/sats/img/reading-2018-reading-9-page.png",
+		"msImage": "/sats/img/reading-2018-reading-9-ms.png"
 	},
 	{
 		"id": "reading-2018-reading-10",
@@ -6333,7 +6590,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2018-1"
+		"textId": "2018-1",
+		"pageImage": "/sats/img/reading-2018-reading-10-page.png",
+		"msImage": "/sats/img/reading-2018-reading-10-ms.png"
 	},
 	{
 		"id": "reading-2018-reading-11",
@@ -6395,7 +6654,9 @@
 			"y0": 143.10389999999995,
 			"y1": 551.6904999999999
 		},
-		"textId": "2018-1"
+		"textId": "2018-1",
+		"pageImage": "/sats/img/reading-2018-reading-11-page.png",
+		"msImage": "/sats/img/reading-2018-reading-11-ms.png"
 	},
 	{
 		"id": "reading-2018-reading-12",
@@ -6437,7 +6698,9 @@
 			"y0": 547.6904999999999,
 			"y1": 791.89
 		},
-		"textId": "2018-1"
+		"textId": "2018-1",
+		"pageImage": "/sats/img/reading-2018-reading-12-page.png",
+		"msImage": "/sats/img/reading-2018-reading-12-ms.png"
 	},
 	{
 		"id": "reading-2018-reading-13",
@@ -6481,7 +6744,9 @@
 			"y0": 143.60989999999993,
 			"y1": 310.3298
 		},
-		"textId": "2018-1"
+		"textId": "2018-1",
+		"pageImage": "/sats/img/reading-2018-reading-13-page.png",
+		"msImage": "/sats/img/reading-2018-reading-13-ms.png"
 	},
 	{
 		"id": "reading-2018-reading-14",
@@ -6528,7 +6793,9 @@
 			"y0": 306.3298,
 			"y1": 497.41369999999995
 		},
-		"textId": "2018-1"
+		"textId": "2018-1",
+		"pageImage": "/sats/img/reading-2018-reading-14-page.png",
+		"msImage": "/sats/img/reading-2018-reading-14-ms.png"
 	},
 	{
 		"id": "reading-2018-reading-15",
@@ -6571,7 +6838,9 @@
 			"y0": 493.41369999999995,
 			"y1": 791.89
 		},
-		"textId": "2018-1"
+		"textId": "2018-1",
+		"pageImage": "/sats/img/reading-2018-reading-15-page.png",
+		"msImage": "/sats/img/reading-2018-reading-15-ms.png"
 	},
 	{
 		"id": "reading-2018-reading-16",
@@ -6618,7 +6887,9 @@
 			"y0": 143.60989999999993,
 			"y1": 327.15340000000003
 		},
-		"textId": "2018-2"
+		"textId": "2018-2",
+		"pageImage": "/sats/img/reading-2018-reading-16-page.png",
+		"msImage": "/sats/img/reading-2018-reading-16-ms.png"
 	},
 	{
 		"id": "reading-2018-reading-17",
@@ -6668,7 +6939,9 @@
 			"y0": 323.15340000000003,
 			"y1": 791.89
 		},
-		"textId": "2018-2"
+		"textId": "2018-2",
+		"pageImage": "/sats/img/reading-2018-reading-17-page.png",
+		"msImage": "/sats/img/reading-2018-reading-17-ms.png"
 	},
 	{
 		"id": "reading-2018-reading-18",
@@ -6720,7 +6993,9 @@
 			"y0": 143.60989999999993,
 			"y1": 490.3612
 		},
-		"textId": "2018-2"
+		"textId": "2018-2",
+		"pageImage": "/sats/img/reading-2018-reading-18-page.png",
+		"msImage": "/sats/img/reading-2018-reading-18-ms.png"
 	},
 	{
 		"id": "reading-2018-reading-19",
@@ -6776,7 +7051,9 @@
 			"y0": 486.3612,
 			"y1": 791.89
 		},
-		"textId": "2018-2"
+		"textId": "2018-2",
+		"pageImage": "/sats/img/reading-2018-reading-19-page.png",
+		"msImage": "/sats/img/reading-2018-reading-19-ms.png"
 	},
 	{
 		"id": "reading-2018-reading-20",
@@ -6818,7 +7095,9 @@
 			"y0": 143.60989999999993,
 			"y1": 273.8148
 		},
-		"textId": "2018-2"
+		"textId": "2018-2",
+		"pageImage": "/sats/img/reading-2018-reading-20-page.png",
+		"msImage": "/sats/img/reading-2018-reading-20-ms.png"
 	},
 	{
 		"id": "reading-2018-reading-21",
@@ -6862,7 +7141,9 @@
 			"y0": 269.8148,
 			"y1": 406.9552
 		},
-		"textId": "2018-2"
+		"textId": "2018-2",
+		"pageImage": "/sats/img/reading-2018-reading-21-page.png",
+		"msImage": "/sats/img/reading-2018-reading-21-ms.png"
 	},
 	{
 		"id": "reading-2018-reading-22",
@@ -6917,7 +7198,9 @@
 			"y0": 402.9552,
 			"y1": 791.89
 		},
-		"textId": "2018-2"
+		"textId": "2018-2",
+		"pageImage": "/sats/img/reading-2018-reading-22-page.png",
+		"msImage": "/sats/img/reading-2018-reading-22-ms.png"
 	},
 	{
 		"id": "reading-2018-reading-23",
@@ -6977,7 +7260,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2018-2"
+		"textId": "2018-2",
+		"pageImage": "/sats/img/reading-2018-reading-23-page.png",
+		"msImage": "/sats/img/reading-2018-reading-23-ms.png"
 	},
 	{
 		"id": "reading-2018-reading-24",
@@ -7032,7 +7317,9 @@
 			"y0": 143.60989999999993,
 			"y1": 515.5266
 		},
-		"textId": "2018-2"
+		"textId": "2018-2",
+		"pageImage": "/sats/img/reading-2018-reading-24-page.png",
+		"msImage": "/sats/img/reading-2018-reading-24-ms.png"
 	},
 	{
 		"id": "reading-2018-reading-25",
@@ -7085,7 +7372,9 @@
 			"y0": 511.52660000000003,
 			"y1": 791.89
 		},
-		"textId": "2018-2"
+		"textId": "2018-2",
+		"pageImage": "/sats/img/reading-2018-reading-25-page.png",
+		"msImage": "/sats/img/reading-2018-reading-25-ms.png"
 	},
 	{
 		"id": "reading-2018-reading-26",
@@ -7127,7 +7416,9 @@
 			"y0": 143.60989999999993,
 			"y1": 301.82579999999996
 		},
-		"textId": "2018-2"
+		"textId": "2018-2",
+		"pageImage": "/sats/img/reading-2018-reading-26-page.png",
+		"msImage": "/sats/img/reading-2018-reading-26-ms.png"
 	},
 	{
 		"id": "reading-2018-reading-27",
@@ -7174,7 +7465,9 @@
 			"y0": 297.82579999999996,
 			"y1": 503.0777999999999
 		},
-		"textId": "2018-2"
+		"textId": "2018-2",
+		"pageImage": "/sats/img/reading-2018-reading-27-page.png",
+		"msImage": "/sats/img/reading-2018-reading-27-ms.png"
 	},
 	{
 		"id": "reading-2018-reading-28",
@@ -7214,7 +7507,9 @@
 			"y1": 791.89
 		},
 		"textId": "2018-2",
-		"image": "/sats/img/reading-2018-reading-28.png"
+		"image": "/sats/img/reading-2018-reading-28.png",
+		"pageImage": "/sats/img/reading-2018-reading-28-page.png",
+		"msImage": "/sats/img/reading-2018-reading-28-ms.png"
 	},
 	{
 		"id": "reading-2018-reading-29",
@@ -7260,7 +7555,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2018-2"
+		"textId": "2018-2",
+		"pageImage": "/sats/img/reading-2018-reading-29-page.png",
+		"msImage": "/sats/img/reading-2018-reading-29-ms.png"
 	},
 	{
 		"id": "reading-2018-reading-30",
@@ -7315,7 +7612,9 @@
 			"y0": 143.60989999999993,
 			"y1": 541.0274
 		},
-		"textId": "2018-3"
+		"textId": "2018-3",
+		"pageImage": "/sats/img/reading-2018-reading-30-page.png",
+		"msImage": "/sats/img/reading-2018-reading-30-ms.png"
 	},
 	{
 		"id": "reading-2018-reading-31",
@@ -7362,7 +7661,9 @@
 			"y0": 537.0274,
 			"y1": 791.89
 		},
-		"textId": "2018-3"
+		"textId": "2018-3",
+		"pageImage": "/sats/img/reading-2018-reading-31-page.png",
+		"msImage": "/sats/img/reading-2018-reading-31-ms.png"
 	},
 	{
 		"id": "reading-2018-reading-32",
@@ -7404,7 +7705,9 @@
 			"y0": 143.10389999999995,
 			"y1": 287.32579999999996
 		},
-		"textId": "2018-3"
+		"textId": "2018-3",
+		"pageImage": "/sats/img/reading-2018-reading-32-page.png",
+		"msImage": "/sats/img/reading-2018-reading-32-ms.png"
 	},
 	{
 		"id": "reading-2018-reading-33",
@@ -7451,7 +7754,9 @@
 			"y0": 283.32579999999996,
 			"y1": 519.4107999999999
 		},
-		"textId": "2018-3"
+		"textId": "2018-3",
+		"pageImage": "/sats/img/reading-2018-reading-33-page.png",
+		"msImage": "/sats/img/reading-2018-reading-33-ms.png"
 	},
 	{
 		"id": "reading-2018-reading-34",
@@ -7498,7 +7803,9 @@
 			"y0": 515.4107999999999,
 			"y1": 791.89
 		},
-		"textId": "2018-3"
+		"textId": "2018-3",
+		"pageImage": "/sats/img/reading-2018-reading-34-page.png",
+		"msImage": "/sats/img/reading-2018-reading-34-ms.png"
 	},
 	{
 		"id": "reading-2018-reading-35",
@@ -7545,7 +7852,9 @@
 			"y0": 143.60989999999993,
 			"y1": 357.1886999999999
 		},
-		"textId": "2018-3"
+		"textId": "2018-3",
+		"pageImage": "/sats/img/reading-2018-reading-35-page.png",
+		"msImage": "/sats/img/reading-2018-reading-35-ms.png"
 	},
 	{
 		"id": "reading-2018-reading-36",
@@ -7598,7 +7907,9 @@
 			"y0": 353.1886999999999,
 			"y1": 791.89
 		},
-		"textId": "2018-3"
+		"textId": "2018-3",
+		"pageImage": "/sats/img/reading-2018-reading-36-page.png",
+		"msImage": "/sats/img/reading-2018-reading-36-ms.png"
 	},
 	{
 		"id": "reading-2018-reading-37",
@@ -7656,7 +7967,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2018-3"
+		"textId": "2018-3",
+		"pageImage": "/sats/img/reading-2018-reading-37-page.png",
+		"msImage": "/sats/img/reading-2018-reading-37-ms.png"
 	},
 	{
 		"id": "reading-2018-reading-38",
@@ -7720,7 +8033,9 @@
 			"y0": 101.09019999999998,
 			"y1": 791.89
 		},
-		"textId": "2018-3"
+		"textId": "2018-3",
+		"pageImage": "/sats/img/reading-2018-reading-38-page.png",
+		"msImage": "/sats/img/reading-2018-reading-38-ms.png"
 	},
 	{
 		"id": "reading-2018-reading-39",
@@ -7783,7 +8098,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2018-3"
+		"textId": "2018-3",
+		"pageImage": "/sats/img/reading-2018-reading-39-page.png",
+		"msImage": "/sats/img/reading-2018-reading-39-ms.png"
 	},
 	{
 		"id": "reading-2018-reading-40",
@@ -7844,7 +8161,9 @@
 			"y0": 157.3573,
 			"y1": 791.89
 		},
-		"textId": "2018-3"
+		"textId": "2018-3",
+		"pageImage": "/sats/img/reading-2018-reading-40-page.png",
+		"msImage": "/sats/img/reading-2018-reading-40-ms.png"
 	},
 	{
 		"id": "reading-2019-reading-1",
@@ -7890,7 +8209,9 @@
 			"y0": 197.7201,
 			"y1": 350.2618
 		},
-		"textId": "2019-1"
+		"textId": "2019-1",
+		"pageImage": "/sats/img/reading-2019-reading-1-page.png",
+		"msImage": "/sats/img/reading-2019-reading-1-ms.png"
 	},
 	{
 		"id": "reading-2019-reading-2",
@@ -7942,7 +8263,9 @@
 			"y0": 346.2618,
 			"y1": 615.2337
 		},
-		"textId": "2019-1"
+		"textId": "2019-1",
+		"pageImage": "/sats/img/reading-2019-reading-2-page.png",
+		"msImage": "/sats/img/reading-2019-reading-2-ms.png"
 	},
 	{
 		"id": "reading-2019-reading-3",
@@ -7991,7 +8314,9 @@
 			"y0": 611.2337,
 			"y1": 791.89
 		},
-		"textId": "2019-1"
+		"textId": "2019-1",
+		"pageImage": "/sats/img/reading-2019-reading-3-page.png",
+		"msImage": "/sats/img/reading-2019-reading-3-ms.png"
 	},
 	{
 		"id": "reading-2019-reading-4",
@@ -8033,7 +8358,9 @@
 			"y0": 143.60989999999993,
 			"y1": 273.8148
 		},
-		"textId": "2019-1"
+		"textId": "2019-1",
+		"pageImage": "/sats/img/reading-2019-reading-4-page.png",
+		"msImage": "/sats/img/reading-2019-reading-4-ms.png"
 	},
 	{
 		"id": "reading-2019-reading-5",
@@ -8083,7 +8410,9 @@
 			"y0": 269.8148,
 			"y1": 516.4561
 		},
-		"textId": "2019-1"
+		"textId": "2019-1",
+		"pageImage": "/sats/img/reading-2019-reading-5-page.png",
+		"msImage": "/sats/img/reading-2019-reading-5-ms.png"
 	},
 	{
 		"id": "reading-2019-reading-6",
@@ -8130,7 +8459,9 @@
 			"y0": 512.4561,
 			"y1": 791.89
 		},
-		"textId": "2019-1"
+		"textId": "2019-1",
+		"pageImage": "/sats/img/reading-2019-reading-6-page.png",
+		"msImage": "/sats/img/reading-2019-reading-6-ms.png"
 	},
 	{
 		"id": "reading-2019-reading-7",
@@ -8175,7 +8506,9 @@
 			"y0": 143.60989999999993,
 			"y1": 515.6986999999999
 		},
-		"textId": "2019-1"
+		"textId": "2019-1",
+		"pageImage": "/sats/img/reading-2019-reading-7-page.png",
+		"msImage": "/sats/img/reading-2019-reading-7-ms.png"
 	},
 	{
 		"id": "reading-2019-reading-8",
@@ -8223,7 +8556,9 @@
 			"y0": 511.6986999999999,
 			"y1": 791.89
 		},
-		"textId": "2019-1"
+		"textId": "2019-1",
+		"pageImage": "/sats/img/reading-2019-reading-8-page.png",
+		"msImage": "/sats/img/reading-2019-reading-8-ms.png"
 	},
 	{
 		"id": "reading-2019-reading-9",
@@ -8265,7 +8600,9 @@
 			"y0": 143.60989999999993,
 			"y1": 287.82579999999996
 		},
-		"textId": "2019-1"
+		"textId": "2019-1",
+		"pageImage": "/sats/img/reading-2019-reading-9-page.png",
+		"msImage": "/sats/img/reading-2019-reading-9-ms.png"
 	},
 	{
 		"id": "reading-2019-reading-10",
@@ -8312,7 +8649,9 @@
 			"y0": 283.82579999999996,
 			"y1": 564.9227999999999
 		},
-		"textId": "2019-1"
+		"textId": "2019-1",
+		"pageImage": "/sats/img/reading-2019-reading-10-page.png",
+		"msImage": "/sats/img/reading-2019-reading-10-ms.png"
 	},
 	{
 		"id": "reading-2019-reading-11",
@@ -8353,7 +8692,9 @@
 			"y0": 560.9227999999999,
 			"y1": 791.89
 		},
-		"textId": "2019-1"
+		"textId": "2019-1",
+		"pageImage": "/sats/img/reading-2019-reading-11-page.png",
+		"msImage": "/sats/img/reading-2019-reading-11-ms.png"
 	},
 	{
 		"id": "reading-2019-reading-12",
@@ -8406,7 +8747,9 @@
 			"y0": 143.60989999999993,
 			"y1": 487.3533
 		},
-		"textId": "2019-1"
+		"textId": "2019-1",
+		"pageImage": "/sats/img/reading-2019-reading-12-page.png",
+		"msImage": "/sats/img/reading-2019-reading-12-ms.png"
 	},
 	{
 		"id": "reading-2019-reading-13",
@@ -8450,7 +8793,9 @@
 			"y0": 483.3533,
 			"y1": 791.89
 		},
-		"textId": "2019-1"
+		"textId": "2019-1",
+		"pageImage": "/sats/img/reading-2019-reading-13-page.png",
+		"msImage": "/sats/img/reading-2019-reading-13-ms.png"
 	},
 	{
 		"id": "reading-2019-reading-14",
@@ -8497,7 +8842,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2019-2"
+		"textId": "2019-2",
+		"pageImage": "/sats/img/reading-2019-reading-14-page.png",
+		"msImage": "/sats/img/reading-2019-reading-14-ms.png"
 	},
 	{
 		"id": "reading-2019-reading-15",
@@ -8558,7 +8905,9 @@
 			"y1": 791.89
 		},
 		"textId": "2019-2",
-		"image": "/sats/img/reading-2019-reading-15.png"
+		"image": "/sats/img/reading-2019-reading-15.png",
+		"pageImage": "/sats/img/reading-2019-reading-15-page.png",
+		"msImage": "/sats/img/reading-2019-reading-15-ms.png"
 	},
 	{
 		"id": "reading-2019-reading-16",
@@ -8605,7 +8954,9 @@
 			"y0": 143.60989999999993,
 			"y1": 385.19469999999995
 		},
-		"textId": "2019-2"
+		"textId": "2019-2",
+		"pageImage": "/sats/img/reading-2019-reading-16-page.png",
+		"msImage": "/sats/img/reading-2019-reading-16-ms.png"
 	},
 	{
 		"id": "reading-2019-reading-17",
@@ -8647,7 +8998,9 @@
 			"y0": 381.19469999999995,
 			"y1": 533.9158
 		},
-		"textId": "2019-2"
+		"textId": "2019-2",
+		"pageImage": "/sats/img/reading-2019-reading-17-page.png",
+		"msImage": "/sats/img/reading-2019-reading-17-ms.png"
 	},
 	{
 		"id": "reading-2019-reading-18",
@@ -8689,7 +9042,9 @@
 			"y0": 529.9158,
 			"y1": 791.89
 		},
-		"textId": "2019-2"
+		"textId": "2019-2",
+		"pageImage": "/sats/img/reading-2019-reading-18-page.png",
+		"msImage": "/sats/img/reading-2019-reading-18-ms.png"
 	},
 	{
 		"id": "reading-2019-reading-19",
@@ -8743,7 +9098,9 @@
 			"y0": 143.60989999999993,
 			"y1": 442.3345
 		},
-		"textId": "2019-2"
+		"textId": "2019-2",
+		"pageImage": "/sats/img/reading-2019-reading-19-page.png",
+		"msImage": "/sats/img/reading-2019-reading-19-ms.png"
 	},
 	{
 		"id": "reading-2019-reading-20",
@@ -8790,7 +9147,9 @@
 			"y0": 438.3345,
 			"y1": 665.9274
 		},
-		"textId": "2019-2"
+		"textId": "2019-2",
+		"pageImage": "/sats/img/reading-2019-reading-20-page.png",
+		"msImage": "/sats/img/reading-2019-reading-20-ms.png"
 	},
 	{
 		"id": "reading-2019-reading-21",
@@ -8832,7 +9191,9 @@
 			"y0": 661.9274,
 			"y1": 791.89
 		},
-		"textId": "2019-2"
+		"textId": "2019-2",
+		"pageImage": "/sats/img/reading-2019-reading-21-page.png",
+		"msImage": "/sats/img/reading-2019-reading-21-ms.png"
 	},
 	{
 		"id": "reading-2019-reading-22",
@@ -8876,7 +9237,9 @@
 			"y0": 143.60569999999996,
 			"y1": 405.7919
 		},
-		"textId": "2019-2"
+		"textId": "2019-2",
+		"pageImage": "/sats/img/reading-2019-reading-22-page.png",
+		"msImage": "/sats/img/reading-2019-reading-22-ms.png"
 	},
 	{
 		"id": "reading-2019-reading-23",
@@ -8923,7 +9286,9 @@
 			"y0": 143.60989999999993,
 			"y1": 371.19169999999997
 		},
-		"textId": "2019-2"
+		"textId": "2019-2",
+		"pageImage": "/sats/img/reading-2019-reading-23-page.png",
+		"msImage": "/sats/img/reading-2019-reading-23-ms.png"
 	},
 	{
 		"id": "reading-2019-reading-24",
@@ -8967,7 +9332,9 @@
 			"y0": 367.19169999999997,
 			"y1": 791.89
 		},
-		"textId": "2019-2"
+		"textId": "2019-2",
+		"pageImage": "/sats/img/reading-2019-reading-24-page.png",
+		"msImage": "/sats/img/reading-2019-reading-24-ms.png"
 	},
 	{
 		"id": "reading-2019-reading-25",
@@ -9024,7 +9391,9 @@
 			"y1": 791.89
 		},
 		"textId": "2019-2",
-		"image": "/sats/img/reading-2019-reading-25.png"
+		"image": "/sats/img/reading-2019-reading-25.png",
+		"pageImage": "/sats/img/reading-2019-reading-25-page.png",
+		"msImage": "/sats/img/reading-2019-reading-25-ms.png"
 	},
 	{
 		"id": "reading-2019-reading-26",
@@ -9083,7 +9452,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2019-2"
+		"textId": "2019-2",
+		"pageImage": "/sats/img/reading-2019-reading-26-page.png",
+		"msImage": "/sats/img/reading-2019-reading-26-ms.png"
 	},
 	{
 		"id": "reading-2019-reading-27",
@@ -9152,7 +9523,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2019-2"
+		"textId": "2019-2",
+		"pageImage": "/sats/img/reading-2019-reading-27-page.png",
+		"msImage": "/sats/img/reading-2019-reading-27-ms.png"
 	},
 	{
 		"id": "reading-2019-reading-28",
@@ -9202,7 +9575,9 @@
 			"y0": 143.60989999999993,
 			"y1": 374.99589999999995
 		},
-		"textId": "2019-3"
+		"textId": "2019-3",
+		"pageImage": "/sats/img/reading-2019-reading-28-page.png",
+		"msImage": "/sats/img/reading-2019-reading-28-ms.png"
 	},
 	{
 		"id": "reading-2019-reading-29",
@@ -9249,7 +9624,9 @@
 			"y0": 370.99589999999995,
 			"y1": 791.89
 		},
-		"textId": "2019-3"
+		"textId": "2019-3",
+		"pageImage": "/sats/img/reading-2019-reading-29-page.png",
+		"msImage": "/sats/img/reading-2019-reading-29-ms.png"
 	},
 	{
 		"id": "reading-2019-reading-30",
@@ -9300,7 +9677,9 @@
 			"y0": 143.60989999999993,
 			"y1": 439.6731
 		},
-		"textId": "2019-3"
+		"textId": "2019-3",
+		"pageImage": "/sats/img/reading-2019-reading-30-page.png",
+		"msImage": "/sats/img/reading-2019-reading-30-ms.png"
 	},
 	{
 		"id": "reading-2019-reading-31",
@@ -9346,7 +9725,9 @@
 			"y0": 435.6731,
 			"y1": 791.89
 		},
-		"textId": "2019-3"
+		"textId": "2019-3",
+		"pageImage": "/sats/img/reading-2019-reading-31-page.png",
+		"msImage": "/sats/img/reading-2019-reading-31-ms.png"
 	},
 	{
 		"id": "reading-2019-reading-32",
@@ -9402,7 +9783,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2019-3"
+		"textId": "2019-3",
+		"pageImage": "/sats/img/reading-2019-reading-32-page.png",
+		"msImage": "/sats/img/reading-2019-reading-32-ms.png"
 	},
 	{
 		"id": "reading-2019-reading-33",
@@ -9464,7 +9847,9 @@
 			"y1": 791.89
 		},
 		"textId": "2019-3",
-		"image": "/sats/img/reading-2019-reading-33.png"
+		"image": "/sats/img/reading-2019-reading-33.png",
+		"pageImage": "/sats/img/reading-2019-reading-33-page.png",
+		"msImage": "/sats/img/reading-2019-reading-33-ms.png"
 	},
 	{
 		"id": "reading-2019-reading-34",
@@ -9510,7 +9895,9 @@
 			"y0": 143.60989999999993,
 			"y1": 341.1644
 		},
-		"textId": "2019-3"
+		"textId": "2019-3",
+		"pageImage": "/sats/img/reading-2019-reading-34-page.png",
+		"msImage": "/sats/img/reading-2019-reading-34-ms.png"
 	},
 	{
 		"id": "reading-2019-reading-35",
@@ -9556,7 +9943,9 @@
 			"y0": 337.1644,
 			"y1": 512.2150999999999
 		},
-		"textId": "2019-3"
+		"textId": "2019-3",
+		"pageImage": "/sats/img/reading-2019-reading-35-page.png",
+		"msImage": "/sats/img/reading-2019-reading-35-ms.png"
 	},
 	{
 		"id": "reading-2019-reading-36",
@@ -9600,7 +9989,9 @@
 			"y0": 508.2150999999999,
 			"y1": 791.89
 		},
-		"textId": "2019-3"
+		"textId": "2019-3",
+		"pageImage": "/sats/img/reading-2019-reading-36-page.png",
+		"msImage": "/sats/img/reading-2019-reading-36-ms.png"
 	},
 	{
 		"id": "reading-2019-reading-37",
@@ -9647,7 +10038,9 @@
 			"y0": 143.60989999999993,
 			"y1": 357.1885
 		},
-		"textId": "2019-3"
+		"textId": "2019-3",
+		"pageImage": "/sats/img/reading-2019-reading-37-page.png",
+		"msImage": "/sats/img/reading-2019-reading-37-ms.png"
 	},
 	{
 		"id": "reading-2019-reading-38",
@@ -9689,7 +10082,9 @@
 			"y0": 353.1885,
 			"y1": 791.89
 		},
-		"textId": "2019-3"
+		"textId": "2019-3",
+		"pageImage": "/sats/img/reading-2019-reading-38-page.png",
+		"msImage": "/sats/img/reading-2019-reading-38-ms.png"
 	},
 	{
 		"id": "reading-2019-reading-39",
@@ -9753,7 +10148,9 @@
 			"y0": 153.15700000000004,
 			"y1": 791.89
 		},
-		"textId": "2019-3"
+		"textId": "2019-3",
+		"pageImage": "/sats/img/reading-2019-reading-39-page.png",
+		"msImage": "/sats/img/reading-2019-reading-39-ms.png"
 	},
 	{
 		"id": "reading-2022-reading-1",
@@ -9801,7 +10198,9 @@
 			"y0": 197.7201,
 			"y1": 388.19399999999996
 		},
-		"textId": "2022-1"
+		"textId": "2022-1",
+		"pageImage": "/sats/img/reading-2022-reading-1-page.png",
+		"msImage": "/sats/img/reading-2022-reading-1-ms.png"
 	},
 	{
 		"id": "reading-2022-reading-2",
@@ -9853,7 +10252,9 @@
 			"y0": 384.19399999999996,
 			"y1": 791.89
 		},
-		"textId": "2022-1"
+		"textId": "2022-1",
+		"pageImage": "/sats/img/reading-2022-reading-2-page.png",
+		"msImage": "/sats/img/reading-2022-reading-2-ms.png"
 	},
 	{
 		"id": "reading-2022-reading-3a",
@@ -9899,7 +10300,9 @@
 			"y0": 143.60989999999993,
 			"y1": 281.97749999999996
 		},
-		"textId": "2022-1"
+		"textId": "2022-1",
+		"pageImage": "/sats/img/reading-2022-reading-3a-page.png",
+		"msImage": "/sats/img/reading-2022-reading-3a-ms.png"
 	},
 	{
 		"id": "reading-2022-reading-3b",
@@ -9954,7 +10357,9 @@
 			"y0": 277.97749999999996,
 			"y1": 576.8923
 		},
-		"textId": "2022-1"
+		"textId": "2022-1",
+		"pageImage": "/sats/img/reading-2022-reading-3b-page.png",
+		"msImage": "/sats/img/reading-2022-reading-3b-ms.png"
 	},
 	{
 		"id": "reading-2022-reading-4",
@@ -9998,7 +10403,9 @@
 			"y0": 572.8923,
 			"y1": 791.89
 		},
-		"textId": "2022-1"
+		"textId": "2022-1",
+		"pageImage": "/sats/img/reading-2022-reading-4-page.png",
+		"msImage": "/sats/img/reading-2022-reading-4-ms.png"
 	},
 	{
 		"id": "reading-2022-reading-5",
@@ -10044,7 +10451,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2022-1"
+		"textId": "2022-1",
+		"pageImage": "/sats/img/reading-2022-reading-5-page.png",
+		"msImage": "/sats/img/reading-2022-reading-5-ms.png"
 	},
 	{
 		"id": "reading-2022-reading-6a",
@@ -10086,7 +10495,9 @@
 			"y0": 143.60989999999993,
 			"y1": 251.15390000000002
 		},
-		"textId": "2022-1"
+		"textId": "2022-1",
+		"pageImage": "/sats/img/reading-2022-reading-6a-page.png",
+		"msImage": "/sats/img/reading-2022-reading-6a-ms.png"
 	},
 	{
 		"id": "reading-2022-reading-6b",
@@ -10159,7 +10570,9 @@
 			"y0": 247.15390000000002,
 			"y1": 791.89
 		},
-		"textId": "2022-1"
+		"textId": "2022-1",
+		"pageImage": "/sats/img/reading-2022-reading-6b-page.png",
+		"msImage": "/sats/img/reading-2022-reading-6b-ms.png"
 	},
 	{
 		"id": "reading-2022-reading-7",
@@ -10219,7 +10632,9 @@
 			"y0": 143.60989999999993,
 			"y1": 555.0383999999999
 		},
-		"textId": "2022-1"
+		"textId": "2022-1",
+		"pageImage": "/sats/img/reading-2022-reading-7-page.png",
+		"msImage": "/sats/img/reading-2022-reading-7-ms.png"
 	},
 	{
 		"id": "reading-2022-reading-8",
@@ -10265,7 +10680,9 @@
 			"y0": 551.0383999999999,
 			"y1": 791.89
 		},
-		"textId": "2022-1"
+		"textId": "2022-1",
+		"pageImage": "/sats/img/reading-2022-reading-8-page.png",
+		"msImage": "/sats/img/reading-2022-reading-8-ms.png"
 	},
 	{
 		"id": "reading-2022-reading-9",
@@ -10306,7 +10723,8 @@
 		},
 		"textId": "2022-1",
 		"image": "/sats/img/reading-2022-reading-9.png",
-		"msImage": "/sats/img/reading-2022-reading-9-ms.png"
+		"msImage": "/sats/img/reading-2022-reading-9-ms.png",
+		"pageImage": "/sats/img/reading-2022-reading-9-page.png"
 	},
 	{
 		"id": "reading-2022-reading-10",
@@ -10353,7 +10771,9 @@
 			"y0": 441.23269999999997,
 			"y1": 791.89
 		},
-		"textId": "2022-1"
+		"textId": "2022-1",
+		"pageImage": "/sats/img/reading-2022-reading-10-page.png",
+		"msImage": "/sats/img/reading-2022-reading-10-ms.png"
 	},
 	{
 		"id": "reading-2022-reading-11",
@@ -10393,7 +10813,9 @@
 			"y1": 791.89
 		},
 		"textId": "2022-1",
-		"image": "/sats/img/reading-2022-reading-11.png"
+		"image": "/sats/img/reading-2022-reading-11.png",
+		"pageImage": "/sats/img/reading-2022-reading-11-page.png",
+		"msImage": "/sats/img/reading-2022-reading-11-ms.png"
 	},
 	{
 		"id": "reading-2022-reading-12",
@@ -10440,7 +10862,9 @@
 			"y0": 143.60989999999993,
 			"y1": 348.6857
 		},
-		"textId": "2022-2"
+		"textId": "2022-2",
+		"pageImage": "/sats/img/reading-2022-reading-12-page.png",
+		"msImage": "/sats/img/reading-2022-reading-12-ms.png"
 	},
 	{
 		"id": "reading-2022-reading-13",
@@ -10488,7 +10912,9 @@
 			"y0": 344.6857,
 			"y1": 564.9105
 		},
-		"textId": "2022-2"
+		"textId": "2022-2",
+		"pageImage": "/sats/img/reading-2022-reading-13-page.png",
+		"msImage": "/sats/img/reading-2022-reading-13-ms.png"
 	},
 	{
 		"id": "reading-2022-reading-14",
@@ -10534,7 +10960,9 @@
 			"y0": 560.9105,
 			"y1": 791.89
 		},
-		"textId": "2022-2"
+		"textId": "2022-2",
+		"pageImage": "/sats/img/reading-2022-reading-14-page.png",
+		"msImage": "/sats/img/reading-2022-reading-14-ms.png"
 	},
 	{
 		"id": "reading-2022-reading-15",
@@ -10580,7 +11008,8 @@
 		"issues": [
 			"no circled answer found"
 		],
-		"msImage": "/sats/img/reading-2022-reading-15-ms.png"
+		"msImage": "/sats/img/reading-2022-reading-15-ms.png",
+		"pageImage": "/sats/img/reading-2022-reading-15-page.png"
 	},
 	{
 		"id": "reading-2022-reading-16",
@@ -10626,7 +11055,9 @@
 			"y0": 297.82579999999996,
 			"y1": 791.89
 		},
-		"textId": "2022-2"
+		"textId": "2022-2",
+		"pageImage": "/sats/img/reading-2022-reading-16-page.png",
+		"msImage": "/sats/img/reading-2022-reading-16-ms.png"
 	},
 	{
 		"id": "reading-2022-reading-17",
@@ -10679,7 +11110,9 @@
 			"y0": 143.60989999999993,
 			"y1": 481.8463
 		},
-		"textId": "2022-2"
+		"textId": "2022-2",
+		"pageImage": "/sats/img/reading-2022-reading-17-page.png",
+		"msImage": "/sats/img/reading-2022-reading-17-ms.png"
 	},
 	{
 		"id": "reading-2022-reading-18",
@@ -10734,7 +11167,9 @@
 			"y0": 477.8463,
 			"y1": 791.89
 		},
-		"textId": "2022-2"
+		"textId": "2022-2",
+		"pageImage": "/sats/img/reading-2022-reading-18-page.png",
+		"msImage": "/sats/img/reading-2022-reading-18-ms.png"
 	},
 	{
 		"id": "reading-2022-reading-19",
@@ -10781,7 +11216,9 @@
 			"y0": 143.60989999999993,
 			"y1": 371.19169999999997
 		},
-		"textId": "2022-2"
+		"textId": "2022-2",
+		"pageImage": "/sats/img/reading-2022-reading-19-page.png",
+		"msImage": "/sats/img/reading-2022-reading-19-ms.png"
 	},
 	{
 		"id": "reading-2022-reading-20",
@@ -10828,7 +11265,9 @@
 			"y0": 367.19169999999997,
 			"y1": 791.89
 		},
-		"textId": "2022-2"
+		"textId": "2022-2",
+		"pageImage": "/sats/img/reading-2022-reading-20-page.png",
+		"msImage": "/sats/img/reading-2022-reading-20-ms.png"
 	},
 	{
 		"id": "reading-2022-reading-21",
@@ -10888,7 +11327,9 @@
 			"y0": 143.60989999999993,
 			"y1": 583.0383999999999
 		},
-		"textId": "2022-2"
+		"textId": "2022-2",
+		"pageImage": "/sats/img/reading-2022-reading-21-page.png",
+		"msImage": "/sats/img/reading-2022-reading-21-ms.png"
 	},
 	{
 		"id": "reading-2022-reading-22",
@@ -10928,7 +11369,9 @@
 			"y1": 791.89
 		},
 		"textId": "2022-2",
-		"image": "/sats/img/reading-2022-reading-22.png"
+		"image": "/sats/img/reading-2022-reading-22.png",
+		"pageImage": "/sats/img/reading-2022-reading-22-page.png",
+		"msImage": "/sats/img/reading-2022-reading-22-ms.png"
 	},
 	{
 		"id": "reading-2022-reading-23",
@@ -10975,7 +11418,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2022-2"
+		"textId": "2022-2",
+		"pageImage": "/sats/img/reading-2022-reading-23-page.png",
+		"msImage": "/sats/img/reading-2022-reading-23-ms.png"
 	},
 	{
 		"id": "reading-2022-reading-24",
@@ -11022,7 +11467,9 @@
 			"y0": 143.60989999999993,
 			"y1": 371.19169999999997
 		},
-		"textId": "2022-3"
+		"textId": "2022-3",
+		"pageImage": "/sats/img/reading-2022-reading-24-page.png",
+		"msImage": "/sats/img/reading-2022-reading-24-ms.png"
 	},
 	{
 		"id": "reading-2022-reading-25",
@@ -11076,7 +11523,9 @@
 			"y0": 367.19169999999997,
 			"y1": 791.89
 		},
-		"textId": "2022-3"
+		"textId": "2022-3",
+		"pageImage": "/sats/img/reading-2022-reading-25-page.png",
+		"msImage": "/sats/img/reading-2022-reading-25-ms.png"
 	},
 	{
 		"id": "reading-2022-reading-26",
@@ -11123,7 +11572,9 @@
 			"y0": 143.60989999999993,
 			"y1": 335.65729999999996
 		},
-		"textId": "2022-3"
+		"textId": "2022-3",
+		"pageImage": "/sats/img/reading-2022-reading-26-page.png",
+		"msImage": "/sats/img/reading-2022-reading-26-ms.png"
 	},
 	{
 		"id": "reading-2022-reading-27",
@@ -11172,7 +11623,9 @@
 			"y0": 331.65729999999996,
 			"y1": 526.3774000000001
 		},
-		"textId": "2022-3"
+		"textId": "2022-3",
+		"pageImage": "/sats/img/reading-2022-reading-27-page.png",
+		"msImage": "/sats/img/reading-2022-reading-27-ms.png"
 	},
 	{
 		"id": "reading-2022-reading-28",
@@ -11223,7 +11676,9 @@
 			"y0": 522.3774000000001,
 			"y1": 791.89
 		},
-		"textId": "2022-3"
+		"textId": "2022-3",
+		"pageImage": "/sats/img/reading-2022-reading-28-page.png",
+		"msImage": "/sats/img/reading-2022-reading-28-ms.png"
 	},
 	{
 		"id": "reading-2022-reading-29",
@@ -11293,7 +11748,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2022-3"
+		"textId": "2022-3",
+		"pageImage": "/sats/img/reading-2022-reading-29-page.png",
+		"msImage": "/sats/img/reading-2022-reading-29-ms.png"
 	},
 	{
 		"id": "reading-2022-reading-30a",
@@ -11341,7 +11798,9 @@
 		"textId": "2022-3",
 		"issues": [
 			"no circled answer found"
-		]
+		],
+		"pageImage": "/sats/img/reading-2022-reading-30a-page.png",
+		"msImage": "/sats/img/reading-2022-reading-30a-ms.png"
 	},
 	{
 		"id": "reading-2022-reading-30b",
@@ -11387,7 +11846,9 @@
 		"textId": "2022-3",
 		"issues": [
 			"no circled answer found"
-		]
+		],
+		"pageImage": "/sats/img/reading-2022-reading-30b-page.png",
+		"msImage": "/sats/img/reading-2022-reading-30b-ms.png"
 	},
 	{
 		"id": "reading-2022-reading-31",
@@ -11448,7 +11909,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2022-3"
+		"textId": "2022-3",
+		"pageImage": "/sats/img/reading-2022-reading-31-page.png",
+		"msImage": "/sats/img/reading-2022-reading-31-ms.png"
 	},
 	{
 		"id": "reading-2022-reading-32a",
@@ -11501,7 +11964,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2022-3"
+		"textId": "2022-3",
+		"pageImage": "/sats/img/reading-2022-reading-32a-page.png",
+		"msImage": "/sats/img/reading-2022-reading-32a-ms.png"
 	},
 	{
 		"id": "reading-2022-reading-32b",
@@ -11564,7 +12029,9 @@
 			"y0": 143.10389999999995,
 			"y1": 791.89
 		},
-		"textId": "2022-3"
+		"textId": "2022-3",
+		"pageImage": "/sats/img/reading-2022-reading-32b-page.png",
+		"msImage": "/sats/img/reading-2022-reading-32b-ms.png"
 	},
 	{
 		"id": "reading-2022-reading-33",
@@ -11626,7 +12093,9 @@
 			"y0": 153.15700000000004,
 			"y1": 791.89
 		},
-		"textId": "2022-3"
+		"textId": "2022-3",
+		"pageImage": "/sats/img/reading-2022-reading-33-page.png",
+		"msImage": "/sats/img/reading-2022-reading-33-ms.png"
 	},
 	{
 		"id": "reading-2022-reading-34",
@@ -11673,7 +12142,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2022-3"
+		"textId": "2022-3",
+		"pageImage": "/sats/img/reading-2022-reading-34-page.png",
+		"msImage": "/sats/img/reading-2022-reading-34-ms.png"
 	},
 	{
 		"id": "reading-2022-reading-35",
@@ -11739,7 +12210,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2022-3"
+		"textId": "2022-3",
+		"pageImage": "/sats/img/reading-2022-reading-35-page.png",
+		"msImage": "/sats/img/reading-2022-reading-35-ms.png"
 	},
 	{
 		"id": "reading-2023-reading-1",
@@ -11799,7 +12272,9 @@
 			"y0": 197.7201,
 			"y1": 791.89
 		},
-		"textId": "2023-1"
+		"textId": "2023-1",
+		"pageImage": "/sats/img/reading-2023-reading-1-page.png",
+		"msImage": "/sats/img/reading-2023-reading-1-ms.png"
 	},
 	{
 		"id": "reading-2023-reading-2",
@@ -11852,7 +12327,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2023-1"
+		"textId": "2023-1",
+		"pageImage": "/sats/img/reading-2023-reading-2-page.png",
+		"msImage": "/sats/img/reading-2023-reading-2-ms.png"
 	},
 	{
 		"id": "reading-2023-reading-3",
@@ -11926,7 +12403,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2023-1"
+		"textId": "2023-1",
+		"pageImage": "/sats/img/reading-2023-reading-3-page.png",
+		"msImage": "/sats/img/reading-2023-reading-3-ms.png"
 	},
 	{
 		"id": "reading-2023-reading-4",
@@ -11966,7 +12445,9 @@
 			"y1": 399.36269999999996
 		},
 		"textId": "2023-1",
-		"image": "/sats/img/reading-2023-reading-4.png"
+		"image": "/sats/img/reading-2023-reading-4.png",
+		"pageImage": "/sats/img/reading-2023-reading-4-page.png",
+		"msImage": "/sats/img/reading-2023-reading-4-ms.png"
 	},
 	{
 		"id": "reading-2023-reading-5",
@@ -12013,7 +12494,9 @@
 			"y0": 395.36269999999996,
 			"y1": 791.89
 		},
-		"textId": "2023-1"
+		"textId": "2023-1",
+		"pageImage": "/sats/img/reading-2023-reading-5-page.png",
+		"msImage": "/sats/img/reading-2023-reading-5-ms.png"
 	},
 	{
 		"id": "reading-2023-reading-6",
@@ -12071,7 +12554,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2023-1"
+		"textId": "2023-1",
+		"pageImage": "/sats/img/reading-2023-reading-6-page.png",
+		"msImage": "/sats/img/reading-2023-reading-6-ms.png"
 	},
 	{
 		"id": "reading-2023-reading-7",
@@ -12152,7 +12637,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2023-1"
+		"textId": "2023-1",
+		"pageImage": "/sats/img/reading-2023-reading-7-page.png",
+		"msImage": "/sats/img/reading-2023-reading-7-ms.png"
 	},
 	{
 		"id": "reading-2023-reading-8",
@@ -12199,7 +12686,9 @@
 			"y0": 143.60989999999993,
 			"y1": 357.1886999999999
 		},
-		"textId": "2023-1"
+		"textId": "2023-1",
+		"pageImage": "/sats/img/reading-2023-reading-8-page.png",
+		"msImage": "/sats/img/reading-2023-reading-8-ms.png"
 	},
 	{
 		"id": "reading-2023-reading-9",
@@ -12264,7 +12753,9 @@
 			"y0": 353.1886999999999,
 			"y1": 791.89
 		},
-		"textId": "2023-1"
+		"textId": "2023-1",
+		"pageImage": "/sats/img/reading-2023-reading-9-page.png",
+		"msImage": "/sats/img/reading-2023-reading-9-ms.png"
 	},
 	{
 		"id": "reading-2023-reading-10",
@@ -12320,7 +12811,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2023-1"
+		"textId": "2023-1",
+		"pageImage": "/sats/img/reading-2023-reading-10-page.png",
+		"msImage": "/sats/img/reading-2023-reading-10-ms.png"
 	},
 	{
 		"id": "reading-2023-reading-11",
@@ -12380,7 +12873,9 @@
 			"y0": 143.60989999999993,
 			"y1": 504.3618999999999
 		},
-		"textId": "2023-1"
+		"textId": "2023-1",
+		"pageImage": "/sats/img/reading-2023-reading-11-page.png",
+		"msImage": "/sats/img/reading-2023-reading-11-ms.png"
 	},
 	{
 		"id": "reading-2023-reading-12",
@@ -12424,7 +12919,9 @@
 			"y0": 500.3618999999999,
 			"y1": 791.89
 		},
-		"textId": "2023-1"
+		"textId": "2023-1",
+		"pageImage": "/sats/img/reading-2023-reading-12-page.png",
+		"msImage": "/sats/img/reading-2023-reading-12-ms.png"
 	},
 	{
 		"id": "reading-2023-reading-13",
@@ -12471,7 +12968,9 @@
 			"y0": 143.60989999999993,
 			"y1": 355.3342999999999
 		},
-		"textId": "2023-2"
+		"textId": "2023-2",
+		"pageImage": "/sats/img/reading-2023-reading-13-page.png",
+		"msImage": "/sats/img/reading-2023-reading-13-ms.png"
 	},
 	{
 		"id": "reading-2023-reading-14",
@@ -12536,7 +13035,9 @@
 			"y0": 351.3342999999999,
 			"y1": 791.89
 		},
-		"textId": "2023-2"
+		"textId": "2023-2",
+		"pageImage": "/sats/img/reading-2023-reading-14-page.png",
+		"msImage": "/sats/img/reading-2023-reading-14-ms.png"
 	},
 	{
 		"id": "reading-2023-reading-15",
@@ -12603,7 +13104,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2023-2"
+		"textId": "2023-2",
+		"pageImage": "/sats/img/reading-2023-reading-15-page.png",
+		"msImage": "/sats/img/reading-2023-reading-15-ms.png"
 	},
 	{
 		"id": "reading-2023-reading-16",
@@ -12651,7 +13154,9 @@
 			"y0": 143.60989999999993,
 			"y1": 386.1778999999999
 		},
-		"textId": "2023-2"
+		"textId": "2023-2",
+		"pageImage": "/sats/img/reading-2023-reading-16-page.png",
+		"msImage": "/sats/img/reading-2023-reading-16-ms.png"
 	},
 	{
 		"id": "reading-2023-reading-17",
@@ -12695,7 +13200,9 @@
 			"y0": 382.1778999999999,
 			"y1": 565.9178999999997
 		},
-		"textId": "2023-2"
+		"textId": "2023-2",
+		"pageImage": "/sats/img/reading-2023-reading-17-page.png",
+		"msImage": "/sats/img/reading-2023-reading-17-ms.png"
 	},
 	{
 		"id": "reading-2023-reading-18",
@@ -12739,7 +13246,9 @@
 			"y0": 561.9178999999997,
 			"y1": 791.89
 		},
-		"textId": "2023-2"
+		"textId": "2023-2",
+		"pageImage": "/sats/img/reading-2023-reading-18-page.png",
+		"msImage": "/sats/img/reading-2023-reading-18-ms.png"
 	},
 	{
 		"id": "reading-2023-reading-19",
@@ -12808,7 +13317,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2023-2"
+		"textId": "2023-2",
+		"pageImage": "/sats/img/reading-2023-reading-19-page.png",
+		"msImage": "/sats/img/reading-2023-reading-19-ms.png"
 	},
 	{
 		"id": "reading-2023-reading-20a",
@@ -12856,7 +13367,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2023-2"
+		"textId": "2023-2",
+		"pageImage": "/sats/img/reading-2023-reading-20a-page.png",
+		"msImage": "/sats/img/reading-2023-reading-20a-ms.png"
 	},
 	{
 		"id": "reading-2023-reading-20b",
@@ -12928,7 +13441,9 @@
 			"y0": 143.10389999999995,
 			"y1": 791.89
 		},
-		"textId": "2023-2"
+		"textId": "2023-2",
+		"pageImage": "/sats/img/reading-2023-reading-20b-page.png",
+		"msImage": "/sats/img/reading-2023-reading-20b-ms.png"
 	},
 	{
 		"id": "reading-2023-reading-21",
@@ -13000,7 +13515,9 @@
 			"y0": 143.10389999999995,
 			"y1": 791.89
 		},
-		"textId": "2023-2"
+		"textId": "2023-2",
+		"pageImage": "/sats/img/reading-2023-reading-21-page.png",
+		"msImage": "/sats/img/reading-2023-reading-21-ms.png"
 	},
 	{
 		"id": "reading-2023-reading-22",
@@ -13041,7 +13558,8 @@
 		},
 		"textId": "2023-2",
 		"image": "/sats/img/reading-2023-reading-22.png",
-		"msImage": "/sats/img/reading-2023-reading-22-ms.png"
+		"msImage": "/sats/img/reading-2023-reading-22-ms.png",
+		"pageImage": "/sats/img/reading-2023-reading-22-page.png"
 	},
 	{
 		"id": "reading-2023-reading-23",
@@ -13085,7 +13603,9 @@
 			"y0": 469.18369999999993,
 			"y1": 791.89
 		},
-		"textId": "2023-2"
+		"textId": "2023-2",
+		"pageImage": "/sats/img/reading-2023-reading-23-page.png",
+		"msImage": "/sats/img/reading-2023-reading-23-ms.png"
 	},
 	{
 		"id": "reading-2023-reading-24",
@@ -13132,7 +13652,9 @@
 			"y0": 143.60989999999993,
 			"y1": 371.19169999999997
 		},
-		"textId": "2023-2"
+		"textId": "2023-2",
+		"pageImage": "/sats/img/reading-2023-reading-24-page.png",
+		"msImage": "/sats/img/reading-2023-reading-24-ms.png"
 	},
 	{
 		"id": "reading-2023-reading-25",
@@ -13174,7 +13696,9 @@
 			"y0": 367.19169999999997,
 			"y1": 791.89
 		},
-		"textId": "2023-2"
+		"textId": "2023-2",
+		"pageImage": "/sats/img/reading-2023-reading-25-page.png",
+		"msImage": "/sats/img/reading-2023-reading-25-ms.png"
 	},
 	{
 		"id": "reading-2023-reading-26",
@@ -13241,7 +13765,9 @@
 			"y0": 156.69489199999998,
 			"y1": 791.89
 		},
-		"textId": "2023-2"
+		"textId": "2023-2",
+		"pageImage": "/sats/img/reading-2023-reading-26-page.png",
+		"msImage": "/sats/img/reading-2023-reading-26-ms.png"
 	},
 	{
 		"id": "reading-2023-reading-27",
@@ -13292,7 +13818,9 @@
 			"y0": 143.60989999999993,
 			"y1": 383.5158999999998
 		},
-		"textId": "2023-3"
+		"textId": "2023-3",
+		"pageImage": "/sats/img/reading-2023-reading-27-page.png",
+		"msImage": "/sats/img/reading-2023-reading-27-ms.png"
 	},
 	{
 		"id": "reading-2023-reading-28",
@@ -13335,7 +13863,9 @@
 			"y0": 379.5158999999998,
 			"y1": 539.1658999999997
 		},
-		"textId": "2023-3"
+		"textId": "2023-3",
+		"pageImage": "/sats/img/reading-2023-reading-28-page.png",
+		"msImage": "/sats/img/reading-2023-reading-28-ms.png"
 	},
 	{
 		"id": "reading-2023-reading-29",
@@ -13382,7 +13912,9 @@
 			"y0": 535.1658999999997,
 			"y1": 791.89
 		},
-		"textId": "2023-3"
+		"textId": "2023-3",
+		"pageImage": "/sats/img/reading-2023-reading-29-page.png",
+		"msImage": "/sats/img/reading-2023-reading-29-ms.png"
 	},
 	{
 		"id": "reading-2023-reading-30",
@@ -13431,7 +13963,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2023-3"
+		"textId": "2023-3",
+		"pageImage": "/sats/img/reading-2023-reading-30-page.png",
+		"msImage": "/sats/img/reading-2023-reading-30-ms.png"
 	},
 	{
 		"id": "reading-2023-reading-31",
@@ -13490,7 +14024,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2023-3"
+		"textId": "2023-3",
+		"pageImage": "/sats/img/reading-2023-reading-31-page.png",
+		"msImage": "/sats/img/reading-2023-reading-31-ms.png"
 	},
 	{
 		"id": "reading-2023-reading-32a",
@@ -13547,7 +14083,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2023-3"
+		"textId": "2023-3",
+		"pageImage": "/sats/img/reading-2023-reading-32a-page.png",
+		"msImage": "/sats/img/reading-2023-reading-32a-ms.png"
 	},
 	{
 		"id": "reading-2023-reading-32b",
@@ -13607,7 +14145,9 @@
 			"y0": 143.10389999999995,
 			"y1": 791.89
 		},
-		"textId": "2023-3"
+		"textId": "2023-3",
+		"pageImage": "/sats/img/reading-2023-reading-32b-page.png",
+		"msImage": "/sats/img/reading-2023-reading-32b-ms.png"
 	},
 	{
 		"id": "reading-2023-reading-33",
@@ -13677,7 +14217,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2023-3"
+		"textId": "2023-3",
+		"pageImage": "/sats/img/reading-2023-reading-33-page.png",
+		"msImage": "/sats/img/reading-2023-reading-33-ms.png"
 	},
 	{
 		"id": "reading-2023-reading-34",
@@ -13724,7 +14266,9 @@
 			"y0": 143.60989999999993,
 			"y1": 357.1886999999999
 		},
-		"textId": "2023-3"
+		"textId": "2023-3",
+		"pageImage": "/sats/img/reading-2023-reading-34-page.png",
+		"msImage": "/sats/img/reading-2023-reading-34-ms.png"
 	},
 	{
 		"id": "reading-2023-reading-35",
@@ -13764,7 +14308,9 @@
 			"y1": 791.89
 		},
 		"textId": "2023-3",
-		"image": "/sats/img/reading-2023-reading-35.png"
+		"image": "/sats/img/reading-2023-reading-35.png",
+		"pageImage": "/sats/img/reading-2023-reading-35-page.png",
+		"msImage": "/sats/img/reading-2023-reading-35-ms.png"
 	},
 	{
 		"id": "reading-2023-reading-36",
@@ -13833,7 +14379,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2023-3"
+		"textId": "2023-3",
+		"pageImage": "/sats/img/reading-2023-reading-36-page.png",
+		"msImage": "/sats/img/reading-2023-reading-36-ms.png"
 	},
 	{
 		"id": "reading-2023-reading-37",
@@ -13892,7 +14440,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2023-3"
+		"textId": "2023-3",
+		"pageImage": "/sats/img/reading-2023-reading-37-page.png",
+		"msImage": "/sats/img/reading-2023-reading-37-ms.png"
 	},
 	{
 		"id": "reading-2023-reading-38",
@@ -13962,7 +14512,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2023-3"
+		"textId": "2023-3",
+		"pageImage": "/sats/img/reading-2023-reading-38-page.png",
+		"msImage": "/sats/img/reading-2023-reading-38-ms.png"
 	},
 	{
 		"id": "reading-2024-reading-1",
@@ -14009,7 +14561,9 @@
 			"y0": 194.88549999999998,
 			"y1": 436.4763
 		},
-		"textId": "2024-1"
+		"textId": "2024-1",
+		"pageImage": "/sats/img/reading-2024-reading-1-page.png",
+		"msImage": "/sats/img/reading-2024-reading-1-ms.png"
 	},
 	{
 		"id": "reading-2024-reading-2",
@@ -14051,7 +14605,9 @@
 			"y0": 432.4763,
 			"y1": 791.89
 		},
-		"textId": "2024-1"
+		"textId": "2024-1",
+		"pageImage": "/sats/img/reading-2024-reading-2-page.png",
+		"msImage": "/sats/img/reading-2024-reading-2-ms.png"
 	},
 	{
 		"id": "reading-2024-reading-3",
@@ -14110,7 +14666,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2024-1"
+		"textId": "2024-1",
+		"pageImage": "/sats/img/reading-2024-reading-3-page.png",
+		"msImage": "/sats/img/reading-2024-reading-3-ms.png"
 	},
 	{
 		"id": "reading-2024-reading-4",
@@ -14167,7 +14725,9 @@
 			"y0": 143.60989999999993,
 			"y1": 465.02269999999993
 		},
-		"textId": "2024-1"
+		"textId": "2024-1",
+		"pageImage": "/sats/img/reading-2024-reading-4-page.png",
+		"msImage": "/sats/img/reading-2024-reading-4-ms.png"
 	},
 	{
 		"id": "reading-2024-reading-5",
@@ -14208,7 +14768,8 @@
 		},
 		"textId": "2024-1",
 		"image": "/sats/img/reading-2024-reading-5.png",
-		"msImage": "/sats/img/reading-2024-reading-5-ms.png"
+		"msImage": "/sats/img/reading-2024-reading-5-ms.png",
+		"pageImage": "/sats/img/reading-2024-reading-5-page.png"
 	},
 	{
 		"id": "reading-2024-reading-6a",
@@ -14247,7 +14808,9 @@
 			"y0": 140.77519999999993,
 			"y1": 251.1561999999999
 		},
-		"textId": "2024-1"
+		"textId": "2024-1",
+		"pageImage": "/sats/img/reading-2024-reading-6a-page.png",
+		"msImage": "/sats/img/reading-2024-reading-6a-ms.png"
 	},
 	{
 		"id": "reading-2024-reading-6b",
@@ -14293,7 +14856,9 @@
 			"y0": 247.1561999999999,
 			"y1": 411.0339
 		},
-		"textId": "2024-1"
+		"textId": "2024-1",
+		"pageImage": "/sats/img/reading-2024-reading-6b-page.png",
+		"msImage": "/sats/img/reading-2024-reading-6b-ms.png"
 	},
 	{
 		"id": "reading-2024-reading-7",
@@ -14341,7 +14906,9 @@
 			"y0": 407.0339,
 			"y1": 791.89
 		},
-		"textId": "2024-1"
+		"textId": "2024-1",
+		"pageImage": "/sats/img/reading-2024-reading-7-page.png",
+		"msImage": "/sats/img/reading-2024-reading-7-ms.png"
 	},
 	{
 		"id": "reading-2024-reading-8",
@@ -14382,7 +14949,8 @@
 		},
 		"textId": "2024-1",
 		"image": "/sats/img/reading-2024-reading-8.png",
-		"msImage": "/sats/img/reading-2024-reading-8-ms.png"
+		"msImage": "/sats/img/reading-2024-reading-8-ms.png",
+		"pageImage": "/sats/img/reading-2024-reading-8-page.png"
 	},
 	{
 		"id": "reading-2024-reading-9",
@@ -14429,7 +14997,9 @@
 			"y0": 481.1407999999999,
 			"y1": 791.89
 		},
-		"textId": "2024-1"
+		"textId": "2024-1",
+		"pageImage": "/sats/img/reading-2024-reading-9-page.png",
+		"msImage": "/sats/img/reading-2024-reading-9-ms.png"
 	},
 	{
 		"id": "reading-2024-reading-10",
@@ -14490,7 +15060,9 @@
 			"y0": 143.60989999999993,
 			"y1": 540.6919
 		},
-		"textId": "2024-1"
+		"textId": "2024-1",
+		"pageImage": "/sats/img/reading-2024-reading-10-page.png",
+		"msImage": "/sats/img/reading-2024-reading-10-ms.png"
 	},
 	{
 		"id": "reading-2024-reading-11",
@@ -14540,7 +15112,9 @@
 			"y0": 536.6919,
 			"y1": 791.89
 		},
-		"textId": "2024-1"
+		"textId": "2024-1",
+		"pageImage": "/sats/img/reading-2024-reading-11-page.png",
+		"msImage": "/sats/img/reading-2024-reading-11-ms.png"
 	},
 	{
 		"id": "reading-2024-reading-12",
@@ -14597,7 +15171,9 @@
 			"y0": 143.60989999999993,
 			"y1": 495.2794
 		},
-		"textId": "2024-1"
+		"textId": "2024-1",
+		"pageImage": "/sats/img/reading-2024-reading-12-page.png",
+		"msImage": "/sats/img/reading-2024-reading-12-ms.png"
 	},
 	{
 		"id": "reading-2024-reading-13",
@@ -14642,7 +15218,9 @@
 			"y0": 491.2794,
 			"y1": 791.89
 		},
-		"textId": "2024-1"
+		"textId": "2024-1",
+		"pageImage": "/sats/img/reading-2024-reading-13-page.png",
+		"msImage": "/sats/img/reading-2024-reading-13-ms.png"
 	},
 	{
 		"id": "reading-2024-reading-14",
@@ -14702,7 +15280,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2024-2"
+		"textId": "2024-2",
+		"pageImage": "/sats/img/reading-2024-reading-14-page.png",
+		"msImage": "/sats/img/reading-2024-reading-14-ms.png"
 	},
 	{
 		"id": "reading-2024-reading-15",
@@ -14769,7 +15349,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2024-2"
+		"textId": "2024-2",
+		"pageImage": "/sats/img/reading-2024-reading-15-page.png",
+		"msImage": "/sats/img/reading-2024-reading-15-ms.png"
 	},
 	{
 		"id": "reading-2024-reading-16",
@@ -14831,7 +15413,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2024-2"
+		"textId": "2024-2",
+		"pageImage": "/sats/img/reading-2024-reading-16-page.png",
+		"msImage": "/sats/img/reading-2024-reading-16-ms.png"
 	},
 	{
 		"id": "reading-2024-reading-17",
@@ -14881,7 +15465,9 @@
 			"y0": 143.60989999999993,
 			"y1": 346.82270000000005
 		},
-		"textId": "2024-2"
+		"textId": "2024-2",
+		"pageImage": "/sats/img/reading-2024-reading-17-page.png",
+		"msImage": "/sats/img/reading-2024-reading-17-ms.png"
 	},
 	{
 		"id": "reading-2024-reading-18",
@@ -14934,7 +15520,9 @@
 			"y0": 342.82270000000005,
 			"y1": 791.89
 		},
-		"textId": "2024-2"
+		"textId": "2024-2",
+		"pageImage": "/sats/img/reading-2024-reading-18-page.png",
+		"msImage": "/sats/img/reading-2024-reading-18-ms.png"
 	},
 	{
 		"id": "reading-2024-reading-19",
@@ -14974,7 +15562,9 @@
 			"y1": 374.02969999999993
 		},
 		"textId": "2024-2",
-		"image": "/sats/img/reading-2024-reading-19.png"
+		"image": "/sats/img/reading-2024-reading-19.png",
+		"pageImage": "/sats/img/reading-2024-reading-19-page.png",
+		"msImage": "/sats/img/reading-2024-reading-19-ms.png"
 	},
 	{
 		"id": "reading-2024-reading-20",
@@ -15023,7 +15613,9 @@
 			"y0": 370.02969999999993,
 			"y1": 791.89
 		},
-		"textId": "2024-2"
+		"textId": "2024-2",
+		"pageImage": "/sats/img/reading-2024-reading-20-page.png",
+		"msImage": "/sats/img/reading-2024-reading-20-ms.png"
 	},
 	{
 		"id": "reading-2024-reading-21",
@@ -15101,7 +15693,9 @@
 			"y0": 143.10389999999995,
 			"y1": 791.89
 		},
-		"textId": "2024-2"
+		"textId": "2024-2",
+		"pageImage": "/sats/img/reading-2024-reading-21-page.png",
+		"msImage": "/sats/img/reading-2024-reading-21-ms.png"
 	},
 	{
 		"id": "reading-2024-reading-22",
@@ -15174,7 +15768,9 @@
 			"y0": 143.10389999999995,
 			"y1": 791.89
 		},
-		"textId": "2024-2"
+		"textId": "2024-2",
+		"pageImage": "/sats/img/reading-2024-reading-22-page.png",
+		"msImage": "/sats/img/reading-2024-reading-22-ms.png"
 	},
 	{
 		"id": "reading-2024-reading-23",
@@ -15221,7 +15817,9 @@
 			"y0": 264.15649999999994,
 			"y1": 514.2445
 		},
-		"textId": "2024-2"
+		"textId": "2024-2",
+		"pageImage": "/sats/img/reading-2024-reading-23-page.png",
+		"msImage": "/sats/img/reading-2024-reading-23-ms.png"
 	},
 	{
 		"id": "reading-2024-reading-24",
@@ -15268,7 +15866,9 @@
 			"y0": 510.2445,
 			"y1": 791.89
 		},
-		"textId": "2024-2"
+		"textId": "2024-2",
+		"pageImage": "/sats/img/reading-2024-reading-24-page.png",
+		"msImage": "/sats/img/reading-2024-reading-24-ms.png"
 	},
 	{
 		"id": "reading-2024-reading-25",
@@ -15345,7 +15945,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2024-2"
+		"textId": "2024-2",
+		"pageImage": "/sats/img/reading-2024-reading-25-page.png",
+		"msImage": "/sats/img/reading-2024-reading-25-ms.png"
 	},
 	{
 		"id": "reading-2024-reading-26",
@@ -15411,7 +16013,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2024-2"
+		"textId": "2024-2",
+		"pageImage": "/sats/img/reading-2024-reading-26-page.png",
+		"msImage": "/sats/img/reading-2024-reading-26-ms.png"
 	},
 	{
 		"id": "reading-2024-reading-27",
@@ -15452,7 +16056,8 @@
 		},
 		"textId": "2024-2",
 		"image": "/sats/img/reading-2024-reading-27.png",
-		"msImage": "/sats/img/reading-2024-reading-27-ms.png"
+		"msImage": "/sats/img/reading-2024-reading-27-ms.png",
+		"pageImage": "/sats/img/reading-2024-reading-27-page.png"
 	},
 	{
 		"id": "reading-2024-reading-28",
@@ -15505,7 +16110,9 @@
 			"y0": 143.60989999999993,
 			"y1": 481.8463
 		},
-		"textId": "2024-3"
+		"textId": "2024-3",
+		"pageImage": "/sats/img/reading-2024-reading-28-page.png",
+		"msImage": "/sats/img/reading-2024-reading-28-ms.png"
 	},
 	{
 		"id": "reading-2024-reading-29",
@@ -15559,7 +16166,9 @@
 			"y0": 477.8463,
 			"y1": 791.89
 		},
-		"textId": "2024-3"
+		"textId": "2024-3",
+		"pageImage": "/sats/img/reading-2024-reading-29-page.png",
+		"msImage": "/sats/img/reading-2024-reading-29-ms.png"
 	},
 	{
 		"id": "reading-2024-reading-30",
@@ -15612,7 +16221,9 @@
 			"y0": 143.60989999999993,
 			"y1": 434.18800000000005
 		},
-		"textId": "2024-3"
+		"textId": "2024-3",
+		"pageImage": "/sats/img/reading-2024-reading-30-page.png",
+		"msImage": "/sats/img/reading-2024-reading-30-ms.png"
 	},
 	{
 		"id": "reading-2024-reading-31",
@@ -15660,7 +16271,9 @@
 			"y0": 430.18800000000005,
 			"y1": 791.89
 		},
-		"textId": "2024-3"
+		"textId": "2024-3",
+		"pageImage": "/sats/img/reading-2024-reading-31-page.png",
+		"msImage": "/sats/img/reading-2024-reading-31-ms.png"
 	},
 	{
 		"id": "reading-2024-reading-32",
@@ -15707,7 +16320,9 @@
 			"y0": 143.60989999999993,
 			"y1": 385.19469999999995
 		},
-		"textId": "2024-3"
+		"textId": "2024-3",
+		"pageImage": "/sats/img/reading-2024-reading-32-page.png",
+		"msImage": "/sats/img/reading-2024-reading-32-ms.png"
 	},
 	{
 		"id": "reading-2024-reading-33",
@@ -15751,7 +16366,9 @@
 			"y0": 381.19469999999995,
 			"y1": 547.9159
 		},
-		"textId": "2024-3"
+		"textId": "2024-3",
+		"pageImage": "/sats/img/reading-2024-reading-33-page.png",
+		"msImage": "/sats/img/reading-2024-reading-33-ms.png"
 	},
 	{
 		"id": "reading-2024-reading-34",
@@ -15798,7 +16415,9 @@
 			"y0": 543.9159,
 			"y1": 791.89
 		},
-		"textId": "2024-3"
+		"textId": "2024-3",
+		"pageImage": "/sats/img/reading-2024-reading-34-page.png",
+		"msImage": "/sats/img/reading-2024-reading-34-ms.png"
 	},
 	{
 		"id": "reading-2024-reading-35",
@@ -15848,7 +16467,9 @@
 			"y0": 143.60989999999993,
 			"y1": 369.33759999999995
 		},
-		"textId": "2024-3"
+		"textId": "2024-3",
+		"pageImage": "/sats/img/reading-2024-reading-35-page.png",
+		"msImage": "/sats/img/reading-2024-reading-35-ms.png"
 	},
 	{
 		"id": "reading-2024-reading-36",
@@ -15892,7 +16513,9 @@
 			"y0": 365.33759999999995,
 			"y1": 791.89
 		},
-		"textId": "2024-3"
+		"textId": "2024-3",
+		"pageImage": "/sats/img/reading-2024-reading-36-page.png",
+		"msImage": "/sats/img/reading-2024-reading-36-ms.png"
 	},
 	{
 		"id": "reading-2024-reading-37",
@@ -15935,7 +16558,9 @@
 			"y0": 143.60989999999993,
 			"y1": 423.1102000000001
 		},
-		"textId": "2024-3"
+		"textId": "2024-3",
+		"pageImage": "/sats/img/reading-2024-reading-37-page.png",
+		"msImage": "/sats/img/reading-2024-reading-37-ms.png"
 	},
 	{
 		"id": "reading-2024-reading-38",
@@ -15982,7 +16607,9 @@
 			"y0": 419.1102000000001,
 			"y1": 791.89
 		},
-		"textId": "2024-3"
+		"textId": "2024-3",
+		"pageImage": "/sats/img/reading-2024-reading-38-page.png",
+		"msImage": "/sats/img/reading-2024-reading-38-ms.png"
 	},
 	{
 		"id": "reading-2024-reading-39",
@@ -16047,7 +16674,9 @@
 			"y0": 160.55588,
 			"y1": 791.89
 		},
-		"textId": "2024-3"
+		"textId": "2024-3",
+		"pageImage": "/sats/img/reading-2024-reading-39-page.png",
+		"msImage": "/sats/img/reading-2024-reading-39-ms.png"
 	},
 	{
 		"id": "reading-2025-reading-1",
@@ -16101,7 +16730,9 @@
 			"y0": 194.88549999999998,
 			"y1": 489.5374
 		},
-		"textId": "2025-1"
+		"textId": "2025-1",
+		"pageImage": "/sats/img/reading-2025-reading-1-page.png",
+		"msImage": "/sats/img/reading-2025-reading-1-ms.png"
 	},
 	{
 		"id": "reading-2025-reading-2",
@@ -16148,7 +16779,9 @@
 			"y0": 485.5374,
 			"y1": 791.89
 		},
-		"textId": "2025-1"
+		"textId": "2025-1",
+		"pageImage": "/sats/img/reading-2025-reading-2-page.png",
+		"msImage": "/sats/img/reading-2025-reading-2-ms.png"
 	},
 	{
 		"id": "reading-2025-reading-3",
@@ -16212,7 +16845,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2025-1"
+		"textId": "2025-1",
+		"pageImage": "/sats/img/reading-2025-reading-3-page.png",
+		"msImage": "/sats/img/reading-2025-reading-3-ms.png"
 	},
 	{
 		"id": "reading-2025-reading-4",
@@ -16263,7 +16898,9 @@
 			"y0": 143.60989999999993,
 			"y1": 433.9842000000002
 		},
-		"textId": "2025-1"
+		"textId": "2025-1",
+		"pageImage": "/sats/img/reading-2025-reading-4-page.png",
+		"msImage": "/sats/img/reading-2025-reading-4-ms.png"
 	},
 	{
 		"id": "reading-2025-reading-5",
@@ -16319,7 +16956,9 @@
 			"y0": 429.9842000000002,
 			"y1": 791.89
 		},
-		"textId": "2025-1"
+		"textId": "2025-1",
+		"pageImage": "/sats/img/reading-2025-reading-5-page.png",
+		"msImage": "/sats/img/reading-2025-reading-5-ms.png"
 	},
 	{
 		"id": "reading-2025-reading-6",
@@ -16361,7 +17000,9 @@
 			"y0": 140.77519999999993,
 			"y1": 270.9800999999999
 		},
-		"textId": "2025-1"
+		"textId": "2025-1",
+		"pageImage": "/sats/img/reading-2025-reading-6-page.png",
+		"msImage": "/sats/img/reading-2025-reading-6-ms.png"
 	},
 	{
 		"id": "reading-2025-reading-7",
@@ -16415,7 +17056,9 @@
 			"y0": 266.9800999999999,
 			"y1": 791.89
 		},
-		"textId": "2025-1"
+		"textId": "2025-1",
+		"pageImage": "/sats/img/reading-2025-reading-7-page.png",
+		"msImage": "/sats/img/reading-2025-reading-7-ms.png"
 	},
 	{
 		"id": "reading-2025-reading-8",
@@ -16476,7 +17119,9 @@
 			"y0": 143.60989999999993,
 			"y1": 570.4557
 		},
-		"textId": "2025-1"
+		"textId": "2025-1",
+		"pageImage": "/sats/img/reading-2025-reading-8-page.png",
+		"msImage": "/sats/img/reading-2025-reading-8-ms.png"
 	},
 	{
 		"id": "reading-2025-reading-9",
@@ -16518,7 +17163,9 @@
 			"y0": 566.4557,
 			"y1": 791.89
 		},
-		"textId": "2025-1"
+		"textId": "2025-1",
+		"pageImage": "/sats/img/reading-2025-reading-9-page.png",
+		"msImage": "/sats/img/reading-2025-reading-9-ms.png"
 	},
 	{
 		"id": "reading-2025-reading-10",
@@ -16580,7 +17227,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2025-1"
+		"textId": "2025-1",
+		"pageImage": "/sats/img/reading-2025-reading-10-page.png",
+		"msImage": "/sats/img/reading-2025-reading-10-ms.png"
 	},
 	{
 		"id": "reading-2025-reading-11",
@@ -16619,7 +17268,9 @@
 			"y0": 143.60989999999993,
 			"y1": 268.1616
 		},
-		"textId": "2025-1"
+		"textId": "2025-1",
+		"pageImage": "/sats/img/reading-2025-reading-11-page.png",
+		"msImage": "/sats/img/reading-2025-reading-11-ms.png"
 	},
 	{
 		"id": "reading-2025-reading-12",
@@ -16666,7 +17317,9 @@
 			"y0": 264.1616,
 			"y1": 500.24150000000003
 		},
-		"textId": "2025-1"
+		"textId": "2025-1",
+		"pageImage": "/sats/img/reading-2025-reading-12-page.png",
+		"msImage": "/sats/img/reading-2025-reading-12-ms.png"
 	},
 	{
 		"id": "reading-2025-reading-13",
@@ -16706,7 +17359,9 @@
 			"y1": 791.89
 		},
 		"textId": "2025-1",
-		"image": "/sats/img/reading-2025-reading-13.png"
+		"image": "/sats/img/reading-2025-reading-13.png",
+		"pageImage": "/sats/img/reading-2025-reading-13-page.png",
+		"msImage": "/sats/img/reading-2025-reading-13-ms.png"
 	},
 	{
 		"id": "reading-2025-reading-14",
@@ -16769,7 +17424,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2025-2"
+		"textId": "2025-2",
+		"pageImage": "/sats/img/reading-2025-reading-14-page.png",
+		"msImage": "/sats/img/reading-2025-reading-14-ms.png"
 	},
 	{
 		"id": "reading-2025-reading-15",
@@ -16816,7 +17473,9 @@
 			"y0": 143.60989999999993,
 			"y1": 376.85669999999993
 		},
-		"textId": "2025-2"
+		"textId": "2025-2",
+		"pageImage": "/sats/img/reading-2025-reading-15-page.png",
+		"msImage": "/sats/img/reading-2025-reading-15-ms.png"
 	},
 	{
 		"id": "reading-2025-reading-16",
@@ -16864,7 +17523,9 @@
 			"y0": 372.85669999999993,
 			"y1": 564.9105000000001
 		},
-		"textId": "2025-2"
+		"textId": "2025-2",
+		"pageImage": "/sats/img/reading-2025-reading-16-page.png",
+		"msImage": "/sats/img/reading-2025-reading-16-ms.png"
 	},
 	{
 		"id": "reading-2025-reading-17",
@@ -16911,7 +17572,9 @@
 			"y0": 560.9105000000001,
 			"y1": 791.89
 		},
-		"textId": "2025-2"
+		"textId": "2025-2",
+		"pageImage": "/sats/img/reading-2025-reading-17-page.png",
+		"msImage": "/sats/img/reading-2025-reading-17-ms.png"
 	},
 	{
 		"id": "reading-2025-reading-18",
@@ -16964,7 +17627,9 @@
 			"y0": 143.60989999999993,
 			"y1": 470.6919
 		},
-		"textId": "2025-2"
+		"textId": "2025-2",
+		"pageImage": "/sats/img/reading-2025-reading-18-page.png",
+		"msImage": "/sats/img/reading-2025-reading-18-ms.png"
 	},
 	{
 		"id": "reading-2025-reading-19",
@@ -17011,7 +17676,9 @@
 			"y0": 466.6919,
 			"y1": 791.89
 		},
-		"textId": "2025-2"
+		"textId": "2025-2",
+		"pageImage": "/sats/img/reading-2025-reading-19-page.png",
+		"msImage": "/sats/img/reading-2025-reading-19-ms.png"
 	},
 	{
 		"id": "reading-2025-reading-20",
@@ -17086,7 +17753,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2025-2"
+		"textId": "2025-2",
+		"pageImage": "/sats/img/reading-2025-reading-20-page.png",
+		"msImage": "/sats/img/reading-2025-reading-20-ms.png"
 	},
 	{
 		"id": "reading-2025-reading-21",
@@ -17133,7 +17802,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2025-2"
+		"textId": "2025-2",
+		"pageImage": "/sats/img/reading-2025-reading-21-page.png",
+		"msImage": "/sats/img/reading-2025-reading-21-ms.png"
 	},
 	{
 		"id": "reading-2025-reading-22",
@@ -17204,7 +17875,9 @@
 			"y0": 143.10389999999995,
 			"y1": 791.89
 		},
-		"textId": "2025-2"
+		"textId": "2025-2",
+		"pageImage": "/sats/img/reading-2025-reading-22-page.png",
+		"msImage": "/sats/img/reading-2025-reading-22-ms.png"
 	},
 	{
 		"id": "reading-2025-reading-23",
@@ -17244,7 +17917,9 @@
 			"y1": 323.0177
 		},
 		"textId": "2025-2",
-		"image": "/sats/img/reading-2025-reading-23.png"
+		"image": "/sats/img/reading-2025-reading-23.png",
+		"pageImage": "/sats/img/reading-2025-reading-23-page.png",
+		"msImage": "/sats/img/reading-2025-reading-23-ms.png"
 	},
 	{
 		"id": "reading-2025-reading-24",
@@ -17304,7 +17979,9 @@
 			"y0": 319.0177,
 			"y1": 791.89
 		},
-		"textId": "2025-2"
+		"textId": "2025-2",
+		"pageImage": "/sats/img/reading-2025-reading-24-page.png",
+		"msImage": "/sats/img/reading-2025-reading-24-ms.png"
 	},
 	{
 		"id": "reading-2025-reading-25",
@@ -17355,7 +18032,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2025-2"
+		"textId": "2025-2",
+		"pageImage": "/sats/img/reading-2025-reading-25-page.png",
+		"msImage": "/sats/img/reading-2025-reading-25-ms.png"
 	},
 	{
 		"id": "reading-2025-reading-26",
@@ -17433,7 +18112,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2025-2"
+		"textId": "2025-2",
+		"pageImage": "/sats/img/reading-2025-reading-26-page.png",
+		"msImage": "/sats/img/reading-2025-reading-26-ms.png"
 	},
 	{
 		"id": "reading-2025-reading-27",
@@ -17480,7 +18161,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2025-2"
+		"textId": "2025-2",
+		"pageImage": "/sats/img/reading-2025-reading-27-page.png",
+		"msImage": "/sats/img/reading-2025-reading-27-ms.png"
 	},
 	{
 		"id": "reading-2025-reading-28",
@@ -17536,7 +18219,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2025-3"
+		"textId": "2025-3",
+		"pageImage": "/sats/img/reading-2025-reading-28-page.png",
+		"msImage": "/sats/img/reading-2025-reading-28-ms.png"
 	},
 	{
 		"id": "reading-2025-reading-29",
@@ -17609,7 +18294,9 @@
 			"y0": 101.09019999999998,
 			"y1": 791.89
 		},
-		"textId": "2025-3"
+		"textId": "2025-3",
+		"pageImage": "/sats/img/reading-2025-reading-29-page.png",
+		"msImage": "/sats/img/reading-2025-reading-29-ms.png"
 	},
 	{
 		"id": "reading-2025-reading-30",
@@ -17657,7 +18344,9 @@
 			"y1": 791.89
 		},
 		"textId": "2025-3",
-		"image": "/sats/img/reading-2025-reading-30.png"
+		"image": "/sats/img/reading-2025-reading-30.png",
+		"pageImage": "/sats/img/reading-2025-reading-30-page.png",
+		"msImage": "/sats/img/reading-2025-reading-30-ms.png"
 	},
 	{
 		"id": "reading-2025-reading-31",
@@ -17704,7 +18393,8 @@
 			"tick position not matched"
 		],
 		"image": "/sats/img/reading-2025-reading-31.png",
-		"msImage": "/sats/img/reading-2025-reading-31-ms.png"
+		"msImage": "/sats/img/reading-2025-reading-31-ms.png",
+		"pageImage": "/sats/img/reading-2025-reading-31-page.png"
 	},
 	{
 		"id": "reading-2025-reading-32",
@@ -17760,7 +18450,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2025-3"
+		"textId": "2025-3",
+		"pageImage": "/sats/img/reading-2025-reading-32-page.png",
+		"msImage": "/sats/img/reading-2025-reading-32-ms.png"
 	},
 	{
 		"id": "reading-2025-reading-33",
@@ -17832,7 +18524,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2025-3"
+		"textId": "2025-3",
+		"pageImage": "/sats/img/reading-2025-reading-33-page.png",
+		"msImage": "/sats/img/reading-2025-reading-33-ms.png"
 	},
 	{
 		"id": "reading-2025-reading-34",
@@ -17904,7 +18598,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2025-3"
+		"textId": "2025-3",
+		"pageImage": "/sats/img/reading-2025-reading-34-page.png",
+		"msImage": "/sats/img/reading-2025-reading-34-ms.png"
 	},
 	{
 		"id": "reading-2025-reading-35a",
@@ -17954,7 +18650,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2025-3"
+		"textId": "2025-3",
+		"pageImage": "/sats/img/reading-2025-reading-35a-page.png",
+		"msImage": "/sats/img/reading-2025-reading-35a-ms.png"
 	},
 	{
 		"id": "reading-2025-reading-35b",
@@ -18026,7 +18724,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2025-3"
+		"textId": "2025-3",
+		"pageImage": "/sats/img/reading-2025-reading-35b-page.png",
+		"msImage": "/sats/img/reading-2025-reading-35b-ms.png"
 	},
 	{
 		"id": "reading-2025-reading-36",
@@ -18091,7 +18791,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2025-3"
+		"textId": "2025-3",
+		"pageImage": "/sats/img/reading-2025-reading-36-page.png",
+		"msImage": "/sats/img/reading-2025-reading-36-ms.png"
 	},
 	{
 		"id": "reading-2025-reading-37",
@@ -18165,7 +18867,9 @@
 			"y0": 160.2281599999999,
 			"y1": 791.89
 		},
-		"textId": "2025-3"
+		"textId": "2025-3",
+		"pageImage": "/sats/img/reading-2025-reading-37-page.png",
+		"msImage": "/sats/img/reading-2025-reading-37-ms.png"
 	},
 	{
 		"id": "reading-2025-reading-38",
@@ -18226,7 +18930,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2025-3"
+		"textId": "2025-3",
+		"pageImage": "/sats/img/reading-2025-reading-38-page.png",
+		"msImage": "/sats/img/reading-2025-reading-38-ms.png"
 	},
 	{
 		"id": "reading-2025-reading-39",
@@ -18280,7 +18986,9 @@
 			"y0": 143.60989999999993,
 			"y1": 477.0172999999999
 		},
-		"textId": "2025-3"
+		"textId": "2025-3",
+		"pageImage": "/sats/img/reading-2025-reading-39-page.png",
+		"msImage": "/sats/img/reading-2025-reading-39-ms.png"
 	},
 	{
 		"id": "reading-2025-reading-40",
@@ -18327,7 +19035,9 @@
 			"y0": 473.0172999999999,
 			"y1": 791.89
 		},
-		"textId": "2025-3"
+		"textId": "2025-3",
+		"pageImage": "/sats/img/reading-2025-reading-40-page.png",
+		"msImage": "/sats/img/reading-2025-reading-40-ms.png"
 	},
 	{
 		"id": "reading-2026-reading-1",
@@ -18374,7 +19084,9 @@
 			"y0": 194.88549999999998,
 			"y1": 433.8142
 		},
-		"textId": "2026-1"
+		"textId": "2026-1",
+		"pageImage": "/sats/img/reading-2026-reading-1-page.png",
+		"msImage": "/sats/img/reading-2026-reading-1-ms.png"
 	},
 	{
 		"id": "reading-2026-reading-2",
@@ -18432,7 +19144,9 @@
 			"y0": 429.8142,
 			"y1": 791.89
 		},
-		"textId": "2026-1"
+		"textId": "2026-1",
+		"pageImage": "/sats/img/reading-2026-reading-2-page.png",
+		"msImage": "/sats/img/reading-2026-reading-2-ms.png"
 	},
 	{
 		"id": "reading-2026-reading-3",
@@ -18479,7 +19193,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2026-1"
+		"textId": "2026-1",
+		"pageImage": "/sats/img/reading-2026-reading-3-page.png",
+		"msImage": "/sats/img/reading-2026-reading-3-ms.png"
 	},
 	{
 		"id": "reading-2026-reading-4",
@@ -18545,7 +19261,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2026-1"
+		"textId": "2026-1",
+		"pageImage": "/sats/img/reading-2026-reading-4-page.png",
+		"msImage": "/sats/img/reading-2026-reading-4-ms.png"
 	},
 	{
 		"id": "reading-2026-reading-5",
@@ -18592,7 +19310,9 @@
 			"y0": 143.60989999999993,
 			"y1": 382.6867
 		},
-		"textId": "2026-1"
+		"textId": "2026-1",
+		"pageImage": "/sats/img/reading-2026-reading-5-page.png",
+		"msImage": "/sats/img/reading-2026-reading-5-ms.png"
 	},
 	{
 		"id": "reading-2026-reading-6",
@@ -18646,7 +19366,9 @@
 			"y0": 378.6867,
 			"y1": 791.89
 		},
-		"textId": "2026-1"
+		"textId": "2026-1",
+		"pageImage": "/sats/img/reading-2026-reading-6-page.png",
+		"msImage": "/sats/img/reading-2026-reading-6-ms.png"
 	},
 	{
 		"id": "reading-2026-reading-7",
@@ -18704,7 +19426,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2026-1"
+		"textId": "2026-1",
+		"pageImage": "/sats/img/reading-2026-reading-7-page.png",
+		"msImage": "/sats/img/reading-2026-reading-7-ms.png"
 	},
 	{
 		"id": "reading-2026-reading-8",
@@ -18748,7 +19472,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2026-1"
+		"textId": "2026-1",
+		"pageImage": "/sats/img/reading-2026-reading-8-page.png",
+		"msImage": "/sats/img/reading-2026-reading-8-ms.png"
 	},
 	{
 		"id": "reading-2026-reading-9",
@@ -18832,7 +19558,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2026-1"
+		"textId": "2026-1",
+		"pageImage": "/sats/img/reading-2026-reading-9-page.png",
+		"msImage": "/sats/img/reading-2026-reading-9-ms.png"
 	},
 	{
 		"id": "reading-2026-reading-10",
@@ -18872,7 +19600,9 @@
 			"y1": 348.6857
 		},
 		"textId": "2026-1",
-		"image": "/sats/img/reading-2026-reading-10.png"
+		"image": "/sats/img/reading-2026-reading-10.png",
+		"pageImage": "/sats/img/reading-2026-reading-10-page.png",
+		"msImage": "/sats/img/reading-2026-reading-10-ms.png"
 	},
 	{
 		"id": "reading-2026-reading-11",
@@ -18922,7 +19652,9 @@
 			"y0": 344.6857,
 			"y1": 791.89
 		},
-		"textId": "2026-1"
+		"textId": "2026-1",
+		"pageImage": "/sats/img/reading-2026-reading-11-page.png",
+		"msImage": "/sats/img/reading-2026-reading-11-ms.png"
 	},
 	{
 		"id": "reading-2026-reading-12",
@@ -19009,7 +19741,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2026-1"
+		"textId": "2026-1",
+		"pageImage": "/sats/img/reading-2026-reading-12-page.png",
+		"msImage": "/sats/img/reading-2026-reading-12-ms.png"
 	},
 	{
 		"id": "reading-2026-reading-13",
@@ -19064,7 +19798,9 @@
 			"y0": 143.60989999999993,
 			"y1": 467.84629999999987
 		},
-		"textId": "2026-2"
+		"textId": "2026-2",
+		"pageImage": "/sats/img/reading-2026-reading-13-page.png",
+		"msImage": "/sats/img/reading-2026-reading-13-ms.png"
 	},
 	{
 		"id": "reading-2026-reading-14",
@@ -19114,7 +19850,9 @@
 			"y0": 463.84629999999987,
 			"y1": 791.89
 		},
-		"textId": "2026-2"
+		"textId": "2026-2",
+		"pageImage": "/sats/img/reading-2026-reading-14-page.png",
+		"msImage": "/sats/img/reading-2026-reading-14-ms.png"
 	},
 	{
 		"id": "reading-2026-reading-15",
@@ -19161,7 +19899,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2026-2"
+		"textId": "2026-2",
+		"pageImage": "/sats/img/reading-2026-reading-15-page.png",
+		"msImage": "/sats/img/reading-2026-reading-15-ms.png"
 	},
 	{
 		"id": "reading-2026-reading-16",
@@ -19228,7 +19968,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2026-2"
+		"textId": "2026-2",
+		"pageImage": "/sats/img/reading-2026-reading-16-page.png",
+		"msImage": "/sats/img/reading-2026-reading-16-ms.png"
 	},
 	{
 		"id": "reading-2026-reading-17",
@@ -19282,7 +20024,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2026-2"
+		"textId": "2026-2",
+		"pageImage": "/sats/img/reading-2026-reading-17-page.png",
+		"msImage": "/sats/img/reading-2026-reading-17-ms.png"
 	},
 	{
 		"id": "reading-2026-reading-18",
@@ -19350,7 +20094,9 @@
 			"y1": 791.89
 		},
 		"textId": "2026-2",
-		"image": "/sats/img/reading-2026-reading-18.png"
+		"image": "/sats/img/reading-2026-reading-18.png",
+		"pageImage": "/sats/img/reading-2026-reading-18-page.png",
+		"msImage": "/sats/img/reading-2026-reading-18-ms.png"
 	},
 	{
 		"id": "reading-2026-reading-19",
@@ -19399,7 +20145,9 @@
 			"y0": 143.60989999999993,
 			"y1": 402.37669999999997
 		},
-		"textId": "2026-2"
+		"textId": "2026-2",
+		"pageImage": "/sats/img/reading-2026-reading-19-page.png",
+		"msImage": "/sats/img/reading-2026-reading-19-ms.png"
 	},
 	{
 		"id": "reading-2026-reading-20",
@@ -19444,7 +20192,9 @@
 			"y0": 398.37669999999997,
 			"y1": 791.89
 		},
-		"textId": "2026-2"
+		"textId": "2026-2",
+		"pageImage": "/sats/img/reading-2026-reading-20-page.png",
+		"msImage": "/sats/img/reading-2026-reading-20-ms.png"
 	},
 	{
 		"id": "reading-2026-reading-21",
@@ -19494,7 +20244,9 @@
 			"y0": 143.60989999999993,
 			"y1": 420.01480000000004
 		},
-		"textId": "2026-2"
+		"textId": "2026-2",
+		"pageImage": "/sats/img/reading-2026-reading-21-page.png",
+		"msImage": "/sats/img/reading-2026-reading-21-ms.png"
 	},
 	{
 		"id": "reading-2026-reading-22",
@@ -19540,7 +20292,9 @@
 			"y0": 416.01480000000004,
 			"y1": 791.89
 		},
-		"textId": "2026-2"
+		"textId": "2026-2",
+		"pageImage": "/sats/img/reading-2026-reading-22-page.png",
+		"msImage": "/sats/img/reading-2026-reading-22-ms.png"
 	},
 	{
 		"id": "reading-2026-reading-23",
@@ -19587,7 +20341,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2026-2"
+		"textId": "2026-2",
+		"pageImage": "/sats/img/reading-2026-reading-23-page.png",
+		"msImage": "/sats/img/reading-2026-reading-23-ms.png"
 	},
 	{
 		"id": "reading-2026-reading-24",
@@ -19667,7 +20423,9 @@
 			"y0": 160.190786,
 			"y1": 791.89
 		},
-		"textId": "2026-2"
+		"textId": "2026-2",
+		"pageImage": "/sats/img/reading-2026-reading-24-page.png",
+		"msImage": "/sats/img/reading-2026-reading-24-ms.png"
 	},
 	{
 		"id": "reading-2026-reading-25",
@@ -19714,7 +20472,9 @@
 			"y0": 143.60989999999993,
 			"y1": 382.5327
 		},
-		"textId": "2026-3"
+		"textId": "2026-3",
+		"pageImage": "/sats/img/reading-2026-reading-25-page.png",
+		"msImage": "/sats/img/reading-2026-reading-25-ms.png"
 	},
 	{
 		"id": "reading-2026-reading-26",
@@ -19770,7 +20530,9 @@
 			"y0": 378.5327,
 			"y1": 791.89
 		},
-		"textId": "2026-3"
+		"textId": "2026-3",
+		"pageImage": "/sats/img/reading-2026-reading-26-page.png",
+		"msImage": "/sats/img/reading-2026-reading-26-ms.png"
 	},
 	{
 		"id": "reading-2026-reading-27",
@@ -19817,7 +20579,9 @@
 			"y0": 143.60989999999993,
 			"y1": 382.5327
 		},
-		"textId": "2026-3"
+		"textId": "2026-3",
+		"pageImage": "/sats/img/reading-2026-reading-27-page.png",
+		"msImage": "/sats/img/reading-2026-reading-27-ms.png"
 	},
 	{
 		"id": "reading-2026-reading-28",
@@ -19878,7 +20642,9 @@
 			"y0": 378.5327,
 			"y1": 791.89
 		},
-		"textId": "2026-3"
+		"textId": "2026-3",
+		"pageImage": "/sats/img/reading-2026-reading-28-page.png",
+		"msImage": "/sats/img/reading-2026-reading-28-ms.png"
 	},
 	{
 		"id": "reading-2026-reading-29",
@@ -19924,7 +20690,9 @@
 			"y0": 143.60989999999993,
 			"y1": 329.999
 		},
-		"textId": "2026-3"
+		"textId": "2026-3",
+		"pageImage": "/sats/img/reading-2026-reading-29-page.png",
+		"msImage": "/sats/img/reading-2026-reading-29-ms.png"
 	},
 	{
 		"id": "reading-2026-reading-30",
@@ -19963,7 +20731,9 @@
 			"y0": 325.999,
 			"y1": 791.89
 		},
-		"textId": "2026-3"
+		"textId": "2026-3",
+		"pageImage": "/sats/img/reading-2026-reading-30-page.png",
+		"msImage": "/sats/img/reading-2026-reading-30-ms.png"
 	},
 	{
 		"id": "reading-2026-reading-31",
@@ -20025,7 +20795,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2026-3"
+		"textId": "2026-3",
+		"pageImage": "/sats/img/reading-2026-reading-31-page.png",
+		"msImage": "/sats/img/reading-2026-reading-31-ms.png"
 	},
 	{
 		"id": "reading-2026-reading-32",
@@ -20083,7 +20855,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2026-3"
+		"textId": "2026-3",
+		"pageImage": "/sats/img/reading-2026-reading-32-page.png",
+		"msImage": "/sats/img/reading-2026-reading-32-ms.png"
 	},
 	{
 		"id": "reading-2026-reading-33",
@@ -20135,7 +20909,9 @@
 			"y0": 143.60989999999993,
 			"y1": 406.0015
 		},
-		"textId": "2026-3"
+		"textId": "2026-3",
+		"pageImage": "/sats/img/reading-2026-reading-33-page.png",
+		"msImage": "/sats/img/reading-2026-reading-33-ms.png"
 	},
 	{
 		"id": "reading-2026-reading-34",
@@ -20183,7 +20959,9 @@
 			"y0": 402.0015,
 			"y1": 791.89
 		},
-		"textId": "2026-3"
+		"textId": "2026-3",
+		"pageImage": "/sats/img/reading-2026-reading-34-page.png",
+		"msImage": "/sats/img/reading-2026-reading-34-ms.png"
 	},
 	{
 		"id": "reading-2026-reading-35",
@@ -20232,7 +21010,9 @@
 			"y0": 143.60989999999993,
 			"y1": 411.5108
 		},
-		"textId": "2026-3"
+		"textId": "2026-3",
+		"pageImage": "/sats/img/reading-2026-reading-35-page.png",
+		"msImage": "/sats/img/reading-2026-reading-35-ms.png"
 	},
 	{
 		"id": "reading-2026-reading-36",
@@ -20272,7 +21052,9 @@
 			"y1": 791.89
 		},
 		"textId": "2026-3",
-		"image": "/sats/img/reading-2026-reading-36.png"
+		"image": "/sats/img/reading-2026-reading-36.png",
+		"pageImage": "/sats/img/reading-2026-reading-36-page.png",
+		"msImage": "/sats/img/reading-2026-reading-36-ms.png"
 	},
 	{
 		"id": "reading-2026-reading-37",
@@ -20339,7 +21121,9 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2026-3"
+		"textId": "2026-3",
+		"pageImage": "/sats/img/reading-2026-reading-37-page.png",
+		"msImage": "/sats/img/reading-2026-reading-37-ms.png"
 	},
 	{
 		"id": "reading-2026-reading-38",
@@ -20409,6 +21193,8 @@
 			"y0": 143.60989999999993,
 			"y1": 791.89
 		},
-		"textId": "2026-3"
+		"textId": "2026-3",
+		"pageImage": "/sats/img/reading-2026-reading-38-page.png",
+		"msImage": "/sats/img/reading-2026-reading-38-ms.png"
 	}
 ]

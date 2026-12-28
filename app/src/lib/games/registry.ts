@@ -1,4 +1,4 @@
-// Every game in Moorebrains. The hub lists these; each game pays points into the shared economy
+// Every game in SATs Cats. The hub lists these; each game pays points into the shared economy
 // (see earn() in server/db.ts) that the Style Studio spends.
 export type GameInfo = {
 	id: 'maze' | 'sats';

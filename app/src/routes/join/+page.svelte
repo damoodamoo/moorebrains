@@ -29,7 +29,7 @@
 	}
 </script>
 
-<svelte:head><title>Join Moorebrains!</title></svelte:head>
+<svelte:head><title>Join SATs Cats!</title></svelte:head>
 
 <main class="comic">
 	<a class="c-btn small ghost back" href="/who">← Back</a>

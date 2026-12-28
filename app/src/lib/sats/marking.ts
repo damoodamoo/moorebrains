@@ -87,5 +87,12 @@ export function mark(q: Q, r: Response): Marked {
 			if (a.open && got) return { marks: 0, correct: false, review: true, expected: a.text?.[0] };
 			return full(false, a.text?.[0]);
 		}
+		case 'paper':
+			// done on spare paper: a grown-up marks it against the mark scheme
+			return { marks: 0, correct: false, review: r.done };
 	}
 }
+
+/** nothing answered yet */
+export const isEmpty = (r: Response | null) => !r || (r.type === 'number' || r.type === 'text' ? !r.value.trim()
+	: r.type === 'tick' || r.type === 'circle' ? !r.picked.length : r.type === 'paper' ? !r.done : !Object.keys(r.inserted).length);

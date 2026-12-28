@@ -18,7 +18,7 @@
 
 <div class="bank comic">
 	<header>
-		<a class="c-btn small ghost" href="/">← Moorebrains</a>
+		<a class="c-btn small ghost" href="/">← SATs Cats</a>
 		<h1 class="c-title">Question bank</h1>
 		<span class="c-sticker">grown-ups only</span>
 		<span class="count">{data.total} shown · <a href={href({ flagged: !data.filters.flagged })}>{data.flaggedTotal} flagged</a></span>

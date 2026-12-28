@@ -1,7 +1,6 @@
 <script lang="ts">
 	import '../app.css';
 	import '#lib/styles/comic.css';
-	import favicon from '#lib/assets/favicon.svg';
 	import { music } from '#lib/audio/music.ts';
 	import ParentsPanel from '#lib/components/ParentsPanel.svelte';
 	import { onMount } from 'svelte';
@@ -22,8 +21,8 @@
 </script>
 
 <svelte:head>
-	<link rel="icon" href={favicon} />
-	<title>Moorebrains</title>
+	<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+	<title>SATs Cats</title>
 </svelte:head>
 
 <!-- marker-wobble filters for the comic style (see lib/styles/comic.css) -->
