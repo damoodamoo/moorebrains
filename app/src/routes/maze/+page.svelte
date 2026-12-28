@@ -4,7 +4,7 @@
 	import { music } from '#lib/audio/music.ts';
 	import { post } from '#lib/api.ts';
 	import { say } from '#lib/audio/speech.ts';
-	import AvatarView from '#lib/components/AvatarView.svelte';
+	import AvatarView from '#lib/components/AvatarView2D.svelte';
 
 	let { data } = $props();
 	let confirmNew = $state(false);
@@ -66,7 +66,7 @@
 		{/if}
 	</div>
 	<p class="rules">Play {6} rooms between you: 5 minutes and 10 spellings each. Then take your crystals into the Dome! {#if data.best}Team best in the Dome: <b>{data.best}</b>.{/if}</p>
-	<div class="links"><a class="hof" href="/maze/scores">📈 Hall of Fame: see your scores</a><a class="grown" href="/maze/progress">Grown-ups: progress &amp; tricky words →</a></div>
+	<div class="links"><a class="hof" href="/maze/scores">📈 Hall of Fame: see your scores</a><a class="grown" href="/grownups/progress">Grown-ups: progress &amp; tricky words →</a></div>
 </main>
 
 <style>

@@ -1,5 +1,6 @@
-import { pastGames, report } from '#lib/server/spelling.ts';
+import { redirect } from '@sveltejs/kit';
 
+// the progress report moved to the grown-ups area (it covers every game now)
 export function load() {
-	return { report: report(), games: pastGames() };
+	redirect(301, '/grownups/progress');
 }

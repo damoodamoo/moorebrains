@@ -2,7 +2,7 @@
 	import { goto } from '$app/navigation';
 	import { onMount } from 'svelte';
 	import Map3D, { type RoomState } from '#lib/components/Map3D.svelte';
-	import AvatarView from '#lib/components/AvatarView.svelte';
+	import AvatarView from '#lib/components/AvatarView2D.svelte';
 	import { music } from '#lib/audio/music.ts';
 	import { roomById, ZONES } from '#lib/game/rooms.ts';
 

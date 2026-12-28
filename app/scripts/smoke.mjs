@@ -29,6 +29,8 @@ const shot = async (name) => SHOTS && page.screenshot({ path: `${SHOTS}/${name}.
 const db = new Database(DB, { readonly: true });
 const lastAttempt = () => db.prepare('SELECT a.solved, w.word FROM attempts a JOIN words w ON w.id=a.word_id ORDER BY a.id DESC LIMIT 1').get();
 
+// sign in: the family players get a picture password the first time (allowed without GROWNUP_PASSWORD)
+for (const name of ['Elodie', 'Pip']) await page.request.post(`${BASE}/api/who`, { data: { action: 'login', name, pin: [0, 1, 2, 3] } });
 await page.request.post(`${BASE}/api/maze/game`);
 
 async function enterRoom(roomId, playerId) {
@@ -172,6 +174,85 @@ else fail(`skate shop: before=${before} crown=${JSON.stringify(crown)} beanie=${
 const saved = await api({ action: 'save', playerId: 'pip', look: { hat: 'hat-crown' } });
 const saved2 = await api({ action: 'save', playerId: 'pip', look: { hat: 'hat-beanie' } });
 if (saved.look.hat !== 'hat-crown' && saved2.look.hat === 'hat-beanie') ok('can only save a look with owned items'); else fail(`save: ${JSON.stringify([saved.look.hat, saved2.look.hat])}`);
+// SATs Dash: play whole runs through the real paper UI, answering every question correctly
+// (answers come from the session stored in the database — the browser never gets them)
+async function solveSats(label) {
+	await page.waitForURL(/\/sats\/play\/\d+/, { timeout: 10000 });
+	const id = Number(page.url().match(/play\/(\d+)/)[1]);
+	const qs = JSON.parse(db.prepare('SELECT qs FROM sats_sessions WHERE id=?').get(id).qs);
+	const clean = (w) => w.toLowerCase().replace(/[^a-z0-9'-]/g, '');
+	let right = 0;
+	for (const [n, q] of qs.entries()) {
+		const a = q.answer, inp = q.input;
+		if (inp.type === 'number') await page.locator('.paper .box').fill(a.number[0]);
+		else if (inp.type === 'tick') for (const o of a.options) await page.locator('.paper .tickrow').filter({ has: page.locator('.opt', { hasText: o }) }).first().click();
+		else if (inp.type === 'circle') for (const w of a.words) await page.locator('.paper .word').nth(inp.words.findIndex((x) => clean(x) === clean(w))).click();
+		else if (inp.type === 'punct') {
+			// work out which mark goes in which gap by walking the answer sentence token by token
+			const s = a.punct[0]; let pos = 0; const put = {};
+			for (let i = -1; i < inp.tokens.length; i++) {
+				if (i >= 0) pos = s.indexOf(inp.tokens[i], pos) + inp.tokens[i].length;
+				const next = i + 1 < inp.tokens.length ? s.indexOf(inp.tokens[i + 1], pos) : s.length;
+				const between = s.slice(pos, next).trim();
+				if (between) put[i] = between;
+				pos = next;
+			}
+			for (const [g, m] of Object.entries(put)) {
+				await page.locator('.paper .gap').nth(Number(g) + 1).click();
+				await page.locator('.palette button', { hasText: m }).first().click();
+			}
+		} else await page.locator('.paper .line, .paper .lines').first().fill(a.text[0]);
+		await page.getByRole('button', { name: /Check/ }).click();
+		const fb = page.locator('.fb');
+		await fb.waitFor({ timeout: 8000 });
+		if (await fb.evaluate((e) => e.classList.contains('good'))) right++;
+		else console.error(`  ✗ ${label} q${n + 1} (${inp.type}, ${q.id}) marked wrong: ${await fb.textContent()}`);
+		if (n === 1) await shot(`sats-${label}`);
+		await page.getByRole('button', { name: n === qs.length - 1 ? 'Finish 🏁' : 'Next →', exact: true }).click();
+	}
+	await page.locator('.end .big').waitFor({ timeout: 8000 });
+	return { right, total: qs.length, id, kinds: [...new Set(qs.map((q) => q.input.type))] };
+}
+await page.goto(`${BASE}/sats`, { waitUntil: 'networkidle' });
+await page.getByRole('button', { name: '10', exact: true }).click();
+const sprint = await solveSats('sprint');
+if (sprint.right === sprint.total) ok(`SATs Arithmetic Sprint: ${sprint.right}/${sprint.total} answered right through the paper UI`); else fail(`sprint: ${sprint.right}/${sprint.total}`);
+await shot('sats-summary');
+await page.goto(`${BASE}/sats`, { waitUntil: 'networkidle' });
+await page.getByRole('button', { name: /Grammar Gym/ }).click();
+const gym = await solveSats('gym');
+if (gym.right === gym.total) ok(`SATs Grammar Gym: ${gym.right}/${gym.total} right, inputs used: ${gym.kinds.join(', ')}`); else fail(`grammar gym: ${gym.right}/${gym.total}`);
+const satsPts = db.prepare(`SELECT COALESCE(SUM(points),0) p FROM earnings WHERE player_id='pip' AND game='sats'`).get().p;
+if (satsPts > 0) ok(`SATs Dash paid ${satsPts} points into the shared wallet`); else fail('no SATs points earned');
+await page.goto(`${BASE}/sats`, { waitUntil: 'networkidle' });
+await page.getByRole('button', { name: /Daily Dash/ }).click();
+await page.waitForURL(/\/sats\/play\/\d+/);
+const daily = JSON.parse(db.prepare('SELECT qs FROM sats_sessions ORDER BY id DESC LIMIT 1').get().qs);
+const subj = new Set(daily.map((q) => q.subject));
+if (daily.length >= 20 && subj.has('maths') && subj.has('gps')) ok(`Daily Dash built: ${daily.length} questions (${daily.filter((q) => q.source === 'past').length} from past papers)`); else fail(`daily dash: ${daily.length} qs, subjects ${[...subj]}`);
+await shot('sats-daily');
+
+await page.goto(`${BASE}/who`, { waitUntil: 'networkidle' }); await page.waitForTimeout(1500); await shot('who');
+// Friends: sign up through the real form, then see yourself on The Board
+await page.goto(`${BASE}/join`, { waitUntil: 'networkidle' });
+await page.locator('input').fill('Testy');
+await page.getByRole('button', { name: /Next/ }).click();
+await page.getByRole('button', { name: 'Year 6' }).click();
+await page.getByRole('button', { name: /Next/ }).click();
+await page.getByRole('button', { name: /Next/ }).click();
+for (const k of [1, 2, 3, 4, 1, 2, 3, 4]) await page.getByRole('button', { name: `picture ${k}`, exact: true }).click();
+await shot('join');
+await page.getByRole('button', { name: /Let's go/ }).click();
+await page.waitForURL(/\/avatar/, { timeout: 8000 }).then(() => ok('friend signed up and landed in the Style Studio'), () => fail('sign-up did not reach the Style Studio'));
+await page.goto(`${BASE}/`, { waitUntil: 'networkidle' });
+await page.waitForTimeout(1200); await shot('hub-board');
+const boardNames = await page.locator('.board .bn').allTextContents();
+if (boardNames.includes('Testy') && boardNames.includes('Pip')) ok(`The Board shows ${boardNames.join(', ')}`); else fail(`board: ${boardNames}`);
+const mazeSeen = await page.request.get(`${BASE}/maze/map`, { maxRedirects: 0 });
+if (mazeSeen.status() === 303) ok("a friend's Maze is their own (no game in progress for Testy's household)"); else fail(`Testy saw a Maze map: ${mazeSeen.status()}`);
+const dup = await page.request.post(`${BASE}/api/who`, { data: { action: 'join', name: 'pip', year: 6, colour: '#123456', pin: [0, 1, 2, 3] } }).then((r) => r.json());
+if (!dup.ok) ok(`duplicate names refused ("${dup.reason}")`); else fail('duplicate name accepted');
+
 await browser.close();
 server.kill();
 if (failed) process.exit(1);

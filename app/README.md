@@ -5,7 +5,7 @@ A collection of learning games for Pip (Year 6) and Elodie (Year 2). The hub at 
 | Game | Where | What |
 |---|---|---|
 | The Spelling Maze | `/maze` | Timed 3D spelling rooms and the Dome, inspired by adventure game shows. |
-| SATs Dash | `/sats` | Coming next: KS2 SATs-style practice for Pip. |
+| SATs Dash | `/sats` | KS2 SATs practice for Year 6 (see below). |
 
 ## Code layout
 
@@ -14,6 +14,38 @@ A collection of learning games for Pip (Year 6) and Elodie (Year 2). The hub at 
 - `src/routes/avatar/**` and `src/routes/api/avatar`: the shared Style Studio.
 - `src/lib/server/db.ts`: the shared database connection, players, looks, purchases, and the **points ledger** (the `earnings` table).
 - `src/lib/server/spelling.ts`: the Spelling Maze tables and logic.
+
+**Players and sign-in:**
+- **The app password** (`APP_PASSWORD`, in `src/hooks.server.ts`) is the front door. Share it with friends' families yourself.
+- **Behind it, `/who` asks "Who's playing?"**
+  - Players already on this device are a tap away.
+  - Others sign in with their nickname and a **picture password** (4 of 12 emoji, stored hashed, with a 1-minute lockout after 5 wrong tries).
+  - New players join at `/join`. They choose a nickname, school year, colour and picture password; no personal data is collected.
+- **Households:** each new player gets their own. The Spelling Maze, the Style Studio and the Grown-ups panel only show your own household (Pip and Elodie are `moore`).
+- **The Board** on the hub ranks everyone by points earned this week.
+- **Grown-ups → Players** lists every account. From there you can reset a picture password or remove a player and all their data.
+  - **In production, set `GROWNUP_PASSWORD`.** Without it, anyone counts as a grown-up. That would let someone sign in as Pip or Elodie before they've chosen their picture passwords.
+- Code: `src/lib/server/auth.ts` (signed device and player cookies), `src/routes/who`, `src/routes/join`, `src/routes/api/who`, `src/routes/api/grownup`.
+
+**SATs Dash** (`/sats`, Year 6 only; plan in `docs/SATS_DASH_PLAN.md`):
+- **Modes:**
+  - **Daily Dash** (~20 minutes): an arithmetic warm-up, then her weakest topics, then questions she got wrong before.
+  - **Arithmetic Sprint**: 10, 20, or a full 36-question Paper 1.
+  - **Grammar Gym**: 15 grammar and punctuation questions.
+  - **Topic Training**: 8 questions on one topic, getting harder as she goes.
+- **Look:** comic style around the edges. The question area looks like a real paper, with the number in the margin, "Tick **one**.", answer boxes, stacked fractions and "1 mark".
+- **Questions** come from three places:
+  - past papers, which only the Moore household sees;
+  - the generators in `src/lib/sats/gen/` (every arithmetic topic code, and 46 grammar G-codes);
+  - all of them converted into one shape, `src/lib/sats/q.ts`.
+- **Marking** happens on the server (`src/lib/sats/marking.ts`), and the browser never gets the answers.
+- **Mastery:** each topic gets an Elo-style rating (`src/lib/server/sats.ts`). Weak, rarely seen or rusty topics, weighted by how often they appear in real papers, come up more often.
+- **Points:** 5 per mark, +20 for finishing a run, and +15 for beating your ghost (your best run of the same kind, shown racing you along the track).
+
+**SATs question bank** (built for SATs Dash; see `docs/SATS_DASH_PLAN.md`):
+- **Building it:** `node scripts/sats/ingest.ts` builds `data/sats/*.json` from the past papers in `../sats-papers` (add `--no-images` for the JSON only, or `--force` to re-render every picture). Pictures are rendered with pdf.js in headless Chrome. `npm test` then checks the bank: question counts, mark totals, and that every arithmetic answer recalculates correctly.
+- **Reviewing it:** grown-ups can check every question at `/sats/bank`.
+- **Copyright:** past-paper content is Crown copyright and for home use only. The pictures live in `data/sats/img`, not `static/`, and are only served (`/sats/img/...`) to the Moore household or a grown-up. Friends will get generated and authored questions only.
 
 **Adding a game:**
 1. Add the game to `GAMES` in `src/lib/games/registry.ts`, and its id to `GameId` in `src/lib/server/db.ts`.
@@ -77,15 +109,16 @@ Each child designs their own character at `/avatar`, which is linked from the hu
 
 **Trying things on:** anything can be tried on, even locked items. A look only saves if she owns everything in it. The server checks this in `saveLook` and `buyItem` in `src/lib/server/db.ts`.
 
-**The character** is built entirely in code with Three.js. Everything lives in `src/lib/avatar/`:
-- `body.ts`: the skinned skeleton and sculpted head, with the eyelids, lashes and mouth expressions.
-- `kit.ts`: materials, the tube builder, and a verlet physics solver for hair, skirts, capes, scarves, ears and tails.
-- `model.ts`: the animations and the leg and arm IK.
-- `hair*.ts`, `clothes*.ts`, `extras*.ts` and `rides*.ts`: the wardrobe, which plugs in through `parts.ts`.
+**The character** is a 2D comic drawing, built as layered SVG in the hub's hand-drawn style: wobbly marker lines, animal-head mashups and two-frame poses. Everything lives in `src/lib/avatar2d/`:
+- `index.ts`: stacks every layer of a look into one SVG.
+- `head.ts`, `body.ts`, `extras.ts` and `rides.ts`: the parts.
+- `ink.ts`: the marker style.
+
+The view is `src/lib/components/AvatarView2D.svelte`. Its `snapshot()` gives the portrait shown on The Board.
 
 **Previews**
 - **One look:** while the dev server runs, open `/avatar/lab?look={json}&anim=ride`. Or run `node scripts/lab.mjs out.png '{"hair":"hair-bob"}' idle` to save a screenshot.
-- **Many looks at once:** `node scripts/clothes-sheet.mjs out.png '[{…},{…}]'` renders a contact sheet.
+- **Many looks at once:** `node scripts/clothes-sheet.mjs out.png '[{…},{…}]'` renders a contact sheet of chosen looks. `node scripts/avatar2d-sheet.mjs` draws every item.
 
 ## 3D graphics
 

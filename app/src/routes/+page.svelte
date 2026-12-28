@@ -2,19 +2,20 @@
 	// Moorebrains: the hub. A hand-drawn comic-book front page where the girls pick a game.
 	import { onMount } from 'svelte';
 	import { goto } from '$app/navigation';
-	import AvatarView from '#lib/components/AvatarView.svelte';
+	import AvatarView from '#lib/components/AvatarView2D.svelte';
 	import { GAMES } from '#lib/games/registry.ts';
 	import { music } from '#lib/audio/music.ts';
 
 	let { data } = $props();
 	const LETTERS = 'MOOREBRAINS'.split('');
 	const INK = ['#ff3b3b', '#2b6fff', '#ffcc00', '#22c55e', '#ff7ac8', '#ff8a00', '#8b5cf6', '#00c2d1', '#ff3b3b', '#2b6fff', '#ffcc00'];
-	const views: Record<string, AvatarView> = $state({});
+	let view = $state<AvatarView>();
+	const p = $derived(data.me);
 
 	onMount(() => music.play('maze'));
 
-	function play(href: string) { music.whoosh(); data.players.forEach((p) => views[p.id]?.play('cheer')); setTimeout(() => goto(href), 450); }
-	const greet = (name: string) => ({ pip: 'Brain power: MAX!', elodie: 'Let’s goooo!' } as Record<string, string>)[name] ?? 'Ready!';
+	function play(href: string) { music.whoosh(); view?.play('cheer'); setTimeout(() => goto(href), 450); }
+	const greet = (id: string) => ({ pip: 'Brain power: MAX!', elodie: 'Let’s goooo!' } as Record<string, string>)[id] ?? ['Ready!', 'Let’s do this!', 'Brains ON!'][id.length % 3];
 </script>
 
 
@@ -44,21 +45,38 @@
 		<h1 aria-label="Moorebrains">
 			{#each LETTERS as l, i}<span style="--c:{INK[i]};--r:{((i * 37) % 11) - 5}deg;--y:{((i * 53) % 7) - 3}px;--d:{i * 0.09}s">{l}</span>{/each}
 		</h1>
-		<div class="tag">Brain-busting games for <b>super-smart sisters</b>!</div>
+		<div class="tag">Brain-busting games for <b>super-smart kids</b>!</div>
 	</header>
 
 	<section class="row">
-		{#each data.players as p, i}
-			<div class="panel kid" class:right={i === 1} style="--c:{p.colour};order:{i === 0 ? 0 : 3}">
-				<div class="bubble">{greet(p.id)}</div>
-				<a class="av" href="/avatar?player={p.id}" title="Change my look" onpointerenter={() => views[p.id]?.play('wave')}>
-					<AvatarView bind:this={views[p.id]} look={p.look} rim={p.colour} zoom={1.05} />
-				</a>
-				<div class="nm">{p.name}</div>
-				<div class="pts" title="Points from every game, to spend in the Style Studio">⭐ {p.wallet.balance} <small>points</small></div>
-				<a class="studio" href="/avatar?player={p.id}">✨ Style Studio</a>
+		<div class="panel kid" style="--c:{p.colour};order:0">
+			<div class="bubble">{greet(p.id)}</div>
+			<a class="av" href="/avatar?player={p.id}" title="Change my look" onpointerenter={() => view?.play('wave')}>
+				<AvatarView bind:this={view} look={p.look} rim={p.colour} zoom={1.05} />
+			</a>
+			<div class="nm">{p.name}</div>
+			<div class="pts" title="Points from every game, to spend in the Style Studio">⭐ {p.wallet.balance} <small>points</small></div>
+			<a class="studio" href="/avatar?player={p.id}">✨ Style Studio</a>
+			<div class="switch">
+				{#each data.others as o}<a href="/who?switch={o.id}" style="--c:{o.colour}" title="Switch to {o.name}">{o.name}</a>{/each}
+				<a class="new" href="/who">+ Who's playing?</a>
 			</div>
-		{/each}
+		</div>
+
+		<div class="panel board" style="order:3">
+			<div class="cap">The Board</div>
+			<div class="when">this week</div>
+			<ol>
+				{#each data.board as b, i}
+					<li class:me={b.id === p.id} class:fam={b.household === p.household && b.id !== p.id} style="--c:{b.colour}">
+						<span class="rank">{i === 0 && b.week ? '👑' : i + 1}</span>
+						{#if b.thumb}<img src={b.thumb} alt="" />{:else}<span class="dot">{b.name[0]}</span>{/if}
+						<span class="bn">{b.name}</span>
+						<b>{b.week}</b>
+					</li>
+				{/each}
+			</ol>
+		</div>
 
 		<div class="games" style="order:1">
 			{#each GAMES as g, i}
@@ -100,8 +118,7 @@
 	</section>
 
 	<footer>
-		<a href="/maze/scores">📈 Hall of Fame</a>
-		<a class="grown" href="/maze/progress">Grown-ups: progress &amp; tricky words →</a>
+		<a class="grown" href="/grownups/progress">Grown-ups: progress report →</a>
 	</footer>
 </main>
 
@@ -143,8 +160,7 @@
 	.panel::before { content: ''; position: absolute; inset: 0; border: 5px solid #111; border-radius: 14px 10px 16px 12px; box-shadow: 7px 8px 0 #111; filter: url(#wobble); pointer-events: none; }
 
 	.kid { width: 230px; padding: 14px 14px 16px; border-radius: 14px; text-align: center; transform: rotate(-2deg); background: color-mix(in srgb, var(--c) 18%, #fff); }
-	.kid.right { transform: rotate(2deg); }
-	.av { display: block; height: 250px; margin: -6px -6px 0; }
+		.av { display: block; height: 250px; margin: -6px -6px 0; }
 	.bubble { position: absolute; top: -34px; left: 50%; transform: translateX(-50%) rotate(-3deg); white-space: nowrap; font-size: 22px; background: #fff; border: 4px solid #111; border-radius: 22px; padding: 2px 14px; z-index: 2; }
 	.bubble::after { content: ''; position: absolute; bottom: -14px; left: 40%; border: 8px solid transparent; border-top: 10px solid #111; }
 	.nm { font-family: 'Luckiest Guy'; font-size: 40px; color: var(--c); -webkit-text-stroke: 2px #111; paint-order: stroke fill; text-shadow: 3px 3px 0 #111; line-height: 1; }
@@ -181,4 +197,19 @@
 	@keyframes bob { 0%, 100% { translate: 0 0; rotate: -4deg; } 50% { translate: 0 -10px; rotate: 4deg; } }
 	@keyframes nudge { 50% { translate: 6px 0; } }
 	@keyframes throb { 50% { scale: 1.08; } }
+	.switch { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; margin-top: 10px; }
+	.switch a { font-size: 17px; color: #111; text-decoration: none; background: #fff; border: 2px solid #111; border-radius: 99px; padding: 0 10px; box-shadow: 2px 2px 0 #111; }
+	.switch a:not(.new) { background: color-mix(in srgb, var(--c) 30%, #fff); }
+	.board { width: 260px; padding: 22px 14px 14px; transform: rotate(1.6deg); background: #fffbe8; align-self: stretch; max-height: 520px; display: flex; flex-direction: column; }
+	.board .cap { position: absolute; top: -18px; left: 16px; font-family: 'Luckiest Guy'; font-size: 24px; background: #ff3b3b; color: #fff; border: 3px solid #111; padding: 2px 14px 0; transform: rotate(-4deg); z-index: 3; }
+	.board .when { position: absolute; top: 8px; right: 14px; font-size: 16px; opacity: .6; }
+	.board ol { list-style: none; margin: 8px 0 0; padding: 0; overflow: auto; display: flex; flex-direction: column; gap: 6px; }
+	.board li { display: grid; grid-template-columns: 28px 40px 1fr auto; align-items: center; gap: 6px; font-size: 21px; padding: 3px 6px; border-radius: 10px; border: 2px solid transparent; }
+	.board li.me { background: color-mix(in srgb, var(--c) 30%, #fff); border-color: #111; transform: rotate(-1deg); }
+	.board li.fam { background: color-mix(in srgb, var(--c) 12%, #fff); }
+	.board .rank { font-family: 'Luckiest Guy'; font-size: 20px; text-align: center; }
+	.board img, .board .dot { width: 40px; height: 40px; border-radius: 50%; border: 2px solid #111; object-fit: cover; object-position: 50% 12%; background: color-mix(in srgb, var(--c) 40%, #fff); }
+	.board .dot { display: grid; place-items: center; font-family: 'Luckiest Guy'; font-size: 20px; }
+	.board .bn { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+	.board b { font-family: 'Luckiest Guy'; font-weight: 400; font-size: 20px; }
 </style>

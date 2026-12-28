@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import AvatarView from '#lib/components/AvatarView.svelte';
+	import AvatarView from '#lib/components/AvatarView2D.svelte';
 	import { ITEMS, SLOTS, itemById, type Item, type Look, type SlotId } from '#lib/avatar/catalog.ts';
 	import { post } from '#lib/api.ts';
 	import { music } from '#lib/audio/music.ts';
@@ -12,7 +12,7 @@
 	let players = $state(data.players.map((p) => ({ ...p, look: { ...p.look }, saved: JSON.stringify(p.look) })));
 	// svelte-ignore state_referenced_locally
 	let who = $state(data.who);
-	let slot = $state<SlotId>('hair');
+	let slot = $state<SlotId>('head');
 	let ride = $state(false);
 	let confetti = $state(0);
 	let group = $state<'me' | 'clothes' | 'extras' | 'fun'>('me');
@@ -28,6 +28,33 @@
 	const notOwned = $derived(Object.values(me.look).filter((id): id is string => !!id && !owned(itemById(id)!)));
 	const dirty = $derived(JSON.stringify(me.look) !== me.saved);
 	const lockedCount = (s: SlotId) => ITEMS.filter((i) => i.slot === s && !owned(i)).length;
+
+	// your hero name: animal mash-up + costume, e.g. "Super Shark-Pip"
+	// options that can't show on the current look are hidden: animal heads have fur (not skin or hair),
+	// your own head has no fur, and a costume covers your top and bottoms
+	const COVERED = ['top', 'topColour', 'bottom', 'bottomColour'];
+	const hidden = (s: SlotId) => (animal ? s === 'skin' || s === 'hair' || s === 'hairColour' : s === 'fur') || (!!me.look.outfit && COVERED.includes(s));
+	const firstIn = (g: string) => SLOTS.find((s) => s.group === g && !hidden(s.id))!.id;
+	$effect(() => { if (hidden(slot)) slot = firstIn(group); });
+	const TITLES: Record<string, (n: string) => string> = {
+		'outfit-hero': (n) => `Super ${n}`, 'outfit-chef': (n) => `Chef ${n}`, 'outfit-ninja': (n) => `Ninja ${n}`, 'outfit-robot': (n) => `Robo-${n}`,
+		'outfit-astronaut': (n) => `Astro-${n}`, 'outfit-wizard': (n) => `${n} the Wizard`, 'outfit-knight': (n) => `Sir ${n}`, 'outfit-pirate': (n) => `Captain ${n}`,
+		'outfit-princess': (n) => `Princess ${n}`, 'outfit-ballerina': (n) => `Prima ${n}`
+	};
+	const animal = $derived(me.look.head && me.look.head !== 'head-kid' ? itemById(me.look.head) : null);
+	const heroName = $derived.by(() => {
+		const base = animal ? `${animal.name}-${me.name}` : me.name;
+		return (me.look.outfit && TITLES[me.look.outfit]?.(base)) || base;
+	});
+	function surprise() {
+		const pick = <T,>(a: T[]) => a[Math.floor(Math.random() * a.length)];
+		me.look.head = pick(ITEMS.filter((i) => i.slot === 'head' && owned(i))).id;
+		const outfits = ITEMS.filter((i) => i.slot === 'outfit' && owned(i));
+		me.look.outfit = outfits.length && Math.random() < 0.7 ? pick(outfits).id : null;
+		const furs = ITEMS.filter((i) => i.slot === 'fur' && owned(i));
+		me.look.fur = me.look.head !== 'head-kid' && Math.random() < 0.5 ? pick(furs).id : null;
+		music.click(); view?.play('cheer');
+	}
 
 	onMount(() => music.play('maze'));
 
@@ -55,9 +82,16 @@
 	async function save(quiet = false) {
 		const r = await post<{ look: Look }>('/api/avatar', { action: 'save', playerId: me.id, look: me.look });
 		me.saved = JSON.stringify(me.look);
+		setTimeout(portrait, 900); // after the new look has rendered
 		if (!quiet) { view?.play('wave'); say('Looking good! Saved. ✨'); }
 		void r;
 	}
+
+	async function portrait() {
+		const image = view?.snapshot();
+		if (image) await post('/api/avatar', { action: 'thumb', playerId: me.id, image }).catch(() => {});
+	}
+	onMount(() => { if (!me.thumb) setTimeout(portrait, 2500); });
 
 	function undo() { me.look = JSON.parse(me.saved); }
 	function switchTo(id: string) { who = id; ride = false; }
@@ -77,9 +111,10 @@
 	</header>
 
 	<section class="stage c-panel" style="--c:{me.colour}">
+		<div class="hero c-title" data-testid="hero-name">{heroName}!</div>
 		<div class="inner">
 			{#key me.id}
-				<div class="holder"><AvatarView bind:this={view} look={me.look} anim={ride ? 'ride' : 'idle'} spin rim={me.colour} zoom={0.95} {confetti} /></div>
+				<div class="holder"><AvatarView bind:this={view} look={me.look} anim={ride ? 'ride' : 'idle'} spin rim={me.colour} zoom={0.82} focus={0.58} {confetti} /></div>
 			{/key}
 		</div>
 		<div class="wallet c-sticker">⭐ <b data-testid="balance">{me.wallet.balance}</b> points to spend</div>
@@ -89,6 +124,7 @@
 			<button class="c-btn small" style="--bg:var(--green)" onclick={() => view?.play('wave')}>👋 Wave</button>
 			<button class="c-btn small" style="--bg:var(--purple)" onclick={() => view?.play('cheer')}>🙌 Cheer</button>
 			<button class="c-btn small" style="--bg:var(--pink)" onclick={() => view?.play('dance')}>💃 Dance</button>
+			<button class="c-btn small" style="--bg:var(--yellow); color:var(--ink)" onclick={surprise}>🎲 Surprise me</button>
 		</div>
 		<div class="savebar">
 			{#if notOwned.length}
@@ -101,25 +137,28 @@
 				<span class="c-sticker ok">✓ Saved</span>
 			{/if}
 		</div>
-		<small class="drag">drag to spin</small>
+		<small class="drag">drag to turn around</small>
 	</section>
 
 	<section class="racks">
 		<div class="groups">
 			{#each GROUPS as [g, label]}
-				<button class="grp c-btn small" class:on={group === g} style="--bg:{group === g ? 'var(--red)' : '#fff'}" onclick={() => { group = g; slot = SLOTS.find((s) => s.group === g)!.id; music.click(); }}>{label}</button>
+				<button class="grp c-btn small" class:on={group === g} style="--bg:{group === g ? 'var(--red)' : '#fff'}" onclick={() => { group = g; slot = firstIn(g); music.click(); }}>{label}</button>
 			{/each}
 		</div>
 		<div class="slots">
-			{#each SLOTS.filter((s) => s.group === group) as s}
+			{#each SLOTS.filter((s) => s.group === group && !hidden(s.id)) as s}
 				<button class="slot c-chip" class:on={s.id === slot} onclick={() => { slot = s.id; music.click(); }}>
 					<span>{s.icon}</span>{s.name}
 					{#if lockedCount(s.id)}<i>{lockedCount(s.id)}</i>{/if}
 				</button>
 			{/each}
 		</div>
-		{#if me.look.outfit && ['top', 'topColour', 'bottom', 'bottomColour'].includes(slot)}
-			<p class="note c-bubble">You're wearing a costume, so it covers your top and bottoms. <button class="linkish" onclick={() => { me.look.outfit = null; }}>Take the costume off</button></p>
+		{#if animal && slot === 'head'}
+			<p class="note c-bubble">{animal.name}s have fur instead of skin and hair: dye it in <button class="linkish" onclick={() => (slot = 'fur')}>Fur colour</button>. Eyes and face paint still work! <button class="linkish" onclick={() => { me.look.head = 'head-kid'; }}>Be me again</button></p>
+		{/if}
+		{#if me.look.outfit && slot === 'outfit'}
+			<p class="note c-bubble">Your costume covers your top and bottoms. <button class="linkish" onclick={() => { me.look.outfit = null; }}>Take the costume off</button> to choose them again.</p>
 		{/if}
 		<div class="grid">
 			{#if slotInfo.optional}
@@ -166,6 +205,7 @@
 	.holder { position: absolute; inset: 0; }
 	.wallet { position: absolute; top: -14px; left: 18px; font-size: 22px; padding: 2px 14px; z-index: 3; }
 	.wallet b { font-family: 'Luckiest Guy'; font-size: 28px; }
+	.hero { position: absolute; top: 64px; left: 24px; right: 150px; z-index: 3; font-size: 34px; --c: var(--yellow); transform: rotate(-2deg); pointer-events: none; }
 	.earned { position: absolute; top: 34px; left: 24px; font-size: 18px; z-index: 3; }
 	.controls { position: absolute; top: 18px; right: 18px; display: flex; flex-direction: column; gap: 10px; z-index: 3; }
 	.savebar { position: absolute; bottom: 18px; left: 50%; transform: translateX(-50%); display: flex; gap: 10px; align-items: center; white-space: nowrap; z-index: 3; }
@@ -197,5 +237,5 @@
 	.lock { background: #fff; color: #555; }
 	.buy { background: var(--yellow); color: var(--ink); cursor: pointer; box-shadow: 2px 2px 0 var(--ink); }
 	.buy:disabled { opacity: .45; cursor: not-allowed; }
-	.toast { position: fixed; bottom: 30px; right: 80px; font-size: 22px; z-index: 20; animation: pop .3s; }
+	.toast { position: fixed; bottom: 30px; right: 80px; font-size: 22px; z-index: 20; animation: pop .3s; color: #111; font-family: 'Gochi Hand', cursive; --ink: #111; }
 </style>

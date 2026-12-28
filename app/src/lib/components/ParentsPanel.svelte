@@ -4,6 +4,7 @@
 	import { post } from '#lib/api.ts';
 	import { ROOMS, ZONES } from '#lib/game/rooms.ts';
 	import { currentVoice, englishVoices, say, setVoice } from '#lib/audio/speech.ts';
+	import PicturePad from '#lib/components/PicturePad.svelte';
 
 	type Pin = { playerId: string; roomId: string; words: string[] };
 	type P = { id: string; name: string; avatar: string };
@@ -29,7 +30,7 @@
 	}
 	async function tryGate() {
 		if (Number(answer) === qa * qb) {
-			unlocked = true; await load();
+			unlocked = true; await load(); await loadAccts();
 			voices = englishVoices(); ({ name: voiceName, rate } = currentVoice());
 		} else answer = '';
 	}
@@ -60,6 +61,29 @@
 		await load(); await refreshAll();
 	}
 	function pickVoice() { setVoice(voiceName, rate); say('Welcome to the Spelling Maze! Can you spell necessary?'); }
+
+	// ---- players (every account; needs the grown-up password in production) ----
+	type Acct = { id: string; name: string; year: number; household: string; hasPin: boolean; colour: string; points: number };
+	let accts = $state<Acct[] | null>(null), needsPw = $state(false), gpw = $state(''), pics = $state<string[]>([]);
+	let resetting = $state<string | null>(null), newPin = $state<number[]>([]), acctMsg = $state('');
+	async function loadAccts() {
+		const r = await fetch('/api/grownup').then((r) => r.json());
+		if (r.grownup) { accts = r.players; pics = r.pics; needsPw = false; } else { accts = null; needsPw = r.needsPassword; }
+	}
+	async function grownLogin() {
+		const r = await post<{ ok: boolean }>('/api/grownup', { action: 'login', password: gpw });
+		gpw = ''; if (r.ok) await loadAccts(); else acctMsg = 'Wrong password';
+	}
+	async function savePin(id: string) {
+		await post('/api/grownup', { action: 'setPin', id, pin: newPin });
+		acctMsg = `✓ New picture password set for ${accts?.find((a) => a.id === id)?.name}.`;
+		resetting = null; newPin = []; await loadAccts();
+	}
+	async function removeAcct(a: Acct) {
+		if (!confirm(`Remove ${a.name} and all their progress, points and avatar? This can't be undone.`)) return;
+		await post('/api/grownup', { action: 'remove', id: a.id });
+		acctMsg = `Removed ${a.name}.`; await loadAccts();
+	}
 
 	const roomName = (id: string) => ROOMS.find((r) => r.id === id)?.name ?? id;
 	const who = (id: string) => players.find((p) => p.id === id);
@@ -133,10 +157,34 @@
 				<p class="hint">For a far more natural voice on a Mac: <b>System Settings › Accessibility › Spoken Content › System voice › Manage Voices…</b> › English (UK), and download a <b>Premium</b> or <b>Enhanced</b> voice. Then restart the browser and pick it here.</p>
 			</section>
 
+			<section>
+				<h3>👥 Players</h3>
+				{#if needsPw}
+					<form class="row" onsubmit={(e) => { e.preventDefault(); grownLogin(); }}>
+						<input type="password" bind:value={gpw} placeholder="Grown-up password" class="grow pw" />
+						<button class="c-btn small">Unlock</button>
+					</form>
+				{:else if accts}
+					<p class="hint">Everyone who's signed up. Reset a forgotten picture password, or remove an account and all its data.</p>
+					<ul class="pins">
+						{#each accts as a}
+							<li>
+								<div><b style="color:{a.colour}">● {a.name}</b><span>Year {a.year} · ⭐ {a.points}{a.household === 'moore' ? ' · family' : ''}{a.hasPin ? '' : ' · no picture password yet'}</span></div>
+								<button onclick={() => { resetting = resetting === a.id ? null : a.id; newPin = []; }}>{a.hasPin ? 'Reset' : 'Set'} pictures</button>
+								<button onclick={() => removeAcct(a)}>Remove</button>
+							</li>
+							{#if resetting === a.id}
+								<li class="reset"><PicturePad {pics} bind:value={newPin} /><button class="c-btn small" disabled={newPin.length < 4} onclick={() => savePin(a.id)}>Save</button></li>
+							{/if}
+						{/each}
+					</ul>
+				{/if}
+				{#if acctMsg}<p class="result">{acctMsg}</p>{/if}
+			</section>
+
 			<section class="links">
 				<h3>📊 Progress</h3>
-				<a href="/maze/progress" onclick={() => (open = false)}>📋 Spelling progress &amp; tricky words</a>
-				<a href="/maze/scores" onclick={() => (open = false)}>📈 Spelling Maze scores over time</a>
+				<a href="/grownups/progress" onclick={() => (open = false)}>📋 Progress report: SATs Dash and spelling</a>
 			</section>
 		{/if}
 	</aside>
@@ -179,6 +227,8 @@
 	.pins li span { color: #555; font-size: 14px; font-weight: 400; }
 	.pins button { background: #fff; border: 2px solid #111; color: #111; border-radius: 8px; padding: 2px 10px; cursor: pointer; font: inherit; box-shadow: 2px 2px 0 #111; }
 	.rate { flex-direction: row; align-items: center; gap: 10px; font-size: 15px; }
+	.reset { flex-direction: column; }
+	.pw { font-family: inherit; font-size: 16px; border: 3px solid #111; border-radius: 10px; padding: 6px 10px; }
 	.links { display: flex; flex-direction: column; gap: 8px; }
 	.links a { color: #111; font-size: 17px; }
 </style>

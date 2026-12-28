@@ -2,7 +2,8 @@ node_modules
 build
 .svelte-kit
 .asset-cache
-data
+data/*
+!data/sats
 scripts
 .vscode
 .env

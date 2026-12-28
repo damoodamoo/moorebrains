@@ -1,0 +1,246 @@
+{
+	"_note": "Answers read by eye from the mark-scheme page images where the PDF has no machine-readable answer (scanned 2023 GPS mark scheme, positional ticks). Applied last by ingest.ts; each entry replaces answer.values and clears the listed issues.",
+	"gps-2016-gps1-8": {
+		"values": [
+			"“Roman life was very unlike modern life,” the archaeologist said."
+		],
+		"note": "ticks before Roman and after life,"
+	},
+	"gps-2023-gps1-2": {
+		"values": [
+			"How disappointing it was that it rained on sports day → Exclamation",
+			"How many times have you been to the swimming pool this week → Question",
+			"How will you spend your summer holidays → Question",
+			"How kind you are to give me this present → Exclamation"
+		]
+	},
+	"gps-2023-gps1-10": {
+		"values": [
+			"overjoyed",
+			"delighted"
+		]
+	},
+	"gps-2023-gps1-11": {
+		"values": [
+			"Charlie’s party, which was at the ice rink, was really enjoyable."
+		]
+	},
+	"gps-2023-gps1-17": {
+		"values": [
+			"Let’s hope it warms up soon. → Apostrophe for a contracted form",
+			"The teachers’ coats were hanging in the staffroom. → Apostrophe for possession",
+			"The children wear their scarves when it’s cold. → Apostrophe for a contracted form"
+		]
+	},
+	"gps-2023-gps1-22": {
+		"values": [
+			"There are many magnetic materials. → Adjective",
+			"Magnets attract some metals. → Noun",
+			"We can magnetise the nail. → Verb"
+		]
+	},
+	"gps-2023-gps1-30": {
+		"values": [
+			"where I was born"
+		]
+	},
+	"gps-2023-gps1-40": {
+		"values": [
+			"quite"
+		]
+	},
+	"gps-2023-gps1-42": {
+		"values": [
+			"which",
+			"who",
+			"that"
+		]
+	},
+	"gps-2023-gps1-44": {
+		"values": [
+			"and"
+		]
+	},
+	"gps-2023-gps1-46": {
+		"values": [
+			"The",
+			"its",
+			"a"
+		]
+	},
+	"gps-2023-gps1-50": {
+		"values": [
+			"I’ve only been to France once with my family. → Adverb",
+			"Once I arrived in Paris, I tried to speak French. → Conjunction",
+			"My accent really improved once we had been there a few days. → Conjunction"
+		]
+	},
+	"gps-2016-sample-gps1-3": {
+		"values": [
+			"re → do",
+			"de → frost",
+			"mis → understood",
+			"im → mature",
+			"il → legible"
+		],
+		"note": "drawn lines read from the mark-scheme image"
+	},
+	"gps-2016-sample-gps1-23": {
+		"values": [
+			"meandering → straight",
+			"sympathetic → unfeeling",
+			"evade → confront",
+			"plausible → unbelievable"
+		],
+		"note": "drawn lines read from the mark-scheme image"
+	},
+	"gps-2016-gps1-1": {
+		"values": [
+			"manage → able",
+			"harm → ful",
+			"self → ish"
+		],
+		"note": "drawn lines read from the mark-scheme image"
+	},
+	"gps-2016-gps1-4": {
+		"values": [
+			"At the zoo we saw ___ owl. → an",
+			"There was also ___ cute baby penguin. → a",
+			"I thought it was ___ best day ever. → the"
+		],
+		"note": "drawn lines read from the mark-scheme image"
+	},
+	"gps-2016-gps1-14": {
+		"values": [
+			"I expect the weather to be fine at the weekend → statement",
+			"Are we likely to have good weather this weekend → question",
+			"Check the weather before deciding where to go → command",
+			"What fantastic weather we have had this year → exclamation"
+		],
+		"note": "drawn lines read from the mark-scheme image"
+	},
+	"gps-2018-gps1-11": {
+		"values": [
+			"im → mature",
+			"in → correct",
+			"en → able",
+			"mis → fortune"
+		],
+		"note": "drawn lines read from the mark-scheme image"
+	},
+	"gps-2019-gps1-2": {
+		"values": [
+			"accomplish → ment",
+			"forgive → ness",
+			"joy → ful",
+			"fool → ish"
+		],
+		"note": "drawn lines read from the mark-scheme image"
+	},
+	"gps-2019-gps1-5": {
+		"values": [
+			"inter → action",
+			"dis → approval",
+			"semi → circle",
+			"anti → social"
+		],
+		"note": "drawn lines read from the mark-scheme image"
+	},
+	"gps-2022-gps1-2": {
+		"values": [
+			"child → hood",
+			"champion → ship",
+			"neighbour → hood",
+			"friend → ship",
+			"member → ship"
+		],
+		"note": "drawn lines read from the mark-scheme image"
+	},
+	"gps-2022-gps1-3": {
+		"values": [
+			"en → large",
+			"de → frost",
+			"dis → cover"
+		],
+		"note": "drawn lines read from the mark-scheme image"
+	},
+	"gps-2022-gps1-12": {
+		"values": [
+			"near → far",
+			"cold → hot",
+			"distant → close",
+			"warm → cool"
+		],
+		"note": "drawn lines read from the mark-scheme image"
+	},
+	"gps-2022-gps1-22": {
+		"values": [
+			"Jake was cycling. → an action in progress in the past",
+			"Jake cycled. → an action in the past",
+			"Jake is cycling. → an action in progress in the present"
+		],
+		"note": "drawn lines read from the mark-scheme image"
+	},
+	"gps-2023-gps1-3": {
+		"values": [
+			"social → ise",
+			"relation → ship",
+			"child → ish",
+			"season → al"
+		],
+		"note": "drawn lines read from the mark-scheme image"
+	},
+	"gps-2024-gps1-38": {
+		"values": [
+			"The teachers → were taking part in the school play.",
+			"The teachers’ → staffroom was full of books and old armchairs.",
+			"The teacher’s → new mug was a present from her class."
+		],
+		"note": "drawn lines read from the mark-scheme image"
+	},
+	"gps-2025-gps1-20": {
+		"values": [
+			"recruit → ment",
+			"advert → ise",
+			"class → ify",
+			"alien → ate"
+		],
+		"note": "drawn lines read from the mark-scheme image"
+	},
+	"gps-2025-gps1-26": {
+		"values": [
+			"Are you coming to the film night at school → question",
+			"What a shame you can’t come → exclamation",
+			"Don’t worry about it → command",
+			"There will be another one next term → statement"
+		],
+		"note": "drawn lines read from the mark-scheme image"
+	},
+	"gps-2026-gps1-3": {
+		"values": [
+			"develop → ment",
+			"outrage → ous",
+			"weak → ness",
+			"power → less"
+		],
+		"note": "drawn lines read from the mark-scheme image"
+	},
+	"gps-2026-gps1-10": {
+		"values": [
+			"vast → enormous",
+			"unpleasant → nasty",
+			"agreeable → pleasant",
+			"tiny → small"
+		],
+		"note": "drawn lines read from the mark-scheme image"
+	},
+	"gps-2026-gps1-20": {
+		"values": [
+			"im → perfect",
+			"in → direct",
+			"dis → loyal",
+			"de → construct"
+		],
+		"note": "drawn lines read from the mark-scheme image"
+	}
+}

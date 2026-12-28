@@ -18,6 +18,8 @@ ENV NODE_ENV=production PORT=3000 SPELLING_DB=/data/spelling.db PROTOCOL_HEADER=
 COPY --from=build /app/build ./build
 COPY --from=build /app/node_modules ./node_modules
 COPY package.json server.js run.mjs litestream.yml ./
+# the SATs question bank (read from ./data/sats; the live database is /data/spelling.db)
+COPY --from=build /app/data/sats ./data/sats
 RUN mkdir -p /data
 EXPOSE 3000
 ENTRYPOINT ["node", "run.mjs"]

@@ -11,6 +11,8 @@ import {
 	DOME_MIN_SECONDS, DOME_SECONDS_PER_CRYSTAL, ROOM_SECONDS, ROOMS_PER_GAME, WORDS_PER_ROOM
 } from '#lib/game/rooms.ts';
 
+if (!(db.prepare(`PRAGMA table_info(games)`).all() as { name: string }[]).some((c) => c.name === 'household') && (db.prepare(`SELECT 1 FROM sqlite_master WHERE name='games'`).get()))
+	db.exec(`ALTER TABLE games ADD COLUMN household TEXT NOT NULL DEFAULT 'moore'`);
 db.exec(`
 CREATE TABLE IF NOT EXISTS words (
   id INTEGER PRIMARY KEY, word TEXT NOT NULL UNIQUE, list TEXT NOT NULL,
@@ -23,7 +25,7 @@ CREATE TABLE IF NOT EXISTS progress (
 );
 CREATE TABLE IF NOT EXISTS games (
   id INTEGER PRIMARY KEY, started_at INTEGER NOT NULL, ended_at INTEGER,
-  rooms_target INTEGER NOT NULL, dome_seconds INTEGER, dome_score INTEGER
+  rooms_target INTEGER NOT NULL, dome_seconds INTEGER, dome_score INTEGER, household TEXT NOT NULL DEFAULT 'moore'
 );
 CREATE TABLE IF NOT EXISTS room_runs (
   id INTEGER PRIMARY KEY, game_id INTEGER NOT NULL REFERENCES games(id),
@@ -68,8 +70,8 @@ const SCORE_SQL = `COALESCE((SELECT SUM(CASE WHEN a.solved=1 AND a.tries=1 AND a
 
 
 // ---- players, with their spelling stats ----
-export function spellingPlayers() {
-	return getPlayers().map((p) => {
+export function spellingPlayers(household: string) {
+	return getPlayers(household).map((p) => {
 		const q = `FROM words w LEFT JOIN progress p ON p.word_id=w.id AND p.player_id=? WHERE w.list IN (${p.lists.map(() => '?').join(',')})`;
 		const s = db.prepare(`SELECT COUNT(*) total, SUM(p.box >= ${SECURE_BOX}) secure, SUM(p.last_seen IS NOT NULL) seen ${q}`).get(p.id, ...p.lists) as { total: number; secure: number | null; seen: number | null };
 		return { ...p, total: s.total, secure: s.secure ?? 0, seen: s.seen ?? 0 };
@@ -87,7 +89,7 @@ export function syncEarnings() {
 syncEarnings();
 
 // ---- games ----
-export type Game = { id: number; started_at: number; rooms_target: number; runs: Run[]; crystals: number };
+export type Game = { id: number; household: string; started_at: number; rooms_target: number; runs: Run[]; crystals: number };
 
 /**
  * Rooms that were started but never finished (tab closed, server restarted, child wandered off).
@@ -107,17 +109,18 @@ function closeOpenRuns(where: string, ...args: unknown[]) {
 	if (open.length) syncEarnings();
 }
 
-export function currentGame(): Game | null {
-	const g = db.prepare(`SELECT * FROM games WHERE ended_at IS NULL ORDER BY id DESC LIMIT 1`).get() as Omit<Game, 'runs' | 'crystals'> | undefined;
+/** The household's game in progress (each household plays its own Maze). */
+export function currentGame(household: string): Game | null {
+	const g = db.prepare(`SELECT * FROM games WHERE ended_at IS NULL AND household=? ORDER BY id DESC LIMIT 1`).get(household) as Omit<Game, 'runs' | 'crystals'> | undefined;
 	if (!g) return null;
 	closeOpenRuns(`game_id=? AND started_at < ?`, g.id, now() - (ROOM_SECONDS + 90) * 1000);
 	const runs = db.prepare(`SELECT r.id, r.player_id, r.room_id, r.solved, r.outcome, ${SCORE_SQL} score FROM room_runs r WHERE r.game_id=? AND r.outcome IS NOT NULL ORDER BY r.id`).all(g.id) as Run[];
 	return { ...g, runs, crystals: runs.filter((r) => r.outcome === 'crystal').length };
 }
 
-export function newGame(): number {
-	db.prepare(`UPDATE games SET ended_at=? WHERE ended_at IS NULL`).run(now());
-	return Number(db.prepare(`INSERT INTO games (started_at, rooms_target) VALUES (?, ?)`).run(now(), ROOMS_PER_GAME).lastInsertRowid);
+export function newGame(household: string): number {
+	db.prepare(`UPDATE games SET ended_at=? WHERE ended_at IS NULL AND household=?`).run(now(), household);
+	return Number(db.prepare(`INSERT INTO games (started_at, rooms_target, household) VALUES (?, ?, ?)`).run(now(), ROOMS_PER_GAME, household).lastInsertRowid);
 }
 
 // ---- rooms ----
@@ -204,12 +207,12 @@ export function domeSetup(game: Game): { seconds: number; words: DomeWord[]; bes
     SELECT DISTINCT w.word, r.player_id who FROM run_words rw JOIN room_runs r ON r.id=rw.run_id
     JOIN words w ON w.id=rw.word_id WHERE r.game_id=?`).all(game.id) as { word: string; who: string }[];
 	if (rows.length < 30) {
-		const extra = shuffle(getPlayers().flatMap((p) =>
+		const extra = shuffle(getPlayers(game.household).flatMap((p) =>
 			(db.prepare(`SELECT word FROM words WHERE list IN (${p.lists.map(() => '?').join(',')})`).all(...p.lists) as { word: string }[])
 				.map((w) => ({ word: w.word, who: p.id }))));
 		rows = [...rows, ...extra.slice(0, 30 - rows.length)];
 	}
-	const best = (db.prepare(`SELECT MAX(dome_score) best FROM games`).get() as { best: number | null }).best ?? 0;
+	const best = (db.prepare(`SELECT MAX(dome_score) best FROM games WHERE household=?`).get(game.household) as { best: number | null }).best ?? 0;
 	return {
 		seconds, best,
 		words: rows.map((r) => ({ ...r, wrong: [...new Set([misspell(r.word, real), misspell(r.word, real), misspell(r.word, real)])] }))
@@ -222,8 +225,8 @@ export function finishGame(gameId: number, seconds: number, score: number) {
 }
 
 // ---- progress report ----
-export function report() {
-	return spellingPlayers().map((p) => {
+export function report(household: string) {
+	return spellingPlayers(household).map((p) => {
 		const lists = p.lists.map((l) => '?').join(',');
 		const boxes = db.prepare(`
       SELECT COALESCE(p.box, -1) box, COUNT(*) n FROM words w LEFT JOIN progress p ON p.word_id=w.id AND p.player_id=?
@@ -246,37 +249,37 @@ export function report() {
 	});
 }
 
-export function pastGames() {
+export function pastGames(household: string) {
 	return db.prepare(`
     SELECT g.id, g.started_at, g.dome_score,
       (SELECT COUNT(*) FROM room_runs r WHERE r.game_id=g.id AND r.outcome='crystal') crystals,
       (SELECT COUNT(*) FROM room_runs r WHERE r.game_id=g.id AND r.outcome IS NOT NULL) rooms
-    FROM games g WHERE g.ended_at IS NOT NULL ORDER BY g.id DESC LIMIT 10`).all() as
+    FROM games g WHERE g.ended_at IS NOT NULL AND g.household=? ORDER BY g.id DESC LIMIT 10`).all(household) as
 		{ id: number; started_at: number; dome_score: number | null; crystals: number; rooms: number }[];
 }
 
 // ---- scores over time (for the chart) ----
 export type RoomScore = { runId: number; playerId: string; roomId: string; at: number; score: number; first: number; solved: number; outcome: Outcome };
 
-export function roomScores(): RoomScore[] {
+export function roomScores(household: string): RoomScore[] {
 	closeOpenRuns(`started_at < ?`, now() - (ROOM_SECONDS + 90) * 1000);
 	return db.prepare(`
     SELECT r.id runId, r.player_id playerId, r.room_id roomId, r.ended_at at, r.outcome,
       ${SCORE_SQL} score,
       (SELECT COUNT(*) FROM attempts a WHERE a.run_id=r.id AND a.solved=1 AND a.tries=1 AND a.clues=0) first,
       (SELECT COUNT(*) FROM attempts a WHERE a.run_id=r.id AND a.solved=1) solved
-    FROM room_runs r WHERE r.outcome IS NOT NULL ORDER BY r.ended_at`).all() as RoomScore[];
+    FROM room_runs r JOIN games g ON g.id=r.game_id WHERE r.outcome IS NOT NULL AND g.household=? ORDER BY r.ended_at`).all(household) as RoomScore[];
 }
 
-export function domeScores(): { at: number; score: number }[] {
-	return db.prepare(`SELECT ended_at at, dome_score score FROM games WHERE dome_score IS NOT NULL ORDER BY ended_at`).all() as { at: number; score: number }[];
+export function domeScores(household: string): { at: number; score: number }[] {
+	return db.prepare(`SELECT ended_at at, dome_score score FROM games WHERE dome_score IS NOT NULL AND household=? ORDER BY ended_at`).all(household) as { at: number; score: number }[];
 }
 
 // ---- parents: this week's words, pinned to a room ----
 export type Pin = { playerId: string; roomId: string; words: string[]; createdAt: number };
 
-export function listPins(): Pin[] {
-	const rows = db.prepare(`SELECT p.player_id playerId, p.room_id roomId, w.word, p.created_at createdAt FROM room_pins p JOIN words w ON w.id=p.word_id ORDER BY p.player_id, p.room_id, p.pos`).all() as { playerId: string; roomId: string; word: string; createdAt: number }[];
+export function listPins(household: string): Pin[] {
+	const rows = db.prepare(`SELECT p.player_id playerId, p.room_id roomId, w.word, p.created_at createdAt FROM room_pins p JOIN words w ON w.id=p.word_id JOIN players pl ON pl.id=p.player_id WHERE pl.household=? ORDER BY p.player_id, p.room_id, p.pos`).all(household) as { playerId: string; roomId: string; word: string; createdAt: number }[];
 	const by = new Map<string, Pin>();
 	for (const r of rows) {
 		const k = r.playerId + '|' + r.roomId;
@@ -323,4 +326,13 @@ export function setPins(playerId: string, roomId: string, text: string): { words
 
 export function clearPins(playerId: string, roomId: string) {
 	db.prepare(`DELETE FROM room_pins WHERE player_id=? AND room_id=?`).run(playerId, roomId);
+}
+
+/** Remove everything the Spelling Maze holds for a player (before deleting the account). */
+export function forgetPlayer(id: string) {
+	db.transaction(() => {
+		const runs = (db.prepare(`SELECT id FROM room_runs WHERE player_id=?`).all(id) as { id: number }[]).map((r) => r.id);
+		for (const r of runs) { db.prepare(`DELETE FROM attempts WHERE run_id=?`).run(r); db.prepare(`DELETE FROM run_words WHERE run_id=?`).run(r); }
+		for (const t of ['attempts', 'room_runs', 'progress', 'room_pins']) db.prepare(`DELETE FROM ${t} WHERE player_id=?`).run(id);
+	})();
 }

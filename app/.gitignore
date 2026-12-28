@@ -23,6 +23,7 @@ Thumbs.db
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 
-# local game database
-data/
+# local game databases (data/sats is the SATs question bank: committed and shipped in the image)
+data/*
+!data/sats/
 .asset-cache/

@@ -10,5 +10,5 @@ export type GameInfo = {
 
 export const GAMES: GameInfo[] = [
 	{ id: 'maze', name: 'The Spelling Maze', tagline: 'Six rooms. Ten spellings each. Then the Dome!', href: '/maze', ready: true, colour: '#7ef9ff', ink: '#0b5f7a' },
-	{ id: 'sats', name: 'SATs Dash', tagline: 'Race through real SATs-style questions!', href: '/sats', ready: false, for: 'Pip', colour: '#ff7a3a', ink: '#7a2a0b' }
+	{ id: 'sats', name: 'SATs Dash', tagline: 'Race your ghost through real SATs-style questions!', href: '/sats', ready: true, for: 'Year 6', colour: '#ff7a3a', ink: '#7a2a0b' }
 ];

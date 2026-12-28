@@ -1,9 +1,9 @@
 <script lang="ts">
 	// DEV preview: /avatar/lab?look={json}&anim=idle&yaw=0&zoom=1&focus=0.62
 	import { page } from '$app/state';
-	import AvatarView from '#lib/components/AvatarView.svelte';
+	import AvatarView from '#lib/components/AvatarView2D.svelte';
 	import { normaliseLook, type Look } from '#lib/avatar/catalog.ts';
-	import type { Anim } from '#lib/avatar/parts.ts';
+	import type { Anim } from '#lib/avatar2d/index.ts';
 	const q = page.url.searchParams;
 	const look: Look = normaliseLook(JSON.parse(q.get('look') ?? '{}'), q.get('player') ?? 'pip');
 	const anim = (q.get('anim') ?? 'idle') as Anim;

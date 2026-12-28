@@ -17,7 +17,7 @@
 	const fooled = new Map<string, string>();
 	let fooledList = $state<[string, string][]>([]);
 	let caught = $state(0), missedRight = $state(0);
-	let uid = 0, raf = 0, last = 0, spawnIn = 0;
+	let uid = 0, raf = 0, last = 0, spawnIn = 0, startedAt = 0;
 	let saved = $state(false);
 
 	onMount(() => {
@@ -30,7 +30,7 @@
 		music.unlock(); music.gong();
 		phase = 'play';
 		music.play('dome');
-		last = 0;
+		last = 0; startedAt = 0;
 		raf = requestAnimationFrame(tick);
 	}
 
@@ -43,9 +43,11 @@
 	}
 
 	function tick(t: number) {
+		// the countdown follows the real clock; only the falling motion is clamped (so slow frames don't jump)
+		if (!startedAt) startedAt = t;
 		const dt = last ? Math.min(0.05, (t - last) / 1000) : 0;
 		last = t;
-		left = Math.max(0, left - dt);
+		left = Math.max(0, seconds - (t - startedAt) / 1000);
 		spawnIn -= dt;
 		const speedUp = 1 + (1 - left / seconds) * 0.6;
 		if (spawnIn <= 0) { spawn(); spawnIn = (0.55 + Math.random() * 0.45) / speedUp; }

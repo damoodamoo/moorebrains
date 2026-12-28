@@ -2,6 +2,7 @@
 // and the points economy (a ledger of what each game paid out, minus what was spent in the Style Studio).
 // Game-specific tables live in their own modules (spelling.ts for the Spelling Maze).
 import Database from 'better-sqlite3';
+import { randomBytes, scryptSync, timingSafeEqual } from 'node:crypto';
 import { mkdirSync } from 'node:fs';
 import { dirname } from 'node:path';
 import { itemById, normaliseLook, type Look } from '#lib/avatar/catalog.ts';
@@ -27,8 +28,19 @@ CREATE TABLE IF NOT EXISTS earnings (
   points INTEGER NOT NULL, at INTEGER NOT NULL, PRIMARY KEY (player_id, game, ref)
 );
 `);
-if (!(db.prepare(`PRAGMA table_info(players)`).all() as { name: string }[]).some((c) => c.name === 'look'))
-	db.exec(`ALTER TABLE players ADD COLUMN look TEXT`);
+const cols = () => (db.prepare(`PRAGMA table_info(players)`).all() as { name: string }[]).map((c) => c.name);
+for (const [col, def] of [['look', 'TEXT'], ['household', "TEXT NOT NULL DEFAULT 'moore'"], ['pin_hash', 'TEXT'], ['created_at', 'INTEGER'], ['thumb', 'TEXT']] as const)
+	if (!cols().includes(col)) db.exec(`ALTER TABLE players ADD COLUMN ${col} ${def}`);
+db.exec(`CREATE TABLE IF NOT EXISTS settings (key TEXT PRIMARY KEY, value TEXT NOT NULL)`);
+
+/** A per-install secret for signing cookies (generated once, kept in the database). */
+export const SECRET: string = (() => {
+	const row = db.prepare(`SELECT value FROM settings WHERE key='secret'`).get() as { value: string } | undefined;
+	if (row) return row.value;
+	const v = randomBytes(32).toString('hex');
+	db.prepare(`INSERT INTO settings VALUES ('secret', ?)`).run(v);
+	return v;
+})();
 
 // ---- seed / sync ----
 const seedPlayer = db.prepare(`INSERT OR IGNORE INTO players (id,name,year,avatar,colour,lists,input,crystal_at) VALUES (@id,@name,@year,@avatar,@colour,@lists,@input,@crystal_at)`);
@@ -42,17 +54,86 @@ db.prepare(`UPDATE players SET colour='#e24d8b', lists='["y2","y1","custom-elodi
 export type Player = {
 	id: string; name: string; year: number; avatar: string; colour: string;
 	lists: ListId[]; input: 'type' | 'tiles'; crystal_at: number;
+	/** players in the same household share Spelling Maze games and grown-up settings */
+	household: string; hasPin: boolean; thumb: string | null;
 };
 export type GameId = 'maze' | 'sats';
 export const now = () => Date.now();
 
 // ---- players ----
-export function getPlayers(): (Player & { look: Look; points: number })[] {
-	const rows = db.prepare(`SELECT * FROM players ORDER BY year DESC`).all() as (Omit<Player, 'lists'> & { lists: string; look: string | null })[];
-	return rows.map((r) => ({ ...r, lists: JSON.parse(r.lists) as ListId[], look: normaliseLook(r.look ? JSON.parse(r.look) : null, r.id), points: wallet(r.id).balance }));
+type Row = Omit<Player, 'lists' | 'hasPin'> & { lists: string; look: string | null; pin_hash: string | null };
+const toPlayer = ({ pin_hash, ...r }: Row) => ({ ...r, lists: JSON.parse(r.lists) as ListId[], hasPin: !!pin_hash, look: normaliseLook(r.look ? JSON.parse(r.look) : null, r.id), points: wallet(r.id).balance });
+/** Everyone, or just one household. */
+export function getPlayers(household?: string): (Player & { look: Look; points: number })[] {
+	const rows = (household
+		? db.prepare(`SELECT * FROM players WHERE household=? ORDER BY year DESC, name`).all(household)
+		: db.prepare(`SELECT * FROM players ORDER BY year DESC, name`).all()) as Row[];
+	return rows.map(toPlayer);
 }
 export function getPlayer(id: string) {
-	return getPlayers().find((p) => p.id === id);
+	const r = db.prepare(`SELECT * FROM players WHERE id=?`).get(id) as Row | undefined;
+	return r ? toPlayer(r) : undefined;
+}
+
+// ---- accounts: nickname + picture password (no personal data) ----
+/** The picture-password alphabet: a picture password is 4 of these, in order. */
+export const PICS = ['🐶', '🐱', '🦊', '🐸', '🐙', '🦄', '🍕', '🍩', '⚽', '🚀', '🌈', '⭐'];
+const hashPin = (pin: number[], salt = randomBytes(16).toString('hex')) => `${salt}:${scryptSync(pin.join('-'), salt, 32).toString('hex')}`;
+export function checkPin(playerId: string, pin: number[]) {
+	const r = db.prepare(`SELECT pin_hash FROM players WHERE id=?`).get(playerId) as { pin_hash: string | null } | undefined;
+	if (!r?.pin_hash) return false;
+	const [salt, h] = r.pin_hash.split(':');
+	const got = Buffer.from(hashPin(pin, salt).split(':')[1], 'hex'), want = Buffer.from(h, 'hex');
+	return got.length === want.length && timingSafeEqual(got, want);
+}
+export function setPin(playerId: string, pin: number[]) {
+	db.prepare(`UPDATE players SET pin_hash=? WHERE id=?`).run(hashPin(pin), playerId);
+}
+export const validPin = (pin: unknown): pin is number[] => Array.isArray(pin) && pin.length === 4 && pin.every((n) => Number.isInteger(n) && n >= 0 && n < PICS.length);
+
+/** Word lists and Maze settings that suit each school year. */
+const BY_YEAR: Record<number, { lists: ListId[]; input: 'type' | 'tiles'; crystal_at: number }> = {
+	1: { lists: ['y1'], input: 'tiles', crystal_at: 6 }, 2: { lists: ['y2', 'y1'], input: 'tiles', crystal_at: 7 },
+	3: { lists: ['y34', 'y2'], input: 'type', crystal_at: 7 }, 4: { lists: ['y34', 'y2'], input: 'type', crystal_at: 7 },
+	5: { lists: ['y56', 'y34'], input: 'type', crystal_at: 8 }, 6: { lists: ['y56', 'y34', 'ks2'], input: 'type', crystal_at: 8 }
+};
+const BAD = /(poo|wee|bum|fart|sex|kill|die|hate|stupid|idiot|dumb|fuck|shit|crap|piss|dick|cock|cunt|bitch|nazi)/i;
+export function nameProblem(name: string): string | null {
+	const n = name.trim();
+	if (n.length < 2 || n.length > 14) return 'Pick a name with 2 to 14 letters.';
+	if (!/^[A-Za-z][A-Za-z '-]*$/.test(n)) return 'Just letters please (spaces and - are OK).';
+	if (BAD.test(n)) return 'Hmm, pick a different name.';
+	if (db.prepare(`SELECT 1 FROM players WHERE lower(name)=lower(?)`).get(n)) return 'Someone already has that name. Try adding a letter!';
+	return null;
+}
+/** Sign up: every new player starts their own household. */
+export function createPlayer(o: { name: string; year: number; colour: string; pin: number[] }) {
+	const name = o.name.trim().replace(/\s+/g, ' ');
+	let id = name.toLowerCase().replace(/[^a-z]+/g, '-').replace(/^-|-$/g, '') || 'player';
+	while (db.prepare(`SELECT 1 FROM players WHERE id=?`).get(id)) id = id.replace(/-\d+$/, '') + '-' + Math.floor(Math.random() * 900 + 100);
+	const y = BY_YEAR[o.year] ?? BY_YEAR[6];
+	db.prepare(`INSERT INTO players (id,name,year,avatar,colour,lists,input,crystal_at,household,pin_hash,created_at) VALUES (?,?,?,?,?,?,?,?,?,?,?)`)
+		.run(id, name, o.year, '⭐', o.colour, JSON.stringify([...y.lists, `custom-${id}`]), y.input, y.crystal_at, id, hashPin(o.pin), now());
+	return id;
+}
+export function removePlayer(id: string) {
+	db.transaction(() => {
+		for (const t of ['purchases', 'earnings']) db.prepare(`DELETE FROM ${t} WHERE player_id=?`).run(id);
+		db.prepare(`DELETE FROM players WHERE id=?`).run(id);
+	})();
+}
+export function saveThumb(id: string, dataUrl: string) {
+	if (/^data:image\/(png|webp|jpeg);base64,[A-Za-z0-9+/=]+$/.test(dataUrl) && dataUrl.length < 200_000) db.prepare(`UPDATE players SET thumb=? WHERE id=?`).run(dataUrl, id);
+}
+
+// ---- the leaderboard ----
+export function board() {
+	const week = now() - 7 * 864e5;
+	const rows = db.prepare(`SELECT p.id, p.name, p.colour, p.thumb, p.household, p.avatar,
+	    COALESCE((SELECT SUM(points) FROM earnings e WHERE e.player_id=p.id AND e.at >= ?), 0) week,
+	    COALESCE((SELECT SUM(points) FROM earnings e WHERE e.player_id=p.id), 0) total
+	  FROM players p ORDER BY week DESC, total DESC, p.name`).all(week) as { id: string; name: string; colour: string; thumb: string | null; household: string; avatar: string; week: number; total: number }[];
+	return rows;
 }
 
 // ---- the points economy, shared by every game ----

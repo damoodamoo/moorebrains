@@ -1,13 +1,17 @@
-import { getPlayers, wallet } from '#lib/server/db.ts';
+import { board, getPlayer, wallet } from '#lib/server/db.ts';
 import { currentGame, pastGames } from '#lib/server/spelling.ts';
 
-export function load() {
-	const maze = currentGame();
+export function load({ locals }) {
+	const me = locals.player!;
+	const maze = currentGame(me.household);
 	return {
-		players: getPlayers().map((p) => ({ ...p, wallet: wallet(p.id) })),
+		me: { ...me, wallet: wallet(me.id) },
+		// others signed in on this device, for the quick switch
+		others: locals.device.filter((id) => id !== me.id).map((id) => getPlayer(id)!).filter(Boolean),
+		board: board().slice(0, 12),
 		maze: {
 			rooms: maze?.runs.length ?? 0, target: maze?.rooms_target ?? 6, crystals: maze?.crystals ?? 0, playing: !!maze,
-			best: Math.max(0, ...pastGames().map((g) => g.dome_score ?? 0))
+			best: Math.max(0, ...pastGames(me.household).map((g) => g.dome_score ?? 0))
 		}
 	};
 }

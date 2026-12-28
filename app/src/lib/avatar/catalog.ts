@@ -5,7 +5,7 @@
 // team's Dome score. `unlockAt` is lifetime points earned; `price` is spent from your balance.
 
 export type SlotId =
-	| 'skin' | 'eyes' | 'hair' | 'hairColour' | 'outfit' | 'top' | 'topColour' | 'bottom' | 'bottomColour'
+	| 'head' | 'fur' | 'skin' | 'eyes' | 'hair' | 'hairColour' | 'outfit' | 'top' | 'topColour' | 'bottom' | 'bottomColour'
 	| 'shoes' | 'hat' | 'glasses' | 'face' | 'neck' | 'back' | 'pads' | 'pet' | 'ride';
 
 export type Item = {
@@ -18,6 +18,8 @@ export type Item = {
 export type Slot = { id: SlotId; name: string; icon: string; optional?: boolean; colours?: boolean; group: 'me' | 'clothes' | 'extras' | 'fun' };
 
 export const SLOTS: Slot[] = [
+	{ id: 'head', name: 'Head', icon: '🐸', group: 'me' },
+	{ id: 'fur', name: 'Fur colour', icon: '🎨', colours: true, optional: true, group: 'me' }, // animal heads only; none = the animal's own colour
 	{ id: 'skin', name: 'Skin', icon: '✋', colours: true, group: 'me' },
 	{ id: 'eyes', name: 'Eyes', icon: '👀', colours: true, group: 'me' },
 	{ id: 'hair', name: 'Hair', icon: '💇', group: 'me' },
@@ -43,6 +45,10 @@ const shop = (slot: SlotId, id: string, name: string, icon: string, unlockAt: nu
 
 export const ITEMS: Item[] = [
 	// ---- me ----
+	// heads: be you, or mash yourself up with an animal (hair and face paint only show on your own head)
+	free('head', 'head-kid', 'Me!', '🙂'), free('head', 'head-cat', 'Cat', '🐱'), free('head', 'head-frog', 'Frog', '🐸'),
+	shop('head', 'head-bunny', 'Bunny', '🐰', 150, 60), shop('head', 'head-shark', 'Shark', '🦈', 250, 90), shop('head', 'head-owl', 'Owl', '🦉', 400, 120),
+
 	free('skin', 'skin-1', 'Porcelain', '', '#f6d8c4'), free('skin', 'skin-2', 'Peach', '', '#f0c2a0'), free('skin', 'skin-3', 'Golden', '', '#dba57c'),
 	free('skin', 'skin-4', 'Honey', '', '#c58a5c'), free('skin', 'skin-5', 'Caramel', '', '#a66c45'), free('skin', 'skin-6', 'Cocoa', '', '#7c4c30'), free('skin', 'skin-7', 'Espresso', '', '#5a3523'),
 	free('eyes', 'eyes-brown', 'Brown', '', '#5b3520'), free('eyes', 'eyes-hazel', 'Hazel', '', '#8a6a2e'), free('eyes', 'eyes-green', 'Green', '', '#3f8a4a'),
@@ -57,6 +63,12 @@ export const ITEMS: Item[] = [
 	shop('hair', 'hair-messybun', 'Messy bun', '🍩', 800, 160), shop('hair', 'hair-mohawk', 'Mohawk', '🦔', 1000, 180),
 	shop('hair', 'hair-rapunzel', 'Super long', '👸', 1300, 240), shop('hair', 'hair-wild', 'Wild & spiky', '⚡', 1700, 280),
 
+	// fur dyes for animal heads (no fur colour = the animal's natural colour)
+	free('fur', 'fur-white', 'Snow white', '', '#f4f1ec'), free('fur', 'fur-grey', 'Grey', '', '#9aa3ad'), free('fur', 'fur-black', 'Black', '', '#2a2a30'),
+	free('fur', 'fur-brown', 'Brown', '', '#a0703c'), free('fur', 'fur-ginger', 'Ginger', '', '#ff9a3c'),
+	shop('fur', 'fur-pink', 'Candyfloss', '', 150, 50, '#ff9ad0'), shop('fur', 'fur-blue', 'Sky blue', '', 200, 60, '#6fb6ff'),
+	shop('fur', 'fur-purple', 'Purple', '', 300, 70, '#a57cff'), shop('fur', 'fur-mint', 'Mint', '', 400, 80, '#6fe0b8'), shop('fur', 'fur-gold', 'Gold', '', 700, 120, '#ffcc33'),
+	shop('fur', 'fur-sunset', 'Sunset ombré', '', 1000, 150, '#ff6f9a', '#ffc04d'), shop('fur', 'fur-galaxy', 'Galaxy ombré', '', 1400, 200, '#5a3ac8', '#4fd8e0'),
 	free('hairColour', 'hc-black', 'Black', '', '#1f1714'), free('hairColour', 'hc-dark', 'Dark brown', '', '#3d2416'),
 	free('hairColour', 'hc-brown', 'Brown', '', '#6b4024'), free('hairColour', 'hc-auburn', 'Auburn', '', '#8a3a1e'),
 	free('hairColour', 'hc-ginger', 'Ginger', '', '#c4622a'), free('hairColour', 'hc-blonde', 'Blonde', '', '#e0b86a'),
@@ -77,6 +89,8 @@ export const ITEMS: Item[] = [
 	shop('outfit', 'outfit-pirate', 'Pirate', '🏴‍☠️', 900, 260), shop('outfit', 'outfit-wizard', 'Wizard robe', '🧙', 1000, 280),
 	shop('outfit', 'outfit-astronaut', 'Astronaut', '👩‍🚀', 1200, 300), shop('outfit', 'outfit-knight', 'Knight armour', '🛡️', 1500, 350),
 	shop('outfit', 'outfit-hero', 'Superhero', '🦸', 1800, 400),
+	shop('outfit', 'outfit-chef', 'Chef', '👨‍🍳', 350, 150), shop('outfit', 'outfit-ninja', 'Ninja', '🥷', 700, 220),
+	shop('outfit', 'outfit-robot', 'Robot suit', '🤖', 1400, 320),
 
 	free('top', 'top-tee', 'T-shirt', '👕'), free('top', 'top-tank', 'Vest top', '🎽'),
 	shop('top', 'top-stripe', 'Stripy tee', '〰️', 80, 50), shop('top', 'top-hoodie', 'Hoodie', '🧥', 150, 100),
@@ -147,14 +161,15 @@ export const itemById = (id: string) => ITEMS.find((i) => i.id === id);
 /** What the avatar is wearing: one item id (or null for optional slots) per slot. */
 export type Look = Record<SlotId, string | null>;
 
-const none = { outfit: null, hat: null, glasses: null, neck: null, back: null, pads: null, pet: null };
+const none = { fur: null, outfit: null, hat: null, glasses: null, neck: null, back: null, pads: null, pet: null };
 export const DEFAULT_LOOKS: Record<string, Look> = {
-	pip: { skin: 'skin-2', eyes: 'eyes-hazel', hair: 'hair-long', hairColour: 'hc-brown', face: 'face-freckles', top: 'top-tee', topColour: 'tc-blue', bottom: 'bottom-jeans', bottomColour: 'bc-denim', shoes: 'shoes-sneakers', ride: 'board-plain', ...none },
-	elodie: { skin: 'skin-1', eyes: 'eyes-blue', hair: 'hair-ponytail', hairColour: 'hc-blonde', face: 'face-rosy', top: 'top-tee', topColour: 'tc-pink', bottom: 'bottom-shorts', bottomColour: 'bc-purple', shoes: 'shoes-sneakers', ride: 'board-plain', ...none }
+	pip: { head: 'head-kid', skin: 'skin-2', eyes: 'eyes-hazel', hair: 'hair-long', hairColour: 'hc-brown', face: 'face-freckles', top: 'top-tee', topColour: 'tc-blue', bottom: 'bottom-jeans', bottomColour: 'bc-denim', shoes: 'shoes-sneakers', ride: 'board-plain', ...none },
+	friend: { head: 'head-kid', skin: 'skin-3', eyes: 'eyes-brown', hair: 'hair-short', hairColour: 'hc-dark', face: null, top: 'top-tee', topColour: 'tc-green', bottom: 'bottom-jeans', bottomColour: 'bc-denim', shoes: 'shoes-sneakers', ride: 'board-plain', ...none },
+	elodie: { head: 'head-kid', skin: 'skin-1', eyes: 'eyes-blue', hair: 'hair-ponytail', hairColour: 'hc-blonde', face: 'face-rosy', top: 'top-tee', topColour: 'tc-pink', bottom: 'bottom-shorts', bottomColour: 'bc-purple', shoes: 'shoes-sneakers', ride: 'board-plain', ...none }
 };
 
 export function normaliseLook(look: Partial<Look> | null | undefined, playerId: string): Look {
-	const base = DEFAULT_LOOKS[playerId] ?? DEFAULT_LOOKS.pip;
+	const base = DEFAULT_LOOKS[playerId] ?? DEFAULT_LOOKS.friend;
 	const out = { ...base };
 	const src = { ...(look ?? {}) } as Partial<Look> & { board?: string };
 	if (src.board && !src.ride) src.ride = src.board; // older saves called it "board"

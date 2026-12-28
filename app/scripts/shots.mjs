@@ -25,6 +25,8 @@ await page.addInitScript(() => {
 page.on('pageerror', (e) => console.error('page error:', e.message));
 page.on('console', (m) => m.type() === 'error' && console.error('console:', m.text()));
 page.on('response', (r) => r.status() >= 400 && console.error('HTTP', r.status(), r.url()));
+// sign in: the family players get a picture password the first time (allowed without GROWNUP_PASSWORD)
+for (const name of ['Elodie', 'Pip']) await page.request.post(`${BASE}/api/who`, { data: { action: 'login', name, pin: [0, 1, 2, 3] } });
 await page.request.post(`${BASE}/api/maze/game`);
 
 for (const id of ROOMS) {
