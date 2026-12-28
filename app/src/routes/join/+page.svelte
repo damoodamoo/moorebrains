@@ -65,6 +65,7 @@
 
 <style>
 	main { height: 100vh; overflow-y: auto; display: flex; flex-direction: column; align-items: center; gap: 18px; padding: 34px 20px; }
+	main > * { flex-shrink: 0; }
 	.back { position: absolute; top: 20px; left: 100px; }
 	h1 { margin: 0; font-size: 84px; --c: var(--green); transform: rotate(-2deg); }
 	.steps { display: flex; gap: 10px; font-size: 22px; }

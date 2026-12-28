@@ -2,6 +2,7 @@ import { createHmac, timingSafeEqual } from 'node:crypto';
 import type { Handle } from '@sveltejs/kit/hooks';
 import { db } from '#lib/server/db.ts';
 import { readSession } from '#lib/server/auth.ts';
+import { gatePage } from '#lib/server/gate.ts';
 
 // Close SQLite cleanly when the container is stopped (see server.js).
 process.on('sveltekit:shutdown', () => db.close());
@@ -16,14 +17,7 @@ function same(a: string, b: string) {
 	return x.length === y.length && timingSafeEqual(x, y);
 }
 
-const page = (error = false) => `<!doctype html><html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1"><title>Moorebrains</title>
-<style>body{font-family:system-ui,sans-serif;background:#1b1530;color:#fff;display:grid;place-items:center;min-height:100vh;margin:0}
-form{display:grid;gap:12px;background:#2a2147;padding:28px;border-radius:14px;min-width:260px}
-input,button{font-size:18px;padding:10px;border-radius:8px;border:0}button{background:#f5c542;font-weight:700;cursor:pointer}
-p{margin:0;color:#ff8a8a}</style></head><body><form method="post" action="/__login">
-<h1 style="margin:0 0 4px">🧠 Moorebrains</h1><input type="password" name="password" placeholder="App password" autofocus required>
-${error ? '<p>Not quite, try again.</p>' : ''}<button>Let me in!</button></form></body></html>`;
+const page = (error = false) => gatePage(error);
 
 // Pages you can use before choosing who's playing.
 const OPEN = ['/who', '/join', '/api/who', '/avatar/lab', '/sats/bank', '/sats/img'];

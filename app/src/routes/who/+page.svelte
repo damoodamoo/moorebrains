@@ -72,6 +72,7 @@
 
 <style>
 	main { height: 100vh; overflow-y: auto; display: flex; flex-direction: column; align-items: center; gap: 26px; padding: 40px 20px; }
+	main > * { flex-shrink: 0; }
 	h1 { margin: 0; font-size: 92px; --c: var(--yellow); transform: rotate(-2deg); }
 	.kids { display: flex; gap: 30px; flex-wrap: wrap; justify-content: center; }
 	.kid { width: 230px; padding: 10px 10px 14px; transform: rotate(var(--t)); background: color-mix(in srgb, var(--c) 20%, #fff); }

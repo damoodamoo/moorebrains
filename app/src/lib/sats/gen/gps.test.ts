@@ -70,6 +70,19 @@ describe('GPS generator', () => {
 		}
 	});
 
+	it('has at least 30 different questions for every domain (so daily practice rarely repeats)', () => {
+		const key = (q: Q) => [q.prompt.join('|'), q.target ?? '', q.input.type === 'tick' ? [...q.input.options].sort().join('|') : ''].join('#');
+		for (const d of DOMAINS) {
+			const seen = new Set<string>();
+			for (let s = 0; s < 200; s++) seen.add(key(generate(d.code, [0, 0.5, 1][s % 3], s * 7919 + 13)));
+			expect(seen.size, `${d.code} (${d.name}) distinct questions`).toBeGreaterThanOrEqual(30);
+		}
+	});
+
+	it('every question says how to make a fresh one on the same topic', () => {
+		for (const q of all) expect(q.twin, q.id).toEqual({ subject: 'gps', domain: q.domains[0], difficulty: q.difficulty });
+	});
+
 	it('builds a 50-mark paper with no duplicates, getting harder', () => {
 		for (const seed of [1, 2, 3]) {
 			const p = gpsPaper(seed);

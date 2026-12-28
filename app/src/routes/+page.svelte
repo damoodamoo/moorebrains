@@ -118,6 +118,7 @@
 	</section>
 
 	<footer>
+		<a href="/comics">🎞️ My comics</a>
 		<a class="grown" href="/grownups/progress">Grown-ups: progress report →</a>
 	</footer>
 </main>

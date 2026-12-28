@@ -163,7 +163,16 @@ export async function readingPaper(year: string, r: Record<string, { pdf: string
 	const bodies = await Promise.all(secs.map(async (s) => { const b = await bookletBody(book.pdf, s.pages); return b.length > 200 ? b : bookletPages(book.text, s.pages); }));
 	const texts: ReadingText[] = secs.map((s, i) => ({
 		id: `${year}-${i + 1}`, year, n: i + 1, title: s.title, pages: Array.from({ length: s.pages[1] - s.pages[0] + 1 }, (_, k) => s.pages[0] + k),
-		body: bodies[i], questions: items.filter((it) => it.textId === `${year}-${i + 1}`).map((it) => it.id)
+		body: dedupeRuns(bodies[i]), questions: items.filter((it) => it.textId === `${year}-${i + 1}`).map((it) => it.id)
 	}));
 	return { items, texts };
+}
+
+/** the PDF text layer sometimes repeats a run of words straight after itself: keep one copy (per paragraph) */
+function dedupeRuns(body: string) {
+	return body.split(/\n\s*\n/).map((p) => {
+		let t = p.replace(/\s*\n\s*/g, ' ').trim(), prev;
+		do { prev = t; t = t.replace(/(\S.{24,}?)\s*\1/g, '$1'); } while (t !== prev);
+		return t;
+	}).filter(Boolean).join('\n\n');
 }

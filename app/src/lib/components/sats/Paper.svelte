@@ -52,7 +52,7 @@
 	<div class="qn">{n}</div>
 	<div class="body">
 		{#each q.prompt as line}<p class="prompt">{@html rich(line)}</p>{/each}
-		{#if q.image}<img class="fig" src={q.image} alt="" />{/if}
+		{#if q.image}<img class="fig" src={q.image} alt="" />{#if q.source === 'past'}<p class="boxnote">Write your answer in the box below.</p>{/if}{/if}
 
 		{#if q.input.type === 'number'}
 			<div class="sum">
@@ -116,7 +116,8 @@
 	.mk { align-self: end; justify-self: end; font-size: 16px; font-weight: 700; white-space: nowrap; border-top: 1px solid #111; padding-top: 4px; }
 	.prompt { margin: 0 0 10px; }
 	.target { margin: 18px 0 14px 18px; font-size: 23px; }
-	.fig { max-width: 100%; margin: 6px 0 12px; }
+	.fig { display: block; max-width: 100%; max-height: 420px; width: auto; object-fit: contain; object-position: left top; margin: 6px 0 12px; }
+	.boxnote { margin: 0 0 4px; font-size: 15px; color: #555; }
 	.sum { display: flex; align-items: center; gap: 12px; font-size: 30px; margin: 22px 0 10px 10px; flex-wrap: wrap; }
 	.sum :global(.frac) { display: inline-flex; flex-direction: column; align-items: center; vertical-align: middle; font-size: .8em; line-height: 1.1; margin: 0 3px; }
 	.sum :global(.frac > span:first-child) { border-bottom: 2px solid #111; padding: 0 4px; }

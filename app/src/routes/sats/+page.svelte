@@ -30,6 +30,7 @@
 	<header>
 		<a class="c-btn small ghost" href="/">← Moorebrains</a>
 		<h1 class="c-title">SATs Dash!</h1>
+		{#if data.onTrack}<div class="track c-sticker" class:yes={data.onTrack.yes} title={data.onTrack.subjects.map((x) => `${x.name}: ${x.ok ? 'on track' : 'getting there'}`).join(' · ')}>{data.onTrack.yes ? 'On track for 100+ ✓' : 'Getting there…'}</div>{/if}
 		<div class="count c-panel"><b>{weeks}</b> weeks<br />to SATs</div>
 	</header>
 
@@ -40,14 +41,15 @@
 			<div class="me c-panel" style="--c:{data.player.colour}">
 				<div class="av"><AvatarView look={data.player.look} anim="ride" rim={data.player.colour} zoom={1} /></div>
 				<div class="streak">🔥 {data.streak} day{data.streak === 1 ? '' : 's'}</div>
-				<small>daily streak</small>
+				<small>daily streak{data.freezeUsed ? ' · 🧊 freeze used this week' : ' · 1 freeze a week'}</small>
 			</div>
 
 			<button class="mode daily c-panel" disabled={busy} onclick={() => start('daily')}>
 				<span class="cap c-sticker">Every day</span>
 				<b class="c-title">Daily Dash</b>
 				<span>About 20 minutes: a maths warm-up, your trickiest topics, then a few to put right.</span>
-				{#if data.dailyToday}<em class="done">✓ Done today: go again for extra points!</em>{:else}<em class="go">START ➜</em>{/if}
+				{#if data.reviewsDue}<span class="due">🔁 {data.reviewsDue} to put right today</span>{/if}
+				{#if data.dailyToday}<em class="done"><span class="mstars">{#each [1, 2, 3] as k}<i class:on={k <= (data.stars ?? 0)}>★</i>{/each}</span> Done today: go again for more stars!</em>{:else}<em class="go">START ➜</em>{/if}
 			</button>
 
 			<div class="mode sprint c-panel">
@@ -60,6 +62,13 @@
 					<button class="c-btn small" style="--bg:var(--red)" disabled={busy} onclick={() => start('sprint', { n: 40 })}>Full paper</button>
 				</div>
 			</div>
+
+			<button class="mode probs c-panel" disabled={busy} onclick={() => start('problems')}>
+				<span class="cap c-sticker">Papers 2 &amp; 3</span>
+				<b class="c-title">Problem Solver</b>
+				<span>10 maths reasoning problems: money, time, shapes, charts and more.</span>
+				<em class="go">START ➜</em>
+			</button>
 
 			<button class="mode gym c-panel" disabled={busy} onclick={() => start('grammar')}>
 				<span class="cap c-sticker">GPS</span>
@@ -78,7 +87,7 @@
 				<p class="hint">Weakest first. Tap one for 8 questions that get harder as you go.</p>
 				<div class="grid">
 					{#each topics as t}
-						<button class="topic" disabled={busy} onclick={() => start('topic', { topic: t.code })} title={t.code}>
+						<button class="topic" disabled={busy} onclick={() => start('topic', { topic: t.code, kind: t.kind })} title={t.code}>
 							<span class="tn">{t.name}</span>
 							<span class="st">{#each [1, 2, 3, 4, 5] as k}<i class:on={k <= stars(t.rating, t.n)}>★</i>{/each}</span>
 						</button>
@@ -90,7 +99,9 @@
 				{#each data.recent as r}
 					<a class="run" href="/sats/play/{r.id}"><span>{r.label}</span><b>{r.ended_at ? `${r.score}/${r.max}` : 'carry on ➜'}</b><small>{ago(r.started_at)}</small></a>
 				{:else}<p class="hint">No runs yet. Start with today's Daily Dash!</p>{/each}
-				<p class="soon">Coming soon: Reading Room · Spelling Paper · Mock papers</p>
+				<a class="c-btn" style="--bg:var(--green); margin-top: 14px" href="/sats/reading">📖 Reading Room</a>
+				<a class="c-btn" style="--bg:var(--pink); margin-top: 10px" href="/comics">🎞️ My comics</a>
+				<p class="soon">Coming soon: Spelling Paper · Mock papers</p>
 			</div>
 		</section>
 	{/if}
@@ -98,14 +109,20 @@
 
 <style>
 	main { height: 100vh; overflow-y: auto; padding: 16px 40px 30px 100px; display: flex; flex-direction: column; gap: 22px; }
+	main > * { flex-shrink: 0; }
 	header { display: flex; align-items: center; gap: 22px; }
 	h1 { flex: 1; margin: 0; font-size: 72px; --c: #ff7a3a; transform: rotate(-2deg); }
+	.track { font-size: 22px; padding: 4px 14px; transform: rotate(-3deg); background: #fff3c4; }
+	.track.yes { background: #b8f5c8; }
 	.count { padding: 8px 18px; text-align: center; font-size: 20px; line-height: 1.1; transform: rotate(3deg); background: #fff3c4; }
 	.count b { font-family: 'Luckiest Guy'; font-size: 40px; }
-	.top { display: grid; grid-template-columns: 220px 1.3fr 1fr 1fr; gap: 26px; align-items: stretch; }
+	.top { display: grid; grid-template-columns: 210px 1.2fr 1fr 1fr 1fr; gap: 22px; align-items: stretch; }
 	.me { padding: 10px; text-align: center; background: color-mix(in srgb, var(--c) 18%, #fff); transform: rotate(-2deg); }
 	.av { height: 190px; }
 	.streak { font-family: 'Luckiest Guy'; font-size: 30px; }
+	.due { font-size: 18px; background: #fff; border: 2px solid #111; border-radius: 99px; padding: 0 10px; align-self: flex-start; }
+	.mstars i { font-style: normal; font-size: 26px; color: #e2ddd2; -webkit-text-stroke: 1.5px #111; }
+	.mstars i.on { color: var(--yellow); }
 	.mode { display: flex; flex-direction: column; gap: 10px; padding: 26px 20px 18px; text-align: left; font: inherit; font-size: 20px; color: #111; cursor: pointer; background: #fff; }
 	.mode:disabled { cursor: wait; }
 	button.mode:hover:not(:disabled) { transform: rotate(-1deg) scale(1.02); }
@@ -114,6 +131,7 @@
 	.daily { background: #ffe9d6; transform: rotate(-1deg); } .daily b { --c: #ff7a3a; }
 	.sprint { background: #e3f0ff; transform: rotate(1deg); } .sprint b { --c: var(--blue); }
 	.gym { background: #f0e6ff; transform: rotate(-.6deg); } .gym b { --c: var(--purple); }
+	.probs { background: #dcf7e6; transform: rotate(.8deg); } .probs b { --c: var(--green); }
 	.go { margin-top: auto; font-family: 'Luckiest Guy'; font-style: normal; font-size: 30px; color: var(--red); }
 	.done { margin-top: auto; font-style: normal; color: #157a3a; }
 	.pick { margin-top: auto; display: flex; gap: 8px; flex-wrap: wrap; }

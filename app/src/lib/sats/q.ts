@@ -33,7 +33,7 @@ export type QAnswer = {
 export type Q = {
 	id: string;
 	source: 'past' | 'generated' | 'authored';
-	subject: 'maths' | 'gps';
+	subject: 'maths' | 'gps' | 'reading';
 	paper: Paper; // which real paper it imitates: 'arithmetic' | 'gps1' | …
 	domains: string[]; // curriculum codes ("4C6b") or G-codes ("G5.9")
 	marks: number;
@@ -48,6 +48,10 @@ export type Q = {
 	image?: string;
 	/** 0 (first questions on a paper) … 1 (last, hardest) */
 	difficulty: number;
+	/** reading: the text this question is about (data/sats/texts/<id>.json or an authored text) */
+	textId?: string;
+	/** a fresh question on the same topic and level, for "have another go" (generated questions only) */
+	twin?: { subject: 'maths' | 'gps'; domain: string; difficulty: number };
 	/** where it came from, for grown-ups ("2019 Paper 1 Q14") */
 	ref?: string;
 };

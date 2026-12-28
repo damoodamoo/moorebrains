@@ -182,7 +182,11 @@ async function solveSats(label) {
 	const qs = JSON.parse(db.prepare('SELECT qs FROM sats_sessions WHERE id=?').get(id).qs);
 	const clean = (w) => w.toLowerCase().replace(/[^a-z0-9'-]/g, '');
 	let right = 0;
-	for (const [n, q] of qs.entries()) {
+	for (let n = 0; ; n++) {
+		// re-read each time: the dash adapts (later questions change after a streak) and retries get inserted
+		const now = JSON.parse(db.prepare('SELECT qs FROM sats_sessions WHERE id=?').get(id).qs);
+		if (n >= now.length) break;
+		const q = now[n]; qs.length = 0; qs.push(...now);
 		const a = q.answer, inp = q.input;
 		if (inp.type === 'number') await page.locator('.paper .box').fill(a.number[0]);
 		else if (inp.type === 'tick') for (const o of a.options) await page.locator('.paper .tickrow').filter({ has: page.locator('.opt', { hasText: o }) }).first().click();
@@ -222,15 +226,44 @@ await page.goto(`${BASE}/sats`, { waitUntil: 'networkidle' });
 await page.getByRole('button', { name: /Grammar Gym/ }).click();
 const gym = await solveSats('gym');
 if (gym.right === gym.total) ok(`SATs Grammar Gym: ${gym.right}/${gym.total} right, inputs used: ${gym.kinds.join(', ')}`); else fail(`grammar gym: ${gym.right}/${gym.total}`);
+// a wrong answer: the worked method, "have another go" (a fresh twin question), and a spaced review booked
+await page.goto(`${BASE}/sats`, { waitUntil: 'networkidle' });
+await page.getByRole('button', { name: '10', exact: true }).click();
+await page.waitForURL(/\/sats\/play\/\d+/);
+await page.locator('.paper .box').fill('999999');
+await page.getByRole('button', { name: /Check/ }).click();
+await page.locator('.fb').waitFor();
+await page.getByRole('button', { name: /Have another go/ }).click();
+await page.locator('.tags', { hasText: 'Another go' }).waitFor({ timeout: 5000 }).then(() => ok('wrong answer → "Have another go" gave a fresh question on the same topic'), () => fail('no another-go question'));
+const reviews = db.prepare(`SELECT COUNT(*) n FROM sats_review WHERE player_id='pip'`).get().n;
+if (reviews >= 1) ok(`the mistake is booked for spaced review (${reviews} due back tomorrow)`); else fail('no spaced review booked');
 const satsPts = db.prepare(`SELECT COALESCE(SUM(points),0) p FROM earnings WHERE player_id='pip' AND game='sats'`).get().p;
 if (satsPts > 0) ok(`SATs Dash paid ${satsPts} points into the shared wallet`); else fail('no SATs points earned');
+// Problem Solver (maths reasoning, Papers 2 & 3)
+await page.goto(`${BASE}/sats`, { waitUntil: 'networkidle' });
+await page.getByRole('button', { name: /Problem Solver/ }).click();
+const probs = await solveSats('problems');
+if (probs.right === probs.total) ok(`SATs Problem Solver: ${probs.right}/${probs.total} reasoning questions right`); else fail(`problem solver: ${probs.right}/${probs.total}`);
+// a full Daily Dash: arithmetic, reasoning and grammar mixed; ends with mission stars and a reward comic
 await page.goto(`${BASE}/sats`, { waitUntil: 'networkidle' });
 await page.getByRole('button', { name: /Daily Dash/ }).click();
-await page.waitForURL(/\/sats\/play\/\d+/);
-const daily = JSON.parse(db.prepare('SELECT qs FROM sats_sessions ORDER BY id DESC LIMIT 1').get().qs);
-const subj = new Set(daily.map((q) => q.subject));
-if (daily.length >= 20 && subj.has('maths') && subj.has('gps')) ok(`Daily Dash built: ${daily.length} questions (${daily.filter((q) => q.source === 'past').length} from past papers)`); else fail(`daily dash: ${daily.length} qs, subjects ${[...subj]}`);
-await shot('sats-daily');
+const daily = await solveSats('daily');
+const dq = JSON.parse(db.prepare('SELECT qs FROM sats_sessions WHERE id=?').get(daily.id).qs);
+const kinds = new Set(dq.map((q) => (q.subject === 'gps' ? 'grammar' : q.paper === 'arithmetic' ? 'arithmetic' : 'reasoning')));
+if (daily.right === daily.total && kinds.size === 3) ok(`Daily Dash: ${daily.right}/${daily.total} right, mixing ${[...kinds].join(', ')}`); else fail(`daily: ${daily.right}/${daily.total}, kinds ${[...kinds]}`);
+await page.locator('.end .stars i.on').first().waitFor({ timeout: 5000 }).then(async () => ok(`mission stars awarded: ${await page.locator('.end .stars i.on').count()} of 3`), () => fail('no mission stars'));
+await page.locator('.comic-wrap svg').first().waitFor({ timeout: 15000 }).then(() => ok('reward comic strip drawn at the end of the Daily Dash'), () => fail('no reward comic'));
+await page.waitForTimeout(4000); await shot('sats-daily-comic');
+const strips = db.prepare(`SELECT COUNT(*) n FROM comic_strips WHERE player_id='pip'`).get().n;
+await page.goto(`${BASE}/comics`, { waitUntil: 'networkidle' });
+if (strips === 1 && (await page.locator('svg').count()) > 0) ok('the comic is saved in My comics'); else fail(`comics saved: ${strips}`);
+// Reading Room: pick a text, the booklet and first question appear
+await page.goto(`${BASE}/sats/reading`, { waitUntil: 'networkidle' });
+await page.locator('button.book').first().click();
+await page.waitForURL(/\/sats\/reading\/\d+/, { timeout: 10000 }).then(async () => {
+	await page.locator('.paper').first().waitFor({ timeout: 8000 });
+	ok('Reading Room opens a text with its questions'); await shot('sats-reading');
+}, () => fail('Reading Room did not open a text'));
 
 await page.goto(`${BASE}/who`, { waitUntil: 'networkidle' }); await page.waitForTimeout(1500); await shot('who');
 // Friends: sign up through the real form, then see yourself on The Board

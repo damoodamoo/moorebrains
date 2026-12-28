@@ -2,7 +2,8 @@
 // Every question is built from a hand-written, tagged sentence bank, so the right answer is known
 // by construction. Wording follows the real papers ("Tick **one**.", "Circle the adverb…").
 import type { Q, QInput, QAnswer, Response } from '../q.ts';
-import { punctuate } from '../marking.ts';
+import { punctuate, normText } from '../marking.ts';
+import * as B from './gps-bank.ts';
 
 // ---------------------------------------------------------------- domains
 export const DOMAINS: { code: string; name: string }[] = [
@@ -664,8 +665,8 @@ const TEMPLATES: Record<string, T[]> = {
 };
 
 function fnTick(r: R, want: Fn): Built {
-	const right = pick(r, FUNCS[want]);
-	const others = (Object.keys(FUNCS) as Fn[]).filter((f) => f !== want).map((f) => pick(r, FUNCS[f]));
+	const right = pick(r, B.FUNCS_MORE[want]);
+	const others = (Object.keys(FUNCS) as Fn[]).filter((f) => f !== want).map((f) => pick(r, B.FUNCS_MORE[f]));
 	const what = { statement: 'a statement', question: 'a question', command: 'a command', exclamation: 'an exclamation' }[want];
 	const why = {
 		statement: 'A statement tells you something and ends with a full stop.',
@@ -675,6 +676,231 @@ function fnTick(r: R, want: Fn): Built {
 	}[want];
 	return tick(r, [`Which sentence is ${what}?`], right, others, why);
 }
+
+// ---------------------------------------------------------------- the big bank (gps-bank.ts)
+// banks with the same shape simply grow
+VERBS.push(...B.VERBS_MORE);
+VOICE.push(...B.VOICE_MORE);
+PREFIX.push(...B.PREFIX_MORE);
+SUFFIX.push(...B.SUFFIX_MORE);
+FAMILY.push(...B.FAMILY_MORE);
+SYN_CIRCLE.push(...B.SYN_CIRCLE_MORE);
+CERTAIN.push(...B.CERTAIN_MORE);
+CONTRACT.push(...B.CONTRACT_MORE.map((c) => ({ full: c.full, ok: [c.short, c.short.replace(/’/g, "'")], s: c.s, lv: c.lv })));
+
+/** one right sentence from a pool, three wrong ones from another (each wrong one is wrong on its own) */
+function poolTick(r: R, prompt: string[], rights: readonly (E<{ s: string }>)[], wrongs: readonly string[], method: string, d: number, target?: string): Built {
+	const right = choose(r, rights, d).s;
+	const wrong = shuffle(r, wrongs.filter((w) => normText(w) !== normText(right))).slice(0, 3);
+	return tick(r, prompt, right, wrong, method, target);
+}
+const unbracket = (s: string) => s.replace(/\[([^\]]+)\]/g, '$1');
+/** lower-case a sentence-start subject when something comes before it ("The dragon" → "the dragon", names stay) */
+const lc = (s: string) => (/^(The|My|Our|A|An|Some|Those|Every|We|They)\b/.test(s) ? s.charAt(0).toLowerCase() + s.slice(1) : s);
+
+// ---- word classes from the tagged sentences
+type Tok = { w: string; tag?: string; pre: string; post: string };
+const TAG_NAME: Record<string, string> = { n: 'noun', v: 'verb', a: 'adjective', d: 'determiner', p: 'preposition', adv: 'adverb', pr: 'pronoun', conj: 'conjunction', c: 'co-ordinating conjunction', sc: 'subordinating conjunction' };
+const COUNT = ['', 'one', 'two', 'three', 'four', 'five'];
+function toks(s: string): Tok[] {
+	return s.split(/\s+/).map((t) => {
+		const m = t.match(/^([“"(]*)(.*?)(?:\/([a-z]+))?([,.!?;:”")]*)$/)!;
+		return { pre: m[1], w: m[2], tag: m[3], post: m[4] };
+	});
+}
+const isClass = (tag: string | undefined, cls: string) => (cls === 'conj' ? tag === 'c' || tag === 'sc' : tag === cls);
+const plain = (ts: Tok[]) => ts.map((t) => t.pre + t.w + t.post).join(' ');
+function taggedCircle(r: R, d: number, cls: string, exactlyOne = false): Built | null {
+	const pool = B.TAGGED.filter((e) => { const n = toks(e.s).filter((t) => isClass(t.tag, cls)).length; return exactlyOne ? n === 1 : n >= 1; });
+	if (!pool.length) return null;
+	const ts = toks(choose(r, pool, d).s);
+	const n = ts.filter((t) => isClass(t.tag, cls)).length;
+	const marked = ts.map((t) => (isClass(t.tag, cls) ? `${t.pre}[${t.w}]${t.post}` : t.pre + t.w + t.post)).join(' ');
+	const name = TAG_NAME[cls];
+	const all = cls === 'n' || cls === 'd' || cls === 'pr';
+	const prompt = all ? `Circle all the ${name}s in the sentence below.` : n === 1 ? `Circle the ${name} in the sentence below.` : `Circle the ${COUNT[n] ?? n} ${name}s in the sentence below.`;
+	return circle([prompt], marked, WHY[cls]);
+}
+/** "Which word in the sentence below is an adverb?" – one of that class, three of other classes */
+function whichWord(r: R, d: number, cls: string): Built | null {
+	const pool = B.TAGGED.filter((e) => toks(e.s).some((t) => isClass(t.tag, cls)));
+	for (let tries = 0; tries < 30 && pool.length; tries++) {
+		const b = whichWordIn(r, toks(choose(r, pool, d).s), cls);
+		if (b) return b;
+	}
+	return null;
+}
+function whichWordIn(r: R, ts: Tok[], cls: string): Built | null {
+	const shown = (t: Tok, i: number) => (i === 0 && t.tag !== 'n' && t.w !== 'I' ? t.w.charAt(0).toLowerCase() + t.w.slice(1) : t.w);
+	const counts = new Map<string, number>();
+	ts.forEach((t, i) => counts.set(shown(t, i).toLowerCase(), (counts.get(shown(t, i).toLowerCase()) ?? 0) + 1));
+	const uniq = ts.map((t, i) => ({ t, w: shown(t, i) })).filter(({ t, w }) => t.tag && counts.get(w.toLowerCase()) === 1);
+	const rights = uniq.filter(({ t }) => isClass(t.tag, cls));
+	const others = uniq.filter(({ t }) => !isClass(t.tag, cls) && !(cls === 'conj' && (t.tag === 'c' || t.tag === 'sc')));
+	if (!rights.length || others.length < 3) return null;
+	// distractors from as many different classes as possible
+	const byTag = new Map<string, string[]>();
+	for (const o of shuffle(r, others)) byTag.set(o.t.tag!, [...(byTag.get(o.t.tag!) ?? []), o.w]);
+	const wrong: string[] = [];
+	for (let k = 0; wrong.length < 3 && k < 5; k++) for (const ws of byTag.values()) if (ws[k] && wrong.length < 3) wrong.push(ws[k]);
+	const name = TAG_NAME[cls];
+	return tick(r, [`Which word in the sentence below is ${/^[aeiou]/.test(name) ? 'an' : 'a'} ${name}?`], pick(r, rights).w, wrong, WHY[cls], plain(ts));
+}
+/** "Which sentence contains a preposition?" – the wrong sentences contain none */
+function containsTick(r: R, d: number, cls: string): Built | null {
+	const has = B.TAGGED.filter((e) => toks(e.s).some((t) => isClass(t.tag, cls)));
+	const none = B.TAGGED.filter((e) => !toks(e.s).some((t) => isClass(t.tag, cls))).map((e) => plain(toks(e.s)));
+	if (!has.length || none.length < 3) return null;
+	const name = TAG_NAME[cls];
+	return tick(r, [`Which sentence contains ${/^[aeiou]/.test(name) ? 'an' : 'a'} ${name}?`], plain(toks(choose(r, has, d).s)), shuffle(r, none).slice(0, 3), WHY[cls]);
+}
+const WHY: Record<string, string> = {
+	n: 'A noun names a person, place, thing or idea.',
+	v: 'A verb is a doing or being word.',
+	a: 'An adjective describes a noun.',
+	d: 'A determiner (a, an, the, this, those, some, every…) comes before a noun.',
+	p: 'A preposition shows where or when something is in relation to something else.',
+	adv: 'An adverb tells you how, when, where or how often something happens.',
+	pr: 'A pronoun (I, you, he, she, it, we, they, me, him, us, them…) replaces a noun.',
+	conj: 'A conjunction joins words, phrases or clauses.',
+	c: 'Co-ordinating conjunctions (for, and, nor, but, or, yet, so) join words or main clauses of equal importance.',
+	sc: 'Subordinating conjunctions (because, although, until, if, when…) introduce a subordinate clause.'
+};
+/** try a builder that may not apply; fall back to another */
+const either = (...bs: ((r: R, d: number) => Built | null)[]): T => (r, d) => { for (const b of bs) { const x = b(r, d); if (x) return x; } throw new Error('no question'); };
+
+// ---- the rest of the combinatorial templates
+const MORE: Record<string, T[]> = {
+	'G1.1': [either((r, d) => taggedCircle(r, d, 'n')), either((r, d) => whichWord(r, d, 'n'), (r, d) => taggedCircle(r, d, 'n'))],
+	'G1.2': [either((r, d) => taggedCircle(r, d, 'v')), either((r, d) => whichWord(r, d, 'v'), (r, d) => taggedCircle(r, d, 'v'))],
+	'G1.3': [either((r, d) => taggedCircle(r, d, 'a')), either((r, d) => whichWord(r, d, 'a'), (r, d) => taggedCircle(r, d, 'a')), either((r, d) => containsTick(r, d, 'a'), (r, d) => whichWord(r, d, 'a'))],
+	'G1.4': [either((r, d) => taggedCircle(r, d, 'conj', true)), either((r, d) => whichWord(r, d, 'conj'), (r, d) => taggedCircle(r, d, 'conj', true))],
+	'G1.5': [either((r, d) => taggedCircle(r, d, 'pr')), either((r, d) => whichWord(r, d, 'pr'), (r, d) => taggedCircle(r, d, 'pr')), either((r, d) => containsTick(r, d, 'pr'), (r, d) => whichWord(r, d, 'pr'))],
+	'G1.5a': [
+		(r) => { const pron = pick(r, B.POSS_PRONS), f = pick(r, B.POSS_FRAMES), thing = pick(r, B.THINGS); return circle(['Circle the possessive pronoun in the sentence below.'], f.replace('{thing}', thing).replace('{pron}', pron), 'Possessive pronouns (mine, yours, his, hers, ours, theirs) show who something belongs to.'); },
+		(r) => { const o = pick(r, B.OWNERS), thing = pick(r, B.THINGS); return text(['Complete the sentence below with the correct possessive pronoun.'], `The ${thing} belongs to ${o.who}. It is ________.`, [o.pron], 'Possessive pronouns (mine, yours, his, hers, ours, theirs) stand on their own to show who owns something.'); }
+	],
+	'G1.5b': [
+		(r, d) => { const e = choose(r, B.RELCL_RIGHT, d); return circle(['Circle the relative pronoun in the sentence below.'], e.s, 'A relative pronoun (who, which, that, whose) starts a relative clause about a noun.'); },
+		(r, d) => { const e = choose(r, B.REL_FRAMES, d); const opts = ['who', 'which', 'whose', 'where'].filter((o) => o !== e.right); return tick(r, ['Which relative pronoun correctly completes the sentence below?'], e.right, shuffle(r, opts), '“Who” is for people, “which” for things, and “whose” shows belonging.', e.frame); }
+	],
+	'G1.6': [either((r, d) => taggedCircle(r, d, 'adv')), either((r, d) => whichWord(r, d, 'adv'), (r, d) => taggedCircle(r, d, 'adv')), either((r, d) => containsTick(r, d, 'adv'), (r, d) => whichWord(r, d, 'adv'))],
+	'G1.6a': [(r, d) => poolTick(r, ['Which sentence begins with a fronted adverbial?'], B.FRONTED_RIGHT, B.FRONTED_WRONG, 'A fronted adverbial comes at the start of the sentence, says when, where or how, and is followed by a comma.', d)],
+	'G1.7': [either((r, d) => taggedCircle(r, d, 'p')), either((r, d) => whichWord(r, d, 'p'), (r, d) => taggedCircle(r, d, 'p')), either((r, d) => containsTick(r, d, 'p'), (r, d) => whichWord(r, d, 'p'))],
+	'G1.8': [either((r, d) => taggedCircle(r, d, 'd')), either((r, d) => whichWord(r, d, 'd'), (r, d) => taggedCircle(r, d, 'd'))],
+	'G1.9': [(r, d) => subjObj(r, d, 'subject'), (r, d) => subjObj(r, d, 'object')],
+	'G2.2': [(r, d) => poolTick(r, ['Which sentence must end with a question mark?'], B.QM_RIGHT, B.QM_WRONG, 'A question asks something directly. Sentences that only tell or report a question end with a full stop.', d)],
+	'G3.1': [(r, d) => poolTick(r, ['Which sentence contains a subordinate clause?'], B.SUBORD_RIGHT, B.SUBORD_WRONG, 'A subordinate clause (often starting with because, when, if, as, although) cannot stand on its own as a sentence.', d)],
+	'G3.1a': [(r, d) => poolTick(r, ['Which sentence contains a relative clause?'], B.RELCL_RIGHT.map((e) => ({ ...e, s: unbracket(e.s) })), B.RELCL_WRONG, 'A relative clause begins with a relative pronoun (who, which, that, whose) and adds information about a noun.', d)],
+	'G3.2': [(r, d) => poolTick(r, ['Which group of words is a noun phrase?'], B.NPHRASE_RIGHT, B.NPHRASE_WRONG, 'A noun phrase is built around a noun: the noun plus the words describing it.', d)],
+	'G3.3': [
+		either((r, d) => taggedCircle(r, d, 'c', true)),
+		(r) => tick(r, ['Which word is a co-ordinating conjunction?'], pick(r, B.COORDINATING), shuffle(r, B.SUBORDINATING).slice(0, 3), WHY.c)
+	],
+	'G3.4': [
+		either((r, d) => taggedCircle(r, d, 'sc', true)),
+		(r) => tick(r, ['Which word is a subordinating conjunction?'], pick(r, B.SUBORDINATING), shuffle(r, B.COORDINATING).slice(0, 3), WHY.sc)
+	],
+	'G4.1a': [(r, d) => { const e = choose(r, B.IRREGULAR, d); return text([`Complete the sentence below with the simple past tense of the verb ${say(e.verb)}.`], `${pick(r, B.PAST_WHEN)}, ${pick(r, B.PAST_WHO)} ________ ${e.rest}.`, [e.past], `The simple past of “${e.verb}” is “${e.past}”.`); }],
+	'G4.1b': [(r, d) => {
+		const e = choose(r, B.PERFECT, d), who = pick(r, B.PERFECT_WHO), aux = who.pl ? 'have' : 'has';
+		const ok = [`${aux} ${e.pp}`, ...(e.pp === 'learnt' ? [`${aux} learned`] : [])];
+		return text([`Complete the sentence below with the present perfect form of the verb ${say(e.verb)}.`], `${who.s} ________ ${e.rest}.`, ok, 'The present perfect is “has” or “have” plus the past participle.');
+	}],
+	'G4.1c': [(r, d) => poolTick(r, ['Which sentence contains a modal verb?'], B.MODAL_RIGHT, B.MODAL_WRONG, 'Modal verbs (can, could, may, might, must, should, will, would) show how likely or necessary something is.', d)],
+	'G4.2': [(r, d) => {
+		const v = choose(r, VERBS, d), future = r() < 0.4;
+		const clue = future ? pick(r, ['Tomorrow', 'Next week', 'Later today', 'Next summer']) : pick(r, ['Yesterday', 'Last summer', 'Two days ago', 'Last night', 'Earlier today']);
+		const perf = `${v.pl ? 'have' : 'has'} ${v.pp}`;
+		const right = future ? `will ${v.base}` : v.past;
+		const wrong = future ? [v.past, `${v.pl ? 'were' : 'was'} ${v.ing}`, perf] : [v.pl ? v.base : v.s3, `will ${v.base}`, perf];
+		return tick(r, ['Which verb correctly completes the sentence below?'], right, wrong, 'Look for time clues (yesterday, last night, tomorrow) to choose the right tense.', `${clue}, ${lc(v.subj)} ________ ${v.rest}.`);
+	}],
+	'G4.3': [
+		(r, d) => {
+			const e = choose(r, B.IF_WERE, d), s = pick(r, e.who ?? ['I', 'she', 'he']);
+			return tick(r, ['Which verb completes the sentence so that it uses the subjunctive form?'], 'were', s === 'I' ? ['was', 'am', 'be'] : ['was', 'is', 'be'], 'The subjunctive uses “were” after “if I…”, “if she…” and so on, for things that are imagined.', `If ${s} ________ ${e.cond}, ${e.then.replace('{s}', s)}.`);
+		},
+		(r, d) => { const e = choose(r, B.THAT_BASE, d); return tick(r, ['Which verb completes the sentence so that it uses the subjunctive form?'], e.base, [e.s3, e.past, e.ing], 'After words like “insists that” or “it is essential that”, the subjunctive uses the plain verb (“wear”, “be”).', `${e.lead} ${e.who} ________ ${e.rest}.`); }
+	],
+	'G5.1': [(r) => {
+		const f = pick(r, B.CAP_FRAMES).replace('{day}', pick(r, B.CAP_DAYS)).replace('{month}', pick(r, B.CAP_MONTHS)).replace('{person}', pick(r, B.CAP_PEOPLE)).replace('{name}', pick(r, B.CAP_NAMES)).replace('{place}', pick(r, B.CAP_PLACES));
+		return circle(['Circle all the words in the sentence below that should start with a capital letter.'], f, 'Capital letters start sentences and names of people, places, days and months.');
+	}],
+	'G5.3': [(r, d) => poolTick(r, ['Which sentence must end with a question mark?'], B.QM_RIGHT, B.QM_WRONG, 'Only direct questions end with a question mark.', d)],
+	'G5.5': [
+		(r, d) => {
+			const f = pick(r, B.LIST_FRAMES), k = d < 0.5 ? 3 : 4, items = shuffle(r, f.items).slice(0, k);
+			const list = items.slice(0, -1).map((it, i) => (i < k - 2 ? `${it}{,}` : it)).join(' ') + ` and ${items[k - 1]}`;
+			return punct(['Insert commas in the correct places in the sentence below.'], `${f.lead} ${list}${f.tail ? ' ' + f.tail : ''}.`, ['.', ';', ':'], 'In a list, put a comma between the items, but not before the final “and”.');
+		},
+		(r) => {
+			const [lead, pool] = pick(r, [['I bought', ['milk', 'bread', 'cheese', 'grapes', 'apples', 'yoghurt']], ['We saw', ['owls', 'badgers', 'foxes', 'rabbits', 'deer']], ['Mum packed', ['towels', 'sun cream', 'hats', 'sandwiches', 'a ball']], ['The shop sells', ['comics', 'sweets', 'pens', 'stickers', 'balloons']]] as const);
+			const [a, b, c, e] = shuffle(r, pool).slice(0, 4);
+			const right = `${lead} ${a}, ${b}, ${c} and ${e}.`;
+			const wrong = [`${lead} ${a} ${b}, ${c} and ${e}.`, `${lead}, ${a}, ${b}, ${c} and ${e}.`, `${lead} ${a}, ${b}, ${c} and, ${e}.`, `${lead} ${a} ${b} ${c} and ${e}.`, `${lead} ${a}, ${b} ${c}, and ${e}.`];
+			return tick(r, ['Which sentence is punctuated correctly?'], right, shuffle(r, wrong).slice(0, 3), 'In a list, put a comma between the items, but not before the final “and”.');
+		}
+	],
+	'G5.6a': [(r) => { const e = pick(r, B.PARENTHESIS); return punct(['Insert a pair of commas in the correct places in the sentence below.'], `${e.subj}{,} ${pick(r, e.extra)}{,} ${pick(r, e.rest)}.`, ['.', ';', ':'], 'A pair of commas goes around extra information that the sentence still makes sense without.'); }],
+	'G5.6b': [(r) => { const g = pick(r, B.FRONT_COMMA); return punct(['Insert a comma in the correct place in the sentence below.'], `${pick(r, g.adv)}{,} ${pick(r, g.clause)}.`, ['.', ';', ':'], 'Put a comma after a fronted adverbial at the start of a sentence.'); }],
+	'G5.7': [(r) => { const g = pick(r, B.SPEECH_PARTS); return punct(['Insert the missing inverted commas in the sentence below.'], `{“}${pick(r, g.speech)}{”} ${pick(r, g.said)}.`, ['“', '”', ','], 'Inverted commas go around the words that are actually spoken, including their punctuation.'); }],
+	'G5.8': [(r, d) => poolTick(r, ['Which sentence uses apostrophes correctly?'], B.APOS_RIGHT, B.APOS_WRONG, 'Apostrophes show missing letters (it’s = it is) or that something belongs to someone (the dog’s bowl). Plurals don’t need one.', d)],
+	'G5.9': [
+		(r) => { const e = pick(r, B.PARENTHESIS); return punct(['Insert a pair of brackets in the correct place in the sentence below.'], `${e.subj} {(}${pick(r, e.extra)}{)} ${pick(r, e.rest)}.`, ['(', ')', ','], 'Brackets go around extra information; the sentence must still make sense without it.'); },
+		(r) => {
+			const e = pick(r, B.PARENTHESIS), x = pick(r, e.extra).split(' '), rest = pick(r, e.rest).split(' ');
+			const right = `${e.subj} (${x.join(' ')}) ${rest.join(' ')}.`;
+			const wrong = [
+				`(${e.subj}) ${x.join(' ')} ${rest.join(' ')}.`,
+				`${e.subj} (${x.join(' ')} ${rest[0]}) ${rest.slice(1).join(' ')}.`.replace(' ).', ').'),
+				`${e.subj} (${x.join(' ')} ${rest.join(' ')}.`,
+				...(x.length > 1 ? [`${e.subj} ${x[0]} (${x.slice(1).join(' ')}) ${rest.join(' ')}.`, `${e.subj} (${x.slice(0, -1).join(' ')}) ${x.at(-1)} ${rest.join(' ')}.`] : [])
+			];
+			return tick(r, ['Which sentence uses brackets correctly?'], right, shuffle(r, wrong).slice(0, 3), 'Brackets go around the extra information only; the sentence must still make sense without it.');
+		}
+	],
+	'G5.10': [
+		(r) => { const e = pick(r, B.COLON_LISTS), [a, b, c] = shuffle(r, e.items).slice(0, 3); return punct(['Insert a colon in the correct place in the sentence below.'], `${e.lead}{:} ${a}, ${b} and ${c}.`, [';', ',', ' –'], 'A colon introduces a list after a main clause.'); },
+		(r, d) => { const e = choose(r, B.COLON_EXPLAIN, d); return punct(['Insert a colon in the correct place in the sentence below.'], e.s, [';', ',', ' –'], 'A colon can introduce an explanation after a main clause.'); }
+	],
+	'G5.11': [(r, d) => { const e = choose(r, B.CLAUSE_PAIRS, d); return punct(['Insert a semi-colon in the correct place in the sentence below.'], `${e.a}{;} ${e.b}.`, [':', ',', ' –'], 'A semi-colon joins two closely linked main clauses that could each be a sentence.'); }],
+	'G5.12': [(r, d) => { const e = choose(r, B.CLAUSE_PAIRS, d); return punct(['Insert a dash in the correct place in the sentence below.'], `${e.a} {–} ${e.b}.`, [',', ';', ':'], 'A single dash can separate two main clauses, often adding a surprise or an explanation.'); }],
+	'G5.13': [(r, d) => {
+		const s = choose(r, B.HYPHEN_RIGHT, d).s;
+		const compound = s.split(' ').find((w) => w.includes('-'))!;
+		const words = s.replace(compound, compound.replace('-', ' ')).split(' ');
+		const at = words.indexOf(compound.split('-')[0]);
+		const spots = shuffle(r, words.slice(0, -1).map((_, j) => j).filter((j) => j !== at && !/[,.!?]$/.test(words[j]))).slice(0, 3);
+		const wrong = spots.map((j) => [...words.slice(0, j), `${words[j]}-${words[j + 1]}`, ...words.slice(j + 2)].join(' '));
+		return tick(r, ['Which sentence uses a hyphen correctly?'], s, wrong, 'A hyphen joins words that work together as one describing word, or avoids confusion (re-cover / recover).');
+	}],
+	'G6.1': [(r, d) => {
+		const e = choose(r, B.SYNONYMS, d), syn = r() < 0.5;
+		const right = pick(r, syn ? e.syn : e.ant), wrong = shuffle(r, [...(syn ? e.ant : e.syn), ...e.other]).slice(0, 3);
+		return tick(r, [`Which word is ${syn ? 'a synonym' : 'an antonym'} of ${say(e.w)}?`], right, wrong, syn ? 'A synonym means the same or nearly the same.' : 'An antonym means the opposite.');
+	}],
+	'G6.4': [(r, d) => {
+		const e = choose(r, B.ROOTS_MORE, d);
+		const near: Record<string, string[]> = { see: ['look at'], 'look at': ['see'], sound: ['hear'], hear: ['sound'] };
+		const wrong = shuffle(r, B.ROOT_MEANINGS_MORE.filter((m) => m !== e.right && !(near[e.right] ?? []).includes(m))).slice(0, 3);
+		return tick(r, [`What does the root ${say(e.root)} mean in the word family below?`], e.right, wrong, `All of these words are linked to the meaning “${e.right}”.`, shuffle(r, e.words).slice(0, 3).join('   '));
+	}],
+	'G7.1': [(r, d) => poolTick(r, ['Which sentence is written in Standard English?'], B.STANDARD_RIGHT, B.STANDARD_WRONG, 'Standard English uses the verb form that agrees with the subject (we were, I did) and avoids double negatives.', d)],
+	'G7.2': [(r, d) => poolTick(r, ['Which sentence is the most formal?'], B.FORMAL_RIGHT, B.FORMAL_WRONG, 'Formal writing avoids slang, chatty words and contractions.', d)]
+};
+for (const [code, ts] of Object.entries(MORE)) TEMPLATES[code] = [...(TEMPLATES[code] ?? []), ...ts];
+
+function subjObj(r: R, d: number, want: 'subject' | 'object'): Built {
+	const e = choose(r, B.SUBJ_OBJ_MORE, d), when = pick(r, B.SUBJ_OBJ_WHEN);
+	const subj = when ? lc(e.subject) : e.subject;
+	const s = `${when ? when + ' ' : ''}${subj} ${e.verb} ${e.object} ${e.prep} ${e.place}.`;
+	const fourth = when ? when.replace(/,$/, '') : e.verb;
+	return want === 'subject'
+		? tick(r, ['What is the subject of the sentence below?'], subj, [e.object, e.place, fourth], 'The subject is who or what is doing the verb.', s)
+		: tick(r, ['What is the object of the sentence below?'], e.object, [subj, e.place, fourth], 'The object is who or what the verb is being done to.', s);
+}
+
 
 // ---------------------------------------------------------------- public API
 /** A fresh question for one G-code. Same (domain, difficulty, seed) always gives the same question. */
@@ -688,7 +914,8 @@ export function generate(domain: string, difficulty: number, seed: number): Q {
 		id: `gen-gps-${domain}-${seed}`,
 		source: 'generated', subject: 'gps', paper: 'gps1', domains: [domain], marks: 1,
 		prompt: b.prompt, target: b.target, input: b.input, answer: b.answer, method: [b.method],
-		difficulty: Math.max(0, Math.min(1, difficulty))
+		difficulty: Math.max(0, Math.min(1, difficulty)),
+		twin: { subject: 'gps', domain, difficulty: Math.max(0, Math.min(1, difficulty)) }
 	};
 	if (q.target === undefined) delete q.target;
 	SOLUTIONS.set(q, b.solve);
