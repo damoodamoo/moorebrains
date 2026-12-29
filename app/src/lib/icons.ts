@@ -47,6 +47,9 @@ export const ICONS = {
 	pad: svg(`<path d="M14 20 H50 C58 20 62 30 62 40 C62 50 56 54 50 50 L44 44 H20 L14 50 C8 54 2 50 2 40 C2 30 6 20 14 20 Z" fill="#2b6fff" ${S}/>
 		<path d="M16 30 V40 M11 35 H21" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
 		<circle cx="44" cy="31" r="3.5" fill="#ffcc00" stroke="#111" stroke-width="2"/><circle cx="51" cy="37" r="3.5" fill="#ff3b3b" stroke="#111" stroke-width="2"/>`),
+	/** change my name: a pencil */
+	pencil: svg(`<g transform="rotate(45 32 32)"><rect x="24" y="2" width="16" height="44" fill="#ffcc00" ${S}/><path d="M24 46 L32 62 L40 46 Z" fill="#ffd9a8" ${S}/><path d="M29.5 57 L32 62 L34.5 57 Z" fill="#111"/>
+		<rect x="24" y="2" width="16" height="9" fill="#ff7ac8" ${S}/><path d="M32 13 V44" stroke="#e0a800" stroke-width="2.5"/></g>`),
 	/** sound on: a loudspeaker with wobbly waves */
 	soundOn: svg(`<path d="M6 24 H16 L30 12 V52 L16 40 H6 Z" fill="#ffcc00" ${S}/>
 		<path d="M38 24 C42 28 42 36 38 40 M45 18 C52 26 52 38 45 46 M52 12 C62 24 62 40 52 52" fill="none" ${S} stroke="#2b6fff"/>`),

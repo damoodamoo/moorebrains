@@ -7,6 +7,7 @@
 	import { ITEMS, SLOTS, itemById, type Item, type Look, type SlotId } from '#lib/avatar/catalog.ts';
 	import { post } from '#lib/api.ts';
 	import { music } from '#lib/audio/music.ts';
+	import { ICONS } from '#lib/icons.ts';
 
 	let { data } = $props();
 
@@ -49,6 +50,21 @@
 		const base = animal ? `${animal.name}-${me.name}` : me.name;
 		return (me.look.outfit && TITLES[me.look.outfit]?.(base)) || base;
 	});
+	// change your own name
+	let naming = $state(false), newName = $state(''), nameErr = $state(''), nameBusy = $state(false);
+	function startRename() { newName = me.name; nameErr = ''; naming = true; music.click(); }
+	async function rename(e: SubmitEvent) {
+		e.preventDefault();
+		if (nameBusy) return;
+		if (newName.trim() === me.name) { naming = false; return; }
+		nameBusy = true;
+		type Renamed = { ok: boolean; name?: string; reason?: string };
+		const r: Renamed = await post<Renamed>('/api/avatar', { action: 'rename', playerId: me.id, name: newName }).catch(() => ({ ok: false, reason: 'Oops, try again!' }));
+		nameBusy = false;
+		if (!r.ok) { nameErr = r.reason ?? 'Hmm, try another name.'; music.wrong(); return; }
+		me.name = r.name!; naming = false; music.crystal(); view?.play('cheer');
+		say(`Hello, ${me.name}! ✨`);
+	}
 	function surprise() {
 		const pick = <T,>(a: T[]) => a[Math.floor(Math.random() * a.length)];
 		me.look.head = pick(ITEMS.filter((i) => i.slot === 'head' && owned(i))).id;
@@ -133,7 +149,17 @@
 	</header>
 
 	<section class="stage c-panel" style="--c:{me.colour}">
-		<div class="hero c-title" data-testid="hero-name">{heroName}!</div>
+		{#if naming}
+			<form class="rename" onsubmit={rename}>
+				<label for="newname">My name is…</label>
+				<input id="newname" bind:value={newName} maxlength="14" autocomplete="off" spellcheck="false" />
+				<button class="c-btn small" style="--bg:var(--green)" disabled={nameBusy}>Save</button>
+				<button type="button" class="c-btn small ghost" onclick={() => (naming = false)}>Cancel</button>
+				{#if nameErr}<p class="c-bubble err">{nameErr}</p>{/if}
+			</form>
+		{:else}
+			<div class="hero c-title" data-testid="hero-name">{heroName}! <button class="pencil" onclick={startRename} title="Change my name" aria-label="Change my name">{@html ICONS.pencil}</button></div>
+		{/if}
 		<div class="inner">
 			{#key me.id}
 				<div class="holder"><AvatarView bind:this={view} look={me.look} anim={ride ? 'ride' : 'idle'} roam rim={me.colour} zoom={0.82} focus={0.58} {confetti} /></div>
@@ -231,6 +257,13 @@
 	.holder { position: absolute; inset: 0; }
 	.wallet { position: absolute; top: -14px; left: 18px; font-size: 22px; padding: 2px 14px; z-index: 3; }
 	.wallet b { font-family: 'Luckiest Guy'; font-size: 28px; }
+	.pencil { pointer-events: auto; vertical-align: middle; display: inline-grid; place-items: center; background: #fff; border: 3px solid #111; border-radius: 50%; width: 40px; height: 40px; padding: 0; cursor: pointer; box-shadow: 2px 2px 0 #111; transform: rotate(6deg); }
+	.pencil :global(.cico) { width: 26px; height: 26px; vertical-align: 0; }
+	.pencil:hover { transform: rotate(-6deg) scale(1.1); }
+	.rename { position: absolute; top: 58px; left: 20px; right: 150px; z-index: 4; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; background: #fff; border: 4px solid #111; border-radius: 14px; padding: 10px 12px; box-shadow: 4px 4px 0 #111; }
+	.rename label { font-family: 'Luckiest Guy', cursive; font-size: 18px; width: 100%; }
+	.rename input { flex: 1; min-width: 0; font: inherit; font-size: 22px; padding: 4px 10px; border: 3px solid #111; border-radius: 10px; }
+	.rename .err { width: 100%; margin: 4px 0 0; color: #c00; }
 	.hero { position: absolute; top: 64px; left: 24px; right: 150px; z-index: 3; font-size: 34px; --c: var(--yellow); transform: rotate(-2deg); pointer-events: none; }
 	.earned { position: absolute; top: 34px; left: 24px; font-size: 18px; z-index: 3; }
 	.controls { position: absolute; top: 18px; right: 18px; display: flex; flex-direction: column; gap: 10px; z-index: 3; }
@@ -280,6 +313,7 @@
 	/* portrait tablets and phones: the stage on top, the clothes rail underneath, and the page scrolls.
 	   "I'm done!" floats at the bottom so it's always in reach */
 	@media (max-width: 900px) {
+		.rename { right: 12px; }
 		.shop { overflow: hidden auto; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto auto auto; gap: 22px; padding: 0 20px 100px; }
 		.welcome { order: 3; flex-basis: 100%; }
 		.stage { height: min(520px, 56vh); }

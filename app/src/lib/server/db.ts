@@ -97,14 +97,27 @@ const BY_YEAR: Record<number, { lists: ListId[]; input: 'type' | 'tiles'; crysta
 	3: { lists: ['y34', 'y2'], input: 'type', crystal_at: 7 }, 4: { lists: ['y34', 'y2'], input: 'type', crystal_at: 7 },
 	5: { lists: ['y56', 'y34'], input: 'type', crystal_at: 8 }, 6: { lists: ['y56', 'y34', 'ks2'], input: 'type', crystal_at: 8 }
 };
-const BAD = /(poo|wee|bum|fart|sex|kill|die|hate|stupid|idiot|dumb|fuck|shit|crap|piss|dick|cock|cunt|bitch|nazi)/i;
-export function nameProblem(name: string): string | null {
+// really rude words are blocked anywhere in a name; milder ones only as a whole word (with a silly ending),
+// so real names like Elodie, Killian, Peacock or Essex are fine
+const RUDE = /(fuck|shit|cunt|bitch|nazi|wank|twat)/i;
+const SILLY = /\b(poo|poop|wee|bum|butt|fart|sex|kill|die|dead|hate|stupid|idiot|dumb|crap|piss|dick|cock|willy)(s|y|ie|ies|er|head|face|hole)?\b/i;
+const BAD = { test: (n: string) => RUDE.test(n) || SILLY.test(n) };
+/** what's wrong with a name, if anything (`self` = the player renaming, who may keep or re-case their own) */
+export function nameProblem(name: string, self?: string): string | null {
 	const n = name.trim();
 	if (n.length < 2 || n.length > 14) return 'Pick a name with 2 to 14 letters.';
 	if (!/^[A-Za-z][A-Za-z '-]*$/.test(n)) return 'Just letters please (spaces and - are OK).';
 	if (BAD.test(n)) return 'Hmm, pick a different name.';
-	if (db.prepare(`SELECT 1 FROM players WHERE lower(name)=lower(?)`).get(n)) return 'Someone already has that name. Try adding a letter!';
+	if (db.prepare(`SELECT 1 FROM players WHERE lower(name)=lower(?) AND id IS NOT ?`).get(n, self ?? null)) return 'Someone already has that name. Try adding a letter!';
 	return null;
+}
+/** A player picks a new name (their id stays the same, so all their progress comes with them). */
+export function renamePlayer(id: string, name: string): { ok: true; name: string } | { ok: false; reason: string } {
+	const n = name.trim().replace(/\s+/g, ' ');
+	const problem = nameProblem(n, id);
+	if (problem) return { ok: false, reason: problem };
+	db.prepare(`UPDATE players SET name=? WHERE id=?`).run(n, id);
+	return { ok: true, name: n };
 }
 /** Sign up: every new player starts their own household. */
 export function createPlayer(o: { name: string; year: number; colour: string; pin: number[] }) {
@@ -116,10 +129,30 @@ export function createPlayer(o: { name: string; year: number; colour: string; pi
 		.run(id, name, o.year, '⭐', o.colour, JSON.stringify([...y.lists, `custom-${id}`]), y.input, y.crystal_at, id, hashPin(o.pin), now());
 	return id;
 }
+/** Remove a player and everything of theirs: every table with a player_id (points, shop, SATs runs,
+ *  bosses, comics…), plus their household's maze games if nobody's left in it. Ids come from names,
+ *  so anything left behind would be inherited by the next person to sign up with the same name.
+ *  Foreign keys are on, so rows are deleted children-first (answers before sessions, and so on). */
 export function removePlayer(id: string) {
+	const tables = (db.prepare(`SELECT name FROM sqlite_master WHERE type='table'`).all() as { name: string }[]).map((r) => r.name);
+	const parents = new Map(tables.map((t) => [t, (db.prepare(`SELECT "table" AS p FROM pragma_foreign_key_list(?)`).all(t) as { p: string }[]).map((r) => r.p)]));
+	const hasPlayer = (t: string) => (db.prepare(`SELECT 1 FROM pragma_table_info(?) WHERE name='player_id'`).get(t) ? true : false);
+	// children first: a table goes once nothing still waiting refers to it
+	const order: string[] = [], waiting = new Set(tables);
+	while (waiting.size) {
+		const next = [...waiting].filter((t) => ![...waiting].some((o) => o !== t && parents.get(o)!.includes(t)));
+		for (const t of next.length ? next : [...waiting]) { order.push(t); waiting.delete(t); }
+	}
 	db.transaction(() => {
-		for (const t of ['purchases', 'earnings']) db.prepare(`DELETE FROM ${t} WHERE player_id=?`).run(id);
+		const household = (db.prepare(`SELECT household FROM players WHERE id=?`).get(id) as { household: string } | undefined)?.household;
+		const maze = tables.includes('run_words') && tables.includes('room_runs') && tables.includes('games');
+		if (maze) db.prepare(`DELETE FROM run_words WHERE run_id IN (SELECT id FROM room_runs WHERE player_id=?)`).run(id);
+		for (const t of order) if (t !== 'players' && hasPlayer(t)) db.prepare(`DELETE FROM "${t}" WHERE player_id=?`).run(id);
 		db.prepare(`DELETE FROM players WHERE id=?`).run(id);
+		if (maze && household && !db.prepare(`SELECT 1 FROM players WHERE household=?`).get(household)) {
+			db.prepare(`DELETE FROM run_words WHERE run_id IN (SELECT r.id FROM room_runs r JOIN games g ON g.id=r.game_id WHERE g.household=?)`).run(household);
+			db.prepare(`DELETE FROM games WHERE household=?`).run(household);
+		}
 	})();
 }
 export function saveThumb(id: string, dataUrl: string) {
