@@ -1,6 +1,7 @@
 <script lang="ts">
 	import '../app.css';
 	import '#lib/styles/comic.css';
+	import { ICONS } from '#lib/icons.ts';
 	import { music } from '#lib/audio/music.ts';
 	import ParentsPanel from '#lib/components/ParentsPanel.svelte';
 	import { onMount, tick } from 'svelte';
@@ -56,11 +57,15 @@
 <ParentsPanel />
 
 
-<button class="mute" onclick={() => { toggle(); if (!muted) music.honk(); }} title={muted ? 'Sound effects on' : 'Sound effects off'} aria-label={muted ? 'Turn sound effects on' : 'Turn sound effects off'}>{muted ? '🔇' : '🔊'}</button>
+<button class="mute" onclick={() => { toggle(); if (!muted) music.honk(); }} title={muted ? 'Sound effects on' : 'Sound effects off'} aria-label={muted ? 'Turn sound effects on' : 'Turn sound effects off'}>{@html muted ? ICONS.soundOff : ICONS.soundOn}</button>
 
 <style>
 	.mute {
-		position: fixed; right: 14px; bottom: 14px; z-index: 100; width: 48px; height: 48px; border-radius: 50%;
-		border: 2px solid #ffffff33; background: #000a; font-size: 22px; cursor: pointer;
+		position: fixed; right: 14px; bottom: 14px; z-index: 100; width: 52px; height: 52px; border-radius: 50%;
+		display: grid; place-items: center; padding: 0; border: 3px solid #111; background: #fff;
+		box-shadow: 3px 3px 0 #111; cursor: pointer; transform: rotate(-6deg); transition: transform .12s;
 	}
+	.mute :global(.cico) { width: 32px; height: 32px; vertical-align: 0; }
+	.mute:hover { transform: rotate(4deg) scale(1.08); }
+	.mute:active { transform: scale(.92); box-shadow: 1px 1px 0 #111; }
 </style>

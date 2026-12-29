@@ -67,6 +67,7 @@
 	function wear(it: Item | null) {
 		music.click();
 		me.look[slot] = it ? it.id : null;
+		if (slot === 'ride') ride = !!it; // hop on to try it out (or off, for none)
 		if (it && !owned(it)) say(unlocked(it) ? `Trying on ${it.name} — buy it to keep it!` : `Just looking! ${it.name} unlocks at ${it.unlockAt} points.`);
 	}
 
@@ -135,7 +136,7 @@
 		<div class="hero c-title" data-testid="hero-name">{heroName}!</div>
 		<div class="inner">
 			{#key me.id}
-				<div class="holder"><AvatarView bind:this={view} look={me.look} anim={ride ? 'ride' : 'idle'} spin rim={me.colour} zoom={0.82} focus={0.58} {confetti} /></div>
+				<div class="holder"><AvatarView bind:this={view} look={me.look} anim={ride ? 'ride' : 'idle'} roam rim={me.colour} zoom={0.82} focus={0.58} {confetti} /></div>
 			{/key}
 		</div>
 		<div class="wallet c-sticker">⭐ <b data-testid="balance">{me.wallet.balance}</b> points to spend</div>
@@ -158,7 +159,6 @@
 				<span class="c-sticker ok">✓ Saved</span>
 			{/if}
 		</div>
-		<small class="drag">drag to turn around</small>
 	</section>
 
 	<section class="racks">
@@ -236,7 +236,6 @@
 	.controls { position: absolute; top: 18px; right: 18px; display: flex; flex-direction: column; gap: 10px; z-index: 3; }
 	.savebar { position: absolute; bottom: 18px; left: 50%; transform: translateX(-50%); display: flex; gap: 10px; align-items: center; white-space: nowrap; z-index: 3; }
 	.warn { font-size: 19px; } .ok { font-size: 20px; }
-	.drag { position: absolute; bottom: 74px; left: 50%; transform: translateX(-50%); opacity: .55; font-size: 18px; z-index: 3; }
 
 	.racks { display: flex; flex-direction: column; gap: 14px; min-height: 0; }
 	.groups { display: flex; gap: 10px; }
@@ -277,7 +276,6 @@
 		.controls { top: auto; bottom: 66px; left: 8px; right: 8px; flex-direction: row; flex-wrap: wrap; justify-content: center; gap: 6px; }
 		.controls :global(.c-btn) { font-size: 15px; padding: 4px 10px 1px; }
 		.savebar { bottom: 12px; }
-		.drag { display: none; }
 	}
 	/* portrait tablets and phones: the stage on top, the clothes rail underneath, and the page scrolls.
 	   "I'm done!" floats at the bottom so it's always in reach */

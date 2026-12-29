@@ -9,6 +9,7 @@
 	import CatHero from '#lib/components/CatHero.svelte';
 	import { VILLAINS } from '#lib/sats/villains.ts';
 	import { post } from '#lib/api.ts';
+	import { ICONS } from '#lib/icons.ts';
 
 	let { data } = $props();
 	const LETTERS = 'SATs CATS'.split('');
@@ -28,7 +29,19 @@
 	const caught = $derived(data.wanted?.filter((w) => w.caught).length ?? 0);
 	const file = $derived(suspect ? { v: VILLAINS[suspect], w: data.wanted!.find((w) => w.id === suspect)! } : null);
 
-	onMount(() => music.play('maze'));
+	// full screen (handy on a tablet); hidden where the browser can't do it (iPhone Safari)
+	let canFull = $state(false), full = $state(false);
+	onMount(() => {
+		music.play('maze');
+		canFull = !!document.fullscreenEnabled;
+		const sync = () => (full = !!document.fullscreenElement);
+		sync(); document.addEventListener('fullscreenchange', sync);
+		return () => document.removeEventListener('fullscreenchange', sync);
+	});
+	function toggleFull() {
+		if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
+		else document.documentElement.requestFullscreen().catch(() => {});
+	}
 
 	// start a SATs Dash run straight from the hub
 	let busy = $state(false);
@@ -76,8 +89,8 @@
 			</a>
 			<div class="nm">{p.name}</div>
 			<div class="pts" title="Points from every game, to spend in the Style Studio">⭐ {p.wallet.balance} <small>points</small></div>
-			{#if data.sats}<div class="streak" title="Days in a row of SATs practice (one missed day a week is forgiven)">🔥 {data.sats.streak} <small>day streak</small></div>{/if}
-			<a class="studio" href="/avatar?player={p.id}">✨ Style Studio</a>
+			{#if data.sats}<div class="streak" title="Days in a row of SATs practice (one missed day a week is forgiven)">{@html ICONS.flame} {data.sats.streak} <small>day streak</small></div>{/if}
+			<a class="studio" href="/avatar?player={p.id}">{@html ICONS.studio} Style Studio</a>
 			<div class="switch">
 				{#each data.others as o}<a href="/who?switch={o.id}" style="--c:{o.colour}" title="Switch to {o.name}">{o.name}</a>{/each}
 				<a class="new" href="/who">+ Who's playing?</a>
@@ -144,33 +157,33 @@
 			<div class="minis">
 				<div class="panel mission mini sprint">
 					<span class="cap">Paper 1</span>
-					<span class="ico" aria-hidden="true">⚡</span>
+					<span class="ico">{@html ICONS.sprint}</span>
 					<h3>Arithmetic Sprint</h3>
 					<p>Calculations against the clock!</p>
 					<span class="pick"><button class="n" disabled={busy} onclick={() => start('sprint', { n: 10 })}>10</button><button class="n" disabled={busy} onclick={() => start('sprint', { n: 20 })}>20</button></span>
 				</div>
 				<button class="panel mission mini probs" disabled={busy} onclick={() => start('problems')}>
 					<span class="cap">Papers 2 &amp; 3</span>
-					<span class="ico" aria-hidden="true">🧩</span>
+					<span class="ico">{@html ICONS.probs}</span>
 					<h3>Problem Solver</h3>
 					<p>Money, time, shapes and charts.</p>
 				</button>
 				<button class="panel mission mini gym" disabled={busy} onclick={() => start('grammar')}>
 					<span class="cap">GPS</span>
-					<span class="ico" aria-hidden="true">💪</span>
+					<span class="ico">{@html ICONS.gym}</span>
 					<h3>Grammar Gym</h3>
 					<p>15 grammar &amp; punctuation questions.</p>
 				</button>
 				<a class="panel mission mini reading" href="/sats/reading">
 					<span class="cap">Reading</span>
-					<span class="ico" aria-hidden="true">📖</span>
+					<span class="ico">{@html ICONS.reading}</span>
 					<h3>Reading Room</h3>
 					<p>Read a story, then answer questions.</p>
 				</a>
 			</div>
 			<div class="more">
-				<a class="real" href="/sats/practice">📝 Real practice papers</a>
-				<a href="/sats">🎯 Topic training &amp; recent runs</a>
+				<a class="real" href="/sats/practice">{@html ICONS.paper} Real practice papers</a>
+				<a href="/sats">{@html ICONS.target} Topic training &amp; recent runs</a>
 			</div>
 		</div>
 		{:else}
@@ -231,8 +244,12 @@
 		</a>
 	{/if}
 
+	{#if canFull}
+		<button class="full" class:solo={!data.sats} onclick={toggleFull} title={full ? 'Leave full screen' : 'Full screen'} aria-label={full ? 'Leave full screen' : 'Go full screen'}>{@html full ? ICONS.fullOff : ICONS.fullOn}</button>
+	{/if}
+
 	<footer>
-		<a href="/comics">🎞️ My comics</a>
+		<a href="/comics">{@html ICONS.comics} My comics</a>
 		<a class="grown" href="/grownups/progress">Grown-ups: progress report →</a>
 	</footer>
 </main>
@@ -252,7 +269,7 @@
 	.d { position: absolute; width: 70px; filter: url(#wobble2); animation: bob 4s ease-in-out infinite; }
 	.d1 { left: 5%; top: 6%; width: 64px; } .d2 { right: 6%; top: 22%; width: 110px; animation-delay: -1s; }
 	.d3 { left: 9%; bottom: 14%; width: 58px; animation-delay: -2s; } .d4 { left: 4%; bottom: 4%; animation-delay: -.5s; }
-	.d5 { right: 18%; top: 4%; width: 44px; animation-delay: -3s; } .d6 { left: 16%; top: 30%; width: 90px; animation-delay: -1.5s; }
+	.d5 { right: 23%; top: 4%; width: 44px; animation-delay: -3s; } .d6 { left: 16%; top: 30%; width: 90px; animation-delay: -1.5s; }
 	.sfx { position: absolute; font-family: 'Luckiest Guy'; font-size: 34px; color: #fff; -webkit-text-stroke: 2px #111; text-shadow: 4px 4px 0 #111; transform: rotate(var(--r, -12deg)); }
 	.s1 { left: 2.5%; top: 26%; --r: -14deg; color: #22c55e; } .s2 { right: 2%; top: 13%; --r: 10deg; color: #ff3b3b; } .s3 { right: 6%; bottom: 3%; --r: -6deg; color: #2b6fff; font-size: 28px; }
 
@@ -320,7 +337,9 @@
 	.mission .go { display: inline-block; margin-top: auto; }
 	.minis { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 26px 24px; }
 	.mini { justify-content: center; gap: 2px; padding: 16px 12px 12px; }
-	.mini .ico { font-size: 40px; line-height: 1; }
+	.mini .ico { display: block; width: 60px; height: 60px; line-height: 0; transform: rotate(-4deg); }
+	.mini .ico :global(.cico) { width: 100%; height: 100%; vertical-align: 0; }
+	.mini:nth-child(even) .ico { transform: rotate(5deg); }
 	.mini h3 { margin: 2px 0 0; font-family: 'Luckiest Guy'; font-weight: 400; font-size: 27px; line-height: 1; color: var(--mc); -webkit-text-stroke: 2px #111; paint-order: stroke fill; text-shadow: 3px 3px 0 #111; }
 	.mini p { margin: 4px 0 0; font-size: 19px; line-height: 1.1; }
 	.sprint { --mc: #2b6fff; background: #e3f0ff; transform: rotate(1.2deg); cursor: default; }
@@ -359,7 +378,7 @@
 		.daily p { font-size: 20px; }
 		.minis { gap: 28px 20px; }
 		.mini { padding: 14px 10px 10px; }
-		.mini .ico { font-size: 30px; }
+		.mini .ico { width: 48px; height: 48px; }
 		.mini h3 { font-size: 23px; }
 		.mini p { font-size: 17px; }
 		.board li { font-size: 19px; padding: 2px 6px; }
@@ -377,6 +396,16 @@
 		footer { margin-bottom: 6px; }
 	}
 
+	/* top-right, next to the SATs countdown (or in the corner when there isn't one) */
+	.full {
+		position: absolute; top: 32px; right: 200px; z-index: 3; width: 52px; height: 52px; border-radius: 12px;
+		display: grid; place-items: center; padding: 0; border: 3px solid #111; background: #fff;
+		box-shadow: 3px 3px 0 #111; cursor: pointer; transform: rotate(5deg); transition: transform .12s;
+	}
+	.full :global(.cico) { width: 30px; height: 30px; vertical-align: 0; }
+	.full:hover { transform: rotate(-4deg) scale(1.08); }
+	.full:active { transform: scale(.92); box-shadow: 1px 1px 0 #111; }
+	.full.solo { right: 40px; }
 	footer { display: flex; gap: 26px; align-items: center; margin-bottom: 16px; font-size: 22px; z-index: 1; }
 	footer a { color: #111; }
 	footer .grown { font-size: 17px; opacity: .65; }
@@ -442,6 +471,8 @@
 	}
 	/* ---- tablet portrait / small tablets (≤900px): one column, countdown under the header ---- */
 	@media (max-width: 900px) {
+		.full, .full.solo { top: 14px; right: 14px; width: 46px; height: 46px; }
+		.full :global(.cico) { width: 26px; height: 26px; }
 		main { padding: 0 18px 90px 18px; }
 		header { margin-top: 14px; }
 		.mascot { position: static; width: 110px; margin-bottom: 8px; }

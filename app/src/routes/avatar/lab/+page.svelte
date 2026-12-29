@@ -9,7 +9,7 @@
 	const anim = (q.get('anim') ?? 'idle') as Anim;
 </script>
 
-<div class="lab"><AvatarView {look} {anim} spin yaw0={Number(q.get('yaw') ?? 0)} zoom={Number(q.get('zoom') ?? 1)} focus={Number(q.get('focus') ?? 0.62)} /></div>
+<div class="lab"><AvatarView {look} {anim} roam yaw0={Number(q.get('yaw') ?? 0)} zoom={Number(q.get('zoom') ?? 1)} focus={Number(q.get('focus') ?? 0.62)} /></div>
 
 <style>
 	.lab { position: fixed; inset: 0; background: radial-gradient(circle at 50% 70%, #3a3570, #14162e); }

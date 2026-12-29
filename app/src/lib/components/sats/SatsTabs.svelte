@@ -1,11 +1,12 @@
 <script lang="ts">
 	// SATs Dash's two halves: the fun daily stuff, and Real Practice (whole timed papers)
+	import { ICONS } from '#lib/icons.ts';
 	let { on }: { on: 'fun' | 'real' } = $props();
 </script>
 
 <nav class="tabs">
-	<a class="tab" class:on={on === 'fun'} href="/sats">🎮 Daily &amp; fun</a>
-	<a class="tab real" class:on={on === 'real'} href="/sats/practice">📝 Real practice</a>
+	<a class="tab" class:on={on === 'fun'} href="/sats">{@html ICONS.pad} Daily &amp; fun</a>
+	<a class="tab real" class:on={on === 'real'} href="/sats/practice">{@html ICONS.paper} Real practice</a>
 </nav>
 
 <style>

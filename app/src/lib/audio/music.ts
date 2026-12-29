@@ -266,14 +266,15 @@ class Music {
 	gong() { this.sfx((t) => [38, 50, 57].forEach((m) => this.voice(t, hz(m), 2.5, 'sine', 0.25, 4000, true, 0.01, this.master))); }
 	// ---- wacky sound effects ----
 	private lastTap = 0;
-	/** a random silly noise for a tap on a button or link (mostly pops and squeaks, the odd honk) */
+	/** a random silly noise for a tap on a button or link (mostly pops and squeaks, the odd honk or trump) */
 	tap() {
 		this.lastTap = performance.now();
 		const r = Math.random();
-		if (r < 0.34) this.pop();
-		else if (r < 0.56) this.squeak();
-		else if (r < 0.76) this.boing();
-		else if (r < 0.9) this.honk();
+		if (r < 0.3) this.pop();
+		else if (r < 0.47) this.squeak();
+		else if (r < 0.63) this.boing();
+		else if (r < 0.74) this.honk();
+		else if (r < 0.92) this.fart();
 		else this.slideWhistle();
 	}
 	/** a page arriving: a swoosh, then a quick rising pop for each panel that slides in */
@@ -314,6 +315,31 @@ class Music {
 				o.connect(flt); o.start(t); o.stop(t + 0.28);
 			}
 			flt.connect(g).connect(this.master);
+		});
+	}
+	/** a comic trump: a short 'pfft', a long rumbling 'brrrap' or a high squeaker, never quite the same twice */
+	fart(kind?: 'pfft' | 'brrap' | 'squeaker') {
+		const k = kind ?? (['pfft', 'brrap', 'brrap', 'squeaker'] as const)[Math.floor(Math.random() * 4)];
+		this.sfx((t) => {
+			const ctx = this.ctx!, j = 0.85 + Math.random() * 0.3;
+			const [f0, f1, len, cut, vol] = k === 'pfft' ? [130, 90, 0.18, 900, 0.45] : k === 'squeaker' ? [260, 340, 0.45, 1800, 0.3] : [85, 62, 0.75, 650, 0.55];
+			const o = ctx.createOscillator(), g = ctx.createGain(), flt = ctx.createBiquadFilter();
+			o.type = 'sawtooth'; o.frequency.setValueAtTime(f0 * j, t); o.frequency.linearRampToValueAtTime(f1 * j, t + len);
+			// the flutter: a fast wobble on pitch and loudness gives the 'brrrr'
+			const lfo = ctx.createOscillator(), lp = ctx.createGain(), la = ctx.createGain();
+			lfo.type = 'square'; lfo.frequency.setValueAtTime((k === 'squeaker' ? 34 : 22) * j, t); lfo.frequency.linearRampToValueAtTime(12, t + len);
+			lp.gain.value = f0 * 0.25; la.gain.value = vol * 0.45;
+			lfo.connect(lp).connect(o.frequency); lfo.connect(la).connect(g.gain);
+			flt.type = 'lowpass'; flt.frequency.value = cut; flt.Q.value = 4;
+			g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(vol, t + 0.02); g.gain.setValueAtTime(vol, t + len * 0.75); g.gain.linearRampToValueAtTime(0, t + len);
+			o.connect(flt).connect(g).connect(this.master);
+			// a puff of air on top
+			const n = ctx.createBufferSource(), nf = ctx.createBiquadFilter(), ng = ctx.createGain();
+			n.buffer = this.noise; nf.type = 'bandpass'; nf.frequency.value = 500; nf.Q.value = 0.8;
+			ng.gain.setValueAtTime(0.25, t); ng.gain.exponentialRampToValueAtTime(0.0001, t + Math.min(len, 0.3));
+			n.connect(nf).connect(ng).connect(this.master);
+			o.start(t); lfo.start(t); n.start(t, Math.random() * 0.4);
+			o.stop(t + len + 0.05); lfo.stop(t + len + 0.05); n.stop(t + 0.32);
 		});
 	}
 	slideWhistle() { this.glide([500, 1600, 1200, 1900], 0.4, 'sine', 0.22, 8000); }

@@ -6,6 +6,7 @@
 	import SatsTabs from '#lib/components/sats/SatsTabs.svelte';
 	import { post } from '#lib/api.ts';
 	import { music } from '#lib/audio/music.ts';
+	import { ICONS } from '#lib/icons.ts';
 
 	let { data } = $props();
 	let busy = $state(false), filter = $state<'maths' | 'gps'>('maths');
@@ -43,7 +44,7 @@
 		<section class="top">
 			<div class="me c-panel" style="--c:{data.player.colour}">
 				<div class="av"><AvatarView look={data.player.look} anim="ride" rim={data.player.colour} zoom={1} /></div>
-				<div class="streak">🔥 {data.streak} day{data.streak === 1 ? '' : 's'}</div>
+				<div class="streak">{@html ICONS.flame} {data.streak} day{data.streak === 1 ? '' : 's'}</div>
 				<small>daily streak{data.freezeUsed ? ' · 🧊 freeze used this week' : ' · 1 freeze a week'}</small>
 			</div>
 
@@ -101,8 +102,8 @@
 				{#each data.recent as r}
 					<a class="run" href="/sats/play/{r.id}"><span>{r.label}</span><b>{r.ended_at ? `${r.score}/${r.max}` : 'carry on ➜'}</b><small>{ago(r.started_at)}</small></a>
 				{:else}<p class="hint">No runs yet. Start with today's Daily Dash!</p>{/each}
-				<a class="c-btn" style="--bg:var(--green); margin-top: 14px" href="/sats/reading">📖 Reading Room</a>
-				<a class="c-btn" style="--bg:var(--pink); margin-top: 10px" href="/comics">🎞️ My comics</a>
+				<a class="c-btn" style="--bg:var(--green); margin-top: 14px" href="/sats/reading">{@html ICONS.reading} Reading Room</a>
+				<a class="c-btn" style="--bg:var(--pink); margin-top: 10px" href="/comics">{@html ICONS.comics} My comics</a>
 				<p class="soon">Coming soon: Spelling Paper · Mock papers</p>
 			</div>
 		</section>

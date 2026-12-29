@@ -1,11 +1,11 @@
 <script lang="ts">
 	// The 2D comic avatar. Same props and methods as the old 3D AvatarView, so callers just swap the import.
-	import { onMount } from 'svelte';
+	import { onMount, untrack } from 'svelte';
 	import type { Look } from '#lib/avatar/catalog.ts';
 	import { drawAvatar, avatarSvgDoc, VIEW, type Pose, type Anim } from '#lib/avatar2d/index.ts';
 
-	let { look, anim = 'idle', spin = false, rim = '#ffe2c8', zoom = 1, yaw0 = 0, focus = 0.62, confetti = 0 }: {
-		look: Look; anim?: Anim; spin?: boolean; rim?: string; zoom?: number; yaw0?: number; focus?: number; confetti?: number;
+	let { look, anim = 'idle', roam = false, rim = '#ffe2c8', zoom = 1, yaw0 = 0, focus = 0.62, confetti = 0 }: {
+		look: Look; anim?: Anim; roam?: boolean; rim?: string; zoom?: number; yaw0?: number; focus?: number; confetti?: number;
 	} = $props();
 
 	const pid = $props.id();
@@ -16,7 +16,7 @@
 	let t = $state(0);
 	let shot = $state<{ a: Anim; until: number } | null>(null);
 	// svelte-ignore state_referenced_locally
-	let facing = $state(Math.cos(yaw0) < 0 ? -1 : 1);
+	const facing = Math.cos(yaw0) < 0 ? -1 : 1; // which way you face when standing still
 	let still = false;
 
 	/** one-shot animations (wave / cheer / dance) */
@@ -45,11 +45,13 @@
 		return `${100 - w / 2} ${cy - h / 2} ${w} ${h}`;
 	});
 
-	// ---- drag to turn round ----
-	let dragging = false, lx = 0;
-	function down(e: PointerEvent) { if (!spin) return; dragging = true; lx = e.clientX; (e.currentTarget as HTMLElement).setPointerCapture(e.pointerId); }
-	function move(e: PointerEvent) { if (!dragging || Math.abs(e.clientX - lx) < 40) return; facing = e.clientX < lx ? -1 : 1; lx = e.clientX; }
-	function up() { dragging = false; }
+	// ---- roam: on a ride, cruise back and forth across the stage, turning to face the way you're going ----
+	const cruising = $derived(roam && current === 'ride' && !still);
+	const ROAM_SPEED = 0.9, ROAM_RANGE = 36;
+	const travel = $derived(cruising ? Math.sin(t * ROAM_SPEED) * ROAM_RANGE : 0);
+	const heading = $derived(cruising ? (Math.cos(t * ROAM_SPEED) >= 0 ? 1 : -1) : facing);
+	// speed lines trail behind while going fast (not at the turn-round points)
+	const zoom2 = $derived(cruising && Math.abs(Math.cos(t * ROAM_SPEED)) > 0.35);
 
 	// ---- confetti: paper bits that flutter down (CSS does the falling) ----
 	type Bit = { id: number; x: number; dx: number; r: number; c: string; d: number; w: number };
@@ -58,11 +60,16 @@
 	const COLS = ['#ff4f8b', '#ffd247', '#7ef9ff', '#7dff8a', '#b07dff', '#ff9a3c'];
 	$effect(() => {
 		if (confetti <= 0) return;
+		// only `confetti` should re-run this: reading `bits` here too would make every burst trigger
+		// itself forever (the page froze after buying something)
+		untrack(() => burst());
+	});
+	function burst() {
 		const fresh = Array.from({ length: 90 }, () => ({ id: nextBit++, x: 30 + Math.random() * 40, dx: (Math.random() - 0.5) * 360, r: Math.random() * 1080 - 540, c: COLS[nextBit % COLS.length], d: 2.2 + Math.random() * 1.6, w: 6 + Math.random() * 6 }));
 		bits = [...bits, ...fresh];
 		const ids = new Set(fresh.map((b) => b.id));
 		setTimeout(() => (bits = bits.filter((b) => !ids.has(b.id))), 4200);
-	});
+	}
 
 	// ---- portrait for the leaderboard: rasterised in the background whenever the look changes ----
 	let portrait: HTMLCanvasElement | null = null;
@@ -87,9 +94,10 @@
 	});
 </script>
 
-<div class="av" class:spin onpointerdown={down} onpointermove={move} onpointerup={up} role="img" aria-label="avatar" style="--rim:{rim}">
+<div class="av" role="img" aria-label="avatar" style="--rim:{rim}">
 	<svg viewBox={box} class="b{boil}" preserveAspectRatio="xMidYMid meet">
-		<g transform="translate(100 246) rotate({tilt}) scale({facing} 1) translate(-100 {-246 + hop})">
+		<g transform="translate({100 + travel} 246) rotate({tilt}) scale({heading} 1) translate(-100 {-246 + hop})">
+			{#if zoom2}<path class="speed" d="M28 150 H-6 M20 190 H-22 M30 228 H-2" fill="none" stroke="#111" stroke-width="5" stroke-linecap="round" opacity=".55" />{/if}
 			{@html svg}
 		</g>
 	</svg>
@@ -101,7 +109,6 @@
 <style>
 	.av { width: 100%; height: 100%; position: relative; overflow: hidden;
 		background: radial-gradient(ellipse 40% 34% at 50% 58%, color-mix(in srgb, var(--rim) 45%, transparent), transparent 70%); }
-	.av.spin { cursor: grab; touch-action: none; }
 	svg { display: block; width: 100%; height: 100%; overflow: visible; }
 	.b0 :global(.ink) { filter: url(#mb-boil0); }
 	.b1 :global(.ink) { filter: url(#mb-boil1); }
