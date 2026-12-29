@@ -1,8 +1,13 @@
 // Original synthesised soundtrack + sound effects (Web Audio, no assets needed).
+// The background music is switched off (BACKGROUND_MUSIC): SATs Cats uses wacky sound effects
+// instead: a random pop/squeak/boing/honk on every tap (tap()) and a swoosh + pops as a page arrives (arrive()).
 // To use your own recordings instead, drop files into static/audio/ named
 // maze.mp3, room.mp3 and dome.mp3 — they take priority over the synth tracks.
 
 export type Track = 'maze' | 'room' | 'dome';
+
+/** the looping soundtracks: off for now (pages still call play(), it just does nothing) */
+const BACKGROUND_MUSIC = false;
 
 type Note = number | null; // MIDI note, null = rest
 type Song = {
@@ -143,6 +148,7 @@ class Music {
 	setTempo(mult: number) { this.tempo = mult; }
 
 	async play(track: Track, force = false) {
+		if (!BACKGROUND_MUSIC) return;
 		if (this.track === track && !force) return;
 		this.stop();
 		this.track = track;
@@ -241,9 +247,9 @@ class Music {
 	}
 	correct() { this.sfx((t) => [76, 83].forEach((m, i) => this.voice(t + i * 0.09, hz(m), 0.35, 'triangle', 0.25, 6000, false, 0.005, this.master))); }
 	wrong() { this.sfx((t) => [52, 48].forEach((m, i) => this.voice(t + i * 0.13, hz(m), 0.25, 'square', 0.12, 900, false, 0.005, this.master))); }
-	click() { this.sfx((t) => this.voice(t, 1200, 0.05, 'triangle', 0.15, 6000, false, 0.002, this.master)); }
+	click() { if (performance.now() - this.lastTap < 150) return; this.sfx((t) => this.voice(t, 1200, 0.05, 'triangle', 0.15, 6000, false, 0.002, this.master)); }
 	tile() { this.sfx((t) => this.voice(t, hz(72 + Math.floor(Math.random() * 7)), 0.12, 'triangle', 0.15, 6000, false, 0.002, this.master)); }
-	whoosh() { this.sfx((t) => this.hit(t, 0.5, 900, 0.25, 'bandpass', this.master)); }
+	whoosh() { this.swoosh(); }
 	crystal() {
 		this.sfx((t) => {
 			[62, 66, 69, 74, 78, 81, 86].forEach((m, i) => this.voice(t + i * 0.08, hz(m), 0.9, 'triangle', 0.22, 9000, false, 0.005, this.master));
@@ -258,6 +264,70 @@ class Music {
 	}
 	doorOpen() { this.sfx((t) => { this.hit(t, 1.2, 300, 0.4, 'lowpass', this.master); [62, 69, 74].forEach((m, i) => this.voice(t + 0.3 + i * 0.12, hz(m), 0.8, 'triangle', 0.18, 6000, false, 0.005, this.master)); }); }
 	gong() { this.sfx((t) => [38, 50, 57].forEach((m) => this.voice(t, hz(m), 2.5, 'sine', 0.25, 4000, true, 0.01, this.master))); }
+	// ---- wacky sound effects ----
+	private lastTap = 0;
+	/** a random silly noise for a tap on a button or link (mostly pops and squeaks, the odd honk) */
+	tap() {
+		this.lastTap = performance.now();
+		const r = Math.random();
+		if (r < 0.34) this.pop();
+		else if (r < 0.56) this.squeak();
+		else if (r < 0.76) this.boing();
+		else if (r < 0.9) this.honk();
+		else this.slideWhistle();
+	}
+	/** a page arriving: a swoosh, then a quick rising pop for each panel that slides in */
+	arrive(panels: number) {
+		if (!this.ctx || this.ctx.state !== 'running') return; // no sounds before the first tap
+		this.swoosh();
+		for (let k = 0; k < Math.min(panels, 6); k++) setTimeout(() => this.pop(1 + k * 0.12), 140 + k * 90);
+	}
+	pop(pitch = 1) {
+		this.sfx((t) => {
+			const ctx = this.ctx!, o = ctx.createOscillator(), g = ctx.createGain();
+			o.type = 'sine'; o.frequency.setValueAtTime(900 * pitch, t); o.frequency.exponentialRampToValueAtTime(180 * pitch, t + 0.07);
+			g.gain.setValueAtTime(0.35, t); g.gain.exponentialRampToValueAtTime(0.0001, t + 0.09);
+			o.connect(g).connect(this.master); o.start(t); o.stop(t + 0.1);
+		});
+	}
+	squeak() { this.glide([1300, 2100, 1700], 0.13, 'triangle', 0.16, 6000); }
+	/** a cartoon spring: a wobbling tone that settles */
+	boing() {
+		this.sfx((t) => {
+			const ctx = this.ctx!, o = ctx.createOscillator(), g = ctx.createGain(), lfo = ctx.createOscillator(), lg = ctx.createGain();
+			o.type = 'sine'; o.frequency.setValueAtTime(180, t); o.frequency.exponentialRampToValueAtTime(420, t + 0.35);
+			lfo.frequency.setValueAtTime(18, t); lg.gain.setValueAtTime(60, t); lg.gain.exponentialRampToValueAtTime(2, t + 0.45);
+			lfo.connect(lg).connect(o.frequency);
+			g.gain.setValueAtTime(0.3, t); g.gain.exponentialRampToValueAtTime(0.0001, t + 0.5);
+			o.connect(g).connect(this.master); o.start(t); lfo.start(t); o.stop(t + 0.52); lfo.stop(t + 0.52);
+		});
+	}
+	/** a clown-car bicycle horn: two buzzy reeds through a nasal filter */
+	honk() {
+		this.sfx((t) => {
+			const ctx = this.ctx!, g = ctx.createGain(), flt = ctx.createBiquadFilter();
+			flt.type = 'bandpass'; flt.frequency.value = 1100; flt.Q.value = 2.5;
+			g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(0.5, t + 0.02); g.gain.setValueAtTime(0.5, t + 0.16); g.gain.exponentialRampToValueAtTime(0.0001, t + 0.26);
+			for (const f of [370, 466]) {
+				const o = ctx.createOscillator(); o.type = 'sawtooth';
+				o.frequency.setValueAtTime(f, t); o.frequency.linearRampToValueAtTime(f * 0.94, t + 0.24);
+				o.connect(flt); o.start(t); o.stop(t + 0.28);
+			}
+			flt.connect(g).connect(this.master);
+		});
+	}
+	slideWhistle() { this.glide([500, 1600, 1200, 1900], 0.4, 'sine', 0.22, 8000); }
+	/** air rushing past: filtered noise sweeping up then down */
+	swoosh() {
+		this.sfx((t) => {
+			const ctx = this.ctx!, src = ctx.createBufferSource(), flt = ctx.createBiquadFilter(), g = ctx.createGain();
+			src.buffer = this.noise; flt.type = 'bandpass'; flt.Q.value = 1.4;
+			flt.frequency.setValueAtTime(300, t); flt.frequency.exponentialRampToValueAtTime(3200, t + 0.22); flt.frequency.exponentialRampToValueAtTime(700, t + 0.45);
+			g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(0.4, t + 0.15); g.gain.exponentialRampToValueAtTime(0.0001, t + 0.48);
+			src.connect(flt).connect(g).connect(this.master); src.start(t, Math.random() * 0.4); src.stop(t + 0.5);
+		});
+	}
+
 	/** Captain Kitty-Cat's sound effects */
 	burp() { this.glide([95, 120, 80, 105, 70, 60], 0.7, 'sawtooth', 0.35, 700); }
 	meow() { this.glide([520, 820, 760, 480], 0.55, 'triangle', 0.25, 4000); }

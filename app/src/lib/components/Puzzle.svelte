@@ -228,7 +228,7 @@
 		{#if kind === 'tiles' && status === 'play'}
 			<div class="bank">
 				{#each bankLetters as l, k}
-					<button class="tile" class:used={used[k]} onclick={() => tap(k)}>{l}</button>
+					<button class="tile" data-quiet class:used={used[k]} onclick={() => tap(k)}>{l}</button>
 				{/each}
 			</div>
 		{/if}
