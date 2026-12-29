@@ -121,6 +121,16 @@ export const VILLAINS: Record<string, Villain> = {
 	}
 };
 
+export const BOSS_QS = 5, BOSS_HP = 3;
+
+/** where the boss round starts: the last BOSS_QS questions of the run, plus any "have another go"
+ *  retries slotted in among them (a retry of a question before the boss round stays outside it) */
+export function bossStart(qs: { retryOf?: number }[]): number {
+	let n = 0;
+	for (let k = qs.length - 1; k >= 0; k--) if (qs[k].retryOf === undefined && ++n === BOSS_QS) return k;
+	return 0;
+}
+
 /** which villain a question belongs to, from its topic code */
 export function villainFor(q: { subject: string; domains?: string[] }): string {
 	const d = q.domains?.[0] ?? '';
@@ -161,4 +171,5 @@ export const WRONG_LINES = [
 	'Nearly purr-fect… but not quite.'
 ];
 export const wrongLine = () => WRONG_LINES[Math.floor(Math.random() * WRONG_LINES.length)];
+export const VILLAIN_IDS = Object.keys(VILLAINS);
 export const pick = <T>(xs: T[]) => xs[Math.floor(Math.random() * xs.length)];

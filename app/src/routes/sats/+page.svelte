@@ -152,4 +152,38 @@
 	.run b { font-family: 'Luckiest Guy'; font-weight: 400; }
 	.run small { opacity: .6; font-size: 15px; }
 	.soon { margin-top: 14px; font-size: 16px; opacity: .6; }
+
+	/* tablets: you + Daily Dash on top, the three other modes below; topics and recent runs stack */
+	@media (max-width: 1100px) {
+		main { padding: 16px 24px 40px 90px; }
+		header { flex-wrap: wrap; gap: 12px 18px; }
+		h1 { font-size: 58px; }
+		.top { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+		.daily { grid-column: span 2; }
+		.lower { grid-template-columns: minmax(0, 1fr); }
+		.mode b { font-size: 26px; overflow-wrap: anywhere; }
+	}
+	/* phones: one column of big buttons, two small ones side by side */
+	@media (max-width: 700px) {
+		main { padding: 10px 12px 84px; gap: 18px; }
+		header { gap: 10px; }
+		h1 { order: 3; flex-basis: 100%; font-size: 46px; }
+		.track { font-size: 17px; }
+		.count { margin-left: auto; font-size: 17px; padding: 6px 12px; }
+		.count b { font-size: 30px; }
+		.top { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 14px; }
+		.me { grid-column: 1 / -1; display: grid; grid-template-columns: 110px 1fr; grid-template-rows: auto auto; align-items: center; text-align: left; gap: 0 12px; }
+		.me .av { grid-row: 1 / 3; height: 130px; }
+		.streak { font-size: 26px; }
+		.daily, .gym { grid-column: 1 / -1; }
+		.mode { padding: 22px 14px 14px; font-size: 17px; gap: 8px; }
+		.mode b { font-size: 22px; overflow-wrap: anywhere; }
+		.go { font-size: 24px; }
+		.topics, .recent { padding: 14px 12px; }
+		.th { flex-wrap: wrap; gap: 8px; }
+		h2 { font-size: 28px; }
+		.grid { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; }
+		.topic { font-size: 16px; min-height: 44px; }
+		.run { font-size: 18px; }
+	}
 </style>

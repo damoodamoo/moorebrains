@@ -102,6 +102,7 @@
 	.booklet h2 { margin: 0 0 16px; font-size: 32px; line-height: 1.2; }
 	.booklet p { margin: 0 0 14px; }
 	.answers { overflow-y: auto; display: flex; flex-direction: column; gap: 12px; padding: 4px 6px 20px 4px; }
+	.answers > :global(*) { flex-shrink: 0; }
 	.count { margin: 0; font-size: 19px; opacity: .7; }
 	.actions { display: flex; gap: 14px; align-items: flex-start; }
 	.fb { flex: 1; font-size: 20px; }
@@ -110,4 +111,26 @@
 	.end { padding: 24px; text-align: center; display: flex; flex-direction: column; gap: 10px; align-items: center; }
 	.end h2 { margin: 0; font-size: 50px; --c: var(--green); }
 	.big { font-family: 'Luckiest Guy'; font-size: 32px; margin: 0; }
+
+	/* tablets in portrait and phones: the text on top (its own scroll), questions underneath */
+	@media (max-width: 900px) {
+		main { padding: 12px 16px 16px 90px; }
+		header { flex-wrap: wrap; gap: 8px 12px; }
+		h1 { order: 3; flex-basis: 100%; font-size: 30px; }
+		.score { margin-left: auto; }
+		.desk { grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 42%) minmax(0, 1fr); gap: 14px; }
+		.booklet { padding: 18px 22px 26px; font-size: 18px; }
+		.booklet h2 { font-size: 26px; }
+	}
+	@media (max-width: 700px) {
+		main { padding: 10px 10px 74px; gap: 10px; }
+		h1 { font-size: 26px; }
+		.desk { grid-template-rows: minmax(0, 38%) minmax(0, 1fr); }
+		.booklet { padding: 14px 14px 20px; font-size: 17px; line-height: 1.55; }
+		.booklet h2 { font-size: 22px; margin-bottom: 10px; }
+		.answers { padding: 2px 2px 16px; }
+		.actions { flex-wrap: wrap; gap: 10px; }
+		.fb { flex-basis: 100%; font-size: 18px; }
+		.end h2 { font-size: 40px; }
+	}
 </style>

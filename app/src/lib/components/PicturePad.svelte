@@ -30,4 +30,12 @@
 	.pic:hover:not(:disabled) { transform: rotate(-4deg) scale(1.08); }
 	.pic:active:not(:disabled) { transform: translate(2px, 3px); box-shadow: 1px 1px 0 #111; }
 	.pic:disabled { opacity: .5; cursor: default; }
+	/* phones: 4 across, so the 12 pictures fit a 390px screen */
+	@media (max-width: 700px) {
+		.grid { grid-template-columns: repeat(4, 1fr); gap: 10px; }
+		.pic { width: 58px; height: 58px; font-size: 30px; }
+		.slots { gap: 8px; }
+		.slots span { width: 50px; height: 50px; font-size: 28px; }
+		.undo { width: 44px; height: 44px; font-size: 22px; }
+	}
 </style>

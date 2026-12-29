@@ -160,7 +160,7 @@
 {/if}
 
 <style>
-	.dome-bg { position: fixed; inset: 0; background: radial-gradient(ellipse at 50% 100%, #2bb6d688, #0b1840 50%, #05070f 80%); }
+	.dome-bg { position: fixed; inset: 0; overflow: hidden; background: radial-gradient(ellipse at 50% 100%, #2bb6d688, #0b1840 50%, #05070f 80%); }
 	.dome-bg svg { position: absolute; left: 50%; bottom: 0; transform: translateX(-50%); width: min(1500px, 140vh); opacity: .7; }
 	.fan { position: absolute; bottom: -120px; left: 50%; width: 240px; height: 240px; margin-left: -120px; border-radius: 50%; background: repeating-conic-gradient(#7ef9ff33 0 20deg, transparent 20deg 60deg); animation: spin 1s linear infinite; }
 	@keyframes spin { to { transform: rotate(360deg); } }
@@ -183,8 +183,25 @@
 	.rules { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 20px 0; text-align: left; }
 	.rules div { background: #0006; border-radius: 14px; padding: 12px 14px; }
 	.rules b { font-size: 20px; display: block; }
-	.big { font-size: 72px; color: var(--gold); font-weight: 700; font-family: 'JetBrains Mono', monospace; }
+	div.big { font-size: 72px; color: var(--gold); font-weight: 700; font-family: 'JetBrains Mono', monospace; }
 	.review { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin: 10px 0 22px; }
 	.review span { background: #ff4d6d22; outline: 1px solid #ff4d6d77; border-radius: 10px; padding: 6px 10px; }
 	.review s { opacity: .6; } .review b { color: var(--ok); }
+	@media (max-width: 1100px) { .time { left: 64px; } }
+	@media (max-width: 700px) {
+		.hud { top: 10px; }
+		.time { left: 12px; font-size: 32px; }
+		.score { right: 12px; font-size: 32px; }
+		.name { top: 70px; font-size: 20px; opacity: .8; }
+		.hud small { font-size: 12px; }
+		.w { font-size: 22px; padding: 10px 14px; }
+		.rules { gap: 8px; margin: 14px 0; }
+		.rules div { padding: 10px; font-size: 15px; }
+		.rules b { font-size: 18px; }
+		.team { flex-wrap: wrap; gap: 6px 14px; font-size: 17px; }
+		div.big { font-size: 56px; }
+		.btn.big { font-size: 26px; min-height: 52px; }
+		.card { padding: 20px 16px; }
+	}
+	.overlay { overflow-y: auto; }
 </style>

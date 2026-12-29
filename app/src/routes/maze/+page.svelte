@@ -145,4 +145,35 @@
 	@keyframes sheen { to { background-position: 200% 0; } }
 	@keyframes shoot { 0% { opacity: 0; translate: 0 0; } 5% { opacity: 1; } 20% { opacity: 0; translate: 500px 180px; } 100% { opacity: 0; translate: 500px 180px; } }
 	main > .hub { position: fixed; top: 16px; left: 60px; z-index: 3; font-family: 'Chewy', cursive; font-size: 22px; color: #fff; text-decoration: none; background: #e2387f; padding: 6px 16px; border-radius: 99px; box-shadow: 0 4px 0 #a51f58; }
+
+	/* ---- tablets and phones ---- */
+	/* never clip: if it doesn't fit, it scrolls (and stays centred when it does fit) */
+	main { overflow-y: auto; overflow-x: hidden; justify-content: safe center; }
+	main > * { flex-shrink: 0; }
+	@media (max-width: 1100px) and (max-height: 860px) {
+		main { padding: 64px 20px 24px; }
+		.t1 h1 { font-size: 70px; }
+		.t1 .sub { margin: 14px 0 20px; font-size: 21px; }
+		.players { margin-bottom: 22px; gap: 26px; }
+		.pcard { padding: 16px 20px; }
+		.avatar { width: 150px; height: 160px; }
+	}
+	@media (max-width: 700px) {
+		main { justify-content: flex-start; padding: 70px 14px 84px; }
+		main > .hub { left: 14px; top: 12px; font-size: 19px; }
+		.t1 h1 { font-size: clamp(44px, 14vw, 60px); line-height: 1.05; }
+		.t1 .sub { font-size: 18px; margin: 14px 0 18px; padding: 4px 16px; }
+		.players { flex-direction: column; align-items: center; gap: 18px; margin-bottom: 22px; width: 100%; }
+		.pcard { width: min(340px, 100%); padding: 14px 16px; display: grid; grid-template-columns: 110px 1fr; grid-template-areas: 'av name' 'av yr' 'av bar' 'av stat' 'av shop'; column-gap: 12px; text-align: left; align-items: center; }
+		.avatar { grid-area: av; width: 110px; height: 130px; margin: 0; }
+		.name { grid-area: name; font-size: 30px; line-height: 1; } .t1 .name { font-size: 32px; }
+		.yr { grid-area: yr; margin-bottom: 6px; } .bar { grid-area: bar; } .stat { grid-area: stat; font-size: 14px; }
+		.shop { grid-area: shop; justify-self: start; margin-top: 8px; font-size: 15px; padding: 8px 12px; }
+		.actions { flex-direction: column; width: 100%; max-width: 340px; }
+		.actions .btn { width: 100%; min-height: 48px; }
+		.t1 .btn.big { font-size: 28px; padding: 14px 20px; }
+		.actions small { display: block; font-size: 14px; }
+		.rules { font-size: 15px; }
+		.links { flex-direction: column; gap: 10px; }
+	}
 </style>

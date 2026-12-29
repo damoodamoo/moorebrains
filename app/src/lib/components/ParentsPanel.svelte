@@ -197,6 +197,12 @@
 		box-shadow: 4px 4px 0 #111; display: flex; flex-direction: column; align-items: center; gap: 6px; opacity: .75;
 	}
 	.tab:hover, .tab.open { opacity: 1; }
+	/* phones: a small round button in the bottom-left corner (the mute button is bottom-right) */
+	@media (max-width: 700px) {
+		.tab { top: auto; bottom: 14px; left: 14px; transform: none; width: 48px; height: 48px; padding: 0; justify-content: center; border: 3px solid #111; border-radius: 50%; }
+		.tab span { display: none; }
+		.tab:not(.open) { opacity: .55; }
+	}
 	.tab span { writing-mode: vertical-rl; transform: rotate(180deg); font-family: 'Luckiest Guy', cursive; font-size: 15px; letter-spacing: 1px; }
 	.panel {
 		position: fixed; left: 0; top: 0; bottom: 0; width: min(480px, 92vw); z-index: 95; overflow: auto; user-select: text;

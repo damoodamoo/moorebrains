@@ -46,6 +46,7 @@
 							<th class="yr">{y.name}</th>
 							{#each y.papers as p}
 								<td>
+									<span class="pl">{info(p.paper).emoji} {info(p.paper).short}</span>
 									{#if p.open}
 										<a class="cell go" href="/sats/practice/{p.open}">carry on ➜</a>
 									{:else if p.best}
@@ -127,4 +128,32 @@
 	.sc.met { background: #eaffef; }
 	.sc.gd { background: #ffe9a8; }
 	.none { opacity: .5; }
+	.pl { display: none; }
+
+	@media (max-width: 1100px) { main { padding: 14px 24px 40px 90px; } .newgrid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+	/* narrow screens: the years table becomes a card per year (paper name on each button) */
+	@media (max-width: 900px) {
+		table, tbody, tr, th, td { display: block; }
+		thead { display: none; }
+		tbody { display: flex; flex-direction: column; gap: 14px; }
+		tbody tr { display: flex; flex-wrap: wrap; gap: 8px; align-items: stretch; border: 3px solid #111; border-radius: 12px; padding: 10px 10px 12px; background: #fffdf3; box-shadow: 3px 3px 0 #111; }
+		.yr { flex-basis: 100%; padding: 0 2px 4px; }
+		td { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 6px 4px; flex: 1 1 100px; border: 2px dashed #0002; border-radius: 10px; }
+		.pl { display: block; font-size: 15px; line-height: 1.1; }
+		td.scaled { flex-basis: 100%; flex-direction: row; flex-wrap: wrap; justify-content: flex-start; border: 0; }
+		.cell { min-width: 0; width: 100%; text-align: center; min-height: 40px; }
+	}
+	@media (max-width: 700px) {
+		main { padding: 10px 12px 84px; }
+		header { flex-wrap: wrap; gap: 10px; }
+		h1 { flex-basis: 100%; font-size: 44px; }
+		.intro { font-size: 18px; }
+		h2 { font-size: 26px; }
+		.new, .past { padding: 14px 12px; }
+		.newgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+		.mocks { grid-template-columns: minmax(0, 1fr); }
+		.run { font-size: 16px; grid-template-columns: minmax(0, 1fr) auto; }
+		.run small { display: none; }
+		td { flex-basis: 40%; }
+	}
 </style>

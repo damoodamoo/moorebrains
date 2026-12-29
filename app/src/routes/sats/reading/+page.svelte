@@ -61,4 +61,15 @@
 	.book b { font-family: Georgia, 'Times New Roman', serif; font-size: 24px; line-height: 1.2; }
 	.book small { font-size: 17px; opacity: .65; }
 	.lvl { position: absolute; top: -14px; left: 14px; z-index: 3; }
+	@media (max-width: 1100px) { main { padding: 16px 24px 40px 90px; } .row { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+	@media (max-width: 700px) {
+		main { padding: 10px 12px 84px; gap: 16px; }
+		header { flex-wrap: wrap; gap: 10px; }
+		h1 { flex-basis: 100%; font-size: 46px; }
+		.intro { font-size: 19px; }
+		h2 { font-size: 28px; }
+		.row { grid-template-columns: minmax(0, 1fr); gap: 22px; }
+		.book { padding: 22px 16px 14px; }
+		.book b { font-size: 21px; }
+	}
 </style>

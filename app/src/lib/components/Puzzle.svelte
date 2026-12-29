@@ -301,4 +301,28 @@
 	.tries i { font-style: normal; opacity: .25; margin-left: 2px; }
 	.tries i.on { opacity: 1; color: #b0233f; }
 	.msg { min-height: 28px; margin-top: 10px; font-weight: 700; font-size: 19px; }
+
+	/* small screens: the tablet scrolls if the on-screen keyboard squeezes it */
+	.overlay { overflow-y: auto; }
+	@media (max-width: 700px) {
+		.tablet { padding: 14px 14px 14px; border-width: 4px; border-radius: 20px; margin: 10px 0; }
+		.icon { font-size: 30px; }
+		.q { font-size: 12px; letter-spacing: 2px; }
+		.week { display: inline-block; margin: 4px 0 0; }
+		.listen { flex-wrap: wrap; }
+		.listen button { font-size: 15px; padding: 10px 14px; min-height: 44px; }
+		.listen .big { font-size: 18px; }
+		.sentence { font-size: 19px; margin: 8px 0 12px; }
+		.blank { width: 70px; }
+		.word { gap: 4px; margin-bottom: 12px; }
+		.l, .word input { width: 34px; height: 48px; font-size: 27px; border-radius: 9px; }
+		.free { height: 60px; font-size: 30px; width: 100%; }
+		.free::placeholder { font-size: 20px; }
+		.opt { min-width: 0; flex: 1 1 40%; padding: 12px 10px; font-size: 22px; }
+		.tile { width: 46px; height: 50px; font-size: 27px; }
+		.bank { gap: 7px; }
+		.actions { gap: 8px; }
+		.actions .btn { padding: 10px 14px; font-size: 16px; min-height: 44px; }
+		.msg { font-size: 16px; }
+	}
 </style>

@@ -258,6 +258,18 @@ class Music {
 	}
 	doorOpen() { this.sfx((t) => { this.hit(t, 1.2, 300, 0.4, 'lowpass', this.master); [62, 69, 74].forEach((m, i) => this.voice(t + 0.3 + i * 0.12, hz(m), 0.8, 'triangle', 0.18, 6000, false, 0.005, this.master)); }); }
 	gong() { this.sfx((t) => [38, 50, 57].forEach((m) => this.voice(t, hz(m), 2.5, 'sine', 0.25, 4000, true, 0.01, this.master))); }
+	/** Captain Kitty-Cat's sound effects */
+	burp() { this.glide([95, 120, 80, 105, 70, 60], 0.7, 'sawtooth', 0.35, 700); }
+	meow() { this.glide([520, 820, 760, 480], 0.55, 'triangle', 0.25, 4000); }
+	private glide(fs: number[], len: number, type: OscillatorType, vol: number, cutoff: number) {
+		this.sfx((t) => {
+			const ctx = this.ctx!, o = ctx.createOscillator(), g = ctx.createGain(), flt = ctx.createBiquadFilter();
+			o.type = type; o.frequency.setValueCurveAtTime(new Float32Array(fs), t, len);
+			flt.type = 'lowpass'; flt.frequency.value = cutoff;
+			g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(vol, t + 0.04); g.gain.setValueAtTime(vol, t + len * 0.7); g.gain.exponentialRampToValueAtTime(0.0001, t + len);
+			o.connect(flt).connect(g).connect(this.master); o.start(t); o.stop(t + len + 0.05);
+		});
+	}
 }
 
 export const music = new Music();

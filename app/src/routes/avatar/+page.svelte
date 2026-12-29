@@ -1,6 +1,9 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
+	import { goto } from '$app/navigation';
+	import { page } from '$app/state';
 	import AvatarView from '#lib/components/AvatarView2D.svelte';
+	import IntroComic from '#lib/components/IntroComic.svelte';
 	import { ITEMS, SLOTS, itemById, type Item, type Look, type SlotId } from '#lib/avatar/catalog.ts';
 	import { post } from '#lib/api.ts';
 	import { music } from '#lib/audio/music.ts';
@@ -94,6 +97,18 @@
 	onMount(() => { if (!me.thumb) setTimeout(portrait, 2500); });
 
 	function undo() { me.look = JSON.parse(me.saved); }
+
+	// first visit, straight after signing up: build your character, press "I'm done!",
+	// then (Year 6) the intro comic explains how SATs Cats works, then the hub
+	const welcome = page.url.searchParams.has('welcome');
+	let intro = $state(false);
+	async function done() {
+		if (notOwned.length) { music.wrong(); say('Take off the things you don’t own yet first!'); return; }
+		if (dirty) await save(true);
+		music.crystal(); view?.play('cheer');
+		if (me.year === 6) setTimeout(() => (intro = true), 500);
+		else setTimeout(() => goto('/', { invalidateAll: true }), 500);
+	}
 	function switchTo(id: string) { who = id; ride = false; }
 </script>
 
@@ -101,6 +116,11 @@
 
 <div class="shop comic">
 	<header>
+		{#if welcome}
+			<h1 class="c-title">Make your hero!</h1>
+			<p class="welcome c-bubble">Pick a head, clothes and extras. Try <b>🎲 Surprise me</b>! You can change it any time.</p>
+			<button class="c-btn done" style="--bg:var(--green)" onclick={done}>I'm done! ➜</button>
+		{:else}
 		<a class="c-btn small ghost home" href="/">← SATs Cats</a>
 		<h1 class="c-title">Style Studio!</h1>
 		<nav>
@@ -108,6 +128,7 @@
 				<button class="tab c-chip" class:on={p.id === who} style="--c:{p.colour}" onclick={() => switchTo(p.id)}>{p.name}</button>
 			{/each}
 		</nav>
+		{/if}
 	</header>
 
 	<section class="stage c-panel" style="--c:{me.colour}">
@@ -190,8 +211,13 @@
 
 {#if toast}<div class="toast c-bubble">{toast}</div>{/if}
 
+{#if intro}<IntroComic name={me.name} look={me.look} colour={me.colour} ondone={() => goto('/', { invalidateAll: true })} />{/if}
+
 <style>
 	.shop { height: 100vh; display: grid; grid-template-columns: minmax(380px, 1fr) 1.25fr; grid-template-rows: auto 1fr; gap: 0 34px; padding: 0 34px 26px 100px; overflow: hidden; }
+	.welcome { margin: 0; flex: 1; font-size: 22px; }
+	.done { font-size: 34px; animation: throb 1.4s ease-in-out infinite; }
+	@keyframes throb { 50% { scale: 1.06; } }
 	header { grid-column: 1 / -1; display: flex; align-items: center; gap: 22px; padding: 26px 0 16px; }
 	h1 { margin: 0; font-size: 58px; flex: 1; --c: var(--yellow); transform: rotate(-2deg); }
 	nav { display: flex; gap: 10px; align-items: center; }
@@ -237,5 +263,48 @@
 	.lock { background: #fff; color: #555; }
 	.buy { background: var(--yellow); color: var(--ink); cursor: pointer; box-shadow: 2px 2px 0 var(--ink); }
 	.buy:disabled { opacity: .45; cursor: not-allowed; }
+	/* landscape tablets: still side by side, just tighter */
+	@media (max-width: 1100px) {
+		.shop { grid-template-columns: minmax(320px, 1fr) 1.15fr; gap: 0 22px; padding: 0 20px 20px 60px; }
+		header { flex-wrap: wrap; gap: 10px 16px; padding: 18px 0 12px; }
+		h1 { font-size: 46px; }
+		.welcome { font-size: 19px; }
+		.groups { flex-wrap: wrap; }
+		/* the action buttons go in a row under the character instead of over it */
+		.holder { top: 70px; bottom: 150px; }
+		.hero { top: 58px; right: 12px; font-size: 28px; }
+		.earned { top: 32px; right: 12px; font-size: 14px; }
+		.controls { top: auto; bottom: 66px; left: 8px; right: 8px; flex-direction: row; flex-wrap: wrap; justify-content: center; gap: 6px; }
+		.controls :global(.c-btn) { font-size: 15px; padding: 4px 10px 1px; }
+		.savebar { bottom: 12px; }
+		.drag { display: none; }
+	}
+	/* portrait tablets and phones: the stage on top, the clothes rail underneath, and the page scrolls.
+	   "I'm done!" floats at the bottom so it's always in reach */
+	@media (max-width: 900px) {
+		.shop { overflow: hidden auto; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto auto auto; gap: 22px; padding: 0 20px 100px; }
+		.welcome { order: 3; flex-basis: 100%; }
+		.stage { height: min(520px, 56vh); }
+		.grid { overflow: visible; }
+		.done { position: fixed; z-index: 30; bottom: 12px; left: 50%; translate: -50% 0; }
+	}
+	@media (max-width: 700px) {
+		.shop { padding: 0 12px 100px; gap: 18px; }
+		h1 { font-size: 34px; flex-basis: 100%; }
+		.done { font-size: 24px; padding: 6px 16px 2px; white-space: nowrap; }
+		.welcome { font-size: 17px; }
+		nav { flex-wrap: wrap; }
+		.tab { font-size: 19px; padding: 3px 14px 0; }
+		.stage { height: 470px; }
+		.hero { font-size: 26px; }
+		.wallet { font-size: 18px; } .wallet b { font-size: 22px; }
+		.grp { font-size: 17px; }
+		.slot { font-size: 16px; } .slot span { font-size: 17px; }
+		.grid { grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); gap: 12px; padding: 8px 4px 12px; }
+		.item { padding: 10px 6px 8px; }
+		.ic { font-size: 34px; } .sw { width: 38px; height: 38px; }
+		.nm { font-size: 16px; }
+		.toast { left: 12px; right: 12px; bottom: 76px; font-size: 18px; }
+	}
 	.toast { position: fixed; bottom: 30px; right: 80px; font-size: 22px; z-index: 20; animation: pop .3s; color: #111; font-family: 'Gochi Hand', cursive; --ink: #111; }
 </style>

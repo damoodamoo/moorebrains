@@ -1,3 +1,7 @@
+/* the notebook's red margin line: 78px in from the left, or right at the edge on phones (where the page padding is small) */
+:root { --margin-x: 78px; }
+@media (max-width: 700px) { :root { --margin-x: 4px; } }
+
 /* SATs Cats "hand-drawn comic" style, shared by the hub, Style Studio and grown-up settings.
    (Sub-games like the Spelling Maze have their own look.) The marker-wobble SVG filters
    (#wobble, #wobble2) are defined once in the root layout. */
@@ -5,7 +9,7 @@
 	--ink: #111; --paper: #fffdf3; --red: #ff3b3b; --blue: #2b6fff; --yellow: #ffcc00; --green: #22c55e; --pink: #ff7ac8; --purple: #8b5cf6;
 	color: var(--ink); font-family: 'Gochi Hand', 'Comic Neue', cursive;
 	background:
-		linear-gradient(90deg, transparent 78px, #ff6b6b66 78px, #ff6b6b66 81px, transparent 81px),
+		linear-gradient(90deg, transparent var(--margin-x), #ff6b6b66 var(--margin-x), #ff6b6b66 calc(var(--margin-x) + 3px), transparent calc(var(--margin-x) + 3px)),
 		repeating-linear-gradient(180deg, transparent 0 33px, #7aa7ff40 33px 35px),
 		radial-gradient(ellipse at 50% 40%, #fffdf3, #fff3d1);
 }

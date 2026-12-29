@@ -25,7 +25,7 @@ export async function POST({ request, locals }) {
 			return Response.json(r);
 		}
 		case 'finish': {
-			const r = finish(Number(b.id), p.id);
+			const r = finish(Number(b.id), p.id, typeof b.villain === 'string' ? b.villain : undefined);
 			if (!r) error(400, 'No such session');
 			return Response.json(r);
 		}

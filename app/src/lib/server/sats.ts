@@ -13,6 +13,7 @@ import * as arith from '#lib/sats/gen/arithmetic.ts';
 import * as gps from '#lib/sats/gen/gps.ts';
 import { readingSession, readingText, readingMarkInfo } from '#lib/sats/present-reading.ts';
 import { claudeMark } from './claude-mark.ts';
+import { BOSS_HP, VILLAIN_IDS, bossStart } from '#lib/sats/villains.ts';
 
 db.exec(`
 CREATE TABLE IF NOT EXISTS sats_sessions (
@@ -29,6 +30,10 @@ CREATE TABLE IF NOT EXISTS sats_review (
   player_id TEXT NOT NULL REFERENCES players(id), q_id TEXT NOT NULL, q TEXT NOT NULL,
   box INTEGER NOT NULL, due_at INTEGER NOT NULL, PRIMARY KEY (player_id, q_id)
 );
+CREATE TABLE IF NOT EXISTS sats_bosses (
+  session_id INTEGER PRIMARY KEY REFERENCES sats_sessions(id), player_id TEXT NOT NULL REFERENCES players(id),
+  villain TEXT NOT NULL, hits INTEGER NOT NULL, won INTEGER NOT NULL, at INTEGER NOT NULL
+);
 CREATE TABLE IF NOT EXISTS sats_mastery (
   player_id TEXT NOT NULL REFERENCES players(id), domain TEXT NOT NULL, rating REAL NOT NULL, n INTEGER NOT NULL, last_at INTEGER NOT NULL,
   PRIMARY KEY (player_id, domain)
@@ -39,7 +44,7 @@ export type Mode = 'daily' | 'sprint' | 'grammar' | 'topic' | 'reading' | 'probl
 /** a question as stored in a session: may be a review of an old mistake, or a retry of question N */
 type SQ = Q & { retryOf?: number; review?: boolean };
 export const POINTS_PER_MARK = 5;
-const FINISH_BONUS = 20, GHOST_BONUS = 15;
+const FINISH_BONUS = 20, GHOST_BONUS = 15, BOSS_BONUS = 10;
 
 // ---------------------------------------------------------------- the question pool
 const DATA = resolve('data/sats');
@@ -288,12 +293,33 @@ export function anotherGo(id: number, playerId: string, idx: number): { idx: num
 	return { idx: idx + 1, q: strip(nq) };
 }
 
-export function finish(id: number, playerId: string) {
+/** the boss round at the end of a short SATs Dash run: hits are the right answers in it. Recorded once. */
+function recordBoss(id: number, playerId: string, qs: SQ[], villain: string) {
+	if (!VILLAIN_IDS.includes(villain)) return null;
+	const from = bossStart(qs);
+	const rows = db.prepare(`SELECT correct FROM sats_answers WHERE session_id=? AND idx >= ?`).all(id, from) as { correct: number }[];
+	if (!rows.length) return null;
+	const hits = rows.filter((r) => r.correct).length, won = hits >= BOSS_HP;
+	db.prepare(`INSERT OR IGNORE INTO sats_bosses VALUES (?,?,?,?,?,?)`).run(id, playerId, villain, hits, won ? 1 : 0, now());
+	const saved = db.prepare(`SELECT villain, hits, won FROM sats_bosses WHERE session_id=?`).get(id) as { villain: string; hits: number; won: number };
+	if (saved.won) earn(playerId, 'sats', `boss:${id}`, BOSS_BONUS);
+	return { villain: saved.villain, hits: saved.hits, won: !!saved.won };
+}
+
+/** her villain record, for the Most Wanted wall on the hub */
+export function wanted(playerId: string) {
+	const rows = db.prepare(`SELECT villain, SUM(won) caught, COUNT(*) fights FROM sats_bosses WHERE player_id=? GROUP BY villain`).all(playerId) as { villain: string; caught: number; fights: number }[];
+	const by = new Map(rows.map((r) => [r.villain, r]));
+	return VILLAIN_IDS.map((v) => ({ id: v, caught: by.get(v)?.caught ?? 0, fights: by.get(v)?.fights ?? 0 }));
+}
+
+export function finish(id: number, playerId: string, villain?: string) {
 	const s = session(id, playerId);
 	if (!s) return null;
 	const rows = db.prepare(`SELECT idx, q_id, domains, marks, max, correct, ms FROM sats_answers WHERE session_id=? ORDER BY idx`).all(id) as { idx: number; q_id: string; domains: string; marks: number; max: number; correct: number; ms: number }[];
 	const score = rows.reduce((a, r) => a + r.marks, 0), max = s.qs.reduce((a, q) => a + q.marks, 0), ms = rows.reduce((a, r) => a + r.ms, 0);
 	const before = ghost(playerId, s.mode, s.label);
+	const boss = villain ? recordBoss(id, playerId, s.qs, villain) : null;
 	if (!s.ended_at) {
 		db.prepare(`UPDATE sats_sessions SET ended_at=?, score=?, max=?, ms=? WHERE id=?`).run(now(), score, max, ms, id);
 		if (rows.length >= Math.ceil(s.qs.length * 0.8)) earn(playerId, 'sats', `done:${id}`, FINISH_BONUS);
@@ -303,9 +329,9 @@ export function finish(id: number, playerId: string) {
 	// how each topic went this time
 	const byTopic = new Map<string, { marks: number; max: number }>();
 	for (const r of rows) for (const d of JSON.parse(r.domains) as string[]) { const t = byTopic.get(d) ?? { marks: 0, max: 0 }; t.marks += r.marks; t.max += r.max; byTopic.set(d, t); }
-	const points = (db.prepare(`SELECT COALESCE(SUM(points),0) p FROM earnings WHERE player_id=? AND game='sats' AND (ref LIKE ? OR ref=? OR ref=?)`).get(playerId, `ans:${id}:%`, `done:${id}`, `ghost:${id}`) as { p: number }).p;
+	const points = (db.prepare(`SELECT COALESCE(SUM(points),0) p FROM earnings WHERE player_id=? AND game='sats' AND (ref LIKE ? OR ref=? OR ref=? OR ref=?)`).get(playerId, `ans:${id}:%`, `done:${id}`, `ghost:${id}`, `boss:${id}`) as { p: number }).p;
 	return {
-		score, max, ms, answered: rows.length, total: s.qs.length, points, beatGhost, ghost: before,
+		score, max, ms, answered: rows.length, total: s.qs.length, points, beatGhost, ghost: before, boss,
 		stars: s.mode === 'daily' ? missionStars(score, max, rows.length, s.qs.length) : null,
 		pace: s.mode === 'sprint' && rows.length ? { avg: Math.round(ms / rows.length / 1000), target: PACE_SECONDS, accurate: score / Math.max(1, max) >= 0.8 } : null,
 		topics: [...byTopic].map(([code, t]) => ({ code, name: topicName(code), ...t })).sort((a, b) => a.marks / a.max - b.marks / b.max)

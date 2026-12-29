@@ -9,7 +9,7 @@
 	import { post } from '#lib/api.ts';
 	import { music } from '#lib/audio/music.ts';
 	import type { Marked, Response } from '#lib/sats/q.ts';
-	import { pickVillain, wrongLine, pick } from '#lib/sats/villains.ts';
+	import { pickVillain, wrongLine, pick, bossStart, BOSS_HP } from '#lib/sats/villains.ts';
 
 	let { data } = $props();
 	// svelte-ignore state_referenced_locally
@@ -46,11 +46,9 @@
 
 	// the boss round: the last few questions of the run, against a villain who matches their topic.
 	// Three hits beats them. (Short SATs Dash runs only: Real Practice papers have no villains.)
-	const BOSS_QS = 5, BOSS_HP = 3;
+	const bossFrom = $derived(bossStart(qs));
 	// svelte-ignore state_referenced_locally
-	let bossFrom = $state(Math.max(0, s.qs.length - BOSS_QS));
-	// svelte-ignore state_referenced_locally
-	const villain = pickVillain(s.qs.slice(bossFrom), s.id);
+	const villain = pickVillain(s.qs.slice(bossStart(s.qs)), s.id);
 	const inBoss = $derived(i >= bossFrom);
 	const bossDone = $derived(results.slice(bossFrom).filter(Boolean).length);
 	const bossHits = $derived(results.slice(bossFrom).filter((r) => r?.correct).length);
@@ -94,12 +92,11 @@
 		busy = false;
 		if (!r) return next();
 		qs.splice(r.idx, 0, r.q); results.splice(r.idx, 0, null);
-		if (r.idx <= bossFrom) bossFrom++;
 		music.click(); next();
 	}
 	async function finish() {
 		music.click();
-		summary = await post('/api/sats', { action: 'finish', id: s.id });
+		summary = await post('/api/sats', { action: 'finish', id: s.id, villain: villain.id });
 		if (summary && summary.score / Math.max(1, summary.max) >= 0.7) { music.crystal(); view?.play('dance'); }
 		if (s.mode === 'daily') comic = await fetch(`/api/comic?session=${s.id}`).then((r) => (r.ok ? r.json() : null)).catch(() => null);
 	}
@@ -193,7 +190,7 @@
 					<div class="fb c-bubble" class:good={res.correct}>
 						{#if res.correct}<b>{res.marks} mark{res.marks === 1 ? '' : 's'}! Brilliant.</b>
 						{:else if res.review}<b>Saved for marking.</b> A grown-up (or Claude, soon) will check this one.
-						{:else}<b>{oops || 'Not this time.'}</b>{#if res.expected} The answer: <span class="ans">{res.expected}</span>{/if}{/if}
+						{:else}<b>{oops || 'Not this time.'}</b>{' '}{#if res.expected} The answer: <span class="ans">{res.expected}</span>{/if}{/if}
 						{#if res.method?.length}<div class="how">{#each res.method as m}<div>{m}</div>{/each}</div>{/if}
 					</div>
 					{#if res.twin && !qs[i + 1]?.retryOf}<button class="c-btn" style="--bg:var(--purple)" disabled={busy} onclick={another}>🔁 Have another go</button>{/if}
@@ -248,10 +245,10 @@
 	/* villains */
 	.villain { position: absolute; right: -78px; bottom: -6px; width: 92px; }
 	.villain :global(svg) { display: block; width: 100%; overflow: visible; }
-	.villain .hp { position: absolute; top: -30px; left: 50%; translate: -50% 0; display: flex; gap: 2px; font-size: 20px; white-space: nowrap; }
+	.villain .hp { position: absolute; right: 100%; bottom: 10px; margin-right: 4px; display: flex; gap: 2px; font-size: 20px; white-space: nowrap; }
 	.hp i { font-style: normal; color: var(--red); -webkit-text-stroke: 1.5px #111; transition: opacity .3s, scale .3s; }
 	.hp i.gone { opacity: .2; scale: .7; filter: grayscale(1); }
-	.taunt { position: absolute; right: 104%; top: -16px; width: max-content; max-width: 340px; font-size: 19px; padding: 6px 14px; z-index: 5; animation: pop .3s; }
+	.taunt { position: absolute; right: calc(100% + 78px); top: 4px; width: max-content; max-width: 460px; font-size: 19px; padding: 6px 14px; z-index: 5; animation: pop .3s; }
 	.v-hit { animation: v-hit .5s; } .v-laugh { animation: v-laugh .5s 3; }
 	.villain.ko :global(svg) { rotate: 80deg; translate: 0 18px; transition: .6s; filter: grayscale(.6); }
 	@keyframes v-hit { 20% { translate: 14px 0; rotate: 12deg; filter: brightness(2); } 60% { translate: -6px 0; rotate: -6deg; } }
@@ -268,4 +265,50 @@
 	.rules b { font-size: inherit; }
 	.says { font-family: 'Luckiest Guy'; font-size: 22px; }
 	.end .boss-end { width: 100%; max-width: 760px; }
+
+	/* tablets: a little less margin */
+	/* small laptops: the 1100px comic is wider than the end panel, so fit it to the panel */
+	@media (max-width: 1300px) { .comic-wrap { width: 100%; } }
+	@media (max-width: 1100px) {
+		main { padding: 14px 24px 30px 90px; }
+		h1 { font-size: 40px; }
+		.end { width: 100%; }
+	}
+	/* phones: header wraps (title on its own row), race track and villain shrink, taunts drop below the track,
+	   everything stacks and the page scrolls */
+	@media (max-width: 700px) {
+		main { padding: 10px 12px 84px; gap: 12px; }
+		header { flex-wrap: wrap; gap: 8px 10px; }
+		h1 { order: 3; flex-basis: 100%; font-size: 30px; }
+		.watch { font-size: 22px; padding: 4px 12px 1px; margin-left: auto; }
+		.score { font-size: 17px; padding: 2px 10px; }
+		.track { height: 78px; padding: 0 52px 0 12px; }
+		.runner { width: 60px; height: 72px; margin-left: -30px; }
+		.ghostrun { font-size: 26px; margin-left: -13px; }
+		.flag { right: -42px; font-size: 30px; }
+		.tick { width: 11px; height: 11px; margin-left: -5px; bottom: -7px; border-width: 2px; }
+		.villain { right: -58px; width: 66px; }
+		.villain .hp { font-size: 15px; bottom: 6px; }
+		.taunt { right: 0; top: calc(100% + 16px); max-width: min(320px, 80vw); font-size: 17px; }
+		.tags .c-sticker { font-size: 15px; }
+		.actions { flex-wrap: wrap; gap: 10px; }
+		.fb { flex-basis: 100%; font-size: 19px; }
+		.how { font-size: 14px; }
+		.count { font-size: 17px; }
+		.pow { font-size: 46px; right: 0; top: -20px; }
+		.boss-intro, .boss-end { flex-direction: column; text-align: center; gap: 8px; padding: 14px; }
+		.bi-art, .be-art { width: 84px; }
+		.boss-intro b, .boss-end b { font-size: 24px; }
+		.crime, .says, .rules { font-size: 17px; }
+		.says { font-size: 19px; }
+		.end { padding: 18px 14px; margin: 4px 0; }
+		.end h2 { font-size: 46px; }
+		.big { font-size: 24px; }
+		.stars { font-size: 44px; }
+		.sub { font-size: 17px; }
+		.topics { font-size: 17px; }
+		.topics li { grid-template-columns: minmax(0, 1fr) 80px 40px; gap: 8px; }
+		.row { flex-wrap: wrap; justify-content: center; }
+		.comic-wrap { width: 100%; }
+	}
 </style>

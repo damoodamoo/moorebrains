@@ -14,4 +14,5 @@
 	.tab.real { transform: rotate(1deg); }
 	.tab.on { background: var(--yellow, #ffd23f); }
 	.tab:hover:not(.on) { background: #fff6cc; }
+	@media (max-width: 700px) { .tabs { flex-wrap: wrap; } .tab { font-size: 18px; padding: 6px 14px 4px; } }
 </style>

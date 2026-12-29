@@ -45,7 +45,8 @@ export async function POST({ request, cookies, url, locals }) {
 			if (!validPin(b.pin)) return Response.json({ ok: false, reason: 'Pick 4 pictures for your picture password.' });
 			const id = createPlayer({ name, year, colour: b.colour, pin: b.pin });
 			add(id);
-			return Response.json({ ok: true, id });
+			// the look, so the sign-up comic can star their (default) character straight away
+			return Response.json({ ok: true, id, look: getPlayer(id)?.look });
 		}
 		// take yourself off this device
 		case 'leave': {

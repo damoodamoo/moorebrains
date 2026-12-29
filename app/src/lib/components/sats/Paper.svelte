@@ -164,4 +164,26 @@
 	.line, .lines { display: block; width: calc(100% - 18px); margin: 14px 0 0 18px; font: inherit; border: 0; border-bottom: 2px dotted #111; background: repeating-linear-gradient(transparent 0 46px, transparent 46px 48px); padding: 6px 2px; }
 	.lines { resize: none; line-height: 48px; background: repeating-linear-gradient(transparent 0 46px, #111 46px 47px, transparent 47px 48px); border-bottom: 0; }
 	.line:focus, .lines:focus { outline: none; background-color: #f7faff; }
+
+	/* phones: number in a narrow margin, marks under the question, bigger tap targets, nothing wider than the screen */
+	@media (max-width: 700px) {
+		.paper { grid-template-columns: 28px minmax(0, 1fr); gap: 0 10px; padding: 16px 12px 14px 6px; font-size: 19px; line-height: 1.4; min-height: 0; }
+		.qn { font-size: 21px; }
+		.mk { grid-column: 1 / -1; margin-top: 12px; font-size: 14px; }
+		.target { margin: 12px 0 10px 2px; font-size: 20px; }
+		.fig { max-height: 300px; }
+		.sum { font-size: 24px; gap: 8px; margin: 14px 0 8px 0; }
+		.box { width: 120px; height: 56px; font-size: 26px; }
+		.box.wide { width: 160px; }
+		.ticks { margin: 8px 0 0; }
+		.tickrow { min-height: 46px; gap: 12px; }
+		.words { line-height: 2.5; }
+		.word { padding: 4px 8px; }
+		.gap { min-width: 24px; height: 40px; }
+		.palette { margin: 4px 0 10px; }
+		.palette button { min-width: 52px; height: 52px; }
+		.hint, .preview { margin-left: 2px; }
+		.line, .lines { width: 100%; margin-left: 0; }
+		.onpaper { font-size: 16px; }
+	}
 </style>

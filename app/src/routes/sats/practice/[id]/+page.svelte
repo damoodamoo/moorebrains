@@ -358,4 +358,47 @@
 	.box { padding: 26px 30px; max-width: 560px; text-align: center; font-size: 20px; }
 	.box h2 { margin: 0 0 8px; font-size: 44px; --c: var(--red); }
 	.row { display: flex; gap: 14px; justify-content: center; margin-top: 14px; }
+
+	/* tablets in portrait: the reading booklet sits above the answers, each with its own scroll */
+	@media (max-width: 900px) {
+		main { padding: 12px 18px 30px 90px; }
+		header { flex-wrap: wrap; gap: 8px 12px; }
+		h1 { order: 3; flex-basis: 100%; white-space: normal; font-size: 30px; }
+		.desk.two { grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 40%) minmax(0, 1fr); gap: 14px; }
+		.booklet { padding: 14px 22px 26px; font-size: 18px; }
+		.actions { flex-wrap: wrap; }
+	}
+	/* phones: question numbers in one scrolling row, buttons wrap, cover and review pages fit */
+	@media (max-width: 700px) {
+		main { padding: 10px 10px 80px; gap: 10px; }
+		main.exam { padding-bottom: 70px; }
+		h1 { font-size: 24px; }
+		.clock { font-size: 22px; padding: 2px 10px; margin-left: auto; }
+		.done-count, .score { font-size: 16px; padding: 2px 8px; }
+		.strip { flex-wrap: nowrap; overflow-x: auto; padding: 10px 2px 4px; flex-shrink: 0; scrollbar-width: thin; }
+		.num { flex: none; width: 40px; height: 40px; }
+		.desk.two { grid-template-rows: minmax(0, 36%) minmax(0, 1fr); }
+		.booklet { padding: 10px 14px 20px; font-size: 17px; line-height: 1.55; }
+		.btabs { margin: 0 0 10px; top: -10px; }
+		.booklet h2 { font-size: 22px; }
+		.answers { padding: 2px 0 16px; }
+		.actions { gap: 8px; }
+		.sp { display: none; }
+		.cover { padding: 4px 0 20px; }
+		.cover-page { padding: 20px 16px; font-size: 17px; }
+		.cover-page h2 { font-size: 24px; }
+		.facts { flex-wrap: wrap; gap: 8px; }
+		.facts div { flex: 1 1 90px; padding: 6px; }
+		.facts b { font-size: 21px; }
+		.start { font-size: 20px; white-space: normal; }
+		.summary { padding: 14px; }
+		.big b { font-size: 42px; }
+		.filters { flex-wrap: wrap; }
+		.rv { padding: 10px 12px 12px; font-size: 16px; }
+		.rh { flex-wrap: wrap; gap: 6px 10px; }
+		.ref { flex-basis: 100%; order: 5; }
+		.box { margin: 0 14px; padding: 20px 16px; font-size: 18px; }
+		.box h2 { font-size: 34px; }
+		.row { flex-wrap: wrap; }
+	}
 </style>

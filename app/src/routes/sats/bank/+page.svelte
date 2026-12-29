@@ -151,4 +151,19 @@
 	.issues { margin: 8px 0 0; padding-left: 16px; color: #b00020; }
 	.pager { display: flex; gap: 14px; align-items: center; justify-content: center; margin-top: 26px; font-size: 20px; }
 	.empty { font-size: 20px; }
+	@media (max-width: 1100px) {
+		.bank { padding: 20px 24px 40px 72px; }
+		.item { grid-template-columns: 1fr; gap: 10px; }
+	}
+	@media (max-width: 700px) {
+		.bank { padding: 14px 12px 84px; }
+		header { flex-wrap: wrap; gap: 8px; }
+		h1 { font-size: 34px; }
+		.count { margin-left: 0; font-size: 17px; }
+		.row a.c-chip { min-height: 36px; display: inline-flex; align-items: center; }
+		select, input { min-height: 40px; max-width: 100%; }
+		.paper { grid-template-columns: 40px minmax(0, 1fr); padding: 16px 10px 18px 8px; }
+		.mark { grid-column: 2; }
+		.meta { word-break: break-word; overflow-wrap: anywhere; }
+	}
 </style>

@@ -255,3 +255,9 @@ export function weekly(household: string) {
 		};
 	});
 }
+
+/** kid-friendly "on track for 100+?" from the predicted scaled scores (subjects with enough practice only) */
+export function onTrack(playerId: string) {
+	const ready = predict(playerId).filter((x) => x.enough && x.scaled.mid !== null);
+	return ready.length ? { yes: ready.every((x) => (x.scaled.mid ?? 0) >= 100), subjects: ready.map((x) => ({ name: x.subject === 'gps' ? 'Grammar' : x.name, ok: (x.scaled.mid ?? 0) >= 100 })) } : null;
+}

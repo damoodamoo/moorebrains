@@ -133,4 +133,33 @@
 	.played .row { display: flex; gap: 8px; align-items: center; padding: 4px 0; font-size: 16px; }
 	.played .nm { flex: 1; }
 	.played b { color: var(--gold); font-variant-numeric: tabular-nums; }
+
+	/* ---- tablets and phones ---- */
+	@media (max-width: 1100px) {
+		header { padding: 12px 18px 12px 60px; gap: 12px; }
+		.home { font-size: 24px; }
+		.crys { margin-right: 0; }
+	}
+	.home, .hof { white-space: nowrap; }
+	@media (max-width: 900px) {
+		header { flex-wrap: wrap; justify-content: center; row-gap: 8px; }
+		.home { width: 100%; text-align: center; }
+		.played { top: 124px; }
+	}
+	@media (max-width: 700px) {
+		header { flex-wrap: wrap; justify-content: center; padding: 10px 12px; gap: 8px; }
+		.home { font-size: 22px; width: 100%; text-align: center; }
+		.dot { width: 34px; height: 34px; font-size: 15px; }
+		.dot.on { font-size: 18px; }
+		.crys { font-size: 18px; gap: 6px; }
+		.hof { font-size: 14px; padding: 8px 10px; margin-right: 2px; }
+		.played { top: auto; bottom: 74px; left: 10px; right: 10px; min-width: 0; padding: 6px 12px; max-height: 26vh; overflow: auto; }
+		.played .row { font-size: 14px; padding: 2px 0; }
+		.hint { bottom: 14px; width: calc(100% - 140px); text-align: center; font-size: 14px; padding: 8px 12px; border-radius: 16px; }
+		.banner { bottom: 74px; flex-direction: column; gap: 10px; width: calc(100% - 24px); font-size: 19px; text-align: center; }
+		.who { flex-wrap: wrap; gap: 10px; margin: 8px 0 16px; }
+		.pick, .pick:hover { width: calc(50% - 5px); min-width: 140px; padding: 8px 8px 12px; font-size: 21px; transform: none; }
+		.av { width: 120px; height: 140px; margin: -6px 0 -4px; }
+		.shoplink { display: inline-block; margin: 6px 0 0; padding: 8px 12px; }
+	}
 </style>

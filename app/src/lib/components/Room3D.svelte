@@ -242,6 +242,9 @@
 			const fwd = new THREE.Vector3(-Math.sin(cur.yaw) * Math.cos(cur.pitch), Math.sin(cur.pitch), -Math.cos(cur.yaw) * Math.cos(cur.pitch));
 			camera.position.set(0, EYE, 0).addScaledVector(fwd, cur.dolly);
 			camera.rotation.set(cur.pitch, cur.yaw, 0);
+			// portrait screens: widen the vertical view so you still see ~70° side to side (68° on landscape)
+			const fov = Math.min(100, Math.max(68, THREE.MathUtils.radToDeg(2 * Math.atan(Math.tan(THREE.MathUtils.degToRad(35)) / camera.aspect))));
+			if (Math.abs(camera.fov - fov) > 0.1) { camera.fov = fov; camera.updateProjectionMatrix(); }
 			if (built) {
 				for (const u of built.ctx.updaters) u(dt, t);
 				animateProps(dt, t);

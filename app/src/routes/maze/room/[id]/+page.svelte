@@ -261,4 +261,34 @@
 	.w.none { opacity: .5; }
 	.w small { display: block; font-size: 12px; opacity: .7; text-decoration: line-through; }
 	.w small.t { text-decoration: none; }
+
+	/* ---- tablets and phones ---- */
+	@media (max-width: 1100px) {
+		.tl { left: 60px; }
+		.tl b { font-size: 22px; }
+		.clock { font-size: 38px; }
+	}
+	@media (max-width: 700px) {
+		/* clock on top; room name and player underneath; counters above the corner buttons */
+		.clock { top: 8px; font-size: 28px; padding: 2px 14px; }
+		.tl { top: 58px; left: 10px; max-width: 44%; }
+		.tl small { letter-spacing: 2px; font-size: 10px; }
+		.tl b { font-size: 16px; line-height: 1.1; display: block; }
+		.tr { top: 56px; right: 10px; padding: 6px 10px 6px 8px; gap: 6px; border-radius: 14px; }
+		.av { font-size: 24px; }
+		.nameline { flex-wrap: wrap; gap: 4px; }
+		.nameline b { font-size: 15px; }
+		.pts { font-size: 12px; }
+		.dots i { width: 10px; height: 10px; }
+		.bl { bottom: 74px; left: 10px; padding: 8px 12px; font-size: 15px; }
+		.bl b { font-size: 20px; } .bl small { display: block; font-size: 12px; }
+		.br { bottom: 74px; right: 10px; }
+		.tool { padding: 8px 10px; font-size: 14px; min-height: 44px; }
+		.toast { white-space: normal; width: calc(100% - 24px); text-align: center; font-size: 17px; border-radius: 16px; bottom: 140px; }
+		.toast.exit { bottom: 190px; }
+		ul { font-size: 17px; margin: 14px auto 18px; }
+		.who { font-size: 21px; }
+		.words { grid-template-columns: repeat(2, 1fr); gap: 6px; margin: 12px 0 16px; }
+		.score small { display: block; }
+	}
 </style>

@@ -263,4 +263,32 @@
 	.stat { display: flex; flex-direction: column; }
 	.stat b { font-family: 'Luckiest Guy', cursive; font-weight: 400; font-size: 44px; line-height: 1; }
 	.stat span { font-size: 16px; } .stat small { font-weight: 400; font-size: 13px; opacity: .7; }
+	.cols > *, section { min-width: 0; }
+	.cols > *, section > table { overflow-x: auto; }
+	@media (max-width: 1100px) {
+		main { padding: 18px 28px 60px 72px; gap: 20px; }
+		h1 { font-size: 48px; }
+		.weekgrid { grid-template-columns: 1fr 1fr; }
+		.pred { grid-template-columns: 180px 1fr; }
+	}
+	@media (max-width: 900px) {
+		.cols { grid-template-columns: 1fr; gap: 10px; }
+	}
+	@media (max-width: 700px) {
+		main { padding: 14px 12px 84px; gap: 16px; }
+		header { flex-wrap: wrap; gap: 10px; }
+		h1 { font-size: 36px; flex-basis: 100%; }
+		nav { flex-wrap: wrap; }
+		nav .c-chip { font-size: 18px; min-height: 40px; }
+		section { padding: 14px 12px 16px; }
+		h2 { font-size: 28px; }
+		table { font-size: 14px; }
+		td, th { padding: 5px 5px; }
+		.pred { grid-template-columns: 1fr; }
+		.pname { grid-row: auto; }
+		.strand { grid-template-columns: 1fr; gap: 4px; }
+		.sname { padding-top: 0; }
+		.weekgrid { gap: 14px; }
+		.stat b { font-size: 34px; }
+	}
 </style>

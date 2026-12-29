@@ -119,4 +119,22 @@
 	th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid #ffffff14; }
 	th { color: #9c9c9c; font-weight: 600; }
 	.n { text-align: right; font-variant-numeric: tabular-nums; }
+	.tiles > *, section { min-width: 0; }
+	section:has(table) { overflow-x: auto; }
+	@media (max-width: 1100px) { main { padding: 24px 28px 80px 64px; } }
+	@media (max-width: 700px) {
+		main { padding: 16px 14px 84px; }
+		nav { padding-left: 0; }
+		h1 { font-size: 36px; }
+		.tiles { grid-template-columns: 1fr; gap: 12px; }
+		.tile { padding: 14px 16px; }
+		.tile .name { font-size: 21px; }
+		.tile .row { gap: 6px; }
+		.tile b { font-size: 26px; }
+		section { padding: 14px 12px; }
+		.legend { flex-wrap: wrap; gap: 6px 12px; order: 3; flex-basis: 100%; }
+		.toggle { min-height: 40px; }
+		table { font-size: 14px; }
+		th, td { padding: 6px 5px; }
+	}
 </style>

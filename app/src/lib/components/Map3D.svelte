@@ -105,7 +105,10 @@
 			const dt = Math.min(clock.getDelta(), 0.05), t = clock.getElapsed();
 			if (!dragging && ++idle > 150) taz += dt * 0.03;
 			az += (taz - az) * Math.min(1, dt * 6); radius += (tradius - radius) * Math.min(1, dt * 6);
-			camera.position.set(Math.sin(az) * Math.cos(ELEV) * radius, Math.sin(ELEV) * radius, Math.cos(az) * Math.cos(ELEV) * radius);
+			// portrait screens (phones, tablets held upright) see less side-to-side: pull back so the Maze still fits
+			const fit = Math.min(2.1, Math.max(1, 1.3 / (innerWidth / innerHeight)) ** 0.85);
+			const r = radius * fit;
+			camera.position.set(Math.sin(az) * Math.cos(ELEV) * r, Math.sin(ELEV) * r, Math.cos(az) * Math.cos(ELEV) * r);
 			camera.lookAt(0, 1.5, 0);
 			if (built) {
 				for (const u of built.updaters) u(dt, t);
@@ -163,6 +166,8 @@
 	.labels { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
 	.bb { position: absolute; left: 0; top: 0; will-change: transform; }
 	.bb > * { white-space: nowrap; pointer-events: auto; font-family: inherit; border: none; cursor: pointer; }
+	/* phones: smaller labels so the rooms don't pile up (the 3D labels are tap targets too) */
+	@media (max-width: 700px) { .bb > * { scale: .74; transform-origin: 50% 100%; } }
 	.rlabel { display: block; background: var(--gold); color: var(--ink); padding: 5px 14px; border-radius: 99px; font-size: 19px; font-weight: 700; box-shadow: 0 4px 14px #000a; transition: transform .15s; }
 	.rlabel.hover, .rlabel:hover { transform: scale(1.12); }
 	.rlabel small { display: block; font-size: 13px; font-weight: 600; opacity: .75; text-align: center; }

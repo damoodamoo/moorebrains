@@ -1,6 +1,6 @@
 # SATs Cats
 
-A collection of learning games for Pip (Year 6) and Elodie (Year 2). The hub at `/` is a hand-drawn comic-book front page where they pick a game. Every game pays points into one shared wallet, which they spend on their avatars in the Style Studio.
+A collection of learning games for Pip (Year 6) and Elodie (Year 2). The hub at `/` is a hand-drawn comic-book front page. For Year 6 players it is SATs Dash's front page (Daily Dash, Arithmetic Sprint, Problem Solver, Grammar Gym, Reading Room, the SATs countdown and the Most Wanted villain wall), with the Spelling Maze as an icon in the bottom-left corner. Everyone else gets the game list. Every game pays points into one shared wallet, which they spend on their avatars in the Style Studio.
 
 | Game | Where | What |
 |---|---|---|
@@ -9,7 +9,7 @@ A collection of learning games for Pip (Year 6) and Elodie (Year 2). The hub at 
 
 ## Code layout
 
-- `src/routes/+page.svelte`: the SATs Cats hub. The games it lists come from `src/lib/games/registry.ts`.
+- `src/routes/+page.svelte`: the SATs Cats hub. Year 6 gets the SATs Dash modes (data from `overview()` in `src/lib/server/sats.ts`); everyone else gets the games listed in `src/lib/games/registry.ts`.
 - `src/routes/maze/**` and `src/routes/api/maze/**`: the Spelling Maze, including its Parents panel (`maze/+layout.svelte`).
 - `src/routes/avatar/**` and `src/routes/api/avatar`: the shared Style Studio.
 - `src/lib/server/db.ts`: the shared database connection, players, looks, purchases, and the **points ledger** (the `earnings` table).

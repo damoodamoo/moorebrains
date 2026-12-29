@@ -71,6 +71,7 @@ button:hover{transform:rotate(1deg) scale(1.05)}button:active{transform:translat
 @keyframes jig{0%,100%{rotate:-6deg}50%{rotate:6deg}}
 @keyframes shake{25%{translate:-8px 0}75%{translate:8px 0}}
 @media (max-width:1100px){.kid{opacity:.4}.say{display:none}}
+@media (max-width:700px){.sfx,.burst,.doodle{display:none}.kid{opacity:.22;width:calc(120px*var(--s));height:calc(140px*var(--s))}main{padding:0 14px}form{padding:22px 18px 24px}input{width:min(300px,72vw)}.tag{font-size:22px}}
 </style></head><body>
 <svg width="0" height="0" style="position:absolute"><filter id="wob"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="5"/></filter></svg>
 ${cast()}

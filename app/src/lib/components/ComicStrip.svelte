@@ -14,11 +14,20 @@
 	} = $props();
 
 	const svg = $derived(renderStrip(strip, uid));
+	// phones: the three panels stacked, each a copy of the strip cropped to one panel (own SVG ids).
+	// Panel positions match PX / PY / PW in lib/comic/strip.ts.
+	const CROP = [12, 410, 808].map((x) => `${x - 12} ${52 - 12} ${380 + 24} ${380 + 24}`);
+	const stacked = $derived([0, 1, 2].map((k) => renderStrip(strip, `${uid}p${k}`).replace(/viewBox="[^"]*"/, `viewBox="${CROP[k]}"`).replace(/ width="\d+" height="\d+"/, '')));
 </script>
 
 <figure class={["strip", { reveal }]}>
 	<!-- eslint-disable-next-line svelte/no-at-html-tags -- our own SVG; every text in it is escaped -->
-	{@html svg}
+	<div class="wide">{@html svg}</div>
+	<div class="stack">
+		<p class="ttl">{strip.title}</p>
+		<!-- eslint-disable-next-line svelte/no-at-html-tags -- our own SVG, as above -->
+		{#each stacked as panel}<div class="one">{@html panel}</div>{/each}
+	</div>
 	{#if saved}
 		<a class="saved c-sticker" href="/comics">📥 Saved to My comics</a>
 	{/if}
@@ -37,11 +46,22 @@
 		100% { opacity: 1; transform: none; }
 	}
 	.saved {
-		position: absolute; right: 2%; bottom: -14px; text-decoration: none; color: #111; font-size: 18px;
+		position: absolute; right: 2%; bottom: -14px; text-decoration: none; color: #111; font-size: 18px; transform-origin: right bottom;
 		animation: stamp .4s ease-out both; animation-delay: 3.9s;
 	}
 	.strip:not(.reveal) .saved { animation-delay: 0s; }
 	@keyframes stamp { from { opacity: 0; transform: scale(2.2) rotate(-14deg); } to { opacity: 1; transform: rotate(-4deg); } }
+	.stack { display: none; }
+	@media (max-width: 700px) {
+		.wide { display: none; }
+		.stack { display: flex; flex-direction: column; align-items: center; gap: 14px; }
+		.one { width: min(100%, 420px); }
+		.ttl { margin: 0; font-family: 'Luckiest Guy', cursive; font-size: 24px; text-align: center; }
+		.saved { position: static; display: inline-block; margin-top: 14px; }
+	}
+	/* tablets and phones: a gentler stamp, as the big 2.2x start would push the page wider than the screen */
+	@media (max-width: 1100px) { .saved { animation-name: stamp-sm; } }
+	@keyframes stamp-sm { from { opacity: 0; transform: scale(1.3) rotate(-10deg); } to { opacity: 1; transform: rotate(-4deg); } }
 	@media (prefers-reduced-motion: reduce) {
 		.reveal :global(.cs-panel), .saved { animation: none; opacity: 1; }
 	}
