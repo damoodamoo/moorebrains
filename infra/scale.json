@@ -1,0 +1,5 @@
+{"properties":{"template":{"scale":{"minReplicas":0,"maxReplicas":1,"cooldownPeriod":300,"rules":[
+ {"name":"http","http":{"metadata":{"concurrentRequests":"10"}}},
+ {"name":"weekday-play","custom":{"type":"cron","metadata":{"timezone":"Europe/London","start":"0 16 * * 1-5","end":"0 20 * * 1-5","desiredReplicas":"1"}}},
+ {"name":"weekend-play","custom":{"type":"cron","metadata":{"timezone":"Europe/London","start":"0 10 * * 0,6","end":"0 16 * * 0,6","desiredReplicas":"1"}}}
+]}}}}

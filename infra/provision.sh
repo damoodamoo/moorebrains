@@ -33,6 +33,12 @@ if ! az containerapp show -n "$APP" -g "$RG" -o none 2>/dev/null; then
     --env-vars APP_PASSWORD=secretref:app-password AZURE_STORAGE_ACCOUNT="$SA" -o none
 fi
 
+# Scale rules: wake on HTTP, plus stay awake during play hours (UK time). See scale.json.
+# Applied via ARM PATCH because `az containerapp update` replaces the rule list one rule at a time.
+APP_ID=$(az containerapp show -n "$APP" -g "$RG" --query id -o tsv)
+az rest --method patch --url "https://management.azure.com$APP_ID?api-version=2025-01-01" \
+  --headers Content-Type=application/json --body @"$(dirname "$0")/scale.json" -o none
+
 # Let the app's managed identity write the Litestream replica.
 PRINCIPAL=$(az containerapp show -n "$APP" -g "$RG" --query identity.principalId -o tsv)
 az role assignment create --assignee-object-id "$PRINCIPAL" --assignee-principal-type ServicePrincipal \
