@@ -42,14 +42,14 @@ export const SECRET: string = (() => {
 	return v;
 })();
 
-// ---- seed / sync ----
-const seedPlayer = db.prepare(`INSERT OR IGNORE INTO players (id,name,year,avatar,colour,lists,input,crystal_at) VALUES (@id,@name,@year,@avatar,@colour,@lists,@input,@crystal_at)`);
-seedPlayer.run({ id: 'pip', name: 'Pip', year: 6, avatar: '🦊', colour: '#338ced', lists: '["y56","y34","ks2","custom-pip"]', input: 'type', crystal_at: 8 });
-seedPlayer.run({ id: 'elodie', name: 'Elodie', year: 2, avatar: '🦄', colour: '#e24d8b', lists: '["y2","y1","custom-elodie"]', input: 'tiles', crystal_at: 7 });
-// colours validated for colour-blind separation on the chart surface; custom (parent-added) lists
-db.prepare(`UPDATE players SET colour='#338ced', lists='["y56","y34","ks2","custom-pip"]' WHERE id='pip'`).run();
-db.prepare(`UPDATE players SET colour='#e24d8b', lists='["y2","y1","custom-elodie"]' WHERE id='elodie'`).run();
-
+// ---- seed ----
+// a brand-new database (tests, a fresh local setup) starts with two demo players. Only then: on a real
+// database, players who've been removed must stay removed, so a new sign-up with the same name starts fresh.
+if (!db.prepare(`SELECT 1 FROM players LIMIT 1`).get()) {
+	const seedPlayer = db.prepare(`INSERT INTO players (id,name,year,avatar,colour,lists,input,crystal_at) VALUES (@id,@name,@year,@avatar,@colour,@lists,@input,@crystal_at)`);
+	seedPlayer.run({ id: 'pip', name: 'Pip', year: 6, avatar: '🦊', colour: '#338ced', lists: '["y56","y34","ks2","custom-pip"]', input: 'type', crystal_at: 8 });
+	seedPlayer.run({ id: 'elodie', name: 'Elodie', year: 2, avatar: '🦄', colour: '#e24d8b', lists: '["y2","y1","custom-elodie"]', input: 'tiles', crystal_at: 7 });
+}
 
 export type Player = {
 	id: string; name: string; year: number; avatar: string; colour: string;
@@ -162,11 +162,12 @@ export function saveThumb(id: string, dataUrl: string) {
 // ---- the leaderboard ----
 export function board() {
 	const week = now() - 7 * 864e5;
-	const rows = db.prepare(`SELECT p.id, p.name, p.colour, p.thumb, p.household, p.avatar,
+	const rows = db.prepare(`SELECT p.*,
 	    COALESCE((SELECT SUM(points) FROM earnings e WHERE e.player_id=p.id AND e.at >= ?), 0) week,
 	    COALESCE((SELECT SUM(points) FROM earnings e WHERE e.player_id=p.id), 0) total
-	  FROM players p ORDER BY week DESC, total DESC, p.name`).all(week) as { id: string; name: string; colour: string; thumb: string | null; household: string; avatar: string; week: number; total: number }[];
-	return rows;
+	  FROM players p ORDER BY week DESC, total DESC, p.name`).all(week) as (Row & { week: number; total: number })[];
+	// the look, so the board can draw each player's current head
+	return rows.map((r) => ({ id: r.id, name: r.name, colour: r.colour, household: r.household, avatar: r.avatar, look: toPlayer(r).look, week: r.week, total: r.total }));
 }
 
 // ---- the points economy, shared by every game ----

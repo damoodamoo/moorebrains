@@ -45,6 +45,12 @@ export function drawAvatar(look: Look, o: DrawOpts = {}): string {
 }
 
 /** a standalone SVG document (for portraits / thumbnails) */
+/** just the head (hats and ears included): for little round profile pictures like the leaderboard's */
+export const HEAD_BOX = { x: 18, y: -14, w: 164, h: 164 };
+/** a player's head as an <img>-ready data URL, drawn fresh from their look */
+export function headPic(look: Look, size = 96): string {
+	return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(avatarSvgDoc(look, HEAD_BOX, size));
+}
 export function avatarSvgDoc(look: Look, box = VIEW, size = 160): string {
 	return `<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}" viewBox="${box.x} ${box.y} ${box.w} ${box.h}">${drawAvatar(look, { uid: 'snap' }).replace('<g class="ink">', '<g filter="url(#mb-boil0)">')}</svg>`;
 }

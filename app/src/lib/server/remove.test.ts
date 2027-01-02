@@ -1,4 +1,4 @@
-import { beforeAll, describe, expect, it } from 'vitest';
+import { beforeAll, describe, expect, it, vi } from 'vitest';
 import { rmSync } from 'node:fs';
 
 const DB = 'data/remove-unit.db';
@@ -50,5 +50,15 @@ describe('nameProblem', () => {
 	it('still blocks rude names', () => {
 		for (const n of ['Poopy', 'Poo Head', 'Fart Face', 'Stupid', 'Mr Bum', 'Fuckface', 'Dumb'])
 			expect(D.nameProblem(n), n).toBe('Hmm, pick a different name.');
+	});
+});
+
+describe('restart', () => {
+	it('does not bring removed demo players back', async () => {
+		D.removePlayer('pip');
+		vi.resetModules();
+		const again = await import('./db.ts'); // what happens when the app starts up again
+		expect(again.getPlayer('pip')).toBeFalsy();
+		expect(again.getPlayer('elodie')).toBeTruthy();
 	});
 });

@@ -10,6 +10,7 @@
 	import { VILLAINS } from '#lib/sats/villains.ts';
 	import { post } from '#lib/api.ts';
 	import { ICONS } from '#lib/icons.ts';
+	import { headPic } from '#lib/avatar2d/index.ts';
 
 	let { data } = $props();
 	const LETTERS = 'SATs CATS'.split('');
@@ -105,7 +106,7 @@
 				{#each boardRows as { b, i }}
 					<li class:me={b.id === p.id} class:fam={b.household === p.household && b.id !== p.id} style="--c:{b.colour}">
 						<span class="rank">{i === 0 && b.week ? '👑' : i + 1}</span>
-						{#if b.thumb}<img src={b.thumb} alt="" />{:else}<span class="dot">{b.name[0]}</span>{/if}
+						<img src={headPic(b.look)} alt="" />
 						<span class="bn">{b.name}</span>
 						<b>{b.week}</b>
 					</li>
@@ -444,8 +445,7 @@
 	.board li.me { background: color-mix(in srgb, var(--c) 30%, #fff); border-color: #111; transform: rotate(-1deg); }
 	.board li.fam { background: color-mix(in srgb, var(--c) 12%, #fff); }
 	.board .rank { font-family: 'Luckiest Guy'; font-size: 20px; text-align: center; }
-	.board img, .board .dot { width: 40px; height: 40px; border-radius: 50%; border: 2px solid #111; object-fit: cover; object-position: 50% 12%; background: color-mix(in srgb, var(--c) 40%, #fff); }
-	.board .dot { display: grid; place-items: center; font-family: 'Luckiest Guy'; font-size: 20px; }
+	.board img { width: 40px; height: 40px; border-radius: 50%; border: 2px solid #111; object-fit: cover; background: color-mix(in srgb, var(--c) 40%, #fff); }
 	.board .bn { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 	.board b { font-family: 'Luckiest Guy'; font-weight: 400; font-size: 20px; }
 
